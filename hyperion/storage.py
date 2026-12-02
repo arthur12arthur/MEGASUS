@@ -53,6 +53,15 @@ class JsonStore:
             return None
         return json.loads(path.read_text(encoding="utf-8"))
 
+    def record_date(self, record: Mapping[str, Any]) -> dt.date:
+        """Date de référence d'un rapport (champ ``date``, sinon ``meta.date``).
+
+        Méthode publique : les appelants (CLI en particulier) n'ont pas à
+        dépendre du helper privé ``_date_of``. À défaut de date dans le
+        rapport, la date du jour UTC est utilisée.
+        """
+        return self._date_of(record)
+
     def records_for(self, date: dt.date) -> list[dict[str, Any]]:
         directory = self.runs_dir / f"{date:%Y}" / f"{date:%m}" / f"{date:%d}"
         if not directory.exists():

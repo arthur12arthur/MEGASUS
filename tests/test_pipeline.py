@@ -102,6 +102,13 @@ class TestStorage:
         assert loaded is not None
         assert loaded["race_id"] == simple_race.race_id
 
+    def test_date_du_rapport_exposee_publiquement(self, tmp_path):
+        """La date de référence d'un rapport passe par une méthode publique."""
+        store = JsonStore(runs_dir=tmp_path / "runs")
+        assert store.record_date({"date": "2026-09-20"}) == dt.date(2026, 9, 20)
+        assert store.record_date({"meta": {"date": "2026-09-21"}}) == dt.date(2026, 9, 21)
+        assert store.record_date({"meta": {"date": "illisible"}}) is not None
+
     def test_organisation_par_date(self, simple_race, tmp_path):
         store = JsonStore(runs_dir=tmp_path / "runs")
         path = store.save({"race_id": "x", "date": "2026-09-20"})

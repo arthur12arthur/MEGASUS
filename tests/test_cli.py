@@ -119,6 +119,29 @@ class TestRun:
         assert len(files) == 1
         assert not json.loads(files[0].read_text(encoding="utf-8")).get("apres_course")
 
+    def test_deux_analyses_avant_course_ne_remplacent_pas_le_pronostic(
+        self, tmp_path, capsys, monkeypatch
+    ):
+        """Deux `run --store` avant-course : un seul fichier, premier contenu conservé."""
+        monkeypatch.setenv("HYPERION_RUNS_DIR", str(tmp_path / "runs"))
+        monkeypatch.setattr("hyperion.cli.after_departure", lambda *a, **k: False)
+        synthetic = SyntheticProvider(seed=7).race(dt.date.today(), 1)
+        journal = tmp_path / "journal.json"
+        journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")  # panel vide : aucun accès réseau dans le test
+        args = ["run", "--input", str(journal), "--panel", str(panel), "--store"]
+        assert main(args) == 0
+        files = list((tmp_path / "runs").rglob("*.json"))
+        assert len(files) == 1
+        premier_contenu = files[0].read_text(encoding="utf-8")
+        # Un second passage avant-course ne doit jamais écraser le pronostic stocké.
+        assert main(args) == 0
+        files = list((tmp_path / "runs").rglob("*.json"))
+        assert len(files) == 1, "le pronostic d'avant-course ne doit pas être écrasé"
+        assert files[0].read_text(encoding="utf-8") == premier_contenu
+        assert "déjà stocké" in capsys.readouterr().err
+
     def test_date_invalide(self):
         from hyperion.cli import _parse_date
 

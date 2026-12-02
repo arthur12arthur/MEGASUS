@@ -321,10 +321,17 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     if args.store:
         store = JsonStore(settings=settings)
-        existing = store.load(str(result.record.get("race_id") or ""), store._date_of(result.record))
-        if late and existing and not existing.get("apres_course"):
-            # Un vrai pronostic d'avant-course existe déjà : l'analyse tardive ne le remplace jamais.
-            print("Analyse d'avant-course déjà stockée : l'analyse tardive n'est pas enregistrée.", file=sys.stderr)
+        existing = store.load(str(result.record.get("race_id") or ""), store.record_date(result.record))
+        if existing and not existing.get("apres_course"):
+            # Un pronostic d'avant-course déjà stocké n'est jamais écrasé, qu'il
+            # soit remplacé par une analyse tardive ou par une nouvelle analyse
+            # d'avant-course. Seuls les enregistrements marqués « après course »
+            # peuvent être remplacés.
+            print(
+                "Pronostic d'avant-course déjà stocké : il n'est pas écrasé, "
+                "la présente analyse n'est pas enregistrée.",
+                file=sys.stderr,
+            )
             return 0
         path = store.save(result.record)
         shown = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
