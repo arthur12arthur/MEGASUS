@@ -471,7 +471,9 @@ def cmd_evaluate_auto(args: argparse.Namespace) -> int:
     from hyperion.storage import JsonStore
 
     settings = Settings()
-    records = [r for r in JsonStore().all_records() if ev.is_analysis(r)]
+    # Le rattrapage inclut les analyses tardives : elles reçoivent leur résultat
+    # mais restent marquées et exclues des statistiques avant-course.
+    records = [r for r in JsonStore().all_records() if ev.is_analysis(r, include_after_course=True)]
     pending = [r for r in records if not ev.eval_path(r).exists()]
     if not pending:
         print("Aucune course à évaluer.", file=sys.stderr)

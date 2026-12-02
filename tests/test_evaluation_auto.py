@@ -84,3 +84,11 @@ def test_les_enregistrements_de_resultat_ne_sont_pas_des_analyses():
     assert ev.is_analysis(_record())
     assert not ev.is_analysis({"kind": "official_result", "race_id": "x", "classement": [{"a": 1}]})
     assert not ev.is_analysis({**_record(), "apres_course": True}), "analyse tardive : hors statistiques"
+
+
+def test_rattrapage_inclut_une_analyse_tardive_sans_fausser_le_cumul():
+    rec = {**_record(), "apres_course": True}
+    assert ev.is_analysis(rec, include_after_course=True)
+    bilan = ev.evaluate_record(rec, {"numbers": ARRIVEE})
+    assert bilan["exclu_des_statistiques"] is True
+    assert ev.cumulative([bilan])["courses"] == 0

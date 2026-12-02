@@ -20,12 +20,13 @@ from hyperion.pmu import resolve_race
 EVAL_DIR = Path("data/evaluations")
 
 
-def is_analysis(record: Mapping[str, Any]) -> bool:
-    # Les analyses faites APRES le départ (apres_course) ne sont jamais comptées dans les bilans.
+def is_analysis(record: Mapping[str, Any], include_after_course: bool = False) -> bool:
+    # Les analyses faites APRES le départ restent exclues des statistiques,
+    # mais peuvent désormais recevoir leur résultat officiel lors du rattrapage.
     return (
         bool(record.get("classement"))
         and record.get("kind") != "official_result"
-        and not record.get("apres_course")
+        and (include_after_course or not record.get("apres_course"))
     )
 
 
@@ -106,6 +107,8 @@ def evaluate_record(record: Mapping[str, Any], official: Mapping[str, Any]) -> d
     out: dict[str, Any] = {
         "race_id": record.get("race_id"), "date": record.get("date"),
         "course": (record.get("meta") or {}).get("name"),
+        "apres_course": bool(record.get("apres_course")),
+        "exclu_des_statistiques": bool(record.get("apres_course")),
         "arrivee_top5": numbers[:5],
         "systeme_gagnant_en_tete": bool(ranking and ranking[0] == numbers[0]),
         "systeme_gagnant_dans_top5": bool(numbers[0] in ranking[:5]),
@@ -138,17 +141,18 @@ def load_evaluations(root: Path = EVAL_DIR) -> list[dict[str, Any]]:
 
 
 def cumulative(evs: Sequence[Mapping[str, Any]]) -> dict[str, Any]:
-    with_dec = [e for e in evs if "selection" in e]
+    eligible = [e for e in evs if not e.get("exclu_des_statistiques")]
+    with_dec = [e for e in eligible if "selection" in e]
     def avg(key, rows):
         vals = [e[key] for e in rows if e.get(key) is not None]
         return round(sum(vals) / len(vals), 3) if vals else None
     return {
-        "courses": len(evs), "courses_avec_decision": len(with_dec),
+        "courses": len(eligible), "courses_avec_decision": len(with_dec),
         "bons_reels": avg("bons_dans_top5", with_dec), "bons_attendus": avg("attendu_bons", with_dec),
         "gagnant_inclus_reel": avg("gagnant_dans_selection", with_dec),
         "gagnant_inclus_attendu": avg("attendu_gagnant_inclus", with_dec),
         "au_moins_3_reel": avg("au_moins_3_reel", with_dec), "au_moins_3_attendu": avg("attendu_au_moins_3", with_dec),
-        "systeme_en_tete": avg("systeme_gagnant_en_tete", evs),
+        "systeme_en_tete": avg("systeme_gagnant_en_tete", eligible),
         "dans_criteres": sum(1 for e in with_dec if e.get("criteres_respectes")),
     }
 
@@ -160,6 +164,8 @@ def _num(n: Any) -> str:
 def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     lines = [f"RÉSULTAT — {ev.get('course') or ev.get('race_id')}",
              "Arrivée : " + " · ".join(_num(n) for n in ev["arrivee_top5"])]
+    if ev.get("exclu_des_statistiques"):
+        lines.append("⚠ Analyse réalisée après le départ : résultat rattrapé, exclu des statistiques.")
     if "selection" in ev:
         lines.append(
             f"Ta sélection ({', '.join(_num(n) for n in ev['selection'])}) : {ev['bons_dans_top5']} bons sur 5 "
