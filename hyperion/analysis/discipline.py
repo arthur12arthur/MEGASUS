@@ -63,9 +63,11 @@ def detect_from_field(raw_field: Any) -> tuple[Discipline, str]:
     if text in FIELD_MAP:
         return FIELD_MAP[text], f"champ officiel lu directement : '{raw_field}'"
     # Correspondance partielle (le champ peut être « Trot attelé 2150m »).
-    for key, discipline in FIELD_MAP.items():
+    # Les clés sont éprouvées de la plus longue à la plus courte : sinon
+    # « Trot monté 2450m » matcherait « trot » (attelé) avant « trot monté ».
+    for key in sorted(FIELD_MAP, key=len, reverse=True):
         if key in text:
-            return discipline, f"champ officiel partiel : '{raw_field}' -> {key}"
+            return FIELD_MAP[key], f"champ officiel partiel : '{raw_field}' -> {key}"
     return Discipline.UNKNOWN, f"champ officiel non reconnu : '{raw_field}'"
 
 

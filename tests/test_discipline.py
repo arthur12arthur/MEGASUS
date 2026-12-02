@@ -27,6 +27,25 @@ class TestDetectFromField:
         discipline, _ = detect_from_field("trot monté")
         assert discipline is Discipline.TROT_MONTE
 
+    def test_trot_monte_avec_distance(self):
+        """« Trot monté 2450m » : la clé la plus longue l'emporte sur « trot »."""
+        discipline, _ = detect_from_field("Trot monté 2450m")
+        assert discipline is Discipline.TROT_MONTE
+
+    def test_trot_monte_sans_accent_avec_distance(self):
+        discipline, _ = detect_from_field("Trot monte 2450m")
+        assert discipline is Discipline.TROT_MONTE
+
+    def test_attelle_avec_distance(self):
+        discipline, _ = detect_from_field("Attelé 2700m")
+        assert discipline is Discipline.TROT_ATTELE
+
+    def test_autres_disciplines_avec_distance(self):
+        assert detect_from_field("Steeple-chase 3600m")[0] is Discipline.OBSTACLE
+        assert detect_from_field("Haies 3500m")[0] is Discipline.OBSTACLE
+        assert detect_from_field("Cross 4000m")[0] is Discipline.OBSTACLE
+        assert detect_from_field("Plat 1600m")[0] is Discipline.PLAT
+
     def test_plat(self):
         discipline, _ = detect_from_field("Plat")
         assert discipline is Discipline.PLAT
