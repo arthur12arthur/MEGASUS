@@ -356,6 +356,13 @@ source dont le taux de partants retrouvés est inférieur à 60 % est déclarée
 inventée. Le provider HTTP est à repli gracieux : blocage, timeout ou 404
 n'interrompent pas le pipeline.
 
+**Pronostics réels par étiquettes.** Une page dont l'ordre d'apparition des
+noms n'est pas un pronostic peut quand même livrer des blocs étiquetés
+(« Bases : … », « Belles chances : … ») : `external_picks` les extrait comme
+vrais pronostics. En dernier recours, Gemini (recherche web activée) est
+interrogé, et sa réponse est **validée contre les partants du jour** avant
+d'être comptée — jamais de sélection fabriquée.
+
 **Statut.** N'influence jamais le score de compétitivité ni le score de
 classement internes — comparaison affichée seulement, sauf via son taux de
 convergence qui nourrit l'indice de confiance.
@@ -390,7 +397,15 @@ une valeur neutre de 5.0 et la justification le dit explicitement.
 soir (1.13) et les backtests.
 
 **Méthode.** JSON local commité en Git : `data/runs/AAAA/MM/JJ/<race_id>.json`.
-Gratuit, versionné, lisible par n'importe quel outil.
+Gratuit, versionné, lisible par n'importe quel outil. La date de référence
+d'un rapport est exposée publiquement par `JsonStore.record_date()`.
+
+**Règle de remplacement.** Un pronostic d'avant-course stocké n'est **jamais
+écrasé** par `run --store`, qu'il soit doublé par une analyse tardive ou par
+une nouvelle analyse d'avant-course ; seuls les enregistrements marqués
+`apres_course` (analyse tournée après le départ / la clôture LONAB, exclue des
+statistiques) peuvent être remplacés. Le statut de la journée est tracé dans
+`data/status.json`, écrit par les workflows.
 
 **Alternative légère** envisagée pour V11 si Firebase reste jugé trop coûteux à
 dupliquer : un unique fichier JSONL par mois, plus simple à committer.
@@ -409,8 +424,9 @@ signature de la plateforme d'origine, pour rester identifiable dans une boîte
 Gmail qui reçoit plusieurs systèmes.
 
 **Méthode.** Cinq messages courts thématiques plutôt qu'un message unique
-(préférence confirmée) : `1/5 · Course`, `2/5 · Compétitivité`,
-`3/5 · Classement`, `4/5 · Signaux annexes`, `5/5 · Confiance`.
+(préférence confirmée), construits dans `pipeline._build_blocks` :
+`1/5 · Course`, `2/5 · Décision`, `3/5 · Classement du système (secondaire)`,
+`4/5 · Écarts système / marché`, `5/5 · Limites et détails`.
 
 **Vérification — avertissement, jamais bloquante.** Aucun envoi n'est bloqué
 par une vérification : il n'existe **pas** de porte de confirmation humaine
@@ -570,6 +586,7 @@ hyperion/
 ├── ingestion.py           1.1 DataIngestion + parsing du journal
 ├── gemini.py              1.2 GeminiManager
 ├── analysis/
+│   ├── __init__.py        package explicite (modules 1.3 à 1.6)
 │   ├── discipline.py      1.3 DisciplineDetector + grilles de poids
 │   ├── market.py          1.4 MarketWatch
 │   ├── filter.py          1.5 DataFilter
@@ -580,14 +597,28 @@ hyperion/
 │   ├── borda.py           1.7b BordaConsensus
 │   └── metafusion.py      1.7c MetaFusion (pairwise)
 ├── anomaly/
+│   ├── __init__.py        package explicite (module 1.8)
 │   └── hades.py           1.8 HADES
 ├── external.py            1.9 ExternalConsensus
+├── external_registry.py   registre intégré des 12 sources + découverte par domaine
+├── external_picks.py      blocs « Bases / Belles chances » + secours Gemini validé
 ├── confidence.py          1.10 ConfidenceIndex
 ├── storage.py             1.11 Storage
 ├── delivery.py            1.12 Delivery
 ├── evaluation/
+│   ├── __init__.py        exports de l'évaluation du soir
 │   ├── calibration.py     log loss, Brier, ECE, fiabilité par segment
-│   └── evening.py         1.13 EveningEvaluation
+│   ├── evening.py         1.13 EveningEvaluation
+│   ├── results.py         arrivée officielle PMU -> bilan du soir
+│   └── realbacktest.py    backtest sur historique réel (système vs marché)
+├── relay.py               relais LONAB/PMU'B : fuseaux, départ, clôture, pari du jour
+├── reader.py              lecture d'un rapport stocké (JSON) ou collé (texte)
+├── decision.py            moteur de décision fondé sur la cote calibrée
+├── live.py                mode vivant : veille marché jusqu'au départ
+├── pmu.py                 enrichissement des partants via l'API publique PMU
+├── lonab_auto.py          récupération automatique du journal LONAB du jour
+├── history.py             collecte d'un historique réel de courses (API PMU)
+├── music.py               lecture de la « musique » PMU (places récentes)
 ├── orchestrator.py        2.1 Orchestrateur / Confédération
 ├── lab.py                 laboratoire Ouroboros (non-régression)
 └── synthetic.py           générateur de courses à vérité connue
@@ -596,11 +627,15 @@ hyperion/
 ### Commandes
 
 ```bash
-python -m hyperion.cli demo                     # démonstration sur course synthétique
-python -m hyperion.cli run --input journal.json # analyse d'une course réelle
-python -m hyperion.cli backtest --n 40          # backtest de non-régression
-python -m hyperion.cli calibrate --n 20         # calibration de la concentration
-python -m hyperion.cli evaluate                 # évaluation du soir
+python -m hyperion.cli demo                       # démonstration sur course synthétique
+python -m hyperion.cli run --input journal.json   # analyse d'une course réelle
+python -m hyperion.cli decide --run latest        # moteur de décision sur un rapport stocké
+python -m hyperion.cli watch --run latest         # mode vivant : veille des cotes jusqu'au départ
+python -m hyperion.cli backtest --n 40            # backtest de non-régression (synthétique)
+python -m hyperion.cli backtest-real              # backtest sur historique réel (data/history)
+python -m hyperion.cli collect-history --from AAAA-MM-JJ --to AAAA-MM-JJ
+python -m hyperion.cli calibrate --n 20           # calibration de la concentration
+python -m hyperion.cli evaluate                   # évaluation du soir
 ```
 
 ### Données d'exemple
@@ -643,3 +678,13 @@ autres plateformes doivent reproduire la même logique, module par module, et
 | 2026-09-24 | 1.12 | heure limite = clôture LONAB (≈ départ − 10 min), plus le départ | un rapport après la clôture n'est plus jouable |
 | 2026-09-24 | tests | écritures isolées hors de `data/runs/` (`HYPERION_RUNS_DIR`) | un test polluait le dépôt |
 | 2026-09-24 | 2.1 | pondération par fiabilité² avec plancher de 10 % | effet confédération sans réduire une source au silence |
+| 2026-12-02 | 1.11 / CLI | `record_date()` public ; un pronostic d'avant-course stocké n'est jamais écrasé par `run --store` | revue 2026-12 : le premier pronostic était remplacé par un second run |
+| 2026-12-02 | 1.13 | ECE cumulée clée par (course, cheval) | revue 2026-12 : des identifiants répétés faisaient disparaître des prédictions d'une course à l'autre |
+| 2026-12-02 | 1.3 | champ officiel partiel : clé la plus longue d'abord | « Trot monté 2450m » retombait sur le trot attelé |
+| 2026-12-02 | tests | suite 100 % hors réseau et sans attente (416 tests ~235 s ⇒ ~6 s) | revue 2026-12 : `run` sans `--panel` consultait les 12 sources réelles + relances |
+| 2026-12-02 | 1.10 | note de plafond annoncée seulement quand le clamp s'applique | un plafond sans effet était annoncé comme s'il bornait l'indice |
+| 2026-12-02 | 1.6 | `score_forme` : suppression de l'aller-retour `10.0 * (x) / 10.0` | no-op introduisant un bruit d'arrondi binaire |
+| 2026-12-02 | 1.12 | `auto_validate` vérifie les traces réelles du rapport ; avertissement consultatif, jamais bloquant | la checklist dérivait des libellés d'étapes : elle échouait en permanence ; « jamais d'envoi sans vérification » était faux |
+| 2026-12-02 | livraison | `split_messages` ne double plus l'enveloppe des titres | les blocs du pipeline contiennent déjà leur titre |
+| 2026-12-02 | modèles | `Horse.is_favourite` supprimée | propriété morte (toujours False, zéro appelant) |
+| 2026-12-02 | packaging | `__init__.py` explicites pour `analysis/` et `anomaly/` | `find_packages()` les ignorait (namespace packages) |

@@ -20,13 +20,13 @@ automatisable sur GitHub Actions, sans aucun service payant.
 À partir du journal officiel du jour, Hyperion produit un rapport complet en
 5 messages courts :
 
-| # | Message | Contenu |
-|---|---|---|
-| 1/5 | **Course** | discipline, dérive des cotes, chevaux retenus/écartés avec motifs |
-| 2/5 | **Compétitivité** | note 0–10 sur 5 dimensions pondérées |
-| 3/5 | **Classement** | ordre probable + probabilité par position + stabilité |
-| 4/5 | **Signaux annexes** | HADES (valeur masquée) + comparaison au panel de 12 sources |
-| 5/5 | **Confiance** | indice 0–10 calculé, justifié, avec les données manquantes |
+| Message | Contenu |
+|---|---|
+| **1/5 · Course** | identification de la course (double fuseau, clôture LONAB, pari du jour), discipline, avertissement d'identification incomplète |
+| **2/5 · Décision** | classe attendue, sélection motivée par critères respectés, probabilités « gagnant » et « au moins 3 dans la sélection » |
+| **3/5 · Classement du système (secondaire)** | classement interne (MonteCarlo + Borda + MetaFusion) et ses probabilités — avis complémentaire, pas une référence |
+| **4/5 · Écarts système / marché** | HADES (valeur masquée) + comparaison au panel externe de 12 sources |
+| **5/5 · Limites et détails** | couverture du score, données manquantes, dérive des cotes, filtrage, signature |
 
 Chaque chiffre du rapport est accompagné de sa justification (poids, motif
 d'élimination, écart de score, données manquantes) : rien n'est une boîte noire.
@@ -111,14 +111,18 @@ Backtest de non-régression sur 40 courses synthétiques à vérité connue
 
 | Mesure | Hyperion | Marché (cote) | Hasard |
 |---|---|---|---|
-| Gagnant dans le Top 5 | **80 %** | 80 % | 40 % |
-| Gagnant annoncé en tête | **35 %** | 3 % | 8 % |
-| Score de Brier | **0.070** | — | — |
-| Log-loss moyenne | **2.68** | — | — |
+| Gagnant dans le Top 5 | **80 %** | 80 % | ≈ 40 % (5/12) |
+| Gagnant annoncé en tête | **35 %** | — | ≈ 8 % (1/12) |
+| Score de Brier | **0.071** | — | — |
+| Log-loss moyenne | **2.68** | — | **≈ 2.48** (ln 12) |
 
-Le système est **compétitif avec un marché efficient** sur le Top 5, et
-**10× plus précis que la cote** pour identifier le gagnant. La calibration des
-probabilités (Brier 0.070) est excellente.
+À lire honnêtement : sur le Top 5 le système **égale** le marché, et la
+log-loss de **2.68 reste au niveau du hasard, voire au-dessus** — répartir
+uniformément ses probabilités sur 8 à 16 partants donne ln(n) ≈ 2,08 à 2,77
+(ln 12 ≈ 2,48), ce que les 2,68 du système n'améliorent pas. Le Brier bas
+(0,071) reflète la facilité des courses synthétiques, pas une calibration
+supérieure à une distribution uniforme. La référence marché ne mesure que le
+Top 5 ; le comparatif « gagnant en tête » sur courses réelles est donné ci-dessous.
 
 > ⚠️ Ces chiffres portent sur des courses **synthétiques** : ils valident la
 > mécanique du pipeline (les observables portent bien un signal, les
@@ -126,12 +130,19 @@ probabilités (Brier 0.070) est excellente.
 > empirique distincte, qui nécessite un historique de vraies courses — c'est
 > exactement le rôle du module EveningEvaluation.
 
+Sur **courses réelles**, le backtest de 2 057 courses
+(`python -m hyperion.cli backtest-real`, rapport : `data/backtest/report.json`)
+est sans ambiguïté : le classement interne fait **moins bien que le marché** —
+gagnant en tête **20 %** contre **31 %** pour la cote (hasard : 9 %), Top 5 à
+**64 %** contre **81 %**. C'est précisément pourquoi le rapport présente ce
+classement comme un avis **secondaire** (message 3/5).
+
 ---
 
 ## Tester
 
 ```bash
-python -m pytest              # 182 tests
+python -m pytest              # 432 tests, ~6 s, zéro accès réseau
 python -m hyperion.cli backtest --n 40   # non-régression
 python -m hyperion.cli calibrate --n 20  # calibration walk-forward
 ```
@@ -143,10 +154,20 @@ Python 3.11, 3.12 et 3.13 à chaque push.
 
 ## Automatisation quotidienne
 
-Le workflow `.github/workflows/daily.yml` analyse la course du jour à 09h00 UTC
-(09h00 à Ouagadougou, 10h00 ou 11h00 à Paris selon la saison), bien avant la
-clôture LONAB des courses françaises de l'après-midi, et évalue le résultat
-officiel PMU à 22h00 UTC. Aucun serveur à maintenir.
+Aucun serveur à maintenir — tout passe par GitHub Actions. Calendrier réel
+(minutes décalées à dessein : GitHub retarde fortement les cron placés à
+l'heure pile) :
+
+| Workflow | Déclenchement (UTC) | Rôle |
+|---|---|---|
+| `daily.yml` | 04h53, rattrapages 07h41 et 09h11 | Analyse de la course du jour, bien avant la clôture LONAB des courses de l'après-midi ; l'étape « Déjà analyse aujourd'hui ? » évite tout doublon quand GitHub saute un cron. Créneau d'évaluation du soir propre à `daily.yml` : 21h53. |
+| `evaluation.yml` | 23h47, 07h17, 12h07, 16h37 | Évaluations du soir contre l'arrivée officielle PMU |
+| `live.yml` | Toutes les 30 min (:03 et :33, de 08h03 à 20h33) | Veille marché pré-course : relit les cotes et n'alerte qu'en cas de vrai changement d'ordre |
+| `collect-history.yml` | 04h11 | Collecte de l'historique réel (API publique PMU) pour le backtest |
+
+Une analyse tournée après le départ de la course (ou après la clôture LONAB)
+est enregistrée marquée `apres_course`, avec avertissement, et **exclue des
+statistiques** ; le statut de la journée est tracé dans `data/status.json`.
 
 L’envoi des rapports Telegram est **actif par défaut** pour les lancements
 manuels et planifiés. Dans le formulaire manuel, choisir `Réel` pour analyser
@@ -208,6 +229,13 @@ Une source sans URL exploitable (recherche vide, page bloquée, domaine non
 confirmé) est conservée dans `failed_sources` avec sa raison exacte ; aucune
 sélection n'est fabriquée. Le workflow utilise automatiquement le panel daté
 lorsqu'il est présent.
+
+Quand une page contient des blocs étiquetés (« Bases : 3 - 13 - 14 »,
+« Belles chances : 4 - 9 - 7 - 10 - 8 »), elle fournit un vrai pronostic,
+extracté par `hyperion/external_picks.py`. En dernier recours, Gemini
+(recherche web activée) est interrogé pour retrouver ces blocs, et sa réponse
+est **validée contre les partants du jour** avant d'être comptée — une
+sélection non vérifiable n'est jamais fabriquée.
 
 Dans les deux cas, le parseur **n'invente jamais** une valeur manquante : toute
 ligne non reconnue est rapportée plutôt que devinée.
