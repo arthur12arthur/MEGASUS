@@ -155,6 +155,12 @@ une course réelle et recevoir le rapport ; c’est la valeur par défaut. Le ch
 l’envoi, le workflow est marqué en échec au lieu de présenter l’analyse comme
 correctement livrée.
 
+**Vérification avant envoi ?** Aucune vérification ne bloque un envoi : il
+n’existe pas de porte de confirmation humaine. `Delivery.auto_validate`
+fournit une checklist d’auto-validation **consultative** (avertissement) qui
+vérifie que le rapport porte les traces réelles des étapes du pipeline — la
+relecture finale reste la responsabilité de l’opérateur.
+
 **Secrets à renseigner** (Settings → Secrets and variables → Actions) :
 
 | Secret | Rôle |

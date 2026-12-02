@@ -12,8 +12,11 @@ Règles appliquées (correctifs du test comparatif du 20/09/2026) :
   * si la course est déjà partie ou terminée au moment de l'exécution, le
     rapport s'ouvre sur « ANALYSE HORS DÉLAI » au lieu de se présenter comme
     un rapport pré-course normal ;
-  * vérification AVANT envoi : confirmation humaine si un humain est présent,
-    sinon checklist d'auto-validation. Jamais un envoi sans aucune vérification.
+  * la livraison N'EST PAS bloquée par une vérification : aucune porte de
+    confirmation humaine n'est implémentée. Une checklist d'auto-validation
+    (``Delivery.auto_validate``) est disponible à titre d'AVERTISSEMENT
+    consultatif — elle reflète l'état réel du rapport et n'empêche jamais
+    l'envoi ; la vérification finale reste la responsabilité de l'opérateur.
 
 Canaux : Telegram (Bot API, gratuit) et email (SMTP Gmail + mot de passe
 d'application, gratuit). Les deux sont optionnels : sans configuration, le
@@ -35,7 +38,10 @@ from hyperion.config import Settings
 from hyperion import relay
 from hyperion.models import Race
 
-#: Les 9 étapes du pipeline, vérifiées par la checklist d'auto-validation.
+#: Les 9 étapes du pipeline — référence documentaire. La checklist
+#: d'auto-validation (_RECORD_CHECKS ci-dessous) vérifie les traces que ces
+#: étapes laissent réellement dans un rapport stocké, pas des clés dérivées
+#: de leurs libellés.
 PIPELINE_STEPS: tuple[str, ...] = (
     "1.1 DataIngestion",
     "1.2 Extraction (GeminiManager)",
@@ -179,21 +185,50 @@ class Delivery:
     # -- checklist ---------------------------------------------------------
 
     def auto_validate(self, record: Mapping[str, Any]) -> ChecklistResult:
-        """Checklist d'auto-validation quand aucun humain n'est présent."""
-        items: list[tuple[str, bool]] = []
-        for step in PIPELINE_STEPS:
-            key = step.split(" ", 1)[1].lower()
-            items.append((step, bool(record.get(key) is not None)))
-        # Les deux scores doivent être bien séparés dans la sortie.
-        items.append(
+        """Checklist d'auto-validation — AVERTISSEMENT consultatif uniquement.
+
+        Ce contrôle ne bloque jamais un envoi (aucune porte de confirmation
+        n'est implémentée) ; il signale si le rapport porte les traces que
+        chaque étape du pipeline doit y laisser. Les traces vérifiées sont
+        les sections RÉELLES d'un rapport stocké — pas des clés dérivées des
+        libellés d'étapes, qui n'existent pas dans le rapport.
+        """
+        meta = record.get("meta") or {}
+        discipline = record.get("discipline") or {}
+        market = record.get("marketwatch") or {}
+        filtre = record.get("datafilter") or {}
+        scorer = record.get("basescorer") or {}
+        consensus = record.get("consensusinterne") or {}
+        confiance = record.get("confiance") or {}
+        items: list[tuple[str, bool]] = [
+            (
+                "1.1 DataIngestion — course identifiée",
+                bool(record.get("race_id")) and bool(meta),
+            ),
+            (
+                "1.2 Extraction (GeminiManager) — partants lus",
+                bool(record.get("competitivite")),
+            ),
+            (
+                "1.3 DisciplineDetector — discipline lue",
+                bool(discipline.get("value")),
+            ),
+            ("1.4 MarketWatch — dérive des cotes", bool(market)),
+            ("1.5 DataFilter — groupe retenu", bool(filtre.get("selected"))),
+            ("1.6 BaseScorer — compétitivité", bool(scorer.get("scores"))),
+            ("1.7 ConsensusInterne — classement", bool(consensus.get("ranking"))),
+            ("1.8 HADES — signal annexe", record.get("hades") is not None),
+            ("1.9 ExternalConsensus — panel externe", record.get("externalconsensus") is not None),
+            # Les deux scores doivent être bien séparés dans la sortie.
             (
                 "séparation compétitivité / classement",
-                "competitivite" in record and "classement" in record,
-            )
-        )
-        items.append(
-            ("indice de confiance justifié", "confiance" in record and "justification" in str(record.get("confiance"))),
-        )
+                bool(record.get("competitivite")) and bool(record.get("classement")),
+            ),
+            (
+                "indice de confiance justifié",
+                bool(confiance.get("justification")),
+            ),
+        ]
         passed = all(ok for _, ok in items)
         return ChecklistResult(passed=passed, items=items)
 

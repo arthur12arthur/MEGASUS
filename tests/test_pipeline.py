@@ -146,6 +146,16 @@ class TestDelivery:
         assert checklist.items
         assert all(name for name, _ in checklist.items)
 
+    def test_checklist_passe_sur_un_rapport_complet(self, simple_race):
+        """La checklist reflète l'état RÉEL du rapport : un rapport complet
+        produit par le pipeline doit la passer (avertissement consultatif,
+        jamais bloquant). Auparavant, des clés dérivées des libellés d'étapes
+        (« dataingestion », « extraction (geminimanager) »…), jamais
+        présentes dans un rapport, la faisaient échouer en permanence."""
+        result = run_pipeline(simple_race, Settings())
+        checklist = Delivery().auto_validate(result.record)
+        assert checklist.passed, checklist.failures
+
     def test_checklist_detecte_un_manque(self, simple_race):
         result = run_pipeline(simple_race, Settings())
         record = dict(result.record)

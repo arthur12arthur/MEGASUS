@@ -412,11 +412,16 @@ Gmail qui reçoit plusieurs systèmes.
 (préférence confirmée) : `1/5 · Course`, `2/5 · Compétitivité`,
 `3/5 · Classement`, `4/5 · Signaux annexes`, `5/5 · Confiance`.
 
-**Vérification AVANT envoi.** Confirmation humaine si un humain est présent
-(`HYPERION_HUMAN_PRESENT=true`) ; sinon, en automatisation programmée, remplacée
-par une **checklist d'auto-validation** portant sur les 9 étapes du pipeline,
-la séparation des deux scores et la justification de l'indice de confiance.
-Jamais un envoi sans aucune vérification.
+**Vérification — avertissement, jamais bloquante.** Aucun envoi n'est bloqué
+par une vérification : il n'existe **pas** de porte de confirmation humaine
+(`HYPERION_HUMAN_PRESENT` existe dans la configuration mais n'est lu par aucun
+module de livraison). `Delivery.auto_validate(record)` fournit une checklist
+d'auto-validation **consultative** : elle vérifie que le rapport porte les
+traces réelles que chaque étape du pipeline doit y laisser (course identifiée,
+partants lus, discipline, MarketWatch, groupe filtré, compétitivité notée,
+classement, HADES, panel externe, séparation des deux scores, indice de
+confiance justifié). C'est un avertissement — pas un garde-fou ; la
+vérification finale reste la responsabilité de l'opérateur.
 
 **Délai.** L'exécution doit être complétée avant la **clôture des enjeux
 LONAB** (fuseau `Africa/Ouagadougou`), qui précède le départ en France.
