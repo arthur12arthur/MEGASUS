@@ -175,6 +175,16 @@ class TestDelivery:
         assert len(messages) == 5
         assert all(len(m) < 4000 for m in messages)
 
+    def test_split_messages_ne_double_pas_les_titres(self, simple_race):
+        """Les blocs du pipeline contiennent déjà leur titre en tête
+        (« *titre*\\n… ») : split_messages ne doit pas les envelopper une
+        seconde fois — le texte produit ne change pas, le doublage disparaît."""
+        result = run_pipeline(simple_race, Settings())
+        messages = Delivery().split_messages(result.blocks)
+        assert messages == list(result.blocks.values())
+        for title in result.blocks:
+            assert sum(m.count(f"*{title}*") for m in messages) == 1
+
     def test_heure_limite_sans_heure_de_depart(self, simple_race):
         simple_race.meta.start_time = None
         assert not check_deadline(simple_race).is_late

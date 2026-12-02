@@ -200,8 +200,13 @@ class Delivery:
     # -- messages ----------------------------------------------------------
 
     def split_messages(self, blocks: Mapping[str, str]) -> list[str]:
-        """Découpe le rapport en messages courts thématiques."""
-        return [f"*{title}*\n{body}" for title, body in blocks.items()]
+        """Découpe le rapport en messages courts thématiques.
+
+        Les blocs produits par le pipeline contiennent déjà leur titre en
+        tête (« *titre*\\n… ») : ils sont transmis tels quels, sans double
+        enveloppe — le texte envoyé reste inchangé.
+        """
+        return list(blocks.values())
 
     def render_header(self, race: Race, late: OutOfDeadline) -> str:
         meta = race.meta
