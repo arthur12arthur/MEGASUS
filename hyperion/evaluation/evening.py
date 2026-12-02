@@ -259,16 +259,21 @@ class EveningEvaluation:
         briers = [r.system_brier for r in reports if r.system_brier is not None]
 
         # ECE : confiance annoncée vs réussite réelle, sur le gagnant.
-        predictions: dict[str, float] = {}
-        outcomes: dict[str, bool] = {}
+        # Clé = (course, cheval) : les identifiants de chevaux se répètent
+        # d'une course à l'autre (h1, h2…) ; une clé simple les fusionnerait
+        # et ferait disparaître silencieusement les prédictions des courses
+        # précédentes.
+        predictions: dict[tuple[str, str], float] = {}
+        outcomes: dict[tuple[str, str], bool] = {}
         for record in records:
             race_id = str(record.get("race_id"))
             official = results.get(race_id)
             if official is None:
                 continue
             for horse_id, probability in self._p_win_from_record(record).items():
-                predictions[horse_id] = probability
-                outcomes[horse_id] = horse_id == official.winner
+                key = (race_id, str(horse_id))
+                predictions[key] = probability
+                outcomes[key] = str(horse_id) == official.winner
 
         evaluation = CumulativeEvaluation(
             races=n,

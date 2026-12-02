@@ -5,6 +5,8 @@ from __future__ import annotations
 import datetime as dt
 import json
 
+import pytest
+
 from hyperion.config import Settings
 from hyperion.delivery import Delivery, PIPELINE_STEPS, check_deadline
 from hyperion.external import ManualPanelProvider
@@ -260,6 +262,39 @@ class TestEveningEvaluation:
         )
         assert evaluation.races == 1
         assert evaluation.winner_in_top1 == 1.0
+
+    def test_ece_cumulee_sans_collisions_entre_courses(self, simple_race):
+        """Deux courses partageant les mêmes identifiants de chevaux : l'ECE
+        cumulée ne doit perdre aucune prédiction (clé = course + cheval)."""
+        from hyperion.evaluation import EveningEvaluation
+
+        def record(race_id: str, probs: dict[str, float]) -> dict:
+            return {
+                "kind": "daily_analysis",
+                "race_id": race_id,
+                "consensusinterne": {
+                    "montecarlo": {"probabilities": {h: {"p_win": p} for h, p in probs.items()}}
+                },
+            }
+
+        # Course A : gros favori (h1, 90 %) qui perd, longshot h3 gagnant.
+        rec_a = record("course-a", {"h1": 0.9, "h2": 0.1, "h3": 0.01})
+        # Course B : autre course, mêmes identifiants h1/h2, bien calibrée.
+        rec_b = record("course-b", {"h1": 0.5, "h2": 0.5})
+        res_a = OfficialResult(race_id="course-a", date=simple_race.meta.date, order=["h3", "h1", "h2"])
+        res_b = OfficialResult(race_id="course-b", date=simple_race.meta.date, order=["h1", "h2"])
+        evaluation = EveningEvaluation().cumulative(
+            [rec_a, rec_b], {"course-a": res_a, "course-b": res_b}
+        )
+        assert evaluation.races == 2
+        # Les 5 prédictions des DEUX courses comptent :
+        #   bacile 0.9 (perdu) : |0.9−0| = 0.9 · bacile 0.1 (perdu) : |0.1−0| = 0.1
+        #   bacile 0.01 (gagnant h3 !) : |0.01−1| = 0.99 · bacile 0.5 (2 prédictions) : |0.5−0.5| = 0
+        # ECE = (0.9 + 0.1 + 0.99 + 0) / 5 = 0.398.
+        # Avec une clé simple « cheval », la course B écrasait la course A :
+        # seules 3 prédictions comptaient et l'ECE tombait à 0.33 — deux
+        # prédictions perdues en silence.
+        assert evaluation.ece == pytest.approx(0.398, abs=1e-6)
 
     def test_calibration_non_exploitable_sur_petit_historique(self, simple_race):
         from hyperion.evaluation import EveningEvaluation, MIN_RACES_FOR_CALIBRATION

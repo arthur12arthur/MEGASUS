@@ -50,14 +50,16 @@ def brier_score(winner: str, p_win: Mapping[str, float]) -> float:
 
 
 def expected_calibration_error(
-    predictions: Mapping[str, float],
-    outcomes: Mapping[str, bool],
+    predictions: Mapping[Any, float],
+    outcomes: Mapping[Any, bool],
     n_bins: int = N_BINS,
 ) -> float:
     """ECE : distance entre confiance annoncée et réussite réelle, par bacile.
 
-    ``predictions`` : cheval -> probabilité annoncée (0..1).
-    ``outcomes`` : cheval -> le cheval a-t-il réellement gagné ?
+    ``predictions`` : prédiction -> probabilité annoncée (0..1). La clé identifie
+    une prédiction (un cheval, ou un couple (course, cheval) quand les
+    identifiants se répètent d'une course à l'autre).
+    ``outcomes`` : prédiction -> la prédiction a-t-elle réellement réussi ?
     """
     if not predictions:
         return 0.0
