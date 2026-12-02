@@ -31,6 +31,14 @@ class TestDimensions:
         horse = Horse(horse_id="h", name="X")
         assert score_forme(horse) is None
 
+    def test_forme_sans_aller_retour_arriere_inutile(self):
+        """« 10.0 * (total / poids) / 10.0 » est un aller-retour inutile qui
+        ajoute un bruit d'arrondi binaire au résultat : la moyenne pondérée
+        direct est la valeur exacte."""
+        horse = Horse(horse_id="h", name="X", recent_places=(1, 4))
+        # 1.0*10.0 + 0.8*5.0 = 14.0 sur un poids de 1.8.
+        assert score_forme(horse) == 14.0 / 1.8
+
     def test_historique_non_determine_sans_donnee(self):
         horse = Horse(horse_id="h", name="X")
         assert score_historique(horse, None) is None

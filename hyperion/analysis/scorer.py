@@ -186,7 +186,7 @@ def score_forme(horse: Horse) -> float | None:
         weight_sum += weight
     if weight_sum == 0:
         return None
-    return 10.0 * (total / weight_sum) / 10.0
+    return total / weight_sum
 
 
 def _parse_music(music: str) -> list[int]:
