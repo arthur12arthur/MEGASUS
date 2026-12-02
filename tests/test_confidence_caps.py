@@ -51,3 +51,15 @@ def test_couverture_du_score_reelle(simple_race):
 def test_as_dict_expose_les_plafonds(simple_race):
     res = _compute(simple_race, scoring_coverage=0.2)
     assert res.as_dict()["caps"]
+
+
+def test_plafond_ne_s_applique_pas_sans_note(simple_race):
+    """Condition de plafond remplie mais indice déjà sous la limite : le
+    clamp ne s'applique pas, donc aucune note « plafonné » ne doit être
+    annoncée (une note tromperait sur un plafond réel)."""
+    comp = {"a": 5.0, "b": 4.9, "c": 4.8, "d": 4.7}  # écart de score faible
+    res = ConfidenceIndex().compute(
+        simple_race, comp, stability=0.59, convergence=0.0, scoring_coverage=1.0
+    )
+    assert res.index < CAP_MODEREE  # ~3.6 : déjà sous le plafond de 6.4
+    assert not [c for c in res.caps if "instable" in c]

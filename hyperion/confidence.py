@@ -194,11 +194,13 @@ class ConfidenceIndex:
         )
         result.missing_data = missing
 
-        # Plafonds : le maillon le plus faible borne l'indice.
+        # Plafonds : le maillon le plus faible borne l'indice. La note n'est
+        # ajoutée que lorsque le clamp s'applique réellement — annoncer un
+        # plafond qui n'a rien borné serait trompeur.
         def cap(limit: float, reason: str) -> None:
             if result.index > limit:
                 result.index = limit
-            result.caps.append(f"indice plafonné à {limit:.1f} : {reason}")
+                result.caps.append(f"indice plafonné à {limit:.1f} : {reason}")
 
         if identification:
             cap(CAP_FAIBLE, "course mal identifiée (" + " ; ".join(identification) + ")")
