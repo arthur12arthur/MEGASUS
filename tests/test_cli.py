@@ -31,7 +31,9 @@ class TestRun:
         synthetic = provider.race(dt.date.today(), 1)
         journal = tmp_path / "journal.json"
         journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
-        assert main(["run", "--input", str(journal)]) == 0
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")  # panel vide : aucun accès réseau dans le test
+        assert main(["run", "--input", str(journal), "--panel", str(panel)]) == 0
         assert "Classement" in capsys.readouterr().out
 
     def test_run_json(self, tmp_path, capsys):
@@ -39,7 +41,9 @@ class TestRun:
         synthetic = provider.race(dt.date.today(), 1)
         journal = tmp_path / "journal.json"
         journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
-        assert main(["run", "--input", str(journal), "--json"]) == 0
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")  # panel vide : aucun accès réseau dans le test
+        assert main(["run", "--input", str(journal), "--panel", str(panel), "--json"]) == 0
         payload = json.loads(capsys.readouterr().out)
         assert payload["consensusinterne"]["ranking"]
 
@@ -86,7 +90,9 @@ class TestRun:
         synthetic = provider.race(dt.date.today(), 1)
         journal = tmp_path / "journal.json"
         journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
-        assert main(["run", "--input", str(journal), "--store"]) == 0
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")  # panel vide : aucun accès réseau dans le test
+        assert main(["run", "--input", str(journal), "--panel", str(panel), "--store"]) == 0
         assert "stocké" in capsys.readouterr().err
         assert list((tmp_path / "runs").rglob("*.json")), "le rapport doit aller dans HYPERION_RUNS_DIR"
 
@@ -141,6 +147,30 @@ class TestRun:
         assert len(files) == 1, "le pronostic d'avant-course ne doit pas être écrasé"
         assert files[0].read_text(encoding="utf-8") == premier_contenu
         assert "déjà stocké" in capsys.readouterr().err
+
+    def test_panel_video_aucun_appel_reseau_aucune_attente(self, tmp_path, capsys, monkeypatch):
+        """Garde-fou réseau : `run --panel {}` ne tente AUCUN appel HTTP et ne
+        dort jamais — tous les tests de ce fichier tournent hors réseau."""
+        import time
+
+        import requests
+
+        def _interdit(*args, **kwargs):
+            raise AssertionError("accès réseau tenté dans un test")
+
+        def _sommeil(_secondes):
+            raise AssertionError("attente de réseau dans un test")
+
+        monkeypatch.setattr(requests, "get", _interdit)
+        monkeypatch.setattr(requests, "post", _interdit)
+        monkeypatch.setattr(time, "sleep", _sommeil)
+        synthetic = SyntheticProvider(seed=5).race(dt.date.today(), 1)
+        journal = tmp_path / "journal.json"
+        journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")
+        assert main(["run", "--input", str(journal), "--panel", str(panel)]) == 0
+        assert "Classement" in capsys.readouterr().out
 
     def test_date_invalide(self):
         from hyperion.cli import _parse_date

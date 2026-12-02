@@ -108,7 +108,9 @@ def test_cli_auto_utilise_le_journal_reel(monkeypatch, capsys, tmp_path):
                               date=dt.date(2026, 9, 24), source_url="x.pdf"),
                 horses=horses, race_id="reel-20260924")
     monkeypatch.setattr(la.LonabAutoProvider, "fetch", lambda self, d=None: race)
-    code = cli.main(["run", "--auto", "--store"])
+    panel = tmp_path / "panel.json"
+    panel.write_text("{}", encoding="utf-8")  # panel vide : aucun accès réseau dans le test
+    code = cli.main(["run", "--auto", "--panel", str(panel), "--store"])
     assert code == 0
 
 

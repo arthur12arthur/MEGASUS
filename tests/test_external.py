@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import time
+
+import pytest
 import requests
 
 from hyperion.external import (
@@ -12,6 +15,24 @@ from hyperion.external import (
     extract_ranking,
     implicit_probabilities,
 )
+
+
+@pytest.fixture(autouse=True)
+def _aucun_reseau_ni_attente(monkeypatch):
+    """Zéro réseau et zéro attente pour tous les tests de ce fichier.
+
+    Les appels HTTP sont bloqués par défaut (les tests qui ont besoin de
+    réponses préparées patchent ``requests.get`` à leur tour) et les délais
+    de relance des rétries sont neutralisés : aucun test ne doit jamais
+    attendre le réseau ni dormir entre deux tentatives.
+    """
+    monkeypatch.setattr(time, "sleep", lambda _seconds: None)
+
+    def _bloque(*args, **kwargs):
+        raise RuntimeError("réseau désactivé dans les tests")
+
+    monkeypatch.setattr(requests, "get", _bloque)
+    monkeypatch.setattr(requests, "post", _bloque)
 
 
 class TestExtraction:
