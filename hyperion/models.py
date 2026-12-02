@@ -173,10 +173,6 @@ class Horse:
             return None
         return (self.odds_latest - self.odds_pdf) / self.odds_pdf
 
-    @property
-    def is_favourite(self) -> bool:
-        return False  # renseigné par le DataFilter
-
     def as_dict(self) -> dict[str, Any]:
         data: dict[str, Any] = {
             "horse_id": self.horse_id,

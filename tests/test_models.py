@@ -35,6 +35,12 @@ class TestHorse:
         horse = Horse(horse_id="h", name="X", recent_places=[1, 2, 0])
         assert horse.recent_places == (1, 2, 0)
 
+    def test_propriete_morte_is_favourite_supprimee(self):
+        """Horse.is_favourite renvoyait toujours False, sans aucun appelant
+        dans le dépôt : propriété morte supprimée plutôt que laissée au
+        risque d'être lue comme une vraie marque du DataFilter."""
+        assert not hasattr(Horse(horse_id="h", name="X"), "is_favourite")
+
     def test_identifiant_genere_depuis_le_nom(self):
         horse = Horse(horse_id="", name="Tonnerre de Mai")
         assert horse.horse_id == "tonnerre-de-mai"
