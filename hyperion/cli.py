@@ -476,6 +476,20 @@ def cmd_evaluate_auto(args: argparse.Namespace) -> int:
     if not pending:
         print("Aucune course à évaluer.", file=sys.stderr)
         return 0
+    # File d'attente ancienne = courses jamais évaluables (hippodrome inconnu, nom de texte
+    # collé au lieu du nom du prix) : on les compte et on les liste pour que le diagnostic
+    # soit visible dans les logs du workflow, sans bloquer les courses récentes.
+    today = dt.datetime.now(dt.UTC).date()
+    old = [r for r in pending if str(r.get("date") or (r.get("meta") or {}).get("date") or "9999") < (today - dt.timedelta(days=2)).isoformat()]
+    if old:
+        print(
+            f"{len(old)} enregistrement(s) ancien(s) toujours en attente (plus de 2 jours) : "
+            + ", ".join(str(r.get("race_id")) for r in old[:12])
+            + ("…" if len(old) > 12 else "")
+            + " — courses introuvables côté PMU (hippodrome inconnu ou nom non officiel) ; "
+            "réévaluées en tête à chaque passage mais bornées par HYPERION_MAX_EVAL_FETCHES.",
+            file=sys.stderr,
+        )
     session = requests.Session()
     session.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36"
     official = ev.fetch_official_results(pending, session, log=lambda m: print(m, file=sys.stderr))

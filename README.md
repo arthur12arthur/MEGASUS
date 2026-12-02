@@ -161,7 +161,7 @@ l'heure pile) :
 | Workflow | Déclenchement (UTC) | Rôle |
 |---|---|---|
 | `daily.yml` | 04h53, rattrapages 07h41 et 09h11 | Analyse de la course du jour, bien avant la clôture LONAB des courses de l'après-midi ; l'étape « Déjà analyse aujourd'hui ? » évite tout doublon quand GitHub saute un cron. Créneau d'évaluation du soir propre à `daily.yml` : 21h53. |
-| `evaluation.yml` | 23h47, 07h17, 12h07, 16h37 | Évaluations du soir contre l'arrivée officielle PMU |
+| `evaluation.yml` | 23h47, 07h17, 12h07, 16h37 | Évaluations du soir contre l'arrivée officielle PMU. Chaque passage ne télécharge que 4 programmes PMU au maximum (`HYPERION_MAX_EVAL_FETCHES`) et traite les courses de la plus récente à la plus ancienne : les vieilles analyses introuvables côté PMU ne bloquent plus la file. |
 | `live.yml` | Toutes les 30 min (:03 et :33, de 08h03 à 20h33) | Veille marché pré-course : relit les cotes et n'alerte qu'en cas de vrai changement d'ordre |
 | `collect-history.yml` | 04h11 | Collecte de l'historique réel (API publique PMU) pour le backtest |
 

@@ -475,6 +475,19 @@ source et par segment (discipline × intervalle de cote), utilisé ensuite par
 ExternalConsensus (1.9) et l'Orchestrateur (2.1). Repli automatique sur le taux
 global d'une source quand un segment compte moins de 5 courses.
 
+**Borne des programmes téléchargés.** Le bilan du soir est calculé par
+`evaluate --auto` : pour chaque analyse stockée pas encore évaluée, le
+programme PMU du jour est téléchargé puis la course y est recherchée. Quand la
+file d'attente contient des enregistrements anciens jamais évaluables
+(hippodrome inconnu au parsing LONAB, nom de texte au lieu du nom du prix),
+chaque passage retéléchargeait inutilement leurs programmes. Depuis 2026-12-02,
+`fetch_official_results` traite les enregistrements du plus récent au plus
+ancien et borne le nombre de programmes téléchargés par passage
+(`HYPERION_MAX_EVAL_FETCHES`, défaut 4 ; valeur négative = aucune borne). Les
+courses non traitées sont réessayées au passage suivant. Le CLI liste en plus
+les enregistrements en attente depuis plus de 2 jours pour que la file
+bloquée reste visible dans les logs.
+
 **Intervalles de cote.** `<3/1`, `3-6/1`, `6-11/1`, `11-21/1`, `>21/1`.
 
 **Statut.** Les métriques de calibration ne sont pertinentes qu'une fois un
@@ -688,3 +701,5 @@ autres plateformes doivent reproduire la même logique, module par module, et
 | 2026-12-02 | livraison | `split_messages` ne double plus l'enveloppe des titres | les blocs du pipeline contiennent déjà leur titre |
 | 2026-12-02 | modèles | `Horse.is_favourite` supprimée | propriété morte (toujours False, zéro appelant) |
 | 2026-12-02 | packaging | `__init__.py` explicites pour `analysis/` et `anomaly/` | `find_packages()` les ignorait (namespace packages) |
+| 2026-12-02 | 1.13 | `fetch_official_results` borne les programmes PMU téléchargés par passage (`HYPERION_MAX_EVAL_FETCHES`, défaut 4) et trie du plus récent au plus ancien | 9 analyses invendables (sept.-oct.) restaient « en attente » pour toujours ; chaque passage de l'évaluation du soir retéléchargeait leurs programmes sans jamais rien évaluer |
+| 2026-12-02 | 1.13 | `evaluate --auto` liste les enregistrements en attente depuis plus de 2 jours | la file bloquée doit rester visible dans les logs du workflow |
