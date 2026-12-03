@@ -473,23 +473,24 @@ def cmd_evaluate_auto(args: argparse.Namespace) -> int:
     settings = Settings()
     records = [r for r in JsonStore().all_records() if ev.is_analysis(r)]
     pending = [r for r in records if not ev.eval_path(r).exists()]
+    # Abandon : les analyses jamais évaluables (hippodrome inconnu au parsing LONAB, nom de
+    # texte au lieu du nom du prix) restent « en attente » pour toujours et retéléchargeaient
+    # leur programme PMU à chaque passage. Au-delà de HYPERION_EVAL_MAX_AGE_DAYS jours
+    # (défaut 14), on cesse de les réessayer ; le log garde la trace des abandonnés.
+    limite = ev.max_age_days()
+    abandoned = [r for r in pending if ev.too_old(r, limit=limite)]
+    pending = [r for r in pending if not ev.too_old(r, limit=limite)]
+    if abandoned:
+        print(
+            f"{len(abandoned)} enregistrement(s) abandonné(s) (jamais évaluables, plus de {limite} jours) : "
+            + ", ".join(str(r.get("race_id")) for r in abandoned[:12])
+            + ("…" if len(abandoned) > 12 else "")
+            + " — hippodrome inconnu ou course introuvable côté PMU ; seuil : HYPERION_EVAL_MAX_AGE_DAYS.",
+            file=sys.stderr,
+        )
     if not pending:
         print("Aucune course à évaluer.", file=sys.stderr)
         return 0
-    # File d'attente ancienne = courses jamais évaluables (hippodrome inconnu, nom de texte
-    # collé au lieu du nom du prix) : on les compte et on les liste pour que le diagnostic
-    # soit visible dans les logs du workflow, sans bloquer les courses récentes.
-    today = dt.datetime.now(dt.UTC).date()
-    old = [r for r in pending if str(r.get("date") or (r.get("meta") or {}).get("date") or "9999") < (today - dt.timedelta(days=2)).isoformat()]
-    if old:
-        print(
-            f"{len(old)} enregistrement(s) ancien(s) toujours en attente (plus de 2 jours) : "
-            + ", ".join(str(r.get("race_id")) for r in old[:12])
-            + ("…" if len(old) > 12 else "")
-            + " — courses introuvables côté PMU (hippodrome inconnu ou nom non officiel) ; "
-            "réévaluées en tête à chaque passage mais bornées par HYPERION_MAX_EVAL_FETCHES.",
-            file=sys.stderr,
-        )
     session = requests.Session()
     session.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36"
     official = ev.fetch_official_results(pending, session, log=lambda m: print(m, file=sys.stderr))

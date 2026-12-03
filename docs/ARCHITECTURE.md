@@ -483,10 +483,17 @@ file d'attente contient des enregistrements anciens jamais évaluables
 chaque passage retéléchargeait inutilement leurs programmes. Depuis 2026-12-02,
 `fetch_official_results` traite les enregistrements du plus récent au plus
 ancien et borne le nombre de programmes téléchargés par passage
-(`HYPERION_MAX_EVAL_FETCHES`, défaut 4 ; valeur négative = aucune borne). Les
-courses non traitées sont réessayées au passage suivant. Le CLI liste en plus
-les enregistrements en attente depuis plus de 2 jours pour que la file
-bloquée reste visible dans les logs.
+(`HYPERION_MAX_EVAL_FETCHES`, défaut 4 ; valeur négative = aucune borne ; les
+échecs réseau comptent dans la borne).
+
+**Abandon des courses irrécupérables.** La borne ci-dessus limite la casse ;
+`too_old()` la complète : une analyse jamais évaluée et vieille de plus de
+`HYPERION_EVAL_MAX_AGE_DAYS` jours (défaut 14) est abandonnée — logguée dans
+les logs du workflow, retirée de la file, jamais réévaluée. Sans elle, les 9
+enregistrements de septembre-octobre 2026 (hippodrome « inconnu ») auraient
+reste « en attente » pour toujours et « Aucune course à évaluer. » n'aurait
+plus jamais été affiché. Un enregistrement sans date exploitable est abandonné
+d'emblée.
 
 **Intervalles de cote.** `<3/1`, `3-6/1`, `6-11/1`, `11-21/1`, `>21/1`.
 
@@ -702,4 +709,7 @@ autres plateformes doivent reproduire la même logique, module par module, et
 | 2026-12-02 | modèles | `Horse.is_favourite` supprimée | propriété morte (toujours False, zéro appelant) |
 | 2026-12-02 | packaging | `__init__.py` explicites pour `analysis/` et `anomaly/` | `find_packages()` les ignorait (namespace packages) |
 | 2026-12-02 | 1.13 | `fetch_official_results` borne les programmes PMU téléchargés par passage (`HYPERION_MAX_EVAL_FETCHES`, défaut 4) et trie du plus récent au plus ancien | 9 analyses invendables (sept.-oct.) restaient « en attente » pour toujours ; chaque passage de l'évaluation du soir retéléchargeait leurs programmes sans jamais rien évaluer |
-| 2026-12-02 | 1.13 | `evaluate --auto` liste les enregistrements en attente depuis plus de 2 jours | la file bloquée doit rester visible dans les logs du workflow |
+| 2026-12-02 | 1.13 | `evaluate --auto` abandonne (loggués) les analyses jamais évaluables au-delà de `HYPERION_EVAL_MAX_AGE_DAYS` jours (défaut 14) | la file d'attente ne se vidait jamais : « Aucune course à évaluer. » n'apparaissait plus et 9 programmes PMU étaient retéléchargeés chaque nuit |
+| 2026-12-02 | workflows | `daily.yml` : évaluation du soir (21h53) dans un job séparé (`evaluation_soir`, `needs` + `!cancelled()`) | le 12/12, le job d'analyse annulé emportait l'étape « Evaluation du soir » |
+| 2026-12-02 | workflows | `daily.yml` : 3 créneaux de rattrapage (10h23, 11h37, 12h11) sans attente de l'heure optimale ; `evaluation.yml` : créneaux du soir 19h53 et 21h31 | du 24/11 au 01/12, GitHub a sauté/retardé les cron du matin jusqu'après le départ (12h55 UTC) → 5 analyses `apres_course` hors bilans ; les crons du soir tombaient dans un trou de ~10 h |
+| 2026-12-02 | scripts | `attendre_cloture.py` refuse l'analyse après le départ du Quinté (code 2) ; modes `attente`/`verif` via `HYPERION_ATTENTE_MODE`, déverrouillage `HYPERION_ANALYSE_APRES_DEPART=1` ; `daily.yml` : l'étape couvre les 6 créneaux d'analyse + le dispatch manuel | cause directe des analyses `apres_course` du 24/11→01/12 : un cron retardé partait « immédiatement » même lorsque le départ était déjà passé |

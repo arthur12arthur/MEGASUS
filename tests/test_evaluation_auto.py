@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import datetime as dt
 import json
 from pathlib import Path
 
@@ -179,3 +180,80 @@ def test_un_programme_en_echec_compte_dans_la_borne(monkeypatch):
     ev.fetch_official_results(records, None, log=logs.append, max_api_fetches=4)
     assert len(tried) == 4, "4 programmes au maximum, échecs compris"
     assert any("borne 4 programme(s)" in line for line in logs)
+
+
+# ---------------------------------------------------------------------------
+# Abandon des analyses jamais évaluables (file d'attente qui ne se vide jamais)
+# ---------------------------------------------------------------------------
+
+
+def test_too_old_frontiere_et_sans_date():
+    today = dt.date(2026, 12, 2)
+    assert not ev.too_old({"race_id": "a", "date": "2026-11-18"}, today, 14), "exactement 14 jours : encore fraîche"
+    assert ev.too_old({"race_id": "b", "date": "2026-11-17"}, today, 14), "15 jours : abandonnée"
+    assert not ev.too_old({"race_id": "c", "date": "2026-12-02"}, today, 14), "du jour : fraîche"
+    assert ev.too_old({"race_id": "d"}, today, 14), "sans date exploitable : abandon immédiate"
+    assert ev.too_old({"race_id": "e", "date": "pas-un-date"}, today, 14)
+
+
+def test_seuil_d_abandon_lu_dans_lenvironnement(monkeypatch):
+    monkeypatch.setenv("HYPERION_EVAL_MAX_AGE_DAYS", "30")
+    assert ev.max_age_days() == 30
+    assert not ev.too_old({"race_id": "a", "date": "2026-11-17"}, dt.date(2026, 12, 2)), "seuil 30 j : encore fraîche"
+    monkeypatch.setenv("HYPERION_EVAL_MAX_AGE_DAYS", "bidon")
+    assert ev.max_age_days() == ev.EVAL_MAX_AGE_DAYS, "valeur invalide : retour au défaut 14"
+
+
+def _sauver_deux_analyses(tmp_path, monkeypatch):
+    """Deux analyses stockées (une vieille, une du jour) ; retourne leurs race_id."""
+    from hyperion.storage import JsonStore
+
+    monkeypatch.chdir(tmp_path)  # data/evaluations (chemin relatif) isolé hors du dépôt
+    vieux = _old_record("20260927-inconnu-c4", "2026-09-27")
+    frais = _record()
+    frais["race_id"] = "20261202-course-du-jour-c1"
+    frais["date"] = dt.date.today().isoformat()
+    frais["meta"] = {**frais["meta"], "date": frais["date"]}
+    JsonStore().save(vieux)
+    JsonStore().save(frais)
+    return "20260927-inconnu-c4", frais["race_id"]
+
+
+def test_evaluate_auto_abandonne_sans_aucun_appel_reseau(tmp_path, monkeypatch, capsys):
+    """File entièrement vieille : abandon loggué, aucun téléchargement, sortie propre."""
+    from hyperion.cli import main
+    from hyperion.storage import JsonStore
+
+    monkeypatch.chdir(tmp_path)  # data/evaluations (chemin relatif) isolé hors du dépôt
+
+    def _interdit(*args, **kwargs):
+        raise AssertionError("aucun appel réseau ne doit avoir lieu")
+
+    monkeypatch.setattr(ev, "fetch_official_results", _interdit)
+    JsonStore().save(_old_record("20260927-inconnu-c4", "2026-09-27"))
+    assert main(["evaluate", "--auto"]) == 0
+    err = capsys.readouterr().err
+    assert "abandonné" in err and "20260927-inconnu-c4" in err
+    assert "Aucune course à évaluer." in err
+
+
+def test_evaluate_auto_ne_conserve_que_les_fraiches(tmp_path, monkeypatch, capsys):
+    """File mélangée : seule la course du jour est repartie pour l'API ; la vieille est abandonnée."""
+    from hyperion.cli import main
+    from hyperion.storage import JsonStore
+
+    monkeypatch.chdir(tmp_path)
+    vieux_id, frais_id = _sauver_deux_analyses(tmp_path, monkeypatch)
+    capture: dict[str, list] = {}
+
+    def _fake(records, session, log=print):
+        capture["ids"] = [str(r.get("race_id")) for r in records]
+        return {}
+
+    monkeypatch.setattr(ev, "fetch_official_results", _fake)
+    assert main(["evaluate", "--auto"]) == 0
+    assert capture["ids"] == [frais_id], "seule la fraîche doit être retéléchargée"
+    assert not ev.eval_path({"race_id": vieux_id, "date": "2026-09-27"}).exists()
+    err = capsys.readouterr().err
+    assert "abandonné" in err and vieux_id in err and frais_id not in err
+    assert len(list(JsonStore().runs_dir.rglob("*.json"))) == 2

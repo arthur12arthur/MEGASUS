@@ -37,3 +37,64 @@ def test_attente_plafonnee():
     start = dt.datetime(2026, 10, 17, 20, 0, tzinfo=UTC)
     now = dt.datetime(2026, 10, 17, 6, 0, tzinfo=UTC)
     assert attendre.wait_seconds(now, start, 90, cap_min=330) == 330 * 60
+
+
+def test_depart_deja_pass():
+    start = dt.datetime(2026, 10, 17, 13, 0, tzinfo=UTC)
+    assert attendre.after_depart(dt.datetime(2026, 10, 17, 13, 0, tzinfo=UTC), start)  # à l'heure exacte : parti
+    assert attendre.after_depart(dt.datetime(2026, 10, 17, 13, 1, tzinfo=UTC), start)
+    assert not attendre.after_depart(dt.datetime(2026, 10, 17, 12, 59, tzinfo=UTC), start)
+    assert not attendre.after_depart(dt.datetime(2026, 10, 17, 8, 0, tzinfo=UTC), None)
+
+
+def _programme_avec_depart(heure_depart: dt.datetime) -> dict:
+    """Programme minimal (forme PMU reale) avec un seul Quinté français à l'heure donnée."""
+    return {
+        "reunions": [
+            {
+                "pays": {"code": "FRA"},
+                "courses": [{"paris": [{"codePari": "QUINTE+"}], "heureDepart": int(heure_depart.timestamp() * 1000)}],
+            }
+        ]
+    }
+
+
+def _pmu_factice(monkeypatch, programme):
+    monkeypatch.setattr(attendre, "fetch_json", lambda url, session, timeout_s=30.0, retries=3: programme)
+
+
+def test_main_refuse_apres_depart(monkeypatch, capsys):
+    # La fixture est datee du 17/10/2026 : son Quinte est toujours parti au moment des tests.
+    _pmu_factice(monkeypatch, PROGRAMME)
+    monkeypatch.setenv("HYPERION_ATTENTE_MODE", "verif")
+    monkeypatch.delenv("HYPERION_ANALYSE_APRES_DEPART", raising=False)
+    assert attendre.main() == 2
+    assert "refusée" in capsys.readouterr().out
+
+
+def test_main_force_apres_depart(monkeypatch, capsys):
+    _pmu_factice(monkeypatch, PROGRAMME)
+    monkeypatch.setenv("HYPERION_ATTENTE_MODE", "verif")
+    monkeypatch.setenv("HYPERION_ANALYSE_APRES_DEPART", "1")
+    assert attendre.main() == 0
+    assert "forcée" in capsys.readouterr().out
+
+
+def test_main_verif_sans_attente_avant_depart(monkeypatch, capsys):
+    _pmu_factice(monkeypatch, _programme_avec_depart(dt.datetime.now(UTC) + dt.timedelta(hours=6)))
+    monkeypatch.setenv("HYPERION_ATTENTE_MODE", "verif")
+    monkeypatch.delenv("HYPERION_ANALYSE_APRES_DEPART", raising=False)
+    assert attendre.main() == 0
+    assert "autorisée, sans attente" in capsys.readouterr().out
+
+
+def test_main_programme_illisible_lance_quand_meme(monkeypatch, capsys):
+    # Invariant conserve : un DOUTE (panne, programme illisible) ne bloque jamais l'analyse.
+    def boom(url, session, timeout_s=30.0, retries=3):
+        raise OSError("panne reseau")
+
+    monkeypatch.setattr(attendre, "fetch_json", boom)
+    monkeypatch.setenv("HYPERION_ATTENTE_MODE", "verif")
+    monkeypatch.delenv("HYPERION_ANALYSE_APRES_DEPART", raising=False)
+    assert attendre.main() == 0
+    assert "illisible" in capsys.readouterr().out

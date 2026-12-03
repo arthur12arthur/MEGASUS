@@ -47,6 +47,38 @@ def eval_path(record: Mapping[str, Any], root: Path = EVAL_DIR) -> Path:
     return root / y / m / f"{record.get('race_id')}.json"
 
 
+#: Au-delà de cet âge (en jours), une analyse jamais évaluée est jugée irrécupérable
+#: (hippodrome inconnu au parsing LONAB, nom de texte au lieu du nom du prix…) : on
+#: cesse de retélécharger son programme chaque nuit. Surcharge : HYPERION_EVAL_MAX_AGE_DAYS.
+EVAL_MAX_AGE_DAYS = 14
+
+
+def max_age_days() -> int:
+    """Seuil d'abandon (jours), relu à chaque appel dans ``HYPERION_EVAL_MAX_AGE_DAYS``."""
+    try:
+        return max(0, int(os.environ.get("HYPERION_EVAL_MAX_AGE_DAYS", str(EVAL_MAX_AGE_DAYS))))
+    except ValueError:
+        return EVAL_MAX_AGE_DAYS
+
+
+def too_old(record: Mapping[str, Any], today: dt.date | None = None, limit: int | None = None) -> bool:
+    """True si l'enregistrement est trop vieux pour être évalué, ou sans date exploitable.
+
+    Neuf analyses de septembre-octobre 2026 (hippodrome « inconnu », nom de texte) restaient
+    « en attente » indéfiniment et retéléchargeaient leur programme PMU à chaque passage du
+    soir. Au-delà du seuil, on cesse de les réessayer (log explicite côté CLI) ; un
+    enregistrement sans date exploitable est abandonné d'emblée.
+    """
+    limit = max_age_days() if limit is None else limit
+    date_s = str(record.get("date") or (record.get("meta") or {}).get("date") or "")
+    try:
+        date = dt.date.fromisoformat(date_s)
+    except ValueError:
+        return True
+    today = today or dt.datetime.now(dt.UTC).date()
+    return (today - date).days > limit
+
+
 def fetch_official_results(
     records: Sequence[Mapping[str, Any]], session: Any, log=print,
     *, max_api_fetches: int | None = None,
@@ -201,4 +233,4 @@ def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     return "\n".join(lines)
 
 
-__all__ = ["fetch_official_results", "evaluate_record", "save_evaluation", "load_evaluations", "cumulative", "render_evening", "is_analysis", "eval_path"]
+__all__ = ["fetch_official_results", "evaluate_record", "save_evaluation", "load_evaluations", "cumulative", "render_evening", "is_analysis", "eval_path", "max_age_days", "too_old"]

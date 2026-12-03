@@ -142,7 +142,7 @@ classement comme un avis **secondaire** (message 3/5).
 ## Tester
 
 ```bash
-python -m pytest              # 432 tests, ~6 s, zéro accès réseau
+python -m pytest              # 446 tests, ~6 s, zéro accès réseau
 python -m hyperion.cli backtest --n 40   # non-régression
 python -m hyperion.cli calibrate --n 20  # calibration walk-forward
 ```
@@ -160,14 +160,21 @@ l'heure pile) :
 
 | Workflow | Déclenchement (UTC) | Rôle |
 |---|---|---|
-| `daily.yml` | 04h53, rattrapages 07h41 et 09h11 | Analyse de la course du jour, bien avant la clôture LONAB des courses de l'après-midi ; l'étape « Déjà analyse aujourd'hui ? » évite tout doublon quand GitHub saute un cron. Créneau d'évaluation du soir propre à `daily.yml` : 21h53. |
-| `evaluation.yml` | 23h47, 07h17, 12h07, 16h37 | Évaluations du soir contre l'arrivée officielle PMU. Chaque passage ne télécharge que 4 programmes PMU au maximum (`HYPERION_MAX_EVAL_FETCHES`) et traite les courses de la plus récente à la plus ancienne : les vieilles analyses introuvables côté PMU ne bloquent plus la file. |
+| `daily.yml` | 04h53, rattrapages 07h41, 09h11, 10h23, 11h37 et 12h11 | Analyse de la course du jour avant son départ ; l'étape « Déjà analysé aujourd'hui ? » évite tout doublon quand GitHub saute ou retarde un cron (cas du 24/11→01/12 : cron du matin partis après le départ → analyses `apres_course` hors bilans). Les créneaux 10h23-12h11 vérifient seulement que le Quinté n'est pas parti (sans attente) : passer avant le départ compte plus — et depuis le 02/12, une analyse **après le départ est refusée** (code 2), sauf `HYPERION_ANALYSE_APRES_DEPART=1`. L'évaluation du soir (21h53) tourne dans un **job séparé** : une annulation du job d'analyse ne l'emporte plus. |
+| `evaluation.yml` | 23h47, 07h17, 12h07, 16h37, 19h53 et 21h31 | Évaluations du soir contre l'arrivée officielle PMU. Chaque passage ne télécharge que 4 programmes PMU au maximum (`HYPERION_MAX_EVAL_FETCHES`), traite les courses de la plus récente à la plus ancienne, et **abandonne** les analyses jamais évaluables au-delà de 14 jours (`HYPERION_EVAL_MAX_AGE_DAYS`) : les vieilles courses introuvables côté PMU (hippodrome inconnu au parsing) ne bloquent plus la file ni les messages « Aucune course à évaluer ». |
 | `live.yml` | Toutes les 30 min (:03 et :33, de 08h03 à 20h33) | Veille marché pré-course : relit les cotes et n'alerte qu'en cas de vrai changement d'ordre |
 | `collect-history.yml` | 04h11 | Collecte de l'historique réel (API publique PMU) pour le backtest |
 
 Une analyse tournée après le départ de la course (ou après la clôture LONAB)
 est enregistrée marquée `apres_course`, avec avertissement, et **exclue des
 statistiques** ; le statut de la journée est tracé dans `data/status.json`.
+Depuis le correctif du 02/12, `scripts/attendre_cloture.py` **refuse de lancer
+l'analyse une fois le Quinté parti** (code de sortie 2, job en échec, message
+explicite) : un cron retardé ne peut plus produire d'analyse `apres_course`.
+Déverrouillage volontaire : `HYPERION_ANALYSE_APRES_DEPART=1` (ou l'input
+`apres_depart` du lancement manuel). En cas de doute (programme PMU illisible,
+pas de Quinté), l'analyse part toujours immédiatement — le garde-fu ne bloque
+que sur un départ constaté.
 
 L’envoi des rapports Telegram est **actif par défaut** pour les lancements
 manuels et planifiés. Dans le formulaire manuel, choisir `Réel` pour analyser
