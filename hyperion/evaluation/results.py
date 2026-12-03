@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
@@ -47,23 +48,73 @@ def eval_path(record: Mapping[str, Any], root: Path = EVAL_DIR) -> Path:
     return root / y / m / f"{record.get('race_id')}.json"
 
 
+#: Au-delà de cet âge (en jours), une analyse jamais évaluée est jugée irrécupérable
+#: (hippodrome inconnu au parsing LONAB, nom de texte au lieu du nom du prix…) : on
+#: cesse de retélécharger son programme chaque nuit. Surcharge : HYPERION_EVAL_MAX_AGE_DAYS.
+EVAL_MAX_AGE_DAYS = 14
+
+
+def max_age_days() -> int:
+    """Seuil d'abandon (jours), relu à chaque appel dans ``HYPERION_EVAL_MAX_AGE_DAYS``."""
+    try:
+        return max(0, int(os.environ.get("HYPERION_EVAL_MAX_AGE_DAYS", str(EVAL_MAX_AGE_DAYS))))
+    except ValueError:
+        return EVAL_MAX_AGE_DAYS
+
+
+def too_old(record: Mapping[str, Any], today: dt.date | None = None, limit: int | None = None) -> bool:
+    """True si l'enregistrement est trop vieux pour être évalué, ou sans date exploitable.
+
+    Neuf analyses de septembre-octobre 2026 (hippodrome « inconnu », nom de texte) restaient
+    « en attente » indéfiniment et retéléchargeaient leur programme PMU à chaque passage du
+    soir. Au-delà du seuil, on cesse de les réessayer (log explicite côté CLI) ; un
+    enregistrement sans date exploitable est abandonné d'emblée.
+    """
+    limit = max_age_days() if limit is None else limit
+    date_s = str(record.get("date") or (record.get("meta") or {}).get("date") or "")
+    try:
+        date = dt.date.fromisoformat(date_s)
+    except ValueError:
+        return True
+    today = today or dt.datetime.now(dt.UTC).date()
+    return (today - date).days > limit
+
+
 def fetch_official_results(
-    records: Sequence[Mapping[str, Any]], session: Any, log=print
+    records: Sequence[Mapping[str, Any]], session: Any, log=print,
+    *, max_api_fetches: int | None = None,
 ) -> dict[str, dict[str, Any]]:
-    """{race_id: {"result": OfficialResult, "numbers": [n1, n2, ...]}} pour les courses terminées."""
+    """{race_id: {"result": OfficialResult, "numbers": [n1, n2, ...]}} pour les courses terminées.
+
+    ``max_api_fetches`` (défaut : ``HYPERION_MAX_EVAL_FETCHES``, sinon 4) borne le nombre de
+    programmes PMU téléchargés par passage. Les enregistrements sont traités du plus récent
+    au plus ancien : si la file d'attente contient des courses anciennes jamais évaluables
+    (hippodrome inconnu, programme introuvable), elles ne bloquent plus les courses récentes
+    derrière elles — sans cette borne, chaque passage de l'évaluation du soir retéléchargeait
+    des dizaines de programmes anciens pour rien (observé sur les files de septembre-octobre).
+    Les courses non traitées sont simplement réessayées au passage suivant.
+    """
+    cap = max_api_fetches if max_api_fetches is not None else int(os.environ.get("HYPERION_MAX_EVAL_FETCHES", "4"))
     programmes: dict[str, Any] = {}
+    tried: set[str] = set()  # programmes téléchargés OU en échec : la borne compte les deux
     out: dict[str, dict[str, Any]] = {}
-    for rec in records:
+    skipped_by_cap = 0
+    for rec in sorted(records, key=lambda r: str(r.get("date") or (r.get("meta") or {}).get("date") or ""), reverse=True):
         meta = rec.get("meta") or {}
         date_s = str(rec.get("date") or meta.get("date") or "")
         try:
             date = dt.date.fromisoformat(date_s)
         except ValueError:
             continue
+        if date_s not in programmes and cap >= 0 and len(tried) >= cap:
+            skipped_by_cap += 1
+            continue
         try:
             if date_s not in programmes:
                 programmes[date_s] = fetch_json(f"{API_BASE}/{date:%d%m%Y}", session, 30.0, 3)
+                tried.add(date_s)
         except Exception as exc:
+            tried.add(date_s)
             log(f"  ! programme {date_s} indisponible : {exc}")
             continue
         found = resolve_race(programmes[date_s], meta.get("hippodrome"), meta.get("race_number"), meta.get("name"))
@@ -88,6 +139,11 @@ def fetch_official_results(
             ),
             "numbers": numbers,
         }
+    if skipped_by_cap:
+        log(
+            f"  · borne {cap} programme(s) atteint(s) : {skipped_by_cap} enregistrement(s) plus anciens "
+            f"non évalués à ce passage (réessai au prochain passage)"
+        )
     return out
 
 
@@ -183,4 +239,4 @@ def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     return "\n".join(lines)
 
 
-__all__ = ["fetch_official_results", "evaluate_record", "save_evaluation", "load_evaluations", "cumulative", "render_evening", "is_analysis", "eval_path"]
+__all__ = ["fetch_official_results", "evaluate_record", "save_evaluation", "load_evaluations", "cumulative", "render_evening", "is_analysis", "eval_path", "max_age_days", "too_old"]

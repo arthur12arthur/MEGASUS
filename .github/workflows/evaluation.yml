@@ -2,17 +2,26 @@ name: Evaluation (arrivee officielle)
 
 # Recupere l'arrivee officielle PMU des courses analysees, enregistre le bilan dans
 # data/evaluations/ et envoie un message court. Lancement manuel (le run quotidien du
-# soir fait la meme chose automatiquement).
+# soir fait la meme chose automatiquement, job separe de l'analyse).
 # Passes automatiques en plus du run du soir : seules les courses pas encore evaluees sont
 # traitees (donc pas de doublon de message), ce qui rattrape les arrivees tardives.
+# Chaque passe telecharge au maximum 4 programmes PMU (HYPERION_MAX_EVAL_FETCHES) et
+# abandonne les analyses jamais evaluables au-dela de 14 jours (HYPERION_EVAL_MAX_AGE_DAYS) :
+# les vieilles courses introuvables n'empechent plus les recentes d'etre évaluees.
 
 on:
   schedule:
     # Minutes decalees a dessein (GitHub retarde les cron a l'heure pile).
+    # Creneaux du soir : 19h53 et 21h31 ajoutes le 02/12/2026. Constat du 02/12 : le
+    # cron 16h37 tombait vers 18h30 et le 23h47 vers 04h30 le lendemain — un trou de
+    # ~10 h sans evaluation. GitHub delayant les crons de 1,5 a 5 h, deux creneaux
+    # supplementaires garantissent qu'au moins une passe tombe entre 19h et minuit UTC.
     - cron: "47 23 * * *"
     - cron: "17 7 * * *"
     - cron: "7 12 * * *"
     - cron: "37 16 * * *"
+    - cron: "53 19 * * *"
+    - cron: "31 21 * * *"
   workflow_dispatch:
     inputs:
       mode:

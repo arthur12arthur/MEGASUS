@@ -1,8 +1,22 @@
 """Attend l'heure optimale avant de lancer l'analyse : DÉPART - HYPERION_LEAD_MIN minutes.
 
 Les cotes sont d'autant plus justes qu'on est proche du départ. L'heure du départ de la
-course Quinté du jour (France) est lue dans le programme PMU. En cas de doute (programme
-illisible, pas de Quinté, heure déjà passée) : on lance IMMÉDIATEMENT, jamais d'échec.
+course Quinté du jour (France) est lue dans le programme PMU. En cas de DOUTE (programme
+illisible, pas de Quinté) : on lance IMMÉDIATEMENT, jamais d'échec.
+
+MAIS si le départ du Quinté est déjà PASSÉ, l'analyse est REFUSÉE (code de sortie 2) :
+cotes closes, résultat déjà connu — cas du 24/11 -> 01/12/2026, où des crons GitHub
+retardés jusqu'après le départ produisaient des analyses « apres_course » hors bilans.
+
+Deux modes via HYPERION_ATTENTE_MODE :
+  - "attente" (défaut) : attendre DÉPART - HYPERION_LEAD_MIN min (plafond
+    HYPERION_MAX_WAIT_MIN), puis lancer — créneaux du matin ;
+  - "verif" : ne pas attendre, seulement vérifier que le départ n'est pas passé —
+    créneaux de rattrapage tardifs, où passer avant le départ compte plus que la
+    fraîcheur des cotes.
+
+HYPERION_ANALYSE_APRES_DEPART=1 : déverrouillage explicite — analyse immédiate même
+après le départ (cas échéant volontaire et tracé).
 """
 from __future__ import annotations
 
@@ -37,9 +51,20 @@ def wait_seconds(now: dt.datetime, start: dt.datetime | None, lead_min: int = 90
     return max(0.0, min((target - now).total_seconds(), cap_min * 60.0))
 
 
+def after_depart(now: dt.datetime, start: dt.datetime | None) -> bool:
+    """True si le départ est déjà passé (l'instant exact du départ compris)."""
+    return start is not None and now >= start
+
+
+def force_apres_depart() -> bool:
+    """True si HYPERION_ANALYSE_APRES_DEPART vaut 1/true/oui/yes."""
+    return os.environ.get("HYPERION_ANALYSE_APRES_DEPART", "").strip().lower() in {"1", "true", "oui", "yes"}
+
+
 def main() -> int:
     lead = int(os.environ.get("HYPERION_LEAD_MIN", "90"))
     cap = int(os.environ.get("HYPERION_MAX_WAIT_MIN", "330"))
+    mode = os.environ.get("HYPERION_ATTENTE_MODE", "attente").strip().lower()
     now = dt.datetime.now(dt.timezone.utc)
     try:
         import requests
@@ -53,6 +78,18 @@ def main() -> int:
         return 0
     if start is None:
         print("Pas de Quinté français trouvé : lancement immédiat.")
+        return 0
+    if after_depart(now, start):
+        if not force_apres_depart():
+            print(
+                f"Le Quinté est parti à {start:%H:%M} UTC (il est {now:%H:%M} UTC) : analyse refusée "
+                "après le départ — cotes closes, course déjà connue. Relancez un créneau avant le "
+                "départ, ou forcez avec HYPERION_ANALYSE_APRES_DEPART=1."
+            )
+            return 2
+        print("Départ déjà passé mais HYPERION_ANALYSE_APRES_DEPART=1 : analyse forcée après le départ.")
+    if mode == "verif":
+        print(f"Départ du Quinté : {start:%H:%M} UTC ; il est {now:%H:%M} UTC : analyse autorisée, sans attente.")
         return 0
     secs = wait_seconds(now, start, lead, cap)
     print(f"Départ du Quinté : {start:%H:%M} UTC ; lancement visé : {start - dt.timedelta(minutes=lead):%H:%M} UTC ; attente {secs / 60:.0f} min.")
