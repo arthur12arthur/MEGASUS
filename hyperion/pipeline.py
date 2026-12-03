@@ -321,7 +321,7 @@ def _build_blocks(
     )
     add(
         "2/5 · Décision",
-        decision_render(result.decision)
+        (decision_render(result.decision) + "\n\n" + _professional_pronostic(result))
         if result.decision
         else f"DÉCISION indisponible : {result.decision_note}. Aucune sélection fondée sur la cote n'est possible.",
     )
@@ -352,6 +352,48 @@ def _build_blocks(
         f"{delivery.signature({'course': race.race_id})}",
     )
     return blocks
+
+
+def _professional_pronostic(result: PipelineResult) -> str:
+    """Présentation usuelle des pronostics, sans la faire passer pour une garantie.
+
+    Les combinaisons sont des déclinaisons transparentes des cinq probabilités
+    retenues par la décision : aucune nouvelle note ni information inventée
+    n'est introduite. Les exclusions restent séparées, avec leur motif.
+    """
+    picks = list(result.decision.picks) if result.decision else []
+
+    def names(items: Sequence[Any]) -> str:
+        return " · ".join(
+            f"n°{item.number} {item.name}" if item.number is not None else item.name
+            for item in items
+        )
+
+    lines = [
+        "PRONOSTIC PROFESSIONNEL — combinaison indicative",
+        "Base principale : " + (names(picks[:1]) or "non déterminée"),
+        "Base associée : " + (names(picks[1:2]) or "non déterminée"),
+        "Duo : " + (names(picks[:2]) or "non déterminé"),
+        "Trio : " + (names(picks[:3]) or "non déterminé"),
+        "Quarté : " + (names(picks[:4]) or "non déterminé"),
+        "Quinté : " + (names(picks[:5]) or "non déterminé"),
+    ]
+    if len(picks) > 3:
+        lines.append("Compléments / outsiders : " + names(picks[3:]))
+    if result.filter_result.excluded:
+        excluded = result.filter_result.excluded[:6]
+        formatted = " · ".join(
+            f"n°{item.number} {item.name} ({item.reason})"
+            if item.number is not None else f"{item.name} ({item.reason})"
+            for item in excluded
+        )
+        suffix = (
+            f" · … et {len(result.filter_result.excluded) - len(excluded)} autre(s)"
+            if len(result.filter_result.excluded) > len(excluded) else ""
+        )
+        lines.append("Chevaux écartés par le filtre : " + formatted + suffix)
+    lines.append("Lecture : les combinaisons suivent les probabilités calibrées ; elles ne garantissent aucun gain.")
+    return "\n".join(lines)
 
 
 def _free_text(race: Race) -> str:

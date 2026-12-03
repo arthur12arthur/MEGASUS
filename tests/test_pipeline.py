@@ -184,6 +184,9 @@ class TestDelivery:
         messages = Delivery().split_messages(result.blocks)
         assert len(messages) == 5
         assert all(len(m) < 4000 for m in messages)
+        decision = result.blocks["2/5 · Décision"]
+        assert "Base principale" in decision
+        assert "Trio" in decision and "Quarté" in decision and "Quinté" in decision
 
     def test_split_messages_ne_double_pas_les_titres(self, simple_race):
         """Les blocs du pipeline contiennent déjà leur titre en tête
