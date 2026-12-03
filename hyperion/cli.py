@@ -61,6 +61,15 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
     _add_common(run)
 
+    run_pmu = subparsers.add_parser(
+        "run-pmu", help="secours : trouver la course QUINTE du jour dans le programme PMU officiel"
+    )
+    run_pmu.add_argument("--panel", help="JSON des pronostics du panel externe")
+    run_pmu.add_argument("--odds", help="JSON des cotes les plus récentes")
+    run_pmu.add_argument("--store", action="store_true", help="stocker le rapport dans data/runs")
+    run_pmu.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
+    _add_common(run_pmu)
+
     demo = subparsers.add_parser("demo", help="démonstration sur course synthétique")
     demo.add_argument("--seed", type=int, default=7)
     demo.add_argument("--index", type=int, default=1)
@@ -246,21 +255,28 @@ def cmd_run(args: argparse.Namespace) -> int:
     from hyperion.storage import JsonStore
 
     settings = Settings()
-    if args.input:
+    if getattr(args, "input", None):
         race = JsonFileProvider(args.input).fetch(_parse_date(args.date))
-    elif args.auto:
+    elif getattr(args, "auto", False):
         from hyperion.lonab_auto import LonabAutoProvider
 
         race = LonabAutoProvider(settings).fetch(_parse_date(args.date))
+    elif getattr(args, "command", None) == "run-pmu":
+        from hyperion.pmu_auto import PmuAutoProvider
+
+        race = PmuAutoProvider(
+            timeout_s=settings.lonab_timeout_s,
+            max_retries=settings.lonab_max_retries,
+        ).fetch(_parse_date(args.date))
     else:
-        print("Erreur : fournissez --input <journal.json> ou --auto.", file=sys.stderr)
+        print("Erreur : fournissez --input <journal.json>, --auto ou utilisez run-pmu.", file=sys.stderr)
         return 2
 
     pmu_status: dict[str, Any] | None = None
-    if args.pmu or args.pmu_json:
+    if getattr(args, "pmu", False) or getattr(args, "pmu_json", None):
         from hyperion.pmu import enrich_from_pmu, load_payload
 
-        payload = load_payload(args.pmu_json) if args.pmu_json else None
+        payload = load_payload(args.pmu_json) if getattr(args, "pmu_json", None) else None
         race, pmu_status = enrich_from_pmu(
             race, payload, timeout_s=settings.lonab_timeout_s,
             max_retries=settings.lonab_max_retries,
@@ -563,6 +579,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = parser.parse_args(argv)
     handlers = {
         "run": cmd_run,
+        "run-pmu": cmd_run,
         "demo": cmd_demo,
         "backtest": cmd_backtest,
         "calibrate": cmd_calibrate,
