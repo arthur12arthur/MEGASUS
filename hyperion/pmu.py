@@ -48,32 +48,65 @@ def resolve_race(
     race_number: int | None,
     name: str | None = None,
 ) -> tuple[int, int] | None:
-    """Retrouve (réunion, course) PMU à partir de l'hippodrome et du n° de course.
+    """Retrouve (réunion, course) PMU à partir des métadonnées disponibles.
 
-    Refuse (None) si le résultat est ambigu ou si le nom de la course, quand il est
-    connu, ne correspond pas : mieux vaut ne pas enrichir que mélanger deux courses.
+    Le chemin normal utilise l'hippodrome et le n° de course. Pour les anciens
+    journaux LONAB, l'hippodrome peut être absent ou pollué par un extrait du
+    nom du prix : dans ce cas, le n° et le nom servent de repli. Le repli refuse
+    toute égalité ambiguë afin de ne jamais mélanger deux courses.
     """
-    if not hippodrome or not race_number:
+    if not race_number:
         return None
-    target = _hippo_key(hippodrome)
     prog = programme.get("programme", programme)
     found: list[tuple[int, int, str]] = []
     for reunion in prog.get("reunions", []):
         h = reunion.get("hippodrome") or {}
         keys = {_hippo_key(h.get("libelleCourt")), _hippo_key(h.get("libelleLong"))}
-        if not any(k and (k == target or k in target or target in k) for k in keys):
+        target = _hippo_key(hippodrome)
+        if target and not any(k and (k == target or k in target or target in k) for k in keys):
             continue
         for course in reunion.get("courses", []):
             if course.get("numOrdre") == race_number:
                 found.append((reunion["numOfficiel"], race_number, course.get("libelle") or ""))
+    if not found:
+        return None
+
+    target_name = _norm(name)
+    name_in_hippodrome = bool(hippodrome and target_name and target_name in _norm(hippodrome))
+    label_in_hippodrome = bool(
+        hippodrome and len(found) == 1 and found[0][2] and _norm(found[0][2]) in _norm(hippodrome)
+    )
+    generic = not target_name or target_name in _GENERIC_NAMES or name_in_hippodrome or label_in_hippodrome
+    if not hippodrome and len(found) > 1 and (generic or not target_name):
+        return None
+    if target_name and not generic:
+        def score(label: str) -> tuple[int, int]:
+            wanted = set(target_name.split())
+            actual = set(_norm(label).split())
+            overlap = len(wanted & actual)
+            return overlap, len(actual)
+
+        scored = [(score(row[2]), row) for row in found]
+        best_score = max(item[0] for item in scored)
+        best = [row for item_score, row in scored if item_score == best_score]
+        # Un nom court ou très bruité ne suffit pas à départager deux réunions.
+        if best_score[0] < 2 and not any(
+            target_name in _norm(row[2]) or _norm(row[2]) in target_name for row in found
+        ):
+            return None
+        if len(best) != 1:
+            return None
+        found = best
     if len(found) != 1:
         return None
     reunion_no, course_no, label = found[0]
-    if name and _norm(name) not in _GENERIC_NAMES:
-        a, b = _norm(name), _norm(label)
-        # Le journal LONAB colle parfois le nom du prix à l'hippodrome (« PARIS-VINCENNES -
-        # PRIX D'AVRANCHES ») et ne donne que la discipline comme nom : on tient compte des deux.
-        if a and b and a not in b and b not in a and b not in _norm(hippodrome):
+    if target_name and not generic:
+        a, b = target_name, _norm(label)
+        # Le journal LONAB colle parfois le prix à l'hippodrome et peut ajouter
+        # une phrase issue du commentaire : un recouvrement de mots suffit ici,
+        # mais un conflit complet reste refusé.
+        wanted, actual = set(a.split()), set(b.split())
+        if not (a in b or b in a or wanted & actual):
             return None
     return reunion_no, course_no
 

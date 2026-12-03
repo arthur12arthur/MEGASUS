@@ -27,7 +27,11 @@ on:
       mode:
         description: "reel = envoie Telegram/mail ; simulation = n'envoie rien"
         required: false
-        default: "simulation"
+        type: choice
+        options:
+          - reel
+          - simulation
+        default: "reel"
 
 concurrency:
   group: hyperion-daily

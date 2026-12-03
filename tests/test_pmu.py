@@ -205,6 +205,14 @@ class TestResolutionReunion:
         assert resolve_race(self._programme(), "CHANTILLY", 3) is None
         assert resolve_race(self._programme(), "AUTEUIL", 99) is None
 
+    def test_repli_sur_nom_sans_hippodrome(self):
+        from hyperion.pmu import resolve_race
+
+        assert resolve_race(
+            self._programme(), None, 3, name="PRIX PRINCE D'ECOUEN"
+        ) == (1, 3)
+        assert resolve_race(self._programme(), None, 3, name="PRIX INCONNU") is None
+
     def test_enrich_from_pmu_sans_reunion_utilise_le_programme(self):
         import datetime as dt
 

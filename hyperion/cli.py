@@ -471,7 +471,9 @@ def cmd_evaluate_auto(args: argparse.Namespace) -> int:
     from hyperion.storage import JsonStore
 
     settings = Settings()
-    records = [r for r in JsonStore().all_records() if ev.is_analysis(r)]
+    # Le rattrapage inclut les analyses tardives : elles reçoivent leur résultat
+    # mais restent marquées et exclues des statistiques avant-course.
+    records = [r for r in JsonStore().all_records() if ev.is_analysis(r, include_after_course=True)]
     pending = [r for r in records if not ev.eval_path(r).exists()]
     # Abandon : les analyses jamais évaluables (hippodrome inconnu au parsing LONAB, nom de
     # texte au lieu du nom du prix) restent « en attente » pour toujours et retéléchargeaient

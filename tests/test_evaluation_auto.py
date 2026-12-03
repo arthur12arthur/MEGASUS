@@ -257,3 +257,11 @@ def test_evaluate_auto_ne_conserve_que_les_fraiches(tmp_path, monkeypatch, capsy
     err = capsys.readouterr().err
     assert "abandonné" in err and vieux_id in err and frais_id not in err
     assert len(list(JsonStore().runs_dir.rglob("*.json"))) == 2
+
+
+def test_rattrapage_inclut_une_analyse_tardive_sans_fausser_le_cumul():
+    rec = {**_record(), "apres_course": True}
+    assert ev.is_analysis(rec, include_after_course=True)
+    bilan = ev.evaluate_record(rec, {"numbers": ARRIVEE})
+    assert bilan["exclu_des_statistiques"] is True
+    assert ev.cumulative([bilan])["courses"] == 0
