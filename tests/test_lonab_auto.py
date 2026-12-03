@@ -45,6 +45,12 @@ def test_date_exacte_pas_premier_pdf():
     assert link.pdf_url.endswith("j24.pdf")
 
 
+def test_lien_pdf_doublement_encode_est_normalise():
+    html = PAGE1.replace("j24.pdf", "JH_PMU%2527B_DU_24-09-2026.pdf")
+    link = la.find_journal_link(html, dt.date(2026, 9, 24))
+    assert "%2527" not in link.pdf_url and "%27" in link.pdf_url
+
+
 def test_suit_la_pagination():
     prov = la.LonabAutoProvider(Settings(), session=Sess())
     assert prov.locate(dt.date(2026, 9, 20)).pdf_url.endswith("j20.pdf")

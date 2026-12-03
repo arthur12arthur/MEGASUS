@@ -16,7 +16,7 @@ from __future__ import annotations
 import datetime as dt
 import re
 from dataclasses import dataclass
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin
 
 from hyperion.config import Settings
 from hyperion.ingestion import (
@@ -70,7 +70,11 @@ def find_journal_link(html: str, wanted: dt.date, base_url: str = PROGRAMME_URL)
             continue
         title = " ".join(title_node.get_text(" ", strip=True).split())
         if parse_title_date(title) == wanted:
-            return JournalLink(wanted, title, urljoin(base_url, link["href"]))
+            # Drupal peut renvoyer l'apostrophe de « PMU'B » doublement
+            # échappée (%2527). Décoder une fois avant urljoin évite un 404
+            # tout en conservant les autres caractères encodés du chemin.
+            href = unquote(link["href"])
+            return JournalLink(wanted, title, urljoin(base_url, href))
     raise LookupError(f"journal PMU'B introuvable pour {wanted.isoformat()}")
 
 
