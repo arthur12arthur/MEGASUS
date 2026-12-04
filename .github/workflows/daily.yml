@@ -35,6 +35,10 @@ on:
     - cron: "23 10 * * *"
     - cron: "37 11 * * *"
     - cron: "11 12 * * *"
+    # Courses du soir (ex. Vincennes nocturne, 19h15 UTC) : le pronostic FINAL se place a
+    # moins de 100 min du depart, donc apres les creneaux de la matinee.
+    - cron: "41 17 * * *"
+    - cron: "11 18 * * *"
     # 21h53 UTC : evaluation du soir UNIQUEMENT (job separe "evaluation_soir", plus
     # d'etape dans le job d'analyse : une annulation ne l'emporte plus).
     - cron: "53 21 * * *"
@@ -82,7 +86,7 @@ jobs:
 
       - name: Déjà analysé aujourd'hui ? (un pronostic FINAL existe-t-il ?)
         id: deja
-        if: (github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.schedule == '23 10 * * *' || github.event.schedule == '37 11 * * *' || github.event.schedule == '11 12 * * *') || (github.event_name == 'workflow_dispatch' && github.event.inputs.attendre == 'true')
+        if: (github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.schedule == '23 10 * * *' || github.event.schedule == '37 11 * * *' || github.event.schedule == '11 12 * * *' || github.event.schedule == '41 17 * * *' || github.event.schedule == '11 18 * * *') || (github.event_name == 'workflow_dispatch' && github.event.inputs.attendre == 'true')
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import datetime as dt, glob, json
@@ -268,7 +272,7 @@ jobs:
           fi
 
       - name: Surveillance du marché jusqu'au départ (mode vivant)
-        if: steps.deja.outputs.skip != 'true' && ((github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.schedule == '23 10 * * *' || github.event.schedule == '37 11 * * *' || github.event.schedule == '11 12 * * *') || github.event.inputs.attendre == 'true')
+        if: steps.deja.outputs.skip != 'true' && ((github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.schedule == '23 10 * * *' || github.event.schedule == '37 11 * * *' || github.event.schedule == '11 12 * * *' || github.event.schedule == '41 17 * * *' || github.event.schedule == '11 18 * * *') || github.event.inputs.attendre == 'true')
         continue-on-error: true
         env:
           HYPERION_DRY_RUN: ${{ github.event.inputs.mode == 'simulation' && 'true' || 'false' }}

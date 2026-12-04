@@ -160,7 +160,7 @@ l'heure pile) :
 
 | Workflow | Déclenchement (UTC) | Rôle |
 |---|---|---|
-| `daily.yml` | 04h53, rattrapages 07h41, 09h11, 10h23, 11h37 et 12h11 | Analyse de la course du jour avant son départ ; l'étape « Déjà analysé aujourd'hui ? » évite tout doublon quand GitHub saute ou retarde un cron (cas du 24/11→01/12 : cron du matin partis après le départ → analyses `apres_course` hors bilans). Les créneaux 10h23-12h11 vérifient seulement que le Quinté n'est pas parti (sans attente) : passer avant le départ compte plus — et depuis le 02/12, une analyse **après le départ est refusée** (code 2), sauf `HYPERION_ANALYSE_APRES_DEPART=1`. L'évaluation du soir (21h53) tourne dans un **job séparé** : une annulation du job d'analyse ne l'emporte plus. |
+| `daily.yml` | 04h53, rattrapages 07h41, 09h11, 10h23, 11h37, 12h11, puis 17h41 et 18h11 (courses du soir) | Analyse de la course du jour avant son départ ; l'étape « Déjà analysé aujourd'hui ? » évite tout doublon quand GitHub saute ou retarde un cron (cas du 24/11→01/12 : cron du matin partis après le départ → analyses `apres_course` hors bilans). Les créneaux 10h23-12h11 vérifient seulement que le Quinté n'est pas parti (sans attente) : passer avant le départ compte plus — et depuis le 02/12, une analyse **après le départ est refusée** (code 2), sauf `HYPERION_ANALYSE_APRES_DEPART=1`. L'évaluation du soir (21h53) tourne dans un **job séparé** : une annulation du job d'analyse ne l'emporte plus. |
 | `evaluation.yml` | 23h47, 07h17, 12h07, 16h37, 19h53 et 21h31 | Évaluations du soir contre l'arrivée officielle PMU. Chaque passage ne télécharge que 4 programmes PMU au maximum (`HYPERION_MAX_EVAL_FETCHES`), traite les courses de la plus récente à la plus ancienne, et **abandonne** les analyses jamais évaluables au-delà de 14 jours (`HYPERION_EVAL_MAX_AGE_DAYS`) : les vieilles courses introuvables côté PMU (hippodrome inconnu au parsing) ne bloquent plus la file ni les messages « Aucune course à évaluer ». |
 | `live.yml` | Toutes les 30 min (:03 et :33, de 08h03 à 20h33) | Veille marché pré-course : relit les cotes et n'alerte qu'en cas de vrai changement d'ordre |
 | `collect-history.yml` | 04h11 | Collecte de l'historique réel (API publique PMU) pour le backtest |
@@ -174,7 +174,9 @@ jamais rien ; un final remplace une tendance mais jamais un autre final ; une an
 (`apres_course`) ne remplace jamais un pronostic d'avant-course. Les runs qui attendent ont
 leur propre groupe de concurrence (`hyperion-attente`) : ils ne bloquent plus les lancements
 manuels ni les évaluations. L'application doit afficher « tendance » ou « final » d'après le
-champ `provisoire`.
+champ `provisoire`. L'attente de l'heure optimale se règle sur le départ de la course
+**réellement analysée** (enregistrement du jour), pas sur le Quinté PMU : le 04/12/2026, la
+course du journal était Vincennes nocturne (19h15 UTC) alors que le Quinté partait plus tôt.
 
 Une analyse tournée après le départ de la course (ou après la clôture LONAB)
 est enregistrée marquée `apres_course`, avec avertissement, et **exclue des

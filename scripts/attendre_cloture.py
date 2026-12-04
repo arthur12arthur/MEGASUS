@@ -43,6 +43,28 @@ def quinte_start(programme: dict) -> dt.datetime | None:
     return min(starts) if starts else None
 
 
+def record_start(now: dt.datetime, root: Path | None = None) -> dt.datetime | None:
+    """Départ de la course RÉELLEMENT analysée aujourd'hui (enregistrement du jour), sinon None.
+
+    Le Quinté PMU n'est pas toujours la course du journal LONAB (ex. 04/12/2026 : Vincennes
+    nocturne à 19h15 UTC alors que le Quinté part vers 12h55). Quand une analyse (tendance)
+    existe déjà pour le jour, c'est SON heure de départ qui commande l'attente.
+    """
+    import json
+
+    base = (root or Path(__file__).resolve().parent.parent) / "data" / "runs" / f"{now:%Y}" / f"{now:%m}" / f"{now:%d}"
+    starts = []
+    for path in sorted(base.glob("*.json")):
+        try:
+            raw = json.loads(path.read_text(encoding="utf-8"))["meta"]["start_time"]
+            moment = dt.datetime.fromisoformat(raw)
+        except Exception:
+            continue
+        if moment.tzinfo is not None and not json.loads(path.read_text(encoding="utf-8")).get("apres_course"):
+            starts.append(moment)
+    return min(starts) if starts else None
+
+
 def wait_seconds(now: dt.datetime, start: dt.datetime | None, lead_min: int = 90, cap_min: int = 330) -> float:
     """Secondes à attendre (0 si l'heure est passée ou inconnue ; plafonné à cap_min)."""
     if start is None:
@@ -71,8 +93,10 @@ def main() -> int:
 
         session = requests.Session()
         session.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36"
-        programme = fetch_json(f"{API_BASE}/{now:%d%m%Y}", session, 30.0, 3)
-        start = quinte_start(programme)
+        start = record_start(now)
+        if start is None:
+            programme = fetch_json(f"{API_BASE}/{now:%d%m%Y}", session, 30.0, 3)
+            start = quinte_start(programme)
     except Exception as exc:
         print(f"Programme PMU illisible ({exc}) : lancement immédiat.")
         return 0
@@ -82,17 +106,17 @@ def main() -> int:
     if after_depart(now, start):
         if not force_apres_depart():
             print(
-                f"Le Quinté est parti à {start:%H:%M} UTC (il est {now:%H:%M} UTC) : analyse refusée "
+                f"La course analysée est partie à {start:%H:%M} UTC (il est {now:%H:%M} UTC) : analyse refusée "
                 "après le départ — cotes closes, course déjà connue. Relancez un créneau avant le "
                 "départ, ou forcez avec HYPERION_ANALYSE_APRES_DEPART=1."
             )
             return 2
         print("Départ déjà passé mais HYPERION_ANALYSE_APRES_DEPART=1 : analyse forcée après le départ.")
     if mode == "verif":
-        print(f"Départ du Quinté : {start:%H:%M} UTC ; il est {now:%H:%M} UTC : analyse autorisée, sans attente.")
+        print(f"Départ de la course : {start:%H:%M} UTC ; il est {now:%H:%M} UTC : analyse autorisée, sans attente.")
         return 0
     secs = wait_seconds(now, start, lead, cap)
-    print(f"Départ du Quinté : {start:%H:%M} UTC ; lancement visé : {start - dt.timedelta(minutes=lead):%H:%M} UTC ; attente {secs / 60:.0f} min.")
+    print(f"Départ de la course : {start:%H:%M} UTC ; lancement visé : {start - dt.timedelta(minutes=lead):%H:%M} UTC ; attente {secs / 60:.0f} min.")
     end = time.monotonic() + secs
     while (left := end - time.monotonic()) > 0:
         time.sleep(min(left, 600))

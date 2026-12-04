@@ -5,6 +5,8 @@ from __future__ import annotations
 import datetime as dt
 import importlib.util
 import json
+
+import pytest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -98,3 +100,22 @@ def test_main_programme_illisible_lance_quand_meme(monkeypatch, capsys):
     monkeypatch.delenv("HYPERION_ANALYSE_APRES_DEPART", raising=False)
     assert attendre.main() == 0
     assert "illisible" in capsys.readouterr().out
+
+
+_REAL_RECORD_START = attendre.record_start
+
+
+@pytest.fixture(autouse=True)
+def _sans_enregistrement_du_jour(monkeypatch):
+    """Les tests de main() ne doivent pas lire les vrais enregistrements du dépôt."""
+    monkeypatch.setattr(attendre, "record_start", lambda *a, **k: None)
+
+
+def test_record_start_prefere_la_course_analysee(tmp_path):
+    now = dt.datetime(2026, 12, 4, 7, 0, tzinfo=dt.timezone.utc)
+    folder = tmp_path / "data" / "runs" / "2026" / "12" / "04"
+    folder.mkdir(parents=True)
+    (folder / "a.json").write_text(json.dumps({"meta": {"start_time": "2026-12-04T19:15:00+00:00"}}), encoding="utf-8")
+    (folder / "b.json").write_text(json.dumps({"meta": {"start_time": "2026-12-04T12:55:00+00:00"}, "apres_course": True}), encoding="utf-8")
+    assert _REAL_RECORD_START(now, tmp_path) == dt.datetime(2026, 12, 4, 19, 15, tzinfo=dt.timezone.utc)
+    assert _REAL_RECORD_START(dt.datetime(2026, 12, 5, 7, 0, tzinfo=dt.timezone.utc), tmp_path) is None
