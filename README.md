@@ -165,6 +165,17 @@ l'heure pile) :
 | `live.yml` | Toutes les 30 min (:03 et :33, de 08h03 à 20h33) | Veille marché pré-course : relit les cotes et n'alerte qu'en cas de vrai changement d'ordre |
 | `collect-history.yml` | 04h11 | Collecte de l'historique réel (API publique PMU) pour le backtest |
 
+**Tendance du matin puis pronostic final.** Toute analyse faite à plus de 100 minutes du
+départ (réglable : `HYPERION_FINAL_LEAD_MIN`) est enregistrée et envoyée comme **tendance**
+(`provisoire: true`, avertissement « TENDANCE DU MATIN »). Le run du matin la publie tout de
+suite, puis attend l'heure optimale (départ − 90 min) et publie le **pronostic final**, qui
+remplace la tendance (`remplace_tendance: true`). Règles de stockage : une tendance n'écrase
+jamais rien ; un final remplace une tendance mais jamais un autre final ; une analyse tardive
+(`apres_course`) ne remplace jamais un pronostic d'avant-course. Les runs qui attendent ont
+leur propre groupe de concurrence (`hyperion-attente`) : ils ne bloquent plus les lancements
+manuels ni les évaluations. L'application doit afficher « tendance » ou « final » d'après le
+champ `provisoire`.
+
 Une analyse tournée après le départ de la course (ou après la clôture LONAB)
 est enregistrée marquée `apres_course`, avec avertissement, et **exclue des
 statistiques** ; le statut de la journée est tracé dans `data/status.json`.

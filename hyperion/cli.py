@@ -143,6 +143,30 @@ def after_departure(meta: Any, now: dt.datetime | None = None) -> bool:
     return (now or dt.datetime.now(dt.timezone.utc)) >= start
 
 
+def minutes_to_departure(meta: Any, now: dt.datetime | None = None) -> float | None:
+    """Minutes avant le départ (négatif si parti), ou None si l'heure est inconnue."""
+    start = getattr(meta, "start_time", None)
+    if start is None or start.tzinfo is None:
+        return None
+    return (start - (now or dt.datetime.now(dt.timezone.utc))).total_seconds() / 60.0
+
+
+def final_lead_min() -> float:
+    """Fenêtre du pronostic FINAL : moins de N minutes avant le départ (défaut 100)."""
+    import os
+
+    try:
+        return float(os.environ.get("HYPERION_FINAL_LEAD_MIN", "100"))
+    except ValueError:
+        return 100.0
+
+
+def is_tendance(meta: Any, now: dt.datetime | None = None) -> bool:
+    """Vrai pour une analyse faite longtemps avant le départ (cotes encore peu fiables)."""
+    left = minutes_to_departure(meta, now)
+    return left is not None and left > final_lead_min()
+
+
 def cmd_watch(args: argparse.Namespace) -> int:
     import time
     from pathlib import Path
@@ -335,20 +359,36 @@ def cmd_run(args: argparse.Namespace) -> int:
             file=sys.stderr,
         )
 
+    tendance = (not late) and is_tendance(race.meta)
+    if tendance:
+        tendance_warning = (
+            "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. "
+            "Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci."
+        )
+        result.record["provisoire"] = True
+        result.record["avertissement"] = tendance_warning
+        result.blocks = {"avertissement": tendance_warning, **result.blocks}
+
     if args.store:
         store = JsonStore(settings=settings)
         existing = store.load(str(result.record.get("race_id") or ""), store.record_date(result.record))
         if existing and not existing.get("apres_course"):
-            # Un pronostic d'avant-course déjà stocké n'est jamais écrasé, qu'il
-            # soit remplacé par une analyse tardive ou par une nouvelle analyse
-            # d'avant-course. Seuls les enregistrements marqués « après course »
-            # peuvent être remplacés.
-            print(
-                "Pronostic d'avant-course déjà stocké : il n'est pas écrasé, "
-                "la présente analyse n'est pas enregistrée.",
-                file=sys.stderr,
-            )
-            return 0
+            if existing.get("provisoire") and not tendance and not late:
+                # Le pronostic FINAL (proche du départ) remplace la tendance du matin.
+                result.record["remplace_tendance"] = True
+                final_note = "✅ PRONOSTIC FINAL : il remplace la tendance du matin."
+                result.blocks = {"avertissement": final_note, **result.blocks}
+            else:
+                # Un pronostic d'avant-course déjà stocké n'est jamais écrasé (ni par une
+                # autre tendance, ni par une analyse tardive, ni par un second final).
+                # Seuls les enregistrements « après course » et les tendances remplacées
+                # par un final peuvent être remplacés.
+                print(
+                    "Pronostic d'avant-course déjà stocké : il n'est pas écrasé, "
+                    "la présente analyse n'est pas enregistrée.",
+                    file=sys.stderr,
+                )
+                return 0
         path = store.save(result.record)
         shown = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
         print(f"Rapport stocké : {shown}", file=sys.stderr)

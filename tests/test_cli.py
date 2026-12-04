@@ -172,6 +172,53 @@ class TestRun:
         assert main(["run", "--input", str(journal), "--panel", str(panel)]) == 0
         assert "Classement" in capsys.readouterr().out
 
+    # --- Règle « tendance du matin » puis pronostic final -------------------------------
+
+    def _lancer(self, tmp_path, monkeypatch, *, tendance, tardif=False):
+        monkeypatch.setenv("HYPERION_RUNS_DIR", str(tmp_path / "runs"))
+        monkeypatch.setattr("hyperion.cli.after_departure", lambda *a, **k: tardif)
+        monkeypatch.setattr("hyperion.cli.is_tendance", lambda *a, **k: tendance)
+        journal = tmp_path / "journal.json"
+        if not journal.exists():
+            synthetic = SyntheticProvider(seed=7).race(dt.date.today(), 1)
+            journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")  # aucun accès réseau
+        code = main(["run", "--input", str(journal), "--panel", str(panel), "--store"])
+        assert code == 0
+        files = list((tmp_path / "runs").rglob("*.json"))
+        return [json.loads(f.read_text(encoding="utf-8")) for f in files]
+
+    def test_analyse_tot_marquee_tendance(self, tmp_path, monkeypatch):
+        (rec,) = self._lancer(tmp_path, monkeypatch, tendance=True)
+        assert rec["provisoire"] is True and "TENDANCE" in rec["avertissement"]
+
+    def test_final_remplace_la_tendance(self, tmp_path, monkeypatch):
+        self._lancer(tmp_path, monkeypatch, tendance=True)
+        (rec,) = self._lancer(tmp_path, monkeypatch, tendance=False)
+        assert not rec.get("provisoire") and rec["remplace_tendance"] is True
+
+    def test_tendance_n_ecrase_ni_tendance_ni_final(self, tmp_path, monkeypatch):
+        self._lancer(tmp_path, monkeypatch, tendance=False)
+        (rec,) = self._lancer(tmp_path, monkeypatch, tendance=True)
+        assert not rec.get("provisoire"), "un final existant n'est jamais remplacé par une tendance"
+
+    def test_analyse_tardive_conserve_la_tendance(self, tmp_path, monkeypatch):
+        self._lancer(tmp_path, monkeypatch, tendance=True)
+        (rec,) = self._lancer(tmp_path, monkeypatch, tendance=False, tardif=True)
+        assert rec["provisoire"] is True and not rec.get("apres_course")
+
+    def test_fenetre_du_final(self):
+        from types import SimpleNamespace
+
+        from hyperion.cli import is_tendance
+
+        now = dt.datetime(2026, 12, 4, 6, 0, tzinfo=dt.timezone.utc)
+        depart = lambda h, m: SimpleNamespace(start_time=dt.datetime(2026, 12, 4, h, m, tzinfo=dt.timezone.utc))
+        assert is_tendance(depart(12, 55), now)  # 6 h 55 avant : tendance
+        assert not is_tendance(depart(7, 30), now)  # 1 h 30 avant : final
+        assert not is_tendance(SimpleNamespace(start_time=None), now)  # inconnu : final
+
     def test_date_invalide(self):
         from hyperion.cli import _parse_date
 
