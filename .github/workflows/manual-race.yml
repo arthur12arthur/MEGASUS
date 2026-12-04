@@ -1,0 +1,86 @@
+name: Analyse manuelle d'une course
+
+# Workflow isolé : il ne déclenche ni ne modifie Analyse quotidienne.
+# La date est obligatoire dans la logique d'appel, mais vide signifie aujourd'hui.
+
+on:
+  workflow_dispatch:
+    inputs:
+      race:
+        description: "Référence exacte, par exemple R1C3"
+        required: true
+        type: string
+      date:
+        description: "Date AAAA-MM-JJ (vide = date du jour UTC)"
+        required: false
+        default: ""
+        type: string
+      mode:
+        description: "Réel envoie le rapport; simulation n'envoie rien"
+        required: true
+        type: choice
+        options:
+          - réel
+          - simulation
+        default: simulation
+
+concurrency:
+  group: hyperion-manual-race-${{ inputs.date }}-${{ inputs.race }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Vérifier la référence
+        env:
+          RACE: ${{ inputs.race }}
+        run: python -c "import os; from hyperion.pmu_race import parse_race_reference; parse_race_reference(os.environ['RACE'])"
+
+      - name: Analyser la course choisie
+        env:
+          HYPERION_DRY_RUN: ${{ inputs.mode == 'simulation' && 'true' || 'false' }}
+          HYPERION_PLATFORM_NAME: "Hyperion — course manuelle (GitHub Actions)"
+          HYPERION_TELEGRAM_TOKEN: ${{ secrets.HYPERION_TELEGRAM_TOKEN }}
+          HYPERION_TELEGRAM_CHAT_ID: ${{ secrets.HYPERION_TELEGRAM_CHAT_ID }}
+          HYPERION_SMTP_HOST: ${{ secrets.HYPERION_SMTP_HOST }}
+          HYPERION_SMTP_USER: ${{ secrets.HYPERION_SMTP_USER }}
+          HYPERION_SMTP_PASSWORD: ${{ secrets.HYPERION_SMTP_PASSWORD }}
+          HYPERION_MAIL_FROM: ${{ secrets.HYPERION_MAIL_FROM }}
+          HYPERION_MAIL_TO: ${{ secrets.HYPERION_MAIL_TO }}
+          HYPERION_GEMINI_KEYS: ${{ secrets.HYPERION_GEMINI_KEYS }}
+          HYPERION_EXTERNAL_URLS: ${{ secrets.HYPERION_EXTERNAL_URLS }}
+          HYPERION_HUMAN_PRESENT: "false"
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then DATE_ARG="--date ${{ inputs.date }}"; else DATE_ARG=""; fi
+          python -m hyperion.cli run-race --race "${{ inputs.race }}" $DATE_ARG --store --deliver
+
+      - name: Enregistrer le rapport manuel
+        if: always()
+        run: |
+          git config user.name "hyperion-bot"
+          git config user.email "hyperion-bot@users.noreply.github.com"
+          git add -A data/runs
+          if git diff --cached --quiet; then
+            echo "Aucun nouveau rapport à enregistrer."
+          else
+            git commit -m "chore(runs): analyse manuelle ${{ inputs.race }}"
+            git pull --rebase -q origin main || true
+            git push
+          fi

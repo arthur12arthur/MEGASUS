@@ -169,6 +169,9 @@ def race_from_pmu(
     *,
     programme_url: str,
     course: Mapping[str, Any] | None = None,
+    operator: str = "PMU'B (secours PMU officiel)",
+    country: str = "Burkina Faso",
+    bet_type: str | None = "QUINTE_PLUS",
 ) -> Race:
     """Construit une Race à partir du JSON participants, sans inventer de champ."""
     participants = participants_payload.get("participants")
@@ -184,8 +187,8 @@ def race_from_pmu(
     discipline, _ = detect_discipline(specialite, str(course.get("conditions") or ""))
     start = _timestamp(course.get("heureDepart"))
     meta = RaceMeta(
-        operator="PMU'B (secours PMU officiel)",
-        country="Burkina Faso",
+        operator=operator,
+        country=country,
         race_country="France",
         meeting=f"R{candidate.meeting}",
         hippodrome=candidate.hippodrome or None,
@@ -198,7 +201,7 @@ def race_from_pmu(
         discipline=discipline,
         race_type=str(specialite) if specialite else None,
         source_url=programme_url,
-        bet_type="QUINTE_PLUS",
+        bet_type=bet_type,
     )
     race_id = f"{date:%Y%m%d}-{_slug(candidate.hippodrome or 'inconnu')}-r{candidate.meeting}c{candidate.race_number}"
     race = Race(meta=meta, horses=horses, race_id=race_id)

@@ -70,6 +70,16 @@ def build_parser() -> argparse.ArgumentParser:
     run_pmu.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
     _add_common(run_pmu)
 
+    run_race = subparsers.add_parser(
+        "run-race", help="analyser une course PMU précise (ex. R1C3), à la date choisie"
+    )
+    run_race.add_argument("--race", required=True, help="référence exacte de la course, ex. R1C3")
+    run_race.add_argument("--panel", help="JSON des pronostics du panel externe")
+    run_race.add_argument("--odds", help="JSON des cotes les plus récentes")
+    run_race.add_argument("--store", action="store_true", help="stocker le rapport dans data/runs")
+    run_race.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
+    _add_common(run_race)
+
     demo = subparsers.add_parser("demo", help="démonstration sur course synthétique")
     demo.add_argument("--seed", type=int, default=7)
     demo.add_argument("--index", type=int, default=1)
@@ -292,8 +302,20 @@ def cmd_run(args: argparse.Namespace) -> int:
             timeout_s=settings.lonab_timeout_s,
             max_retries=settings.lonab_max_retries,
         ).fetch(_parse_date(args.date))
+    elif getattr(args, "command", None) == "run-race":
+        from hyperion.pmu_race import PmuRaceProvider
+        from hyperion.ingestion import IngestionError
+
+        try:
+            race = PmuRaceProvider(
+                timeout_s=settings.lonab_timeout_s,
+                max_retries=settings.lonab_max_retries,
+            ).fetch(_parse_date(args.date), args.race)
+        except IngestionError as exc:
+            print(f"Analyse manuelle impossible : {exc}", file=sys.stderr)
+            return 2
     else:
-        print("Erreur : fournissez --input <journal.json>, --auto ou utilisez run-pmu.", file=sys.stderr)
+        print("Erreur : fournissez --input <journal.json>, --auto, run-pmu ou run-race.", file=sys.stderr)
         return 2
 
     pmu_status: dict[str, Any] | None = None
@@ -620,6 +642,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     handlers = {
         "run": cmd_run,
         "run-pmu": cmd_run,
+        "run-race": cmd_run,
         "demo": cmd_demo,
         "backtest": cmd_backtest,
         "calibrate": cmd_calibrate,

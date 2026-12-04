@@ -260,6 +260,26 @@ sélection non vérifiable n'est jamais fabriquée.
 Dans les deux cas, le parseur **n'invente jamais** une valeur manquante : toute
 ligne non reconnue est rapportée plutôt que devinée.
 
+### Analyser une course française choisie
+
+Le mode expérimental `run-race` est indépendant de `Analyse quotidienne` et du
+secours `run-pmu`. Il sélectionne exactement une course du programme PMU par
+sa référence `R{réunion}C{course}`. La date du jour UTC est utilisée si
+`--date` n'est pas fournie ; elle peut toujours être imposée pour une course
+passée ou future :
+
+```bash
+python -m hyperion.cli run-race --race R1C3
+python -m hyperion.cli run-race --date 2026-12-04 --race R1C3 --store
+```
+
+La sélection refuse une référence incomplète, une réunion inexistante ou une
+course absente à la date demandée : le système ne bascule jamais silencieusement
+vers une autre date. Le workflow GitHub séparé **Analyse manuelle d'une course**
+permet le même appel avec `workflow_dispatch`, avec `R1C3` obligatoire et une
+date vide signifiant aujourd'hui. Le mode `simulation` est proposé par défaut
+pour tester sans envoi Telegram/Gmail ; `réel` active les livraisons configurées.
+
 ---
 
 ## Principes de conception
