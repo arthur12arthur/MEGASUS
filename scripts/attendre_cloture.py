@@ -43,16 +43,21 @@ def quinte_start(programme: dict) -> dt.datetime | None:
     return min(starts) if starts else None
 
 
-def record_start(now: dt.datetime, root: Path | None = None) -> dt.datetime | None:
-    """Départ de la course RÉELLEMENT analysée aujourd'hui (enregistrement du jour), sinon None.
+def record_start(
+    now: dt.datetime,
+    root: Path | None = None,
+    target_date: dt.date | None = None,
+) -> dt.datetime | None:
+    """Départ de la course réellement analysée à la date cible, sinon None.
 
     Le Quinté PMU n'est pas toujours la course du journal LONAB (ex. 04/12/2026 : Vincennes
     nocturne à 19h15 UTC alors que le Quinté part vers 12h55). Quand une analyse (tendance)
-    existe déjà pour le jour, c'est SON heure de départ qui commande l'attente.
+    existe déjà pour la date cible, c'est SON heure de départ qui commande l'attente.
     """
     import json
 
-    base = (root or Path(__file__).resolve().parent.parent) / "data" / "runs" / f"{now:%Y}" / f"{now:%m}" / f"{now:%d}"
+    target_date = target_date or now.date()
+    base = (root or Path(__file__).resolve().parent.parent) / "data" / "runs" / f"{target_date:%Y}" / f"{target_date:%m}" / f"{target_date:%d}"
     starts = []
     for path in sorted(base.glob("*.json")):
         try:
@@ -88,14 +93,23 @@ def main() -> int:
     cap = int(os.environ.get("HYPERION_MAX_WAIT_MIN", "330"))
     mode = os.environ.get("HYPERION_ATTENTE_MODE", "attente").strip().lower()
     now = dt.datetime.now(dt.timezone.utc)
+    raw_target_date = os.environ.get("HYPERION_TARGET_DATE", "").strip()
+    if raw_target_date:
+        try:
+            target_date = dt.date.fromisoformat(raw_target_date)
+        except ValueError:
+            print(f"Date cible invalide : {raw_target_date} (format attendu AAAA-MM-JJ)")
+            return 2
+    else:
+        target_date = now.date()
     try:
         import requests
 
         session = requests.Session()
         session.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36"
-        start = record_start(now)
+        start = record_start(now, target_date=target_date)
         if start is None:
-            programme = fetch_json(f"{API_BASE}/{now:%d%m%Y}", session, 30.0, 3)
+            programme = fetch_json(f"{API_BASE}/{target_date:%d%m%Y}", session, 30.0, 3)
             start = quinte_start(programme)
     except Exception as exc:
         print(f"Programme PMU illisible ({exc}) : lancement immédiat.")

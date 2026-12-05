@@ -148,6 +148,22 @@ class TestRun:
         assert files[0].read_text(encoding="utf-8") == premier_contenu
         assert "déjà stocké" in capsys.readouterr().err
 
+    def test_analyse_manuelle_forcee_remplace_un_rapport_existant(
+        self, tmp_path, capsys, monkeypatch
+    ):
+        """Un workflow manuel explicite peut relancer la même course à volonté."""
+        monkeypatch.setenv("HYPERION_RUNS_DIR", str(tmp_path / "runs"))
+        monkeypatch.setattr("hyperion.cli.after_departure", lambda *a, **k: False)
+        synthetic = SyntheticProvider(seed=7).race(dt.date.today(), 1)
+        journal = tmp_path / "journal.json"
+        journal.write_text(json.dumps(synthetic.race.as_dict()), encoding="utf-8")
+        panel = tmp_path / "panel.json"
+        panel.write_text("{}", encoding="utf-8")
+        args = ["run", "--input", str(journal), "--panel", str(panel), "--store"]
+        assert main(args) == 0
+        assert main([*args, "--force"]) == 0
+        assert "déjà stocké" not in capsys.readouterr().err
+
     def test_panel_video_aucun_appel_reseau_aucune_attente(self, tmp_path, capsys, monkeypatch):
         """Garde-fou réseau : `run --panel {}` ne tente AUCUN appel HTTP et ne
         dort jamais — tous les tests de ce fichier tournent hors réseau."""

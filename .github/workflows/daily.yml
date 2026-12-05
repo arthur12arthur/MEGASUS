@@ -86,11 +86,12 @@ jobs:
 
       - name: Déjà analysé aujourd'hui ? (un pronostic FINAL existe-t-il ?)
         id: deja
-        if: (github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.schedule == '23 10 * * *' || github.event.schedule == '37 11 * * *' || github.event.schedule == '11 12 * * *' || github.event.schedule == '41 17 * * *' || github.event.schedule == '11 18 * * *') || (github.event_name == 'workflow_dispatch' && github.event.inputs.attendre == 'true')
+        if: github.event_name == 'schedule'
         run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import datetime as dt, glob, json
-          d = dt.datetime.now(dt.timezone.utc)
+          import datetime as dt, glob, json, os
+          raw = os.environ.get("HYPERION_TARGET_DATE", "")
+          d = dt.date.fromisoformat(raw) if raw else dt.datetime.now(dt.timezone.utc).date()
           final = False
           for f in glob.glob(f"data/runs/{d:%Y}/{d:%m}/{d:%d}/*.json"):
               try:
@@ -136,9 +137,13 @@ jobs:
         run: |
           # Plus de 100 min avant le depart, l'analyse est enregistree et envoyee comme
           # TENDANCE (provisoire). Un echec ici ne doit jamais empecher le pronostic final.
-          PANEL="data/panel_$(date -u +%F).json"
+          DATE="${{ github.event.inputs.date }}"
+          DATE=${DATE:-$(date -u +%F)}
+          PANEL="data/panel_${DATE}.json"
           if [ -f "$PANEL" ]; then PANEL_ARG="--panel $PANEL"; else PANEL_ARG=""; fi
-          python -m hyperion.cli run --auto --pmu $PANEL_ARG --store --deliver
+          DATE_ARG=""
+          if [ -n "${{ github.event.inputs.date }}" ]; then DATE_ARG="--date $DATE"; fi
+          python -m hyperion.cli run --auto --pmu $DATE_ARG $PANEL_ARG --store --deliver
 
       - name: Enregistrer la tendance dans le dépôt (visible tout de suite dans l'application)
         if: steps.deja.outputs.skip != 'true' && (github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.inputs.attendre == 'true')
@@ -160,12 +165,13 @@ jobs:
           # "verif" ailleurs (créneaux de rattrapage tardifs, dispatch simple) : on ne fait
           # que vérifier que le départ n'est pas passé, sans attendre.
           HYPERION_ATTENTE_MODE: ${{ (github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.inputs.attendre == 'true') && 'attente' || 'verif' }}
-          HYPERION_ANALYSE_APRES_DEPART: ${{ github.event.inputs.apres_depart == 'true' && '1' || '0' }}
+          HYPERION_ANALYSE_APRES_DEPART: ${{ (github.event_name == 'workflow_dispatch' || github.event.inputs.apres_depart == 'true') && '1' || '0' }}
+          HYPERION_TARGET_DATE: ${{ github.event.inputs.date }}
         run: python scripts/attendre_cloture.py
 
       - name: Un pronostic FINAL a-t-il été publié pendant l'attente ?
         id: final
-        if: steps.deja.outputs.skip != 'true' && github.event.schedule != '53 21 * * *'
+        if: github.event_name == 'schedule' && steps.deja.outputs.skip != 'true' && github.event.schedule != '53 21 * * *'
         run: |
           git pull --rebase -q origin main || true
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
@@ -228,13 +234,12 @@ jobs:
         run: |
           exec 2> >(tee /tmp/analyse.err >&2)
           DATE="${{ github.event.inputs.date }}"
-          if [ -f "data/runs/$(date -u +%Y)/$(date -u +%m)/$(date -u +%d)" ]; then
-            echo "Une analyse existe deja pour aujourd'hui."
-          fi
-          if [ -f "data/journal_$(date -u +%F).json" ]; then
+          FORCE_ARG=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then FORCE_ARG="--force"; fi
+          if [ -z "$DATE" ] && [ -f "data/journal_$(date -u +%F).json" ]; then
             python -m hyperion.cli run --input "data/journal_$(date -u +%F).json" \
               --panel "data/panel_$(date -u +%F).json" \
-              --store --deliver
+              --store --deliver $FORCE_ARG
           else
             # Recuperation automatique du journal LONAB du jour (course reelle).
             # Pas de repli sur la demo synthetique : en cas d'echec, le job
@@ -242,11 +247,11 @@ jobs:
             if [ -n "$DATE" ]; then
               PANEL="data/panel_${DATE}.json"
               if [ -f "$PANEL" ]; then PANEL_ARG="--panel $PANEL"; else PANEL_ARG=""; fi
-              python -m hyperion.cli run --auto --pmu --date "$DATE" $PANEL_ARG --store --deliver
+              python -m hyperion.cli run --auto --pmu --date "$DATE" $PANEL_ARG --store --deliver $FORCE_ARG
             else
               PANEL="data/panel_$(date -u +%F).json"
               if [ -f "$PANEL" ]; then PANEL_ARG="--panel $PANEL"; else PANEL_ARG=""; fi
-              python -m hyperion.cli run --auto --pmu $PANEL_ARG --store --deliver
+              python -m hyperion.cli run --auto --pmu $PANEL_ARG --store --deliver $FORCE_ARG
             fi
           fi
           # Le run reste « vert » quand la course est deja partie (rien n'est stocke a dessein) :
@@ -254,9 +259,9 @@ jobs:
           sleep 1
           if grep -q "Course déjà partie" /tmp/analyse.err 2>/dev/null; then
             echo "::warning title=Analyse non enregistree::Course deja partie au lancement (declenchement GitHub en retard). Aucune analyse avant-course stockee."
-            printf '{"date":"%s","statut":"analyse_apres_course","heure_utc":"%s","message":"Lancement tardif : la course etait deja partie. Analyse enregistree avec avertissement, hors statistiques."}\n' "$(date -u +%F)" "$(date -u +%H:%M)" > data/status.json
+            printf '{"date":"%s","statut":"analyse_apres_course","heure_utc":"%s","message":"Lancement tardif : la course etait deja partie. Analyse enregistree avec avertissement, hors statistiques."}\n' "${DATE:-$(date -u +%F)}" "$(date -u +%H:%M)" > data/status.json
           else
-            printf '{"date":"%s","statut":"ok","heure_utc":"%s"}\n' "$(date -u +%F)" "$(date -u +%H:%M)" > data/status.json
+            printf '{"date":"%s","statut":"ok","heure_utc":"%s"}\n' "${DATE:-$(date -u +%F)}" "$(date -u +%H:%M)" > data/status.json
           fi
 
       - name: Enregistrer l'analyse dans le dépôt (avant la surveillance)

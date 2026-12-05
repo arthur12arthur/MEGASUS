@@ -69,7 +69,7 @@ jobs:
           HYPERION_HUMAN_PRESENT: "false"
         run: |
           if [ -n "${{ inputs.date }}" ]; then DATE_ARG="--date ${{ inputs.date }}"; else DATE_ARG=""; fi
-          python -m hyperion.cli run-race --race "${{ inputs.race }}" $DATE_ARG --store --deliver
+          python -m hyperion.cli run-race --race "${{ inputs.race }}" $DATE_ARG --store --deliver --force
 
       - name: Enregistrer le rapport manuel
         if: always()

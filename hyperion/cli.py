@@ -59,6 +59,10 @@ def build_parser() -> argparse.ArgumentParser:
     )
     run.add_argument("--store", action="store_true", help="stocker le rapport dans data/runs")
     run.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
+    run.add_argument(
+        "--force", action="store_true",
+        help="autoriser une nouvelle analyse manuelle même si un rapport existe déjà",
+    )
     _add_common(run)
 
     run_pmu = subparsers.add_parser(
@@ -68,6 +72,10 @@ def build_parser() -> argparse.ArgumentParser:
     run_pmu.add_argument("--odds", help="JSON des cotes les plus récentes")
     run_pmu.add_argument("--store", action="store_true", help="stocker le rapport dans data/runs")
     run_pmu.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
+    run_pmu.add_argument(
+        "--force", action="store_true",
+        help="autoriser une nouvelle analyse manuelle même si un rapport existe déjà",
+    )
     _add_common(run_pmu)
 
     run_race = subparsers.add_parser(
@@ -78,6 +86,10 @@ def build_parser() -> argparse.ArgumentParser:
     run_race.add_argument("--odds", help="JSON des cotes les plus récentes")
     run_race.add_argument("--store", action="store_true", help="stocker le rapport dans data/runs")
     run_race.add_argument("--deliver", action="store_true", help="envoyer via Telegram/email")
+    run_race.add_argument(
+        "--force", action="store_true",
+        help="autoriser une nouvelle analyse manuelle même si un rapport existe déjà",
+    )
     _add_common(run_race)
 
     demo = subparsers.add_parser("demo", help="démonstration sur course synthétique")
@@ -394,7 +406,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     if args.store:
         store = JsonStore(settings=settings)
         existing = store.load(str(result.record.get("race_id") or ""), store.record_date(result.record))
-        if existing and not existing.get("apres_course"):
+        if existing and not existing.get("apres_course") and not getattr(args, "force", False):
             if existing.get("provisoire") and not tendance and not late:
                 # Le pronostic FINAL (proche du départ) remplace la tendance du matin.
                 result.record["remplace_tendance"] = True
