@@ -390,7 +390,7 @@ def _professional_pronostic(result: PipelineResult) -> str:
         "Quinté : " + (names(picks[:5]) or "non déterminé"),
     ]
     if len(picks) > 3:
-        lines.append("Compléments / outsiders : " + names(picks[3:]))
+        lines.append("  Compléments / outsiders : " + names(picks[3:]))
     if result.filter_result.excluded:
         excluded = result.filter_result.excluded[:6]
         formatted = " · ".join(
