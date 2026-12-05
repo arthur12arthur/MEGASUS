@@ -45,6 +45,7 @@ from hyperion.external import (
 from hyperion import relay
 from hyperion.decision import Decision, decide, render as decision_render
 from hyperion.models import Race
+from hyperion.ticket_advisor import TicketAdvice, build_advice, render as ticket_advice_render
 
 
 @dataclass
@@ -64,6 +65,7 @@ class PipelineResult:
     blocks: dict[str, str] = field(default_factory=dict)
     decision: Decision | None = None
     decision_note: str = ""
+    ticket_advice: TicketAdvice | None = None
 
     # -- accès rapides -----------------------------------------------------
 
@@ -175,6 +177,14 @@ def run_pipeline(
         out_of_deadline=late,
     )
     result.decision, result.decision_note = _compute_decision(race, list(consensus.ranking))
+    result.ticket_advice = build_advice(
+        result.decision,
+        game_of_day=relay.lonab_game_for(race.meta.date, race.meta.bet_type).name
+        if relay.lonab_game_for(race.meta.date, race.meta.bet_type)
+        else None,
+        budgets_fcfa=settings.ticket_budgets_fcfa,
+        enabled=settings.ticket_advisor_enabled,
+    )
     result.record = _build_record(result, why, divergences)
     result.record["decision"] = (
         result.decision.as_dict() if result.decision else {"status": "indisponible", "raison": result.decision_note}
@@ -268,6 +278,7 @@ def _build_record(
         "confiance": result.confidence.as_dict(),
         "delai": result.out_of_deadline.as_dict(),
         "relais": _relay_context(race),
+        "conseiller_tickets": result.ticket_advice.as_dict() if result.ticket_advice else None,
         "classement": [
             {
                 "rang": i,
@@ -392,6 +403,8 @@ def _professional_pronostic(result: PipelineResult) -> str:
             if len(result.filter_result.excluded) > len(excluded) else ""
         )
         lines.append("Chevaux écartés par le filtre : " + formatted + suffix)
+    if result.ticket_advice is not None:
+        lines.extend(["", ticket_advice_render(result.ticket_advice)])
     lines.append("Lecture : les combinaisons suivent les probabilités calibrées ; elles ne garantissent aucun gain.")
     return "\n".join(lines)
 

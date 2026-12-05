@@ -185,6 +185,14 @@ class Settings:
     #: qui reçoit plusieurs systèmes Hyperion).
     platform_name: str = _env_str("PLATFORM_NAME", "Hyperion V1 (GitHub Actions)") or "Hyperion V1"
 
+    # -- conseiller de tickets locaux --------------------------------------
+    #: Fonction additive : le classement et le scoring V1 ne sont pas modifiés.
+    ticket_advisor_enabled: bool = _env_bool("TICKET_ADVISOR_ENABLED", True)
+    #: Budgets indicatifs, en FCFA, utilisés pour comparer les structures.
+    ticket_budgets_fcfa: tuple[int, ...] = field(
+        default_factory=lambda: _env_int_list("TICKET_BUDGETS_FCFA", (500, 1_000, 2_000))
+    )
+
     # -- mode ---------------------------------------------------------------
     dry_run: bool = _env_bool("DRY_RUN", False)
     human_present: bool = _env_bool("HUMAN_PRESENT", True)
