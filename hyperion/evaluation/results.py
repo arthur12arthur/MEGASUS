@@ -17,6 +17,7 @@ from typing import Any, Mapping, Sequence
 from hyperion.history import API_BASE, fetch_json
 from hyperion.models import OfficialResult
 from hyperion.pmu import resolve_race
+from hyperion.evaluation.tickets import evaluate_tickets
 
 EVAL_DIR = Path("data/evaluations")
 
@@ -82,7 +83,7 @@ def too_old(record: Mapping[str, Any], today: dt.date | None = None, limit: int 
 
 def fetch_official_results(
     records: Sequence[Mapping[str, Any]], session: Any, log=print,
-    *, max_api_fetches: int | None = None,
+    *, max_api_fetches: int | None = None, include_payments: bool = False,
 ) -> dict[str, dict[str, Any]]:
     """{race_id: {"result": OfficialResult, "numbers": [n1, n2, ...]}} pour les courses terminées.
 
@@ -132,12 +133,39 @@ def fetch_official_results(
             continue  # pas encore courue ou arrivée non définitive : on n'évalue pas
         numbers = [int(n) for group in course["ordreArrivee"] for n in group]
         ids = _numbers_to_ids(rec)
+        payments = None
+        payment_source = None
+        if include_payments:
+            try:
+                # Les montants PMU français ne sont pas les dividendes LONAB.
+                # On les conserve seulement pour diagnostic, jamais pour calculer
+                # les FCFA du bilan.
+                payments = fetch_json(
+                    f"{API_BASE}/{date:%d%m%Y}/R{reunion}/C{course_no}/rapports-definitifs",
+                    session, 30.0, 2,
+                )
+            except Exception as exc:
+                log(f"  · rapports de paiement indisponibles pour {rec.get('race_id')} : {exc}")
+            try:
+                from hyperion.lonab_payments import fetch_lonab_payments
+                declared = (meta.get("bet_type") or ((rec.get("conseiller_tickets") or {}).get("game_of_day")))
+                lonab, source = fetch_lonab_payments(date, reunion, declared, session, course_no)
+                if lonab:
+                    payments, payment_source = lonab, source
+            except Exception as exc:
+                log(f"  · PDF LONAB indisponible pour {rec.get('race_id')} : {exc}")
         out[str(rec["race_id"])] = {
             "result": OfficialResult(
                 race_id=str(rec["race_id"]), date=date,
                 order=[ids.get(n, f"n{n}") for n in numbers], source="API PMU (programme)",
             ),
             "numbers": numbers,
+            "payments": payments,
+            # Le endpoint PMU permet de sonder les rapports, mais ses montants
+            # ne sont pas ceux des publications LONAB/PMU'B/ECD. Ils restent
+            # conservés pour diagnostic et ne sont pas utilisés comme gains
+            # FCFA tant qu'une source LONAB explicite n'est pas fournie.
+            "payment_source": payment_source or ("API PMU rapports-definitifs (non LONAB)" if payments else None),
         }
     if skipped_by_cap:
         log(
@@ -170,6 +198,7 @@ def evaluate_record(record: Mapping[str, Any], official: Mapping[str, Any]) -> d
         "systeme_gagnant_dans_top5": bool(numbers[0] in ranking[:5]),
         "favori_marche": favourite,
         "favori_marche_place": (numbers.index(favourite) + 1) if favourite in numbers else None,
+        "conseiller_tickets": record.get("conseiller_tickets") or {},
     }
     if selection:
         crit = dec.get("criteres") or []
@@ -182,6 +211,10 @@ def evaluate_record(record: Mapping[str, Any], official: Mapping[str, Any]) -> d
             "au_moins_3_reel": bool(good is not None and good >= 3),
             "criteres_respectes": bool(crit) and all(c.get("respecte") for c in crit),
         })
+    payments = official.get("payments")
+    if official.get("payment_source") and not str(official.get("payment_source")).startswith("LONAB"):
+        payments = None
+    out["tickets"] = evaluate_tickets(record, numbers, payments)
     return out
 
 
@@ -230,6 +263,34 @@ def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     if ev.get("favori_marche_place"):
         lines.append(f"Favori du marché {_num(ev['favori_marche'])} : arrivé {ev['favori_marche_place']}ᵉ")
     lines.append("Système : gagnant " + ("en tête" if ev["systeme_gagnant_en_tete"] else "dans le top 5" if ev["systeme_gagnant_dans_top5"] else "hors top 5"))
+    tickets = ev.get("tickets") or {}
+    if tickets:
+        advice = ev.get("conseiller_tickets") or {}
+        lines += ["", f"Décision ticket : {advice.get('status', 'indéterminé')} — {advice.get('reason', '')}"]
+    if tickets.get("options"):
+        lines.append("Ticket final évalué :")
+        for ticket in tickets["options"]:
+            if ticket.get("gain_brut_fcfa") is None:
+                financier = "gain officiel indisponible"
+            else:
+                financier = f"gain {ticket['gain_brut_fcfa']} FCFA · net {ticket['net_fcfa']} FCFA"
+                if ticket.get("rentable") is not None:
+                    financier += " · rentable" if ticket["rentable"] else " · non rentable"
+            resultat = "gagnant" if ticket.get("gagnant") else "perdant"
+            lines.append(
+                f"  · {ticket.get('label') or ticket.get('jeu')} — {resultat} · "
+                f"mise {ticket.get('mise_fcfa', 0)} FCFA · {financier}"
+            )
+        total_gain = tickets.get("gain_brut_fcfa")
+        if total_gain is None:
+            lines.append(f"  Total engagé : {tickets.get('mise_totale_fcfa', 0)} FCFA · paiement officiel indisponible")
+        else:
+            lines.append(
+                f"  Total engagé : {tickets.get('mise_totale_fcfa', 0)} FCFA · "
+                f"gains {total_gain} FCFA · net {tickets.get('net_fcfa')} FCFA"
+            )
+    elif tickets:
+        lines.append(f"  Aucune mise engagée ; statut financier : {tickets.get('statut', 'indisponible')}")
     if cum.get("courses_avec_decision"):
         lines += ["", f"Cumul ({cum['courses_avec_decision']} course(s) avec décision) :",
                   f"  bons chevaux {cum['bons_reels']:.2f}/5 réel contre {cum['bons_attendus']:.2f} attendu",

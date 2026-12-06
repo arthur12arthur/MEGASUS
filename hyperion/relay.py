@@ -72,11 +72,9 @@ class LonabGame:
         return {"name": self.name, "places": self.places, "reason": self.reason}
 
 
-_GAME_PLACES = {"Tiercé": 3, "Quarté": 4, "4+1": 5}
-_WEEKDAY_GAME = {0: "Quarté", 1: "Quarté", 2: "Tiercé", 3: "Quarté", 4: "4+1", 5: "Tiercé", 6: "4+1"}
-_WEEKDAY_FR = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche")
+_GAME_PLACES = {"Couplé PMU'B": 2, "Jumelé ECD": 2, "Trio ECD": 3, "Tiercé": 3, "Quarté": 4, "4+1": 5}
 
-_GAME_RE = re.compile(r"\b(4\s*\+\s*1|quart[ée]|tierc[ée])", re.IGNORECASE)
+_GAME_RE = re.compile(r"\b(4\s*\+\s*1|quart[ée]|tierc[ée]|trio|jumel[ée]|coupl[ée])", re.IGNORECASE)
 
 
 def _is_last_tuesday(date: dt.date) -> bool:
@@ -96,22 +94,45 @@ def normalise_game(raw: str | None) -> str | None:
     token = match.group(1).lower().replace(" ", "")
     if token == "4+1":
         return "4+1"
+    if token.startswith("coupl"):
+        return "Couplé PMU'B"
+    if token.startswith("jumel"):
+        return "Jumelé ECD"
+    if token.startswith("trio"):
+        return "Trio ECD"
     if token.startswith("quart"):
         return "Quarté"
     return "Tiercé"
 
 
+def game_from_course(course: Any, declared: str | None = None) -> str | None:
+    """Déduit le jeu à partir de la fiche de course, jamais de la date."""
+    name = normalise_game(declared)
+    if name:
+        return name
+    text = " ".join(str(v) for v in course.values()) if isinstance(course, dict) else str(course or "")
+    upper = text.upper().replace(" ", "")
+    if "QUINTE_PLUS" in upper or "4+1" in upper:
+        return "4+1"
+    if "COUPLE" in upper:
+        return "Couplé PMU'B"
+    if "JUMELE" in upper:
+        return "Jumelé ECD"
+    if "TRIO" in upper:
+        return "Trio ECD"
+    if "QUARTE" in upper:
+        return "Quarté"
+    if "TIERCE" in upper:
+        return "Tiercé"
+    return None
+
+
 def lonab_game_for(date: dt.date | None, declared: str | None = None) -> LonabGame | None:
-    """Pari principal du jour : celui du programme s'il est lisible, sinon le calendrier."""
+    """Retourne le jeu déclaré par la course ; aucune supposition calendaire."""
     name = normalise_game(declared)
     if name:
         return LonabGame(name, _GAME_PLACES[name], "lu dans le programme")
-    if date is None:
-        return None
-    if _is_last_tuesday(date):
-        return LonabGame("4+1", 5, "calendrier LONAB : dernier mardi du mois")
-    name = _WEEKDAY_GAME[date.weekday()]
-    return LonabGame(name, _GAME_PLACES[name], f"calendrier LONAB : {_WEEKDAY_FR[date.weekday()]}")
+    return None
 
 
 # --------------------------------------------------------------------------
@@ -288,6 +309,7 @@ __all__ = [
     "discipline_hint",
     "localise",
     "lonab_game_for",
+    "game_from_course",
     "lookup_hippodrome",
     "normalise_game",
     "race_country_for",

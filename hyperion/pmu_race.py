@@ -16,6 +16,7 @@ from hyperion.ingestion import IngestionError
 from hyperion.pmu import API_BASE, PmuUnavailable, enrich_race, fetch_participants, participants_url
 from hyperion.pmu_auto import PmuRaceCandidate, race_from_pmu
 from hyperion.models import Race
+from hyperion import relay
 
 _RACE_REF = re.compile(r"^R(?P<meeting>\d+)C(?P<course>\d+)$", re.IGNORECASE)
 
@@ -84,7 +85,7 @@ class PmuRaceProvider:
             race = race_from_pmu(
                 target, candidate, payload, programme_url=programme_url,
                 course=candidate.course, operator="PMU officiel (course choisie)",
-                country="France", bet_type=None,
+                country="France", bet_type=relay.game_from_course(candidate.course),
             )
             enriched, report = enrich_race(race, payload)
             if report.matched == 0:

@@ -585,7 +585,19 @@ def cmd_evaluate_auto(args: argparse.Namespace) -> int:
         return 0
     session = requests.Session()
     session.headers["User-Agent"] = "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36"
-    official = ev.fetch_official_results(pending, session, log=lambda m: print(m, file=sys.stderr))
+    payment_kw = {"include_payments": True}
+    try:
+        official = ev.fetch_official_results(
+            pending, session, log=lambda m: print(m, file=sys.stderr), **payment_kw
+        )
+    except TypeError as exc:
+        # Compatibilité avec les doubles de test et extensions externes qui
+        # exposent encore la signature historique sans ``include_payments``.
+        if "include_payments" not in str(exc):
+            raise
+        official = ev.fetch_official_results(
+            pending, session, log=lambda m: print(m, file=sys.stderr)
+        )
     done = []
     for rec in pending:
         got = official.get(str(rec.get("race_id")))

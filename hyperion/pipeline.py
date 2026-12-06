@@ -177,11 +177,10 @@ def run_pipeline(
         out_of_deadline=late,
     )
     result.decision, result.decision_note = _compute_decision(race, list(consensus.ranking))
+    game = relay.lonab_game_for(race.meta.date, race.meta.bet_type)
     result.ticket_advice = build_advice(
         result.decision,
-        game_of_day=relay.lonab_game_for(race.meta.date, race.meta.bet_type).name
-        if relay.lonab_game_for(race.meta.date, race.meta.bet_type)
-        else None,
+        game_of_day=game.name if game else None,
         budgets_fcfa=settings.ticket_budgets_fcfa,
         enabled=settings.ticket_advisor_enabled,
     )
@@ -381,7 +380,7 @@ def _professional_pronostic(result: PipelineResult) -> str:
         )
 
     lines = [
-        "PRONOSTIC PROFESSIONNEL — combinaison indicative",
+        "PRONOSTIC PROFESSIONNEL — sélection de la course",
         "Base principale : " + (names(picks[:1]) or "non déterminée"),
         "Base associée : " + (names(picks[1:2]) or "non déterminée"),
         "Duo : " + (names(picks[:2]) or "non déterminé"),
@@ -405,7 +404,7 @@ def _professional_pronostic(result: PipelineResult) -> str:
         lines.append("Chevaux écartés par le filtre : " + formatted + suffix)
     if result.ticket_advice is not None:
         lines.extend(["", ticket_advice_render(result.ticket_advice)])
-    lines.append("Lecture : les combinaisons suivent les probabilités calibrées ; elles ne garantissent aucun gain.")
+    lines.append("Lecture : la décision ticket séparée indique explicitement jouer, abstention ou indéterminé ; aucun gain n'est garanti.")
     return "\n".join(lines)
 
 

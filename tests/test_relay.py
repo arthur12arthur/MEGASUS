@@ -10,37 +10,22 @@ from hyperion.models import Discipline, Race, RaceMeta
 
 
 class TestPariDuJour:
-    def test_calendrier_lonab(self):
-        # Semaine du lundi 14 au dimanche 20 septembre 2026.
-        expected = {
-            14: ("Quarté", 4),  # lundi
-            15: ("Quarté", 4),  # mardi
-            16: ("Tiercé", 3),  # mercredi
-            17: ("Quarté", 4),  # jeudi
-            18: ("4+1", 5),  # vendredi
-            19: ("Tiercé", 3),  # samedi
-            20: ("4+1", 5),  # dimanche
-        }
-        for day, (name, places) in expected.items():
-            game = relay.lonab_game_for(dt.date(2026, 9, day))
-            assert (game.name, game.places) == (name, places), day
-
-    def test_dernier_mardi_du_mois(self):
-        game = relay.lonab_game_for(dt.date(2026, 9, 29))
-        assert game.name == "4+1"
-        assert "dernier mardi" in game.reason
-        assert relay.lonab_game_for(dt.date(2026, 9, 22)).name == "Quarté"
+    def test_date_seule_ne_deduit_plus_un_jeu(self):
+        assert relay.lonab_game_for(dt.date(2026, 9, 20)) is None
 
     def test_programme_prioritaire_sur_calendrier(self):
         game = relay.lonab_game_for(dt.date(2026, 9, 20), declared="TIERCE")
         assert game.name == "Tiercé"
         assert game.reason == "lu dans le programme"
 
+    def test_fiche_course_prioritaire(self):
+        assert relay.game_from_course({"typePari": "QUINTE_PLUS"}) == "4+1"
+
     def test_normalisation(self):
         assert relay.normalise_game("4 + 1") == "4+1"
         assert relay.normalise_game("QUARTE") == "Quarté"
         assert relay.normalise_game("tiercé") == "Tiercé"
-        assert relay.normalise_game("Couplé") is None
+        assert relay.normalise_game("Couplé") == "Couplé PMU'B"
         assert relay.lonab_game_for(None) is None
 
 

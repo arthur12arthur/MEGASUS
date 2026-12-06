@@ -245,7 +245,7 @@ class TestDelivery:
         assert "clôture LONAB 14h05" in header
         assert "Paris-Vincennes (France)" in header
         assert "relayée par LONAB" in header
-        assert "4+1" in header  # dimanche 20/09/2026
+        assert "4+1" not in header  # la date seule ne choisit plus le jeu
         assert "4 h 35 avant la clôture LONAB" in header
 
     def test_format_des_durees(self):
