@@ -333,3 +333,20 @@ class TestEveningEvaluation:
         )
         assert not evaluation.calibration_usable
         assert MIN_RACES_FOR_CALIBRATION > 1
+
+    def test_source_indisponible_exclue_du_ledger(self, simple_race):
+        from hyperion.evaluation import EveningEvaluation
+
+        record = {
+            "race_id": "source-test",
+            "meta": {"discipline": "trot"},
+            "classement": [{"horse_id": "h1"}],
+            "externalconsensus": {"picks": [
+                {"source": "Bloquee", "usable": False, "ranking": []},
+                {"source": "Valide", "usable": True, "ranking": ["h1"]},
+            ]},
+        }
+        official = OfficialResult(race_id="source-test", date=simple_race.meta.date, order=["h1"])
+        report = EveningEvaluation().evaluate(record, official, simple_race)
+        assert "Bloquee" not in report.source_hits
+        assert "Valide" in report.source_hits

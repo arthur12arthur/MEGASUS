@@ -146,11 +146,18 @@ python -m pytest              # suite complète, zéro accès réseau dans les t
 python -m hyperion.cli backtest --n 40   # non-régression
 python -m hyperion.cli calibrate --n 20  # calibration walk-forward
 python -m hyperion.cli metrics --json     # rentabilité historique versionnée
+python -m hyperion.cli source-metrics --json  # qualité des sources vs marché/Hyperion
 ```
 
 `metrics` ventile les mises par jeu et par statut de décision. Le ROI n'est
 calculé que pour les tickets dont le dividende officiel LONAB est présent ;
 les arrivées connues sans paiement restent explicitement « indisponibles ».
+
+`source-metrics` compare chaque source externe à l'arrivée officielle, au
+marché et au classement Hyperion. Une source indisponible est exclue du taux
+de réussite et apparaît séparément comme indisponible. Le score prudent est
+lissé sur les petits historiques et ne devient pas automatiquement un poids de
+ticket. Le rapport quotidien est écrit dans `data/metrics/source_quality.json`.
 
 La CI GitHub Actions exécute les tests + le backtest de non-régression sur
 Python 3.11, 3.12 et 3.13 à chaque push.

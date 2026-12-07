@@ -8,6 +8,7 @@ Commandes :
     hyperion calibrate  calibre la concentration du Monte Carlo (walk-forward)
     hyperion evaluate   évaluation du soir sur un historique stocké
     hyperion metrics    métriques historiques de rentabilité
+    hyperion source-metrics  classement historique des sources externes
     hyperion watch      mode vivant : alerte Telegram si l'ordre des chevaux change avant le départ
     hyperion decide     moteur de décision qui lit un rapport (JSON ou texte collé)
     hyperion backtest-real  backtest sur courses réelles collectées
@@ -146,6 +147,13 @@ def build_parser() -> argparse.ArgumentParser:
     metrics = subparsers.add_parser("metrics", help="métriques historiques de rentabilité")
     metrics.add_argument("--root", default="data/evaluations", help="répertoire des évaluations JSON")
     metrics.add_argument("--json", action="store_true", help="sortie JSON")
+
+    source_metrics = subparsers.add_parser(
+        "source-metrics", help="classer les sources externes sur les arrivées officielles"
+    )
+    source_metrics.add_argument("--runs", default="data/runs", help="répertoire des rapports de runs")
+    source_metrics.add_argument("--evaluations", default="data/evaluations", help="répertoire des évaluations")
+    source_metrics.add_argument("--json", action="store_true", help="sortie JSON")
 
     return parser
 
@@ -668,6 +676,25 @@ def cmd_metrics(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_source_metrics(args: argparse.Namespace) -> int:
+    from hyperion.evaluation.source_metrics import load_json_dir, summarize_source_quality
+
+    report = summarize_source_quality(load_json_dir(Path(args.runs)), load_json_dir(Path(args.evaluations)))
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print(f"Courses évaluées : {report['courses_evaluees']}")
+        for row in report["classement"]:
+            print(
+                f"{row['source']} — Top 5 {row['taux_top5_pct']}% sur {row['courses']} course(s) "
+                f"— disponibilité {row['disponibilite_pct']}% — {row['niveau']}"
+            )
+        print("Références :")
+        for name, row in report["references"].items():
+            print(f"{name} — Top 5 {row['taux_top5_pct']}% sur {row['courses']} course(s)")
+    return 0
+
+
 # --------------------------------------------------------------------------
 # Utilitaires
 # --------------------------------------------------------------------------
@@ -694,6 +721,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         "calibrate": cmd_calibrate,
         "evaluate": cmd_evaluate,
         "metrics": cmd_metrics,
+        "source-metrics": cmd_source_metrics,
         "collect-history": cmd_collect_history,
         "backtest-real": cmd_backtest_real,
         "decide": cmd_decide,

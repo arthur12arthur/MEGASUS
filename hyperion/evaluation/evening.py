@@ -213,6 +213,10 @@ class EveningEvaluation:
         for pick in (record.get("externalconsensus") or {}).get("picks", []):
             source = str(pick.get("source"))
             source_ranking = [str(h) for h in pick.get("ranking") or []]
+            # Une page bloquée ou sans pronostic n'est pas une prédiction
+            # perdante : elle ne doit pas dégrader la fiabilité historique.
+            if not pick.get("usable") or not source_ranking:
+                continue
             hit = bool(winner and winner in source_ranking[:5])
             report.source_hits[source] = hit
             self.ledger.record(
