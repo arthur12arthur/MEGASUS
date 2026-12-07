@@ -1,0 +1,1200 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261207-karlshorst-r2c1",
+  "date": "2026-12-07",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "KARLSHORST",
+    "date": "2026-12-07",
+    "start_time": "2026-12-07T09:35:00+00:00",
+    "race_number": 1,
+    "name": "DR. FRIEDRICH GENTZ KARLSHORSTER        ALLEMAGNE",
+    "distance_m": 2000,
+    "terrain": null,
+    "prize": 1500.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/07122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-07T09:04:58.152961+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "juice",
+        "name": "JUICE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zafira-ps",
+        "name": "ZAFIRA PS",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nessie-de-l-aumoy-(fr)",
+        "name": "NESSIE DE L'AUMOY (FR)",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oktoberfest-sox",
+        "name": "OKTOBERFEST SOX",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pandoer-greenwood",
+        "name": "PANDOER GREENWOOD",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "birdy",
+        "name": "BIRDY",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nice-addition",
+        "name": "NICE ADDITION",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ohio-ps",
+        "name": "OHIO PS",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "JUICE (juice) : aucune cote récente disponible",
+      "ZAFIRA PS (zafira-ps) : aucune cote récente disponible",
+      "NESSIE DE L'AUMOY (FR) (nessie-de-l-aumoy-(fr)) : aucune cote récente disponible",
+      "OKTOBERFEST SOX (oktoberfest-sox) : aucune cote récente disponible",
+      "PANDOER GREENWOOD (pandoer-greenwood) : aucune cote récente disponible",
+      "BIRDY (birdy) : aucune cote récente disponible",
+      "NICE ADDITION (nice-addition) : aucune cote récente disponible",
+      "OHIO PS (ohio-ps) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "juice",
+      "zafira-ps",
+      "nessie-de-l-aumoy-(fr)",
+      "oktoberfest-sox",
+      "pandoer-greenwood",
+      "birdy",
+      "nice-addition",
+      "ohio-ps"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "pandoer-greenwood",
+        "name": "PANDOER GREENWOOD",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.770503298924133,
+          "forme": 8.305084745762711,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.1192,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "juice",
+        "name": "JUICE",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.465312148649787,
+          "forme": 5.627118644067797,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7594,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "birdy",
+        "name": "BIRDY",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.923587299696193,
+          "forme": 3.373134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.0123,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zafira-ps",
+        "name": "ZAFIRA PS",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.539047638838799,
+          "forme": 3.3582089552238803,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.792,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ohio-ps",
+        "name": "OHIO PS",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 2.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6766,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nice-addition",
+        "name": "NICE ADDITION",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.973436310972916,
+          "forme": 1.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.3368,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oktoberfest-sox",
+        "name": "OKTOBERFEST SOX",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.769107881075868,
+          "forme": 1.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2631,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nessie-de-l-aumoy-(fr)",
+        "name": "NESSIE DE L'AUMOY (FR)",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.819631233531327,
+          "forme": 5.5820895522388065,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.1585,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "pandoer-greenwood",
+      "juice",
+      "birdy",
+      "zafira-ps",
+      "ohio-ps",
+      "nice-addition",
+      "oktoberfest-sox",
+      "nessie-de-l-aumoy-(fr)"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "juice": {
+          "horse_id": "juice",
+          "name": "JUICE",
+          "p_win": 0.16382,
+          "p_top3": 0.49992,
+          "p_top5": 0.79006,
+          "expected_position": 3.6935,
+          "position_distribution": {
+            "1": 0.16382,
+            "2": 0.16822,
+            "3": 0.16788,
+            "4": 0.15632,
+            "5": 0.13382,
+            "6": 0.1061,
+            "7": 0.07214,
+            "8": 0.0317
+          }
+        },
+        "zafira-ps": {
+          "horse_id": "zafira-ps",
+          "name": "ZAFIRA PS",
+          "p_win": 0.09858,
+          "p_top3": 0.33784,
+          "p_top5": 0.61706,
+          "expected_position": 4.597,
+          "position_distribution": {
+            "1": 0.09858,
+            "2": 0.11434,
+            "3": 0.12492,
+            "4": 0.13624,
+            "5": 0.14298,
+            "6": 0.14576,
+            "7": 0.13692,
+            "8": 0.10026
+          }
+        },
+        "nessie-de-l-aumoy-(fr)": {
+          "horse_id": "nessie-de-l-aumoy-(fr)",
+          "name": "NESSIE DE L'AUMOY (FR)",
+          "p_win": 0.04354,
+          "p_top3": 0.15884,
+          "p_top5": 0.33322,
+          "expected_position": 6.0446,
+          "position_distribution": {
+            "1": 0.04354,
+            "2": 0.0532,
+            "3": 0.0621,
+            "4": 0.07948,
+            "5": 0.0949,
+            "6": 0.12174,
+            "7": 0.17484,
+            "8": 0.3702
+          }
+        },
+        "oktoberfest-sox": {
+          "horse_id": "oktoberfest-sox",
+          "name": "OKTOBERFEST SOX",
+          "p_win": 0.07866,
+          "p_top3": 0.27298,
+          "p_top5": 0.52278,
+          "expected_position": 5.0528,
+          "position_distribution": {
+            "1": 0.07866,
+            "2": 0.09068,
+            "3": 0.10364,
+            "4": 0.11776,
+            "5": 0.13204,
+            "6": 0.14884,
+            "7": 0.16948,
+            "8": 0.1589
+          }
+        },
+        "pandoer-greenwood": {
+          "horse_id": "pandoer-greenwood",
+          "name": "PANDOER GREENWOOD",
+          "p_win": 0.32626,
+          "p_top3": 0.75028,
+          "p_top5": 0.942,
+          "expected_position": 2.5679,
+          "position_distribution": {
+            "1": 0.32626,
+            "2": 0.2449,
+            "3": 0.17912,
+            "4": 0.11656,
+            "5": 0.07516,
+            "6": 0.03786,
+            "7": 0.01584,
+            "8": 0.0043
+          }
+        },
+        "birdy": {
+          "horse_id": "birdy",
+          "name": "BIRDY",
+          "p_win": 0.11184,
+          "p_top3": 0.37692,
+          "p_top5": 0.66248,
+          "expected_position": 4.3664,
+          "position_distribution": {
+            "1": 0.11184,
+            "2": 0.12714,
+            "3": 0.13794,
+            "4": 0.14156,
+            "5": 0.144,
+            "6": 0.13864,
+            "7": 0.12262,
+            "8": 0.07626
+          }
+        },
+        "nice-addition": {
+          "horse_id": "nice-addition",
+          "name": "NICE ADDITION",
+          "p_win": 0.0789,
+          "p_top3": 0.27636,
+          "p_top5": 0.53288,
+          "expected_position": 5.007,
+          "position_distribution": {
+            "1": 0.0789,
+            "2": 0.0928,
+            "3": 0.10466,
+            "4": 0.12124,
+            "5": 0.13528,
+            "6": 0.15216,
+            "7": 0.16546,
+            "8": 0.1495
+          }
+        },
+        "ohio-ps": {
+          "horse_id": "ohio-ps",
+          "name": "OHIO PS",
+          "p_win": 0.0984,
+          "p_top3": 0.32686,
+          "p_top5": 0.59952,
+          "expected_position": 4.6709,
+          "position_distribution": {
+            "1": 0.0984,
+            "2": 0.10872,
+            "3": 0.11974,
+            "4": 0.13084,
+            "5": 0.14182,
+            "6": 0.1489,
+            "7": 0.1427,
+            "8": 0.10888
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "pandoer-greenwood",
+          "juice",
+          "birdy"
+        ],
+        "23": [
+          "pandoer-greenwood",
+          "juice",
+          "birdy"
+        ],
+        "37": [
+          "pandoer-greenwood",
+          "juice",
+          "birdy"
+        ],
+        "51": [
+          "pandoer-greenwood",
+          "juice",
+          "birdy"
+        ],
+        "73": [
+          "pandoer-greenwood",
+          "juice",
+          "birdy"
+        ]
+      },
+      "reference_top": [
+        "birdy",
+        "juice",
+        "pandoer-greenwood"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "pandoer-greenwood": 10.0,
+        "juice": 5.0,
+        "birdy": 0.0
+      },
+      "order": [
+        "pandoer-greenwood",
+        "juice",
+        "birdy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "pandoer-greenwood": 7.0,
+        "juice": 6.0,
+        "birdy": 5.0,
+        "zafira-ps": 4.0,
+        "ohio-ps": 3.0,
+        "nice-addition": 2.0,
+        "oktoberfest-sox": 1.0,
+        "nessie-de-l-aumoy-(fr)": 0.0
+      },
+      "order": [
+        "pandoer-greenwood",
+        "juice",
+        "birdy",
+        "zafira-ps",
+        "ohio-ps",
+        "nice-addition",
+        "oktoberfest-sox",
+        "nessie-de-l-aumoy-(fr)"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "pandoer-greenwood",
+        "juice",
+        "birdy",
+        "zafira-ps",
+        "ohio-ps",
+        "nice-addition",
+        "oktoberfest-sox",
+        "nessie-de-l-aumoy-(fr)"
+      ],
+      "copeland": {
+        "pandoer-greenwood": 7.0,
+        "juice": 5.0,
+        "birdy": 3.0,
+        "zafira-ps": 1.0,
+        "ohio-ps": -1.0,
+        "nice-addition": -3.0,
+        "oktoberfest-sox": -5.0,
+        "nessie-de-l-aumoy-(fr)": -7.0
+      },
+      "normalized": {
+        "pandoer-greenwood": 1.0,
+        "juice": 0.8571,
+        "birdy": 0.7143,
+        "zafira-ps": 0.5714,
+        "ohio-ps": 0.4286,
+        "nice-addition": 0.2857,
+        "oktoberfest-sox": 0.1429,
+        "nessie-de-l-aumoy-(fr)": 0.0
+      },
+      "mean_rank": {
+        "pandoer-greenwood": 0.0,
+        "juice": 1.0,
+        "birdy": 2.0,
+        "zafira-ps": 3.0,
+        "ohio-ps": 4.0,
+        "nice-addition": 5.0,
+        "oktoberfest-sox": 6.0,
+        "nessie-de-l-aumoy-(fr)": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "juice",
+        "name": "JUICE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zafira-ps",
+        "name": "ZAFIRA PS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nessie-de-l-aumoy-(fr)",
+        "name": "NESSIE DE L'AUMOY (FR)",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oktoberfest-sox",
+        "name": "OKTOBERFEST SOX",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pandoer-greenwood",
+        "name": "PANDOER GREENWOOD",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "birdy",
+        "name": "BIRDY",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nice-addition",
+        "name": "NICE ADDITION",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ohio-ps",
+        "name": "OHIO PS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "pandoer-greenwood",
+      "birdy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "pandoer-greenwood",
+          "juice",
+          "oktoberfest-sox",
+          "ohio-ps",
+          "zafira-ps",
+          "birdy",
+          "nice-addition"
+        ],
+        "coverage": 0.875,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T09:04:53.192280+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "pandoer-greenwood",
+      "juice",
+      "birdy",
+      "zafira-ps",
+      "ohio-ps"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 6.7988,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · JUICE : odds",
+      "n°1 · JUICE : aptitude",
+      "n°1 · JUICE : shoeing",
+      "n°2 · ZAFIRA PS : odds",
+      "n°2 · ZAFIRA PS : aptitude",
+      "n°2 · ZAFIRA PS : shoeing",
+      "n°3 · NESSIE DE L'AUMOY (FR) : odds",
+      "n°3 · NESSIE DE L'AUMOY (FR) : aptitude",
+      "n°3 · NESSIE DE L'AUMOY (FR) : shoeing",
+      "n°4 · OKTOBERFEST SOX : odds",
+      "n°4 · OKTOBERFEST SOX : aptitude",
+      "n°4 · OKTOBERFEST SOX : shoeing",
+      "n°5 · PANDOER GREENWOOD : odds",
+      "n°5 · PANDOER GREENWOOD : aptitude",
+      "n°5 · PANDOER GREENWOOD : shoeing",
+      "n°6 · BIRDY : odds",
+      "n°6 · BIRDY : aptitude",
+      "n°6 · BIRDY : shoeing",
+      "n°7 · NICE ADDITION : odds",
+      "n°7 · NICE ADDITION : aptitude",
+      "n°7 · NICE ADDITION : shoeing",
+      "n°8 · OHIO PS : odds",
+      "n°8 · OHIO PS : aptitude",
+      "n°8 · OHIO PS : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.36 (saturé à 2.0) → 6.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (24 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-07T09:35:00+00:00",
+    "betting_close": "2026-12-07T09:25:00+00:00",
+    "race_started": false,
+    "now": "2026-12-07T09:04:58.197543+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 20.03,
+    "schedule": {
+      "start_ouagadougou": "2026-12-07T09:35:00+00:00",
+      "start_paris": "2026-12-07T10:35:00+01:00",
+      "close_lonab": "2026-12-07T09:25:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "PANDOER GREENWOOD",
+      "horse_id": "pandoer-greenwood"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "JUICE",
+      "horse_id": "juice"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "BIRDY",
+      "horse_id": "birdy"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "ZAFIRA PS",
+      "horse_id": "zafira-ps"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "OHIO PS",
+      "horse_id": "ohio-ps"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "NICE ADDITION",
+      "horse_id": "nice-addition"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "OKTOBERFEST SOX",
+      "horse_id": "oktoberfest-sox"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "NESSIE DE L'AUMOY (FR)",
+      "horse_id": "nessie-de-l-aumoy-(fr)"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "PANDOER GREENWOOD",
+      "score": 9.1192
+    },
+    {
+      "numero": 1,
+      "cheval": "JUICE",
+      "score": 7.7594
+    },
+    {
+      "numero": 6,
+      "cheval": "BIRDY",
+      "score": 7.0123
+    },
+    {
+      "numero": 2,
+      "cheval": "ZAFIRA PS",
+      "score": 6.792
+    },
+    {
+      "numero": 8,
+      "cheval": "OHIO PS",
+      "score": 6.6766
+    },
+    {
+      "numero": 7,
+      "cheval": "NICE ADDITION",
+      "score": 6.3368
+    },
+    {
+      "numero": 4,
+      "cheval": "OKTOBERFEST SOX",
+      "score": 6.2631
+    },
+    {
+      "numero": 3,
+      "cheval": "NESSIE DE L'AUMOY (FR)",
+      "score": 5.1585
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-07:R2C1",
+  "stored_at": "2026-12-07T09:04:58.203607+00:00"
+}
