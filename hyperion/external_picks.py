@@ -26,7 +26,8 @@ from hyperion.models import Race
 
 MIN_PICKS = 5
 _LABEL_RE = re.compile(
-    r"(bases?|belles?\s+chances?|outsiders?|d[ée]laiss[ée]s?)\s*:?\s*"
+    r"(bases?|belles?\s+chances?|outsiders?|d[ée]laiss[ée]s?|"
+    r"pronostics?|prono|s[ée]lections?|top\s*5)\s*:?\s*"
     r"((?:\d{1,2}\s*[-–—,/·]\s*)*\d{1,2})(?!\d)",
     re.IGNORECASE,
 )
@@ -70,9 +71,12 @@ def extract_labeled_picks(text: str, race: Race) -> tuple[list[str], str] | None
     seen: set[str] = set()
     for match in _LABEL_RE.finditer(plain):
         label = re.sub(r"[^a-z]", "", match.group(1).lower().replace("é", "e"))[:4]
-        if label not in {"base", "bell", "outs", "dela"}:
+        if label not in {"base", "bell", "outs", "dela", "pron", "sele", "top"}:
             continue
-        kind = {"base": "core", "bell": "core", "outs": "out", "dela": "drop"}[label]
+        kind = {
+            "base": "core", "bell": "core", "outs": "out", "dela": "drop",
+            "pron": "core", "sele": "core", "top": "core",
+        }[label]
         if label in seen:  # même étiquette qu'avant : nouveau bloc (autre expert ou autre course)
             blocks.append(current)
             current, seen = {}, set()

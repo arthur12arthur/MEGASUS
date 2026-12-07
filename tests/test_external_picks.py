@@ -38,6 +38,14 @@ class TestEtiquettes:
     def test_sans_etiquette_rien(self, simple_race):
         assert extract_labeled_picks("Tonnerre de Mai Éclair du Sahel 4 1 3 2 5", simple_race) is None
 
+    def test_formats_pronostic_selection_et_top5(self, simple_race):
+        for label in ("Pronostic", "Sélection", "Top 5"):
+            ranking, _ = extract_labeled_picks(f"{label} : 4 - 1 - 3 - 2 - 5", simple_race)
+            assert ranking == _ids(simple_race, [4, 1, 3, 2, 5])
+
+    def test_liste_des_partants_explicitement_triee_reste_rejetee(self, simple_race):
+        assert extract_labeled_picks("Top 5 : 1 - 2 - 3 - 4 - 5", simple_race) is None
+
     def test_strip_html(self):
         assert strip_html("<script>x=1</script><b>Bases</b>&nbsp;: 3") == "Bases : 3"
 
