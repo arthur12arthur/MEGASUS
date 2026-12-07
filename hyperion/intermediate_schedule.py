@@ -79,4 +79,84 @@ def select_due(
     return min(due, key=lambda row: row["start_time"]) if due else None
 
 
-__all__ = ["build_schedule", "select_due"]
+def _display_time(value: str) -> str:
+    try:
+        return dt.datetime.fromisoformat(value).strftime("%H:%M UTC")
+    except (TypeError, ValueError):
+        return "heure inconnue"
+
+
+def render_schedule_messages(
+    schedule: Mapping[str, Any],
+    *,
+    max_chars: int = 3800,
+) -> list[str]:
+    """Rend le recensement quotidien en messages courts compatibles Telegram."""
+    date = str(schedule.get("date") or "date inconnue")
+    rows = [dict(row) for row in schedule.get("courses") or []]
+    if not rows:
+        return [
+            f"🏇 MEGASUS — Recensement quotidien\nDate : {date}\n\n"
+            "Aucune course PMU exploitable n'a été recensée."
+        ]
+
+    lines = [
+        "🏇 MEGASUS — Recensement quotidien",
+        f"Date : {date} · {len(rows)} course(s) recensée(s)",
+        "Heures en UTC · lancement automatique prévu à départ − 90 min",
+        "La course nationale de référence est exclue des courses intermédiaires.",
+        "",
+    ]
+    for row in rows:
+        start = str(row.get("start_time") or "")
+        try:
+            optimal = dt.datetime.fromisoformat(start) - dt.timedelta(minutes=90)
+            optimal_text = optimal.strftime("%H:%M UTC")
+        except (TypeError, ValueError):
+            optimal_text = "inconnue"
+        marker = " · RÉFÉRENCE EXCLUE" if row.get("is_reference") else ""
+        lines.append(
+            f"{row.get('race', '?')} · {row.get('hippodrome') or 'hippodrome inconnu'}"
+            f" · départ {_display_time(start)} · lancement optimal {optimal_text}{marker}"
+        )
+
+    messages: list[str] = []
+    current = lines[:5]
+    for line in lines[5:]:
+        candidate = "\n".join(current + [line])
+        if len(candidate) > max_chars and len(current) >= 5:
+            messages.append("\n".join(current))
+            current = [
+                f"🏇 MEGASUS — Recensement quotidien (suite) · {date}",
+                "Heures en UTC · lancement automatique prévu à départ − 90 min",
+                "",
+                line,
+            ]
+        else:
+            current.append(line)
+    if current:
+        messages.append("\n".join(current))
+    return messages
+
+
+def render_status_message(date: str, selected: Mapping[str, Any] | None) -> str:
+    """Rend l'état d'un passage, y compris quand aucune course n'est due."""
+    if selected:
+        return (
+            "🏇 MEGASUS — Course intermédiaire retenue\n"
+            f"Date : {date}\n"
+            f"Course : {selected.get('race', 'inconnue')} · "
+            f"{selected.get('hippodrome') or 'hippodrome inconnu'}\n"
+            f"Départ : {_display_time(str(selected.get('start_time') or ''))}\n"
+            "Fenêtre de lancement : départ − 90 min\n"
+            "Le rapport détaillé de cette analyse est envoyé séparément."
+        )
+    return (
+        "🏇 MEGASUS — Passage du planificateur intermédiaire\n"
+        f"Date : {date}\n\n"
+        "Aucune course n'est encore due dans la fenêtre de lancement "
+        "(départ − 90 min). Le prochain passage vérifiera à nouveau."
+    )
+
+
+__all__ = ["build_schedule", "select_due", "render_schedule_messages", "render_status_message"]

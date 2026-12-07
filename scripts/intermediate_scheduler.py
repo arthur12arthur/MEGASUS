@@ -5,10 +5,16 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import sys
 from pathlib import Path
 
 from hyperion.history import API_BASE, fetch_json
-from hyperion.intermediate_schedule import build_schedule, select_due
+from hyperion.intermediate_schedule import (
+    build_schedule,
+    render_schedule_messages,
+    render_status_message,
+    select_due,
+)
 from hyperion.storage import JsonStore
 
 
@@ -47,6 +53,38 @@ def select(args: argparse.Namespace) -> int:
     return 0
 
 
+def _deliver(subject: str, messages: list[str]) -> int:
+    from hyperion.config import Settings
+    from hyperion.delivery import Delivery
+
+    settings = Settings()
+    reports = Delivery(settings).deliver(subject=subject, messages=messages)
+    for report in reports:
+        print(f"[{report.channel}] {report.ok} — {report.detail}", file=sys.stderr)
+    if not settings.dry_run and any(
+        report.channel == "telegram" and not report.ok for report in reports
+    ):
+        print("Erreur : l'envoi Telegram a échoué.", file=sys.stderr)
+        return 1
+    return 0
+
+
+def report(args: argparse.Namespace) -> int:
+    schedule = json.loads(Path(args.schedule).read_text(encoding="utf-8"))
+    return _deliver(
+        f"MEGASUS — recensement des courses du {schedule.get('date', 'jour')}",
+        render_schedule_messages(schedule),
+    )
+
+
+def status_report(args: argparse.Namespace) -> int:
+    selected = json.loads(Path(args.selected).read_text(encoding="utf-8"))
+    return _deliver(
+        f"MEGASUS — planificateur intermédiaire du {args.date}",
+        [render_status_message(args.date, selected or None)],
+    )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="command", required=True)
@@ -61,6 +99,13 @@ def main() -> int:
     s.add_argument("--lead-minutes", type=int, default=90)
     s.add_argument("--state", help="état JSON des clés automatiques déjà traitées")
     s.set_defaults(func=select)
+    r = sub.add_parser("report", help="envoyer le recensement quotidien")
+    r.add_argument("--schedule", required=True)
+    r.set_defaults(func=report)
+    sr = sub.add_parser("status-report", help="envoyer l'état d'un passage intermédiaire")
+    sr.add_argument("--date", required=True)
+    sr.add_argument("--selected", required=True, help="JSON sélectionné, ou {} si aucune course")
+    sr.set_defaults(func=status_report)
     args = parser.parse_args()
     return args.func(args)
 

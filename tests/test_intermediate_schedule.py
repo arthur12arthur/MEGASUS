@@ -2,7 +2,12 @@ from __future__ import annotations
 
 import datetime as dt
 
-from hyperion.intermediate_schedule import build_schedule, select_due
+from hyperion.intermediate_schedule import (
+    build_schedule,
+    render_schedule_messages,
+    render_status_message,
+    select_due,
+)
 
 
 def stamp(hour: int, minute: int) -> int:
@@ -46,3 +51,23 @@ def test_un_lancement_manuel_n_est_pas_une_cle_automatique():
     done = {"2026-12-07:R2C1"}
     selected = select_due(rows, now, done, lead_minutes=90)
     assert selected["race"] == "R2C2"
+
+
+def test_render_schedule_indique_depart_lancement_optimal_et_decoupage():
+    rows = build_schedule(payload(), dt.date(2026, 12, 7))
+    messages = render_schedule_messages(
+        {"date": "2026-12-07", "courses": rows}, max_chars=260
+    )
+    assert len(messages) > 1
+    whole = "\n".join(messages)
+    assert "R2C1" in whole
+    assert "départ 10:00 UTC" in whole
+    assert "lancement optimal 08:30 UTC" in whole
+    assert "RÉFÉRENCE EXCLUE" in whole
+    assert all(len(message) <= 260 for message in messages)
+
+
+def test_render_status_signale_absence_de_course_due():
+    message = render_status_message("2026-12-07", None)
+    assert "Aucune course n'est encore due" in message
+    assert "départ − 90 min" in message
