@@ -1,0 +1,122 @@
+name: Pronostic automatique des courses intermédiaires
+
+on:
+  schedule:
+    # Dix minutes : compromis entre courses rapprochées et consommation Actions.
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date AAAA-MM-JJ (vide = aujourd'hui UTC)"
+        required: false
+        default: ""
+        type: string
+      mode:
+        description: "Réel envoie le rapport; simulation n'envoie rien"
+        required: true
+        type: choice
+        options:
+          - réel
+          - simulation
+        default: simulation
+
+concurrency:
+  group: hyperion-intermediate-${{ github.event.inputs.date || 'today' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  run-one:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Installer
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Préparer le tableau si le plan de minuit est absent
+        env:
+          TARGET_DATE: ${{ github.event.inputs.date }}
+        run: |
+          DATE="${TARGET_DATE:-$(date -u +%F)}"
+          if [ ! -f "data/schedules/${DATE}.json" ]; then
+            python scripts/intermediate_scheduler.py build \
+              --date "$DATE" \
+              --out "data/schedules/${DATE}.json"
+          fi
+      - name: Sélectionner une course due
+        id: due
+        env:
+          TARGET_DATE: ${{ github.event.inputs.date }}
+        run: |
+          DATE="${TARGET_DATE:-$(date -u +%F)}"
+          python scripts/intermediate_scheduler.py select \
+            --date "$DATE" \
+            --schedule "data/schedules/${DATE}.json" \
+            --state "data/state/intermediate/${DATE}.json" > /tmp/intermediate.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          row = json.load(open('/tmp/intermediate.json', encoding='utf-8'))
+          print('has_course=' + ('true' if row else 'false'))
+          if row:
+              print('race=' + row['race'])
+              print('key=' + row['automatic_key'])
+              print('start=' + row['start_time'])
+          PY
+          cat /tmp/intermediate.json
+      - name: Analyser la course due
+        if: steps.due.outputs.has_course == 'true'
+        env:
+          HYPERION_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'simulation' && 'true' || 'false' }}
+          HYPERION_PLATFORM_NAME: "Hyperion — courses intermédiaires automatiques"
+          HYPERION_TELEGRAM_TOKEN: ${{ secrets.HYPERION_TELEGRAM_TOKEN }}
+          HYPERION_TELEGRAM_CHAT_ID: ${{ secrets.HYPERION_TELEGRAM_CHAT_ID }}
+          HYPERION_SMTP_HOST: ${{ secrets.HYPERION_SMTP_HOST }}
+          HYPERION_SMTP_USER: ${{ secrets.HYPERION_SMTP_USER }}
+          HYPERION_SMTP_PASSWORD: ${{ secrets.HYPERION_SMTP_PASSWORD }}
+          HYPERION_MAIL_FROM: ${{ secrets.HYPERION_MAIL_FROM }}
+          HYPERION_MAIL_TO: ${{ secrets.HYPERION_MAIL_TO }}
+          HYPERION_GEMINI_KEYS: ${{ secrets.HYPERION_GEMINI_KEYS }}
+          HYPERION_EXTERNAL_URLS: ${{ secrets.HYPERION_EXTERNAL_URLS }}
+        run: |
+          DATE="${{ github.event.inputs.date }}"
+          DATE=${DATE:-$(date -u +%F)}
+          python -m hyperion.cli run-race \
+            --race "${{ steps.due.outputs.race }}" \
+            --date "$DATE" \
+            --store --deliver --force \
+            --automatic --automatic-key "${{ steps.due.outputs.key }}"
+          export TARGET_DATE="$DATE"
+          export AUTOMATIC_KEY="${{ steps.due.outputs.key }}"
+          python3 - <<'PY'
+          import datetime as dt, json, os
+          from pathlib import Path
+          date = os.environ.get('TARGET_DATE') or dt.datetime.now(dt.timezone.utc).date().isoformat()
+          key = os.environ['AUTOMATIC_KEY']
+          path = Path('data/state/intermediate') / f'{date}.json'
+          path.parent.mkdir(parents=True, exist_ok=True)
+          state = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {'schema_version': '1.0', 'date': date, 'completed': []}
+          if key not in state['completed']:
+              state['completed'].append(key)
+          path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          PY
+      - name: Versionner le rapport automatique
+        if: steps.due.outputs.has_course == 'true'
+        run: |
+          git config user.name "hyperion-bot"
+          git config user.email "hyperion-bot@users.noreply.github.com"
+          git add -A data/runs data/schedules data/state/intermediate
+          if git diff --cached --quiet; then echo "Aucun rapport nouveau."; else
+            git commit -m "chore(runs): course intermédiaire ${{ steps.due.outputs.race }}"
+            git pull --rebase -q origin main
+            git push
+          fi

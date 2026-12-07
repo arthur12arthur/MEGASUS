@@ -176,6 +176,15 @@ l'heure pile) :
 | `evaluation.yml` | 23h47, 07h17, 12h07, 16h37, 19h53 et 21h31 | Évaluations du soir contre l'arrivée officielle PMU. Chaque passage ne télécharge que 4 programmes PMU au maximum (`HYPERION_MAX_EVAL_FETCHES`), traite les courses de la plus récente à la plus ancienne, et **abandonne** les analyses jamais évaluables au-delà de 14 jours (`HYPERION_EVAL_MAX_AGE_DAYS`) : les vieilles courses introuvables côté PMU (hippodrome inconnu au parsing) ne bloquent plus la file ni les messages « Aucune course à évaluer ». |
 | `live.yml` | Toutes les 30 min (:03 et :33, de 08h03 à 20h33) | Veille marché pré-course : relit les cotes et n'alerte qu'en cas de vrai changement d'ordre |
 | `collect-history.yml` | 04h11 | Collecte de l'historique réel (API publique PMU) pour le backtest |
+| `intermediate-plan.yml` | 00h05 | Recense les courses du jour dans `data/schedules/AAAA-MM-JJ.json` |
+| `intermediate-run.yml` | Toutes les 10 min | Lance au plus une course intermédiaire arrivée à départ − 90 min |
+
+Les courses intermédiaires sont dédupliquées uniquement lorsqu'un rapport porte
+`execution_mode: automatic_intermediate` et sa clé `automatic_key`. Une
+analyse lancée depuis `manual-race.yml` reste donc indépendante : elle peut
+être relancée manuellement avec `--force`, même si l'automatisation a déjà
+traité la même course. Le planificateur exclut la course nationale de
+référence et ne lance jamais une course dont l'heure de départ est dépassée.
 
 **Tendance du matin puis pronostic final.** Toute analyse faite à plus de 100 minutes du
 départ (réglable : `HYPERION_FINAL_LEAD_MIN`) est enregistrée et envoyée comme **tendance**

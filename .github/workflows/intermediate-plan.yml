@@ -1,0 +1,50 @@
+name: Planifier les courses intermédiaires
+
+on:
+  schedule:
+    - cron: "5 0 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date AAAA-MM-JJ (vide = aujourd'hui UTC)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Installer
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+      - name: Construire le tableau du jour
+        env:
+          TARGET_DATE: ${{ github.event.inputs.date }}
+        run: |
+          DATE="${TARGET_DATE:-$(date -u +%F)}"
+          python scripts/intermediate_scheduler.py build \
+            --date "$DATE" \
+            --out "data/schedules/${DATE}.json"
+      - name: Versionner le tableau
+        run: |
+          git config user.name "hyperion-bot"
+          git config user.email "hyperion-bot@users.noreply.github.com"
+          git add -A data/schedules
+          if git diff --cached --quiet; then echo "Tableau inchangé."; else
+            git commit -m "chore(schedule): courses intermédiaires du $(date -u +%F)"
+            git pull --rebase -q origin main
+            git push
+          fi

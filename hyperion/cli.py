@@ -92,6 +92,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--force", action="store_true",
         help="autoriser une nouvelle analyse manuelle même si un rapport existe déjà",
     )
+    run_race.add_argument(
+        "--automatic", action="store_true",
+        help="marquer l’analyse comme générée par l’automatisation intermédiaire",
+    )
+    run_race.add_argument("--automatic-key", help="clé date:RnCm de déduplication automatique")
     _add_common(run_race)
 
     demo = subparsers.add_parser("demo", help="démonstration sur course synthétique")
@@ -382,6 +387,9 @@ def cmd_run(args: argparse.Namespace) -> int:
     result = run_pipeline(race, settings, latest_odds=latest_odds, external_picks=picks)
     if pmu_status is not None:
         result.record["pmu"] = pmu_status
+    if getattr(args, "automatic", False):
+        result.record["execution_mode"] = "automatic_intermediate"
+        result.record["automatic_key"] = args.automatic_key or f"{race.meta.date}:{race.race_id}"
 
     if args.json:
         print(json.dumps(result.record, ensure_ascii=False, indent=2, default=str))
