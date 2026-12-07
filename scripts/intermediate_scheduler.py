@@ -61,12 +61,19 @@ def _deliver(subject: str, messages: list[str]) -> int:
     reports = Delivery(settings).deliver(subject=subject, messages=messages)
     for report in reports:
         print(f"[{report.channel}] {report.ok} — {report.detail}", file=sys.stderr)
-    if not settings.dry_run and any(
-        report.channel in {"telegram", "email"} and not report.ok
-        for report in reports
-    ):
-        print("Erreur : au moins un canal de livraison (Telegram/Gmail) a échoué.", file=sys.stderr)
-        return 1
+    failures = [
+        report for report in reports
+        if report.channel in {"telegram", "email"} and not report.ok
+    ]
+    if not settings.dry_run and failures:
+        detail = " ; ".join(f"{report.channel}: {report.detail}" for report in failures)
+        print(
+            f"::warning::Livraison partiellement ou totalement échouée — {detail}. "
+            "Le rapport reste conservé dans le run GitHub et le workflow continue.",
+            file=sys.stderr,
+        )
+    # Une livraison est secondaire : le rapport généré doit rester disponible
+    # dans les artefacts/logs et dans le dépôt même si un canal est indisponible.
     return 0
 
 

@@ -457,11 +457,14 @@ def cmd_run(args: argparse.Namespace) -> int:
         )
         for report in reports:
             print(f"[{report.channel}] {report.ok} — {report.detail}", file=sys.stderr)
-        if not settings.dry_run and any(
-            report.channel == "telegram" and not report.ok for report in reports
-        ):
-            print("Erreur : l'envoi Telegram a échoué.", file=sys.stderr)
-            return 1
+        failures = [report for report in reports if not report.ok]
+        if not settings.dry_run and failures:
+            detail = " ; ".join(f"{report.channel}: {report.detail}" for report in failures)
+            print(
+                "::warning::Livraison du rapport détaillé échouée ou partielle — "
+                f"{detail}. Le rapport reste stocké et le workflow continue.",
+                file=sys.stderr,
+            )
     return 0
 
 
