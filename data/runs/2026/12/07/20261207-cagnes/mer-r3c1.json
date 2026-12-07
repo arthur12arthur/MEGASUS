@@ -1,0 +1,1201 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261207-cagnes/mer-r3c1",
+  "date": "2026-12-07",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-07",
+    "start_time": "2026-12-07T10:51:00+00:00",
+    "race_number": 1,
+    "name": "PRIX ROGER DUCHENE",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/07122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-07T08:10:08.567659+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 1,
+        "odds_pdf": 8.8,
+        "odds_latest": 8.8,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "blekolina",
+        "name": "BLEKOLINA",
+        "number": 2,
+        "odds_pdf": 5.0,
+        "odds_latest": 5.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sopran-meneghino",
+        "name": "SOPRAN MENEGHINO",
+        "number": 3,
+        "odds_pdf": 3.4,
+        "odds_latest": 3.4,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lets-go-d-avel",
+        "name": "LETS GO D'AVEL",
+        "number": 4,
+        "odds_pdf": 22.0,
+        "odds_latest": 22.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rooster-crowing",
+        "name": "ROOSTER CROWING",
+        "number": 5,
+        "odds_pdf": 7.3,
+        "odds_latest": 7.3,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gardien-de-musee",
+        "name": "GARDIEN DE MUSEE",
+        "number": 6,
+        "odds_pdf": 2.6,
+        "odds_latest": 2.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "reve-de-prince",
+      "blekolina",
+      "sopran-meneghino",
+      "lets-go-d-avel",
+      "rooster-crowing",
+      "gardien-de-musee"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "sopran-meneghino",
+        "name": "SOPRAN MENEGHINO",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.990901890365508,
+          "forme": 8.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.876,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rooster-crowing",
+        "name": "ROOSTER CROWING",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.538914028611037,
+          "forme": 4.246268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.742,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "blekolina",
+        "name": "BLEKOLINA",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.251028334595775,
+          "forme": 4.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.24,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gardien-de-musee",
+        "name": "GARDIEN DE MUSEE",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.2340118198179955,
+          "forme": 4.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2301,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.0,
+          "forme": 2.4477611940298503,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.513,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lets-go-d-avel",
+        "name": "LETS GO D'AVEL",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.322570767767217,
+          "forme": 2.2222222222222223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.862,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "sopran-meneghino",
+      "rooster-crowing",
+      "blekolina",
+      "gardien-de-musee",
+      "reve-de-prince",
+      "lets-go-d-avel"
+    ],
+    "stability": 0.6,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "reve-de-prince": {
+          "horse_id": "reve-de-prince",
+          "name": "REVE DE PRINCE",
+          "p_win": 0.05534,
+          "p_top3": 0.25442,
+          "p_top5": 0.76148,
+          "expected_position": 4.366,
+          "position_distribution": {
+            "1": 0.05534,
+            "2": 0.081,
+            "3": 0.11808,
+            "4": 0.17204,
+            "5": 0.33502,
+            "6": 0.23852
+          }
+        },
+        "blekolina": {
+          "horse_id": "blekolina",
+          "name": "BLEKOLINA",
+          "p_win": 0.13008,
+          "p_top3": 0.53766,
+          "p_top5": 0.94318,
+          "expected_position": 3.3021,
+          "position_distribution": {
+            "1": 0.13008,
+            "2": 0.18238,
+            "3": 0.2252,
+            "4": 0.23682,
+            "5": 0.1687,
+            "6": 0.05682
+          }
+        },
+        "sopran-meneghino": {
+          "horse_id": "sopran-meneghino",
+          "name": "SOPRAN MENEGHINO",
+          "p_win": 0.49134,
+          "p_top3": 0.92556,
+          "p_top5": 0.99836,
+          "expected_position": 1.8215,
+          "position_distribution": {
+            "1": 0.49134,
+            "2": 0.28864,
+            "3": 0.14558,
+            "4": 0.05766,
+            "5": 0.01514,
+            "6": 0.00164
+          }
+        },
+        "lets-go-d-avel": {
+          "horse_id": "lets-go-d-avel",
+          "name": "LETS GO D'AVEL",
+          "p_win": 0.02342,
+          "p_top3": 0.1139,
+          "p_top5": 0.38514,
+          "expected_position": 5.2164,
+          "position_distribution": {
+            "1": 0.02342,
+            "2": 0.03698,
+            "3": 0.0535,
+            "4": 0.08688,
+            "5": 0.18436,
+            "6": 0.61486
+          }
+        },
+        "rooster-crowing": {
+          "horse_id": "rooster-crowing",
+          "name": "ROOSTER CROWING",
+          "p_win": 0.16838,
+          "p_top3": 0.6351,
+          "p_top5": 0.96762,
+          "expected_position": 2.9869,
+          "position_distribution": {
+            "1": 0.16838,
+            "2": 0.22878,
+            "3": 0.23794,
+            "4": 0.2097,
+            "5": 0.12282,
+            "6": 0.03238
+          }
+        },
+        "gardien-de-musee": {
+          "horse_id": "gardien-de-musee",
+          "name": "GARDIEN DE MUSEE",
+          "p_win": 0.13144,
+          "p_top3": 0.53336,
+          "p_top5": 0.94422,
+          "expected_position": 3.3071,
+          "position_distribution": {
+            "1": 0.13144,
+            "2": 0.18222,
+            "3": 0.2197,
+            "4": 0.2369,
+            "5": 0.17396,
+            "6": 0.05578
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "sopran-meneghino",
+          "rooster-crowing",
+          "blekolina"
+        ],
+        "23": [
+          "sopran-meneghino",
+          "rooster-crowing",
+          "blekolina"
+        ],
+        "37": [
+          "sopran-meneghino",
+          "rooster-crowing",
+          "gardien-de-musee"
+        ],
+        "51": [
+          "sopran-meneghino",
+          "rooster-crowing",
+          "gardien-de-musee"
+        ],
+        "73": [
+          "sopran-meneghino",
+          "rooster-crowing",
+          "gardien-de-musee"
+        ]
+      },
+      "reference_top": [
+        "gardien-de-musee",
+        "rooster-crowing",
+        "sopran-meneghino"
+      ],
+      "stable_seeds": 3,
+      "stability": 0.6,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "sopran-meneghino": 10.0,
+        "rooster-crowing": 5.0,
+        "blekolina": 0.0,
+        "gardien-de-musee": 0.0
+      },
+      "order": [
+        "sopran-meneghino",
+        "rooster-crowing",
+        "blekolina",
+        "gardien-de-musee"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "sopran-meneghino": 5.0,
+        "rooster-crowing": 4.0,
+        "blekolina": 3.0,
+        "gardien-de-musee": 2.0,
+        "reve-de-prince": 1.0,
+        "lets-go-d-avel": 0.0
+      },
+      "order": [
+        "sopran-meneghino",
+        "rooster-crowing",
+        "blekolina",
+        "gardien-de-musee",
+        "reve-de-prince",
+        "lets-go-d-avel"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "sopran-meneghino",
+        "rooster-crowing",
+        "blekolina",
+        "gardien-de-musee",
+        "reve-de-prince",
+        "lets-go-d-avel"
+      ],
+      "copeland": {
+        "sopran-meneghino": 5.0,
+        "rooster-crowing": 3.0,
+        "blekolina": 1.0,
+        "gardien-de-musee": -1.0,
+        "reve-de-prince": -3.0,
+        "lets-go-d-avel": -5.0
+      },
+      "normalized": {
+        "sopran-meneghino": 1.0,
+        "rooster-crowing": 0.8,
+        "blekolina": 0.6,
+        "gardien-de-musee": 0.4,
+        "reve-de-prince": 0.2,
+        "lets-go-d-avel": 0.0
+      },
+      "mean_rank": {
+        "sopran-meneghino": 0.0,
+        "rooster-crowing": 1.0,
+        "blekolina": 2.0,
+        "gardien-de-musee": 3.0,
+        "reve-de-prince": 4.0,
+        "lets-go-d-avel": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 3/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "blekolina",
+        "name": "BLEKOLINA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sopran-meneghino",
+        "name": "SOPRAN MENEGHINO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lets-go-d-avel",
+        "name": "LETS GO D'AVEL",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rooster-crowing",
+        "name": "ROOSTER CROWING",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gardien-de-musee",
+        "name": "GARDIEN DE MUSEE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "blekolina",
+          "gardien-de-musee",
+          "sopran-meneghino",
+          "rooster-crowing",
+          "reve-de-prince",
+          "lets-go-d-avel"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-07T08:10:03.432847+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "reve-de-prince": 0.096727,
+      "blekolina": 0.17024,
+      "sopran-meneghino": 0.250353,
+      "lets-go-d-avel": 0.038691,
+      "rooster-crowing": 0.116603,
+      "gardien-de-musee": 0.327385
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "sopran-meneghino",
+      "rooster-crowing",
+      "blekolina",
+      "gardien-de-musee",
+      "reve-de-prince"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 6.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · REVE DE PRINCE : aptitude",
+      "n°2 · BLEKOLINA : aptitude",
+      "n°3 · SOPRAN MENEGHINO : aptitude",
+      "n°4 · LETS GO D'AVEL : aptitude",
+      "n°5 · ROOSTER CROWING : aptitude",
+      "n°6 · GARDIEN DE MUSEE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.13 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 60% → 6.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-07T10:51:00+00:00",
+    "betting_close": "2026-12-07T10:41:00+00:00",
+    "race_started": false,
+    "now": "2026-12-07T08:10:08.612505+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 150.86,
+    "schedule": {
+      "start_ouagadougou": "2026-12-07T10:51:00+00:00",
+      "start_paris": "2026-12-07T11:51:00+01:00",
+      "close_lonab": "2026-12-07T10:41:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "gardien-de-musee",
+          "number": 6,
+          "name": "GARDIEN DE MUSEE",
+          "odds": 2.6,
+          "p_win": 0.3411220487893,
+          "p_top3": 0.72165,
+          "p_top5": 0.95415,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "sopran-meneghino",
+          "number": 3,
+          "name": "SOPRAN MENEGHINO",
+          "odds": 3.4,
+          "p_win": 0.2550250273775445,
+          "p_top3": 0.64635,
+          "p_top5": 0.9316,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "gardien-de-musee",
+          "number": 6,
+          "name": "GARDIEN DE MUSEE",
+          "odds": 2.6,
+          "p_win": 0.3411220487893,
+          "p_top3": 0.72165,
+          "p_top5": 0.95415,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "sopran-meneghino",
+          "number": 3,
+          "name": "SOPRAN MENEGHINO",
+          "odds": 3.4,
+          "p_win": 0.2550250273775445,
+          "p_top3": 0.64635,
+          "p_top5": 0.9316,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "gardien-de-musee",
+        "number": 6,
+        "name": "GARDIEN DE MUSEE",
+        "odds": 2.6,
+        "p_win": 0.3411220487893,
+        "p_top3": 0.72165,
+        "p_top5": 0.95415,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "sopran-meneghino",
+        "number": 3,
+        "name": "SOPRAN MENEGHINO",
+        "odds": 3.4,
+        "p_win": 0.2550250273775445,
+        "p_top3": 0.64635,
+        "p_top5": 0.9316,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "blekolina",
+        "number": 2,
+        "name": "BLEKOLINA",
+        "odds": 5.0,
+        "p_win": 0.16786966235370807,
+        "p_top3": 0.5421,
+        "p_top5": 0.89035,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "rooster-crowing",
+        "number": 5,
+        "name": "ROOSTER CROWING",
+        "odds": 7.3,
+        "p_win": 0.11136902443871857,
+        "p_top3": 0.4456,
+        "p_top5": 0.83775,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "reve-de-prince",
+        "number": 1,
+        "name": "REVE DE PRINCE",
+        "odds": 8.8,
+        "p_win": 0.09094165034195804,
+        "p_top3": 0.40605,
+        "p_top5": 0.80225,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "gardien-de-musee",
+            "number": 6,
+            "name": "GARDIEN DE MUSEE",
+            "odds": 2.6,
+            "p_win": 0.3411220487893,
+            "p_top3": 0.72165,
+            "p_top5": 0.95415,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "sopran-meneghino",
+            "number": 3,
+            "name": "SOPRAN MENEGHINO",
+            "odds": 3.4,
+            "p_win": 0.2550250273775445,
+            "p_top3": 0.64635,
+            "p_top5": 0.9316,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "gardien-de-musee",
+            "number": 6,
+            "name": "GARDIEN DE MUSEE",
+            "odds": 2.6,
+            "p_win": 0.3411220487893,
+            "p_top3": 0.72165,
+            "p_top5": 0.95415,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "sopran-meneghino",
+            "number": 3,
+            "name": "SOPRAN MENEGHINO",
+            "odds": 3.4,
+            "p_win": 0.2550250273775445,
+            "p_top3": 0.64635,
+            "p_top5": 0.9316,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "SOPRAN MENEGHINO",
+      "horse_id": "sopran-meneghino"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "ROOSTER CROWING",
+      "horse_id": "rooster-crowing"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "BLEKOLINA",
+      "horse_id": "blekolina"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "GARDIEN DE MUSEE",
+      "horse_id": "gardien-de-musee"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "REVE DE PRINCE",
+      "horse_id": "reve-de-prince"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "LETS GO D'AVEL",
+      "horse_id": "lets-go-d-avel"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "SOPRAN MENEGHINO",
+      "score": 8.876
+    },
+    {
+      "numero": 5,
+      "cheval": "ROOSTER CROWING",
+      "score": 6.742
+    },
+    {
+      "numero": 2,
+      "cheval": "BLEKOLINA",
+      "score": 6.24
+    },
+    {
+      "numero": 6,
+      "cheval": "GARDIEN DE MUSEE",
+      "score": 6.2301
+    },
+    {
+      "numero": 1,
+      "cheval": "REVE DE PRINCE",
+      "score": 4.513
+    },
+    {
+      "numero": 4,
+      "cheval": "LETS GO D'AVEL",
+      "score": 2.862
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.3217,
+      "entropie_norm": 0.8883,
+      "p_favori": 0.3411,
+      "ratio_1_2": 1.3376
+    },
+    "p_gagnant_dans_selection": 0.9665,
+    "nb_attendu_dans_top5": 4.416,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.4161
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-07T08:00:01+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "GARDIEN DE MUSEE",
+        "cote": 2.6,
+        "p_gagne": 0.3411,
+        "p_top3": 0.7217,
+        "p_top5": 0.9542,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "SOPRAN MENEGHINO",
+        "cote": 3.4,
+        "p_gagne": 0.255,
+        "p_top3": 0.6463,
+        "p_top5": 0.9316,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "BLEKOLINA",
+        "cote": 5.0,
+        "p_gagne": 0.1679,
+        "p_top3": 0.5421,
+        "p_top5": 0.8903,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "ROOSTER CROWING",
+        "cote": 7.3,
+        "p_gagne": 0.1114,
+        "p_top3": 0.4456,
+        "p_top5": 0.8377,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "REVE DE PRINCE",
+        "cote": 8.8,
+        "p_gagne": 0.0909,
+        "p_top3": 0.4061,
+        "p_top5": 0.8023,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-07T08:10:08.643562+00:00"
+}
