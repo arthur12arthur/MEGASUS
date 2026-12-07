@@ -7,6 +7,7 @@ Commandes :
     hyperion backtest   backtest sur N courses synthétiques (labo Ouroboros)
     hyperion calibrate  calibre la concentration du Monte Carlo (walk-forward)
     hyperion evaluate   évaluation du soir sur un historique stocké
+    hyperion metrics    métriques historiques de rentabilité
     hyperion watch      mode vivant : alerte Telegram si l'ordre des chevaux change avant le départ
     hyperion decide     moteur de décision qui lit un rapport (JSON ou texte collé)
     hyperion backtest-real  backtest sur courses réelles collectées
@@ -141,6 +142,10 @@ def build_parser() -> argparse.ArgumentParser:
     evaluate.add_argument("--auto", action="store_true", help="récupère l'arrivée officielle PMU et enregistre le bilan")
     evaluate.add_argument("--deliver", action="store_true", help="envoie le bilan par Telegram/email (avec --auto)")
     _add_common(evaluate)
+
+    metrics = subparsers.add_parser("metrics", help="métriques historiques de rentabilité")
+    metrics.add_argument("--root", default="data/evaluations", help="répertoire des évaluations JSON")
+    metrics.add_argument("--json", action="store_true", help="sortie JSON")
 
     return parser
 
@@ -646,6 +651,23 @@ def cmd_evaluate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_metrics(args: argparse.Namespace) -> int:
+    from hyperion.evaluation.metrics import summarize
+    from hyperion.evaluation.results import load_evaluations
+
+    report = summarize(load_evaluations(Path(args.root)))
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        g = report["global"]
+        roi = "indisponible" if g["roi_pct"] is None else f"{g['roi_pct']:.2f} %"
+        print(f"{g['courses']} course(s), {g['tickets']} ticket(s)")
+        print(f"Mise engagée : {g['mise_fcfa']} FCFA")
+        print(f"Gains connus : {g['gains_fcfa']} FCFA · net : {g['net_fcfa']} FCFA · ROI : {roi}")
+        print(f"Paiements indisponibles : {g['paiements_indisponibles']}")
+    return 0
+
+
 # --------------------------------------------------------------------------
 # Utilitaires
 # --------------------------------------------------------------------------
@@ -671,6 +693,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         "backtest": cmd_backtest,
         "calibrate": cmd_calibrate,
         "evaluate": cmd_evaluate,
+        "metrics": cmd_metrics,
         "collect-history": cmd_collect_history,
         "backtest-real": cmd_backtest_real,
         "decide": cmd_decide,

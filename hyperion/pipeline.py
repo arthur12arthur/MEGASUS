@@ -256,6 +256,7 @@ def _build_record(
     names = result.names()
     numbers = result.numbers()
     return {
+        "schema_version": "1.0",
         "kind": "daily_analysis",
         "race_id": race.race_id,
         "date": race.meta.date.isoformat() if race.meta.date else None,

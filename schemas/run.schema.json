@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/arthur12arthur/MEGASUS/schemas/run.schema.json",
+  "title": "MEGASUS run report",
+  "type": "object",
+  "required": ["schema_version", "race_id", "date", "classement"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0"},
+    "race_id": {"type": "string", "minLength": 1},
+    "date": {"type": "string", "format": "date"},
+    "classement": {"type": "array"},
+    "decision": {"$ref": "decision.schema.json"},
+    "conseiller_tickets": {"$ref": "decision.schema.json"}
+  },
+  "additionalProperties": true
+}

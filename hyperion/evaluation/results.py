@@ -221,7 +221,8 @@ def evaluate_record(record: Mapping[str, Any], official: Mapping[str, Any]) -> d
 def save_evaluation(ev: Mapping[str, Any], record: Mapping[str, Any], root: Path = EVAL_DIR) -> Path:
     path = eval_path(record, root)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(ev, ensure_ascii=False, indent=2), encoding="utf-8")
+    payload = {"schema_version": "1.0", **dict(ev)}
+    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     return path
 
 

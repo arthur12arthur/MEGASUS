@@ -24,7 +24,7 @@ Implémentation : `hyperion/relay.py`.
 | Fuseau de la course | `Europe/Paris` (UTC+1 hiver, UTC+2 été) | `relay.RACE_TZ` |
 | Fuseau du programme LONAB | `Africa/Ouagadougou` (UTC+0) ; une heure naïve y est lue | `relay.RELAY_TZ` |
 | Heure limite | clôture des enjeux LONAB : heure imprimée si présente, sinon départ − 10 min | `relay.schedule_for()` |
-| Pari du jour | Tiercé mer./sam. ; Quarté lun./mar./jeu. ; 4+1 ven./dim. + dernier mardi du mois ; programme prioritaire | `relay.lonab_game_for()` |
+| Jeu de la course | Type déclaré dans le programme ou la fiche PMU ; absence = `indéterminé`, sans repli calendaire | `relay.lonab_game_for()`, `relay.game_from_course()` |
 | Hippodrome | référentiel français ; déduction de discipline **uniquement** pour les hippodromes mono-discipline (Auteuil ⇒ obstacle ; ParisLongchamp, Chantilly, Saint-Cloud, Deauville ⇒ plat) ; incohérence signalée (ex. plat à Vincennes) | `relay.discipline_hint()`, `relay.consistency_warnings()` |
 
 Sources : calendrier PMU'B publié par la LONAB (<https://lonab.bf/fr/pmub>) ;
@@ -43,7 +43,7 @@ Chaîne complète, dans l'ordre d'exécution :
 → 4. DataFilter (portillon éliminatoire) → 5. BaseScorer (grille figée, score de compétitivité)
 → 6. ConsensusInterne = MonteCarloEngine + BordaConsensus + MetaFusion (score de classement)
 → 7. HADES → 8. ExternalConsensus (panel 12 sources) → 9. ConfidenceIndex
-→ 10. Storage → 11. Delivery → 12. EveningEvaluation (J+1)
+→ 10. TicketDecision → 11. Storage → 12. Delivery → 13. EveningEvaluation + OfficialPayments (J+1)
 ```
 
 **Point clé :** le PDF officiel est publié 2 à 3 jours avant la course, donc ses

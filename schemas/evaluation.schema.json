@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/arthur12arthur/MEGASUS/schemas/evaluation.schema.json",
+  "title": "MEGASUS financial evaluation",
+  "type": "object",
+  "required": ["schema_version", "race_id", "arrivee_top5", "tickets"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0"},
+    "race_id": {"type": "string", "minLength": 1},
+    "arrivee_top5": {"type": "array", "items": {"type": "integer"}},
+    "tickets": {
+      "type": "object",
+      "required": ["mise_totale_fcfa", "paiement_officiel_disponible"],
+      "properties": {
+        "mise_totale_fcfa": {"type": "integer", "minimum": 0},
+        "gain_brut_fcfa": {"type": ["integer", "null"]},
+        "net_fcfa": {"type": ["integer", "null"]},
+        "paiement_officiel_disponible": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

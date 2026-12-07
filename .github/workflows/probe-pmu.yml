@@ -13,10 +13,12 @@ on:
         default: ""
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   sonde:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -52,6 +54,6 @@ jobs:
           git add -A data/probe || true
           if git diff --cached --quiet; then echo "Rien a committer."; else
             git commit -m "chore(probe): echantillon API PMU"
-            git pull --rebase -q origin main || true
+            git pull --rebase -q origin main
             git push
           fi

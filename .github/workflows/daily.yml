@@ -75,10 +75,12 @@ concurrency:
   group: ${{ (github.event.schedule == '53 4 * * *' || github.event.schedule == '41 7 * * *' || github.event.schedule == '11 9 * * *' || github.event.inputs.attendre == 'true') && 'hyperion-attente' || 'hyperion-daily' }}
   cancel-in-progress: false
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   analyse:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
@@ -154,7 +156,7 @@ jobs:
           [ -e data/runs ] && git add -A data/runs; true
           if git diff --cached --quiet; then echo "Rien a committer."; else
             git commit -m "chore(runs): tendance du $(date -u +%F)"
-            git pull --rebase -q origin main || true
+            git pull --rebase -q origin main
             git push
           fi
 
@@ -173,7 +175,7 @@ jobs:
         id: final
         if: github.event_name == 'schedule' && steps.deja.outputs.skip != 'true' && github.event.schedule != '53 21 * * *'
         run: |
-          git pull --rebase -q origin main || true
+          git pull --rebase -q origin main
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import datetime as dt, glob, json
           d = dt.datetime.now(dt.timezone.utc)
@@ -272,7 +274,7 @@ jobs:
           for d in data/runs data/status.json; do [ -e "$d" ] && git add -A "$d"; done; true
           if git diff --cached --quiet; then echo "Rien a committer."; else
             git commit -m "chore(runs): analyse du $(date -u +%F)"
-            git pull --rebase -q origin main || true
+            git pull --rebase -q origin main
             git push
           fi
 
@@ -305,6 +307,8 @@ jobs:
   # echoue (sauf si le run ENTIER est annule), et serialise les push vers main (pas de
   # double commit concurrent). Filet derriere : evaluation.yml a ses propres creneaux.
   evaluation_soir:
+    permissions:
+      contents: write
     if: ${{ !cancelled() && (github.event.schedule == '53 21 * * *' || github.event_name == 'workflow_dispatch') }}
     needs: analyse
     runs-on: ubuntu-latest
@@ -339,6 +343,6 @@ jobs:
           for d in data/evaluations; do [ -e "$d" ] && git add -A "$d"; done; true
           if git diff --cached --quiet; then echo "Rien a committer."; else
             git commit -m "chore(evaluations): bilans du $(date -u +%F)"
-            git pull --rebase -q origin main || true
+            git pull --rebase -q origin main
             git push
           fi

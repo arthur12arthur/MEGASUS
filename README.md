@@ -42,7 +42,7 @@ d'élimination, écart de score, données manquantes) : rien n'est une boîte no
 | Heure du départ | heure de **Paris** (UTC+1 l'hiver, UTC+2 l'été) | `hyperion/relay.py` |
 | Heures du programme LONAB | heure de **Ouagadougou** (UTC+0) | lecture du PDF |
 | Heure limite pour jouer | **clôture LONAB** ≈ départ − 10 min | `HYPERION_LONAB_CLOSING_MINUTES` |
-| Pari du jour | Tiercé mer./sam. · Quarté lun./mar./jeu. · 4+1 ven./dim. et dernier mardi du mois | `relay.lonab_game_for()` |
+| Jeu de la course | Type déclaré dans le programme ou la fiche de course ; sinon `indéterminé`, sans jeu inventé | `relay.lonab_game_for()` / `relay.game_from_course()` |
 
 Le premier message du rapport affiche explicitement :
 `Paris-Vincennes (France) · R1C4 · Trot attelé`, puis
@@ -51,7 +51,7 @@ le pari PMU'B du jour et les minutes restantes avant la clôture. Si la clôture
 LONAB est passée — même si la course n'est pas encore partie en France — le
 rapport s'ouvre sur **« ANALYSE HORS DÉLAI »**.
 
-Sources du calendrier et des horaires : page PMU'B de la LONAB
+Sources des règles et des horaires : page PMU'B de la LONAB
 (<https://lonab.bf/fr/pmub>) ; exemples de programmes relayés (départ 14h15 /
 clôture 14h05 à Vincennes). Le délai de 10 minutes est une valeur observée,
 paramétrable, et remplacée par l'heure de clôture imprimée quand le programme
@@ -85,7 +85,7 @@ python -m hyperion.cli run --input data/samples/journal_2026-09-20.json \
 → 4. DataFilter (portillon) → 5. BaseScorer (compétitivité)
 → 6. ConsensusInterne (MonteCarlo + Borda + MetaFusion → classement)
 → 7. HADES → 8. ExternalConsensus (12 sources) → 9. ConfidenceIndex
-→ 10. Storage → 11. Delivery → 12. EveningEvaluation (J+1)
+→ 10. TicketDecision → 11. Storage → 12. Delivery → 13. EveningEvaluation + OfficialPayments (J+1)
 ```
 
 **Point clé :** le PDF officiel est publié 2 à 3 jours avant la course, donc ses
@@ -142,10 +142,15 @@ classement comme un avis **secondaire** (message 3/5).
 ## Tester
 
 ```bash
-python -m pytest              # 446 tests, ~6 s, zéro accès réseau
+python -m pytest              # suite complète, zéro accès réseau dans les tests unitaires
 python -m hyperion.cli backtest --n 40   # non-régression
 python -m hyperion.cli calibrate --n 20  # calibration walk-forward
+python -m hyperion.cli metrics --json     # rentabilité historique versionnée
 ```
+
+`metrics` ventile les mises par jeu et par statut de décision. Le ROI n'est
+calculé que pour les tickets dont le dividende officiel LONAB est présent ;
+les arrivées connues sans paiement restent explicitement « indisponibles ».
 
 La CI GitHub Actions exécute les tests + le backtest de non-régression sur
 Python 3.11, 3.12 et 3.13 à chaque push.
@@ -181,6 +186,13 @@ course du journal était Vincennes nocturne (19h15 UTC) alors que le Quinté par
 Une analyse tournée après le départ de la course (ou après la clôture LONAB)
 est enregistrée marquée `apres_course`, avec avertissement, et **exclue des
 statistiques** ; le statut de la journée est tracé dans `data/status.json`.
+
+Chaque analyse contient désormais `conseiller_tickets.status` (`jouer`,
+`abstention` ou `indéterminé`) et, lorsqu'une mise est autorisée, un unique
+`decision_ticket`. L'évaluation du soir conserve séparément la mise, le gain,
+le net et la rentabilité. Un ticket peut être reconnu gagnant par l'arrivée
+sans que son gain soit calculable : un montant n'est accepté que s'il provient
+d'un rapport officiel LONAB identifié.
 Depuis le correctif du 02/12, `scripts/attendre_cloture.py` **refuse de lancer
 l'analyse une fois le Quinté parti** (code de sortie 2, job en échec, message
 explicite) : un cron retardé ne peut plus produire d'analyse `apres_course`.

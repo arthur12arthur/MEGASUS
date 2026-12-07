@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/arthur12arthur/MEGASUS/schemas/decision.schema.json",
+  "title": "MEGASUS ticket decision",
+  "type": "object",
+  "required": ["status"],
+  "properties": {
+    "status": {"type": "string", "enum": ["jouer", "abstention", "indéterminé"]},
+    "reason": {"type": "string"},
+    "game": {"type": ["string", "null"]},
+    "options": {"type": "array"}
+  },
+  "additionalProperties": true
+}
