@@ -18,7 +18,7 @@ on:
         options:
           - réel
           - simulation
-        default: simulation
+        default: réel
 
 concurrency:
   group: hyperion-intermediate-${{ github.event.inputs.date || 'today' }}
