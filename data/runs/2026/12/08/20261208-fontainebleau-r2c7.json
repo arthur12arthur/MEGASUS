@@ -1,0 +1,1215 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-fontainebleau-r2c7",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "FONTAINEBLEAU",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T13:11:00+00:00",
+    "race_number": 7,
+    "name": "PRIX DES ROSEAUX",
+    "distance_m": 3600,
+    "terrain": null,
+    "prize": 24000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T11:52:19.661177+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nimitz",
+        "name": "NIMITZ",
+        "number": 1,
+        "odds_pdf": 2.2,
+        "odds_latest": 2.3,
+        "delta": 0.04545454545454529,
+        "implied_shift": 0.019762845849802313,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "good-save-the-king",
+        "name": "GOOD SAVE THE KING",
+        "number": 2,
+        "odds_pdf": 2.9,
+        "odds_latest": 2.7,
+        "delta": -0.06896551724137923,
+        "implied_shift": -0.025542784163473775,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nuiqarakstar",
+        "name": "NUIQARAKSTAR",
+        "number": 3,
+        "odds_pdf": 7.3,
+        "odds_latest": 7.8,
+        "delta": 0.0684931506849315,
+        "implied_shift": 0.008781173164734785,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "coton-star",
+        "name": "COTON STAR",
+        "number": 4,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "choeur-d-opera",
+        "name": "CHOEUR D OPERA",
+        "number": 5,
+        "odds_pdf": 25.0,
+        "odds_latest": 23.0,
+        "delta": -0.08,
+        "implied_shift": -0.0034782608695652154,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nika-has",
+        "name": "NIKA HAS",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "scarlana-de-grez",
+        "name": "SCARLANA DE GREZ",
+        "number": 7,
+        "odds_pdf": 8.9,
+        "odds_latest": 9.5,
+        "delta": 0.06741573033707861,
+        "implied_shift": 0.007096392667060913,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "nika-has"
+    ],
+    "warnings": [
+      "NIKA HAS (nika-has) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "nimitz",
+      "good-save-the-king",
+      "nuiqarakstar",
+      "coton-star",
+      "choeur-d-opera",
+      "scarlana-de-grez"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "scarlana-de-grez",
+        "name": "SCARLANA DE GREZ",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.991660094542262,
+          "forme": 4.326530612244897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.6202,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nimitz",
+        "name": "NIMITZ",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.166666666666668,
+          "forme": 5.372881355932203,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.5786,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nuiqarakstar",
+        "name": "NUIQARAKSTAR",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.459123325010699,
+          "forme": 2.5373134328358207,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3988,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "good-save-the-king",
+        "name": "GOOD SAVE THE KING",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.559006588132416,
+          "forme": 5.777777777777778,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.0692,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "coton-star",
+        "name": "COTON STAR",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.5561410785320895,
+          "forme": 2.122448979591837,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.5374,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "choeur-d-opera",
+        "name": "CHOEUR D OPERA",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.1111111111111112,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.4651,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "scarlana-de-grez",
+      "nimitz",
+      "nuiqarakstar",
+      "good-save-the-king",
+      "coton-star",
+      "choeur-d-opera"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nimitz": {
+          "horse_id": "nimitz",
+          "name": "NIMITZ",
+          "p_win": 0.3561,
+          "p_top3": 0.8772,
+          "p_top5": 0.9984,
+          "expected_position": 2.1204,
+          "position_distribution": {
+            "1": 0.3561,
+            "2": 0.31896,
+            "3": 0.20214,
+            "4": 0.09564,
+            "5": 0.02556,
+            "6": 0.0016
+          }
+        },
+        "good-save-the-king": {
+          "horse_id": "good-save-the-king",
+          "name": "GOOD SAVE THE KING",
+          "p_win": 0.1006,
+          "p_top3": 0.45354,
+          "p_top5": 0.96002,
+          "expected_position": 3.5071,
+          "position_distribution": {
+            "1": 0.1006,
+            "2": 0.1333,
+            "3": 0.21964,
+            "4": 0.29128,
+            "5": 0.2152,
+            "6": 0.03998
+          }
+        },
+        "nuiqarakstar": {
+          "horse_id": "nuiqarakstar",
+          "name": "NUIQARAKSTAR",
+          "p_win": 0.12,
+          "p_top3": 0.51664,
+          "p_top5": 0.97046,
+          "expected_position": 3.326,
+          "position_distribution": {
+            "1": 0.12,
+            "2": 0.15172,
+            "3": 0.24492,
+            "4": 0.2785,
+            "5": 0.17532,
+            "6": 0.02954
+          }
+        },
+        "coton-star": {
+          "horse_id": "coton-star",
+          "name": "COTON STAR",
+          "p_win": 0.04594,
+          "p_top3": 0.22282,
+          "p_top5": 0.85436,
+          "expected_position": 4.3484,
+          "position_distribution": {
+            "1": 0.04594,
+            "2": 0.06592,
+            "3": 0.11096,
+            "4": 0.19384,
+            "5": 0.4377,
+            "6": 0.14564
+          }
+        },
+        "choeur-d-opera": {
+          "horse_id": "choeur-d-opera",
+          "name": "CHOEUR D OPERA",
+          "p_win": 0.01008,
+          "p_top3": 0.0494,
+          "p_top5": 0.21836,
+          "expected_position": 5.6002,
+          "position_distribution": {
+            "1": 0.01008,
+            "2": 0.01442,
+            "3": 0.0249,
+            "4": 0.04808,
+            "5": 0.12088,
+            "6": 0.78164
+          }
+        },
+        "scarlana-de-grez": {
+          "horse_id": "scarlana-de-grez",
+          "name": "SCARLANA DE GREZ",
+          "p_win": 0.36728,
+          "p_top3": 0.8804,
+          "p_top5": 0.9984,
+          "expected_position": 2.0979,
+          "position_distribution": {
+            "1": 0.36728,
+            "2": 0.31568,
+            "3": 0.19744,
+            "4": 0.09266,
+            "5": 0.02534,
+            "6": 0.0016
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "scarlana-de-grez",
+          "nimitz",
+          "nuiqarakstar"
+        ],
+        "23": [
+          "scarlana-de-grez",
+          "nimitz",
+          "nuiqarakstar"
+        ],
+        "37": [
+          "scarlana-de-grez",
+          "nimitz",
+          "nuiqarakstar"
+        ],
+        "51": [
+          "scarlana-de-grez",
+          "nimitz",
+          "nuiqarakstar"
+        ],
+        "73": [
+          "scarlana-de-grez",
+          "nimitz",
+          "nuiqarakstar"
+        ]
+      },
+      "reference_top": [
+        "nimitz",
+        "nuiqarakstar",
+        "scarlana-de-grez"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "scarlana-de-grez": 10.0,
+        "nimitz": 5.0,
+        "nuiqarakstar": 0.0
+      },
+      "order": [
+        "scarlana-de-grez",
+        "nimitz",
+        "nuiqarakstar"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "scarlana-de-grez": 5.0,
+        "nimitz": 4.0,
+        "nuiqarakstar": 3.0,
+        "good-save-the-king": 2.0,
+        "coton-star": 1.0,
+        "choeur-d-opera": 0.0
+      },
+      "order": [
+        "scarlana-de-grez",
+        "nimitz",
+        "nuiqarakstar",
+        "good-save-the-king",
+        "coton-star",
+        "choeur-d-opera"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "scarlana-de-grez",
+        "nimitz",
+        "nuiqarakstar",
+        "good-save-the-king",
+        "coton-star",
+        "choeur-d-opera"
+      ],
+      "copeland": {
+        "scarlana-de-grez": 5.0,
+        "nimitz": 3.0,
+        "nuiqarakstar": 1.0,
+        "good-save-the-king": -1.0,
+        "coton-star": -3.0,
+        "choeur-d-opera": -5.0
+      },
+      "normalized": {
+        "scarlana-de-grez": 1.0,
+        "nimitz": 0.8,
+        "nuiqarakstar": 0.6,
+        "good-save-the-king": 0.4,
+        "coton-star": 0.2,
+        "choeur-d-opera": 0.0
+      },
+      "mean_rank": {
+        "scarlana-de-grez": 0.0,
+        "nimitz": 1.0,
+        "nuiqarakstar": 2.0,
+        "good-save-the-king": 3.0,
+        "coton-star": 4.0,
+        "choeur-d-opera": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nimitz",
+        "name": "NIMITZ",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "good-save-the-king",
+        "name": "GOOD SAVE THE KING",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nuiqarakstar",
+        "name": "NUIQARAKSTAR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "coton-star",
+        "name": "COTON STAR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "choeur-d-opera",
+        "name": "CHOEUR D OPERA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "scarlana-de-grez",
+        "name": "SCARLANA DE GREZ",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "scarlana-de-grez"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nimitz",
+          "good-save-the-king",
+          "scarlana-de-grez",
+          "coton-star",
+          "nuiqarakstar",
+          "choeur-d-opera"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:52:13.377082+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "nimitz": 0.370656,
+      "good-save-the-king": 0.315744,
+      "nuiqarakstar": 0.109296,
+      "coton-star": 0.077501,
+      "choeur-d-opera": 0.037066,
+      "scarlana-de-grez": 0.089738
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "scarlana-de-grez",
+      "nimitz",
+      "nuiqarakstar",
+      "good-save-the-king",
+      "coton-star"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.562,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.2082,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · NIMITZ : aptitude",
+      "n°2 · GOOD SAVE THE KING : aptitude",
+      "n°3 · NUIQARAKSTAR : aptitude",
+      "n°4 · COTON STAR : aptitude",
+      "n°5 · CHOEUR D OPERA : aptitude",
+      "n°7 · SCARLANA DE GREZ : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.04 (saturé à 2.0) → 0.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-08T13:11:00+00:00",
+    "betting_close": "2026-12-08T13:01:00+00:00",
+    "race_started": false,
+    "now": "2026-12-08T11:52:19.747621+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 68.67,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T13:11:00+00:00",
+      "start_paris": "2026-12-08T14:11:00+01:00",
+      "close_lonab": "2026-12-08T13:01:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nimitz",
+          "number": 1,
+          "name": "NIMITZ",
+          "odds": 2.3,
+          "p_win": 0.38656815329327066,
+          "p_top3": 0.7685,
+          "p_top5": 0.96855,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "good-save-the-king",
+          "number": 2,
+          "name": "GOOD SAVE THE KING",
+          "odds": 2.7,
+          "p_win": 0.32487765052544165,
+          "p_top3": 0.7252,
+          "p_top5": 0.9591,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nimitz",
+          "number": 1,
+          "name": "NIMITZ",
+          "odds": 2.3,
+          "p_win": 0.38656815329327066,
+          "p_top3": 0.7685,
+          "p_top5": 0.96855,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "good-save-the-king",
+          "number": 2,
+          "name": "GOOD SAVE THE KING",
+          "odds": 2.7,
+          "p_win": 0.32487765052544165,
+          "p_top3": 0.7252,
+          "p_top5": 0.9591,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nimitz",
+        "number": 1,
+        "name": "NIMITZ",
+        "odds": 2.3,
+        "p_win": 0.38656815329327066,
+        "p_top3": 0.7685,
+        "p_top5": 0.96855,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "good-save-the-king",
+        "number": 2,
+        "name": "GOOD SAVE THE KING",
+        "odds": 2.7,
+        "p_win": 0.32487765052544165,
+        "p_top3": 0.7252,
+        "p_top5": 0.9591,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "nuiqarakstar",
+        "number": 3,
+        "name": "NUIQARAKSTAR",
+        "odds": 7.8,
+        "p_win": 0.1028369973380191,
+        "p_top3": 0.4606,
+        "p_top5": 0.84595,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "scarlana-de-grez",
+        "number": 7,
+        "name": "SCARLANA DE GREZ",
+        "odds": 9.5,
+        "p_win": 0.08304277626938704,
+        "p_top3": 0.41385,
+        "p_top5": 0.8191,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "coton-star",
+        "number": 4,
+        "name": "COTON STAR",
+        "odds": 11.0,
+        "p_win": 0.07083786716681899,
+        "p_top3": 0.37685,
+        "p_top5": 0.7866,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nimitz",
+            "number": 1,
+            "name": "NIMITZ",
+            "odds": 2.3,
+            "p_win": 0.38656815329327066,
+            "p_top3": 0.7685,
+            "p_top5": 0.96855,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "good-save-the-king",
+            "number": 2,
+            "name": "GOOD SAVE THE KING",
+            "odds": 2.7,
+            "p_win": 0.32487765052544165,
+            "p_top3": 0.7252,
+            "p_top5": 0.9591,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nimitz",
+            "number": 1,
+            "name": "NIMITZ",
+            "odds": 2.3,
+            "p_win": 0.38656815329327066,
+            "p_top3": 0.7685,
+            "p_top5": 0.96855,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "good-save-the-king",
+            "number": 2,
+            "name": "GOOD SAVE THE KING",
+            "odds": 2.7,
+            "p_win": 0.32487765052544165,
+            "p_top3": 0.7252,
+            "p_top5": 0.9591,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "SCARLANA DE GREZ",
+      "horse_id": "scarlana-de-grez"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "NIMITZ",
+      "horse_id": "nimitz"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "NUIQARAKSTAR",
+      "horse_id": "nuiqarakstar"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "GOOD SAVE THE KING",
+      "horse_id": "good-save-the-king"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "COTON STAR",
+      "horse_id": "coton-star"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "CHOEUR D OPERA",
+      "horse_id": "choeur-d-opera"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "SCARLANA DE GREZ",
+      "score": 7.6202
+    },
+    {
+      "numero": 1,
+      "cheval": "NIMITZ",
+      "score": 7.5786
+    },
+    {
+      "numero": 3,
+      "cheval": "NUIQARAKSTAR",
+      "score": 5.3988
+    },
+    {
+      "numero": 2,
+      "cheval": "GOOD SAVE THE KING",
+      "score": 5.0692
+    },
+    {
+      "numero": 4,
+      "cheval": "COTON STAR",
+      "score": 3.5374
+    },
+    {
+      "numero": 5,
+      "cheval": "CHOEUR D OPERA",
+      "score": 0.4651
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.5909,
+      "entropie_norm": 0.8207,
+      "p_favori": 0.3866,
+      "ratio_1_2": 1.1899
+    },
+    "p_gagnant_dans_selection": 0.9684,
+    "nb_attendu_dans_top5": 4.379,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.3793
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T11:45:50+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "NIMITZ",
+        "cote": 2.3,
+        "p_gagne": 0.3866,
+        "p_top3": 0.7685,
+        "p_top5": 0.9686,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "GOOD SAVE THE KING",
+        "cote": 2.7,
+        "p_gagne": 0.3249,
+        "p_top3": 0.7252,
+        "p_top5": 0.9591,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "NUIQARAKSTAR",
+        "cote": 7.8,
+        "p_gagne": 0.1028,
+        "p_top3": 0.4606,
+        "p_top5": 0.8459,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 7,
+        "cheval": "SCARLANA DE GREZ",
+        "cote": 9.5,
+        "p_gagne": 0.083,
+        "p_top3": 0.4138,
+        "p_top5": 0.8191,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "COTON STAR",
+        "cote": 11.0,
+        "p_gagne": 0.0708,
+        "p_top3": 0.3769,
+        "p_top5": 0.7866,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R2C7",
+  "stored_at": "2026-12-08T11:52:19.782378+00:00"
+}
