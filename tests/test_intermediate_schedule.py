@@ -34,7 +34,7 @@ def test_build_schedule_recense_et_exclut_la_reference_nationale():
     assert rows[0]["automatic_key"] == "2026-12-07:R2C1"
 
 
-def test_select_due_ne_retourne_qu_une_course_et_ignore_les_cles_deja_auto():
+def test_select_due_retourne_la_prochaine_course_et_ignore_les_cles_deja_auto():
     rows = build_schedule(payload(), dt.date(2026, 12, 7))
     now = dt.datetime(2026, 12, 7, 8, 35, tzinfo=dt.timezone.utc)
     selected = select_due(rows, now, set(), lead_minutes=90)
@@ -53,6 +53,13 @@ def test_un_lancement_manuel_n_est_pas_une_cle_automatique():
     assert selected["race"] == "R2C2"
 
 
+def test_select_due_rattrape_une_course_dont_le_depart_est_passe():
+    rows = build_schedule(payload(), dt.date(2026, 12, 7))
+    now = dt.datetime(2026, 12, 7, 10, 30, tzinfo=dt.timezone.utc)
+    selected = select_due(rows, now, set(), lead_minutes=90)
+    assert selected["race"] == "R2C1"
+
+
 def test_render_schedule_indique_depart_lancement_optimal_et_decoupage():
     rows = build_schedule(payload(), dt.date(2026, 12, 7))
     messages = render_schedule_messages(
@@ -69,5 +76,5 @@ def test_render_schedule_indique_depart_lancement_optimal_et_decoupage():
 
 def test_render_status_signale_absence_de_course_due():
     message = render_status_message("2026-12-07", None)
-    assert "Aucune course n'est encore due" in message
+    assert "Aucune course restante n'est due ou à rattraper" in message
     assert "départ − 90 min" in message

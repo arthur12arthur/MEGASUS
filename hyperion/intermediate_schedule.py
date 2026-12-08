@@ -63,7 +63,12 @@ def select_due(
     done_keys: set[str],
     lead_minutes: int = 90,
 ) -> dict[str, Any] | None:
-    """Sélectionne une seule course intermédiaire due, jamais déjà automatique."""
+    """Sélectionne la prochaine course due, y compris une course en retard.
+
+    Le planificateur doit pouvoir rattraper un déclenchement GitHub retardé :
+    une course dont la fenêtre ``départ - 90 min`` est dépassée reste donc
+    sélectionnable tant qu'elle n'est pas enregistrée comme traitée.
+    """
     due: list[dict[str, Any]] = []
     for raw in schedule:
         row = dict(raw)
@@ -74,7 +79,7 @@ def select_due(
         except (KeyError, TypeError, ValueError):
             continue
         target = start - dt.timedelta(minutes=lead_minutes)
-        if target <= now < start:
+        if target <= now:
             due.append(row)
     return min(due, key=lambda row: row["start_time"]) if due else None
 
@@ -154,8 +159,8 @@ def render_status_message(date: str, selected: Mapping[str, Any] | None) -> str:
     return (
         "🏇 MEGASUS — Passage du planificateur intermédiaire\n"
         f"Date : {date}\n\n"
-        "Aucune course n'est encore due dans la fenêtre de lancement "
-        "(départ − 90 min). Le prochain passage vérifiera à nouveau."
+        "Aucune course restante n'est due ou à rattraper "
+        "(lancement prévu à départ − 90 min). Le prochain passage vérifiera à nouveau."
     )
 
 

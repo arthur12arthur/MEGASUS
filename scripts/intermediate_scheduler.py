@@ -47,6 +47,7 @@ def select(args: argparse.Namespace) -> int:
     if args.state and Path(args.state).exists():
         state = json.loads(Path(args.state).read_text(encoding="utf-8"))
         done.update(str(key) for key in state.get("completed", []))
+    done.update(key.strip() for key in args.skip_keys.split(",") if key.strip())
     now = dt.datetime.fromisoformat(args.now) if args.now else dt.datetime.now(dt.timezone.utc)
     selected = select_due(rows, now, done, lead_minutes=args.lead_minutes)
     print(json.dumps(selected or {}, ensure_ascii=False))
@@ -106,6 +107,11 @@ def main() -> int:
     s.add_argument("--now")
     s.add_argument("--lead-minutes", type=int, default=90)
     s.add_argument("--state", help="état JSON des clés automatiques déjà traitées")
+    s.add_argument(
+        "--skip-keys",
+        default="",
+        help="clés séparées par des virgules à ignorer pour ce passage uniquement",
+    )
     s.set_defaults(func=select)
     r = sub.add_parser("report", help="envoyer le recensement quotidien")
     r.add_argument("--schedule", required=True)

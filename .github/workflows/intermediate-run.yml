@@ -2,9 +2,8 @@ name: Pronostic automatique des courses intermédiaires
 
 on:
   schedule:
-    # Dix minutes : compromis entre courses rapprochées et consommation Actions.
+    # Plusieurs tentatives : le rattrapage ne dépend plus de la ponctualité exacte de GitHub.
     - cron: "*/10 * * * *"
-    # Passage décalé pour réduire le risque lié à un retard ponctuel de cron.
     - cron: "5-59/10 * * * *"
   workflow_dispatch:
     inputs:
@@ -34,7 +33,7 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -49,52 +48,22 @@ jobs:
         env:
           TARGET_DATE: ${{ github.event.inputs.date }}
         run: |
+          git pull --rebase -q origin main
           DATE="${TARGET_DATE:-$(date -u +%F)}"
           if [ ! -f "data/schedules/${DATE}.json" ]; then
             python scripts/intermediate_scheduler.py build \
               --date "$DATE" \
               --out "data/schedules/${DATE}.json"
+            git config user.name "hyperion-bot"
+            git config user.email "hyperion-bot@users.noreply.github.com"
+            git add "data/schedules/${DATE}.json"
+            git commit -m "chore(schedule): courses intermédiaires du ${DATE}"
+            git pull --rebase -q origin main
+            git push
           fi
-      - name: Sélectionner une course due
-        id: due
+      - name: Rattraper toutes les courses dues
         env:
           TARGET_DATE: ${{ github.event.inputs.date }}
-        run: |
-          DATE="${TARGET_DATE:-$(date -u +%F)}"
-          python scripts/intermediate_scheduler.py select \
-            --date "$DATE" \
-            --schedule "data/schedules/${DATE}.json" \
-            --state "data/state/intermediate/${DATE}.json" > /tmp/intermediate.json
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
-          row = json.load(open('/tmp/intermediate.json', encoding='utf-8'))
-          print('has_course=' + ('true' if row else 'false'))
-          if row:
-              print('race=' + row['race'])
-              print('key=' + row['automatic_key'])
-              print('start=' + row['start_time'])
-          PY
-          cat /tmp/intermediate.json
-      - name: Envoyer l'état du passage intermédiaire
-        env:
-          HYPERION_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'simulation' && 'true' || 'false' }}
-          HYPERION_PLATFORM_NAME: "Hyperion — courses intermédiaires automatiques"
-          HYPERION_TELEGRAM_TOKEN: ${{ secrets.HYPERION_TELEGRAM_TOKEN }}
-          HYPERION_TELEGRAM_CHAT_ID: ${{ secrets.HYPERION_TELEGRAM_CHAT_ID }}
-          HYPERION_SMTP_HOST: ${{ secrets.HYPERION_SMTP_HOST }}
-          HYPERION_SMTP_USER: ${{ secrets.HYPERION_SMTP_USER }}
-          HYPERION_SMTP_PASSWORD: ${{ secrets.HYPERION_SMTP_PASSWORD }}
-          HYPERION_MAIL_FROM: ${{ secrets.HYPERION_MAIL_FROM }}
-          HYPERION_MAIL_TO: ${{ secrets.HYPERION_MAIL_TO }}
-        run: |
-          DATE="${{ github.event.inputs.date }}"
-          DATE=${DATE:-$(date -u +%F)}
-          python scripts/intermediate_scheduler.py status-report \
-            --date "$DATE" \
-            --selected /tmp/intermediate.json
-      - name: Analyser la course due
-        if: steps.due.outputs.has_course == 'true'
-        env:
           HYPERION_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'simulation' && 'true' || 'false' }}
           HYPERION_PLATFORM_NAME: "Hyperion — courses intermédiaires automatiques"
           HYPERION_TELEGRAM_TOKEN: ${{ secrets.HYPERION_TELEGRAM_TOKEN }}
@@ -107,35 +76,90 @@ jobs:
           HYPERION_GEMINI_KEYS: ${{ secrets.HYPERION_GEMINI_KEYS }}
           HYPERION_EXTERNAL_URLS: ${{ secrets.HYPERION_EXTERNAL_URLS }}
         run: |
-          DATE="${{ github.event.inputs.date }}"
-          DATE=${DATE:-$(date -u +%F)}
-          python -m hyperion.cli run-race \
-            --race "${{ steps.due.outputs.race }}" \
-            --date "$DATE" \
-            --store --deliver --force \
-            --automatic --automatic-key "${{ steps.due.outputs.key }}"
-          export TARGET_DATE="$DATE"
-          export AUTOMATIC_KEY="${{ steps.due.outputs.key }}"
-          python3 - <<'PY'
+          set +e
+          DATE="${TARGET_DATE:-$(date -u +%F)}"
+          SKIP_KEYS=""
+          PROCESSED=0
+          FAILED=0
+
+          # Une exécution peut avoir été retardée : on reprend toutes les courses
+          # dont le lancement optimal est dépassé, y compris après leur départ.
+          while true; do
+            git pull --rebase -q origin main
+            python scripts/intermediate_scheduler.py select \
+              --date "$DATE" \
+              --schedule "data/schedules/${DATE}.json" \
+              --state "data/state/intermediate/${DATE}.json" \
+              --skip-keys "$SKIP_KEYS" > /tmp/intermediate.json
+
+            python3 - <<'PY' >/tmp/intermediate.env
+          import json
+          row = json.load(open('/tmp/intermediate.json', encoding='utf-8'))
+          print('HAS_COURSE=' + ('true' if row else 'false'))
+          if row:
+              print('RACE=' + row['race'])
+              print('KEY=' + row['automatic_key'])
+          PY
+            . /tmp/intermediate.env
+            cat /tmp/intermediate.json
+            if [ "$HAS_COURSE" != "true" ]; then
+              break
+            fi
+
+            python scripts/intermediate_scheduler.py status-report \
+              --date "$DATE" \
+              --selected /tmp/intermediate.json || true
+
+            python -m hyperion.cli run-race \
+              --race "$RACE" \
+              --date "$DATE" \
+              --store --deliver --force \
+              --automatic --automatic-key "$KEY"
+            RC=$?
+
+            if [ "$RC" -eq 0 ]; then
+              export TARGET_DATE="$DATE"
+              export AUTOMATIC_KEY="$KEY"
+              python3 - <<'PY'
           import datetime as dt, json, os
           from pathlib import Path
-          date = os.environ.get('TARGET_DATE') or dt.datetime.now(dt.timezone.utc).date().isoformat()
+          date = os.environ['TARGET_DATE']
           key = os.environ['AUTOMATIC_KEY']
           path = Path('data/state/intermediate') / f'{date}.json'
           path.parent.mkdir(parents=True, exist_ok=True)
           state = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {'schema_version': '1.0', 'date': date, 'completed': []}
+          state.setdefault('completed', [])
           if key not in state['completed']:
               state['completed'].append(key)
           path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           PY
-      - name: Versionner le rapport automatique
-        if: steps.due.outputs.has_course == 'true'
+              git config user.name "hyperion-bot"
+              git config user.email "hyperion-bot@users.noreply.github.com"
+              git add -A data/runs data/schedules data/state/intermediate
+              if git diff --cached --quiet; then
+                echo "Aucun rapport nouveau pour $RACE."
+              else
+                git commit -m "chore(runs): course intermédiaire $RACE"
+                git pull --rebase -q origin main
+                git push
+              fi
+              PROCESSED=$((PROCESSED + 1))
+            else
+              echo "::warning::Échec de l'analyse intermédiaire $RACE (code $RC). Les autres courses continuent." >&2
+              FAILED=$((FAILED + 1))
+            fi
+            SKIP_KEYS="${SKIP_KEYS:+${SKIP_KEYS},}${KEY}"
+          done
+
+          echo "Rattrapage terminé : ${PROCESSED} course(s) traitée(s), ${FAILED} échec(s) temporaire(s)."
+          exit 0
+      - name: Versionner un tableau construit en secours
         run: |
           git config user.name "hyperion-bot"
           git config user.email "hyperion-bot@users.noreply.github.com"
-          git add -A data/runs data/schedules data/state/intermediate
-          if git diff --cached --quiet; then echo "Aucun rapport nouveau."; else
-            git commit -m "chore(runs): course intermédiaire ${{ steps.due.outputs.race }}"
+          git add -A data/schedules
+          if git diff --cached --quiet; then echo "Tableau déjà versionné ou inchangé."; else
+            git commit -m "chore(schedule): courses intermédiaires du $(date -u +%F)"
             git pull --rebase -q origin main
             git push
           fi
