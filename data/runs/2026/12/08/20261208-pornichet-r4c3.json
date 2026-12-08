@@ -1,0 +1,1366 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-pornichet-r4c3",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PORNICHET",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T17:20:00+00:00",
+    "race_number": 3,
+    "name": "PRIX CHARLES LUART",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 13700.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T23:50:54.149846+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "duty",
+        "name": "DUTY",
+        "number": 1,
+        "odds_pdf": 7.3,
+        "odds_latest": 3.6,
+        "delta": -0.5068493150684932,
+        "implied_shift": -0.14079147640791478,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "retiro",
+        "name": "RETIRO",
+        "number": 2,
+        "odds_pdf": 5.5,
+        "odds_latest": 5.8,
+        "delta": 0.054545454545454515,
+        "implied_shift": 0.009404388714733536,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "grecian-star",
+        "name": "GRECIAN STAR",
+        "number": 3,
+        "odds_pdf": 14.0,
+        "odds_latest": 23.0,
+        "delta": 0.6428571428571429,
+        "implied_shift": 0.02795031055900621,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "shiawase",
+        "name": "SHIAWASE",
+        "number": 4,
+        "odds_pdf": 6.4,
+        "odds_latest": 6.0,
+        "delta": -0.06250000000000006,
+        "implied_shift": -0.010416666666666657,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "chaumiere-de-pre",
+        "name": "CHAUMIERE DE PRE",
+        "number": 5,
+        "odds_pdf": 2.5,
+        "odds_latest": 3.2,
+        "delta": 0.2800000000000001,
+        "implied_shift": 0.08750000000000002,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "star-of-artaban",
+        "name": "STAR OF ARTABAN",
+        "number": 6,
+        "odds_pdf": 8.2,
+        "odds_latest": 8.0,
+        "delta": -0.02439024390243894,
+        "implied_shift": -0.003048780487804867,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mohyra",
+        "name": "MOHYRA",
+        "number": 7,
+        "odds_pdf": 14.0,
+        "odds_latest": 20.0,
+        "delta": 0.42857142857142855,
+        "implied_shift": 0.021428571428571422,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "mektoub-elmy",
+        "name": "MEKTOUB ELMY",
+        "number": 8,
+        "odds_pdf": 47.0,
+        "odds_latest": 66.0,
+        "delta": 0.40425531914893614,
+        "implied_shift": 0.006125080593165699,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lyckas",
+        "name": "LYCKAS",
+        "number": 9,
+        "odds_pdf": 56.0,
+        "odds_latest": 92.0,
+        "delta": 0.6428571428571429,
+        "implied_shift": 0.006987577639751552,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "duty",
+      "retiro",
+      "grecian-star",
+      "shiawase",
+      "chaumiere-de-pre",
+      "star-of-artaban",
+      "mohyra"
+    ],
+    "excluded": [
+      {
+        "horse_id": "mektoub-elmy",
+        "name": "MEKTOUB ELMY",
+        "number": 8,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      },
+      {
+        "horse_id": "lyckas",
+        "name": "LYCKAS",
+        "number": 9,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "star-of-artaban",
+        "name": "STAR OF ARTABAN",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.578757603054374,
+          "forme": 4.626865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3999,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "retiro",
+        "name": "RETIRO",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.62257033721691,
+          "forme": 6.843283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.2797,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "chaumiere-de-pre",
+        "name": "CHAUMIERE DE PRE",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.608127951399945,
+          "forme": 3.2686567164179103,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2588,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "shiawase",
+        "name": "SHIAWASE",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.620574352967548,
+          "forme": 4.641791044776119,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7499,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mohyra",
+        "name": "MOHYRA",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.610984407849068,
+          "forme": 3.5522388059701493,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2651,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "duty",
+        "name": "DUTY",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.085973776924616,
+          "forme": 2.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1765,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "grecian-star",
+        "name": "GRECIAN STAR",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.820512820512821,
+          "forme": 1.3432835820895521,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9705,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "star-of-artaban",
+      "retiro",
+      "chaumiere-de-pre",
+      "shiawase",
+      "mohyra",
+      "duty",
+      "grecian-star"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "duty": {
+          "horse_id": "duty",
+          "name": "DUTY",
+          "p_win": 0.08282,
+          "p_top3": 0.2871,
+          "p_top5": 0.57272,
+          "expected_position": 4.6927,
+          "position_distribution": {
+            "1": 0.08282,
+            "2": 0.09552,
+            "3": 0.10876,
+            "4": 0.13208,
+            "5": 0.15354,
+            "6": 0.19442,
+            "7": 0.23286
+          }
+        },
+        "retiro": {
+          "horse_id": "retiro",
+          "name": "RETIRO",
+          "p_win": 0.24244,
+          "p_top3": 0.64784,
+          "p_top5": 0.90912,
+          "expected_position": 2.9691,
+          "position_distribution": {
+            "1": 0.24244,
+            "2": 0.21656,
+            "3": 0.18884,
+            "4": 0.1513,
+            "5": 0.10998,
+            "6": 0.06424,
+            "7": 0.02664
+          }
+        },
+        "grecian-star": {
+          "horse_id": "grecian-star",
+          "name": "GRECIAN STAR",
+          "p_win": 0.07608,
+          "p_top3": 0.26572,
+          "p_top5": 0.53818,
+          "expected_position": 4.8382,
+          "position_distribution": {
+            "1": 0.07608,
+            "2": 0.08662,
+            "3": 0.10302,
+            "4": 0.12222,
+            "5": 0.15024,
+            "6": 0.193,
+            "7": 0.26882
+          }
+        },
+        "shiawase": {
+          "horse_id": "shiawase",
+          "name": "SHIAWASE",
+          "p_win": 0.1128,
+          "p_top3": 0.37226,
+          "p_top5": 0.69134,
+          "expected_position": 4.208,
+          "position_distribution": {
+            "1": 0.1128,
+            "2": 0.12218,
+            "3": 0.13728,
+            "4": 0.15152,
+            "5": 0.16756,
+            "6": 0.16548,
+            "7": 0.14318
+          }
+        },
+        "chaumiere-de-pre": {
+          "horse_id": "chaumiere-de-pre",
+          "name": "CHAUMIERE DE PRE",
+          "p_win": 0.14266,
+          "p_top3": 0.45778,
+          "p_top5": 0.7772,
+          "expected_position": 3.7908,
+          "position_distribution": {
+            "1": 0.14266,
+            "2": 0.15612,
+            "3": 0.159,
+            "4": 0.16338,
+            "5": 0.15604,
+            "6": 0.13446,
+            "7": 0.08834
+          }
+        },
+        "star-of-artaban": {
+          "horse_id": "star-of-artaban",
+          "name": "STAR OF ARTABAN",
+          "p_win": 0.25474,
+          "p_top3": 0.66796,
+          "p_top5": 0.91694,
+          "expected_position": 2.8894,
+          "position_distribution": {
+            "1": 0.25474,
+            "2": 0.22482,
+            "3": 0.1884,
+            "4": 0.14566,
+            "5": 0.10332,
+            "6": 0.06084,
+            "7": 0.02222
+          }
+        },
+        "mohyra": {
+          "horse_id": "mohyra",
+          "name": "MOHYRA",
+          "p_win": 0.08846,
+          "p_top3": 0.30134,
+          "p_top5": 0.5945,
+          "expected_position": 4.6118,
+          "position_distribution": {
+            "1": 0.08846,
+            "2": 0.09818,
+            "3": 0.1147,
+            "4": 0.13384,
+            "5": 0.15932,
+            "6": 0.18756,
+            "7": 0.21794
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "star-of-artaban",
+          "retiro",
+          "chaumiere-de-pre"
+        ],
+        "23": [
+          "star-of-artaban",
+          "retiro",
+          "chaumiere-de-pre"
+        ],
+        "37": [
+          "star-of-artaban",
+          "retiro",
+          "chaumiere-de-pre"
+        ],
+        "51": [
+          "star-of-artaban",
+          "retiro",
+          "chaumiere-de-pre"
+        ],
+        "73": [
+          "star-of-artaban",
+          "retiro",
+          "chaumiere-de-pre"
+        ]
+      },
+      "reference_top": [
+        "chaumiere-de-pre",
+        "retiro",
+        "star-of-artaban"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "star-of-artaban": 10.0,
+        "retiro": 5.0,
+        "chaumiere-de-pre": 0.0
+      },
+      "order": [
+        "star-of-artaban",
+        "retiro",
+        "chaumiere-de-pre"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "star-of-artaban": 6.0,
+        "retiro": 5.0,
+        "chaumiere-de-pre": 4.0,
+        "shiawase": 3.0,
+        "mohyra": 2.0,
+        "duty": 1.0,
+        "grecian-star": 0.0
+      },
+      "order": [
+        "star-of-artaban",
+        "retiro",
+        "chaumiere-de-pre",
+        "shiawase",
+        "mohyra",
+        "duty",
+        "grecian-star"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "star-of-artaban",
+        "retiro",
+        "chaumiere-de-pre",
+        "shiawase",
+        "mohyra",
+        "duty",
+        "grecian-star"
+      ],
+      "copeland": {
+        "star-of-artaban": 6.0,
+        "retiro": 4.0,
+        "chaumiere-de-pre": 2.0,
+        "shiawase": 0.0,
+        "mohyra": -2.0,
+        "duty": -4.0,
+        "grecian-star": -6.0
+      },
+      "normalized": {
+        "star-of-artaban": 1.0,
+        "retiro": 0.8333,
+        "chaumiere-de-pre": 0.6667,
+        "shiawase": 0.5,
+        "mohyra": 0.3333,
+        "duty": 0.1667,
+        "grecian-star": 0.0
+      },
+      "mean_rank": {
+        "star-of-artaban": 0.0,
+        "retiro": 1.0,
+        "chaumiere-de-pre": 2.0,
+        "shiawase": 3.0,
+        "mohyra": 4.0,
+        "duty": 5.0,
+        "grecian-star": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "duty",
+        "name": "DUTY",
+        "number": 1,
+        "signals": [
+          "cote fondue de -51% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "retiro",
+        "name": "RETIRO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "grecian-star",
+        "name": "GRECIAN STAR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "shiawase",
+        "name": "SHIAWASE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "chaumiere-de-pre",
+        "name": "CHAUMIERE DE PRE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "star-of-artaban",
+        "name": "STAR OF ARTABAN",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mohyra",
+        "name": "MOHYRA",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mektoub-elmy",
+        "name": "MEKTOUB ELMY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lyckas",
+        "name": "LYCKAS",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "duty",
+      "star-of-artaban"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "duty",
+          "shiawase",
+          "chaumiere-de-pre",
+          "retiro",
+          "grecian-star",
+          "star-of-artaban",
+          "mohyra",
+          "mektoub-elmy",
+          "lyckas"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:51.255817+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "duty": 0.236637,
+      "retiro": 0.146878,
+      "grecian-star": 0.037039,
+      "shiawase": 0.141982,
+      "chaumiere-de-pre": 0.266216,
+      "star-of-artaban": 0.106487,
+      "mohyra": 0.042595,
+      "mektoub-elmy": 0.012907,
+      "lyckas": 0.00926
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "star-of-artaban",
+      "retiro",
+      "chaumiere-de-pre",
+      "shiawase",
+      "mohyra"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.68,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.6012,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · DUTY : aptitude",
+      "n°2 · RETIRO : aptitude",
+      "n°3 · GRECIAN STAR : aptitude",
+      "n°4 · SHIAWASE : aptitude",
+      "n°5 · CHAUMIERE DE PRE : aptitude",
+      "n°6 · STAR OF ARTABAN : aptitude",
+      "n°7 · MOHYRA : aptitude",
+      "n°8 · MEKTOUB ELMY : aptitude",
+      "n°9 · LYCKAS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.12 (saturé à 2.0) → 0.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-08T17:20:00+00:00",
+    "betting_close": "2026-12-08T17:10:00+00:00",
+    "race_started": true,
+    "now": "2026-12-08T23:50:54.165458+00:00",
+    "minutes_late": 400.9,
+    "minutes_to_close": -400.9,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T17:20:00+00:00",
+      "start_paris": "2026-12-08T18:20:00+01:00",
+      "close_lonab": "2026-12-08T17:10:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "chaumiere-de-pre",
+          "number": 5,
+          "name": "CHAUMIERE DE PRE",
+          "odds": 3.2,
+          "p_win": 0.27780764015329523,
+          "p_top3": 0.59365,
+          "p_top5": 0.83165,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "duty",
+          "number": 1,
+          "name": "DUTY",
+          "odds": 3.6,
+          "p_win": 0.24450036132642378,
+          "p_top3": 0.56015,
+          "p_top5": 0.8111,
+          "system_rank": 6
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "chaumiere-de-pre",
+          "number": 5,
+          "name": "CHAUMIERE DE PRE",
+          "odds": 3.2,
+          "p_win": 0.27780764015329523,
+          "p_top3": 0.59365,
+          "p_top5": 0.83165,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "duty",
+          "number": 1,
+          "name": "DUTY",
+          "odds": 3.6,
+          "p_win": 0.24450036132642378,
+          "p_top3": 0.56015,
+          "p_top5": 0.8111,
+          "system_rank": 6
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "chaumiere-de-pre",
+        "number": 5,
+        "name": "CHAUMIERE DE PRE",
+        "odds": 3.2,
+        "p_win": 0.27780764015329523,
+        "p_top3": 0.59365,
+        "p_top5": 0.83165,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "duty",
+        "number": 1,
+        "name": "DUTY",
+        "odds": 3.6,
+        "p_win": 0.24450036132642378,
+        "p_top3": 0.56015,
+        "p_top5": 0.8111,
+        "system_rank": 6
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "retiro",
+        "number": 2,
+        "name": "RETIRO",
+        "odds": 5.8,
+        "p_win": 0.14577845173860127,
+        "p_top3": 0.43945,
+        "p_top5": 0.71095,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "shiawase",
+        "number": 4,
+        "name": "SHIAWASE",
+        "odds": 6.0,
+        "p_win": 0.14051701194204183,
+        "p_top3": 0.4304,
+        "p_top5": 0.70675,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "star-of-artaban",
+        "number": 6,
+        "name": "STAR OF ARTABAN",
+        "odds": 8.0,
+        "p_win": 0.10286267967942125,
+        "p_top3": 0.36865,
+        "p_top5": 0.6388,
+        "system_rank": 1
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "chaumiere-de-pre",
+            "number": 5,
+            "name": "CHAUMIERE DE PRE",
+            "odds": 3.2,
+            "p_win": 0.27780764015329523,
+            "p_top3": 0.59365,
+            "p_top5": 0.83165,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "duty",
+            "number": 1,
+            "name": "DUTY",
+            "odds": 3.6,
+            "p_win": 0.24450036132642378,
+            "p_top3": 0.56015,
+            "p_top5": 0.8111,
+            "system_rank": 6
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "chaumiere-de-pre",
+            "number": 5,
+            "name": "CHAUMIERE DE PRE",
+            "odds": 3.2,
+            "p_win": 0.27780764015329523,
+            "p_top3": 0.59365,
+            "p_top5": 0.83165,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "duty",
+            "number": 1,
+            "name": "DUTY",
+            "odds": 3.6,
+            "p_win": 0.24450036132642378,
+            "p_top3": 0.56015,
+            "p_top5": 0.8111,
+            "system_rank": 6
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "STAR OF ARTABAN",
+      "horse_id": "star-of-artaban"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "RETIRO",
+      "horse_id": "retiro"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "CHAUMIERE DE PRE",
+      "horse_id": "chaumiere-de-pre"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "SHIAWASE",
+      "horse_id": "shiawase"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "MOHYRA",
+      "horse_id": "mohyra"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "DUTY",
+      "horse_id": "duty"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "GRECIAN STAR",
+      "horse_id": "grecian-star"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "STAR OF ARTABAN",
+      "score": 7.3999
+    },
+    {
+      "numero": 2,
+      "cheval": "RETIRO",
+      "score": 7.2797
+    },
+    {
+      "numero": 5,
+      "cheval": "CHAUMIERE DE PRE",
+      "score": 6.2588
+    },
+    {
+      "numero": 4,
+      "cheval": "SHIAWASE",
+      "score": 5.7499
+    },
+    {
+      "numero": 7,
+      "cheval": "MOHYRA",
+      "score": 5.2651
+    },
+    {
+      "numero": 1,
+      "cheval": "DUTY",
+      "score": 5.1765
+    },
+    {
+      "numero": 3,
+      "cheval": "GRECIAN STAR",
+      "score": 4.9705
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.2296,
+      "entropie_norm": 0.824,
+      "p_favori": 0.2778,
+      "ratio_1_2": 1.1362
+    },
+    "p_gagnant_dans_selection": 0.911,
+    "nb_attendu_dans_top5": 3.699,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.999,
+      "3": 0.9564,
+      "4": 0.63,
+      "5": 0.114
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T17:21:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "CHAUMIERE DE PRE",
+        "cote": 3.2,
+        "p_gagne": 0.2778,
+        "p_top3": 0.5937,
+        "p_top5": 0.8317,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "DUTY",
+        "cote": 3.6,
+        "p_gagne": 0.2445,
+        "p_top3": 0.5602,
+        "p_top5": 0.8111,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 2,
+        "cheval": "RETIRO",
+        "cote": 5.8,
+        "p_gagne": 0.1458,
+        "p_top3": 0.4395,
+        "p_top5": 0.7109,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "SHIAWASE",
+        "cote": 6.0,
+        "p_gagne": 0.1405,
+        "p_top3": 0.4304,
+        "p_top5": 0.7067,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "STAR OF ARTABAN",
+        "cote": 8.0,
+        "p_gagne": 0.1029,
+        "p_top3": 0.3686,
+        "p_top5": 0.6388,
+        "rang_systeme": 1
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R4C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-08T23:50:54.171361+00:00"
+}
