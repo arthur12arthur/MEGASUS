@@ -1,0 +1,1517 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-chantilly-r3c1",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T10:42:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DE HAMEAU LA CHAUSSEE",
+    "distance_m": 1300,
+    "terrain": null,
+    "prize": 25600.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T09:45:22.009960+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "balakirev",
+        "name": "BALAKIREV",
+        "number": 1,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.3,
+        "delta": 0.06451612903225798,
+        "implied_shift": 0.019550342130987275,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ikotofetsy",
+        "name": "IKOTOFETSY",
+        "number": 2,
+        "odds_pdf": 32.0,
+        "odds_latest": 31.0,
+        "delta": -0.03125,
+        "implied_shift": -0.0010080645161290314,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "taxi-rose",
+        "name": "TAXI ROSE",
+        "number": 3,
+        "odds_pdf": 8.9,
+        "odds_latest": 9.9,
+        "delta": 0.11235955056179775,
+        "implied_shift": 0.011349449551696741,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "wadi",
+        "name": "WADI",
+        "number": 4,
+        "odds_pdf": 10.0,
+        "odds_latest": 9.6,
+        "delta": -0.040000000000000036,
+        "implied_shift": -0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pas-dansant",
+        "name": "PAS DANSANT",
+        "number": 5,
+        "odds_pdf": 8.6,
+        "odds_latest": 8.2,
+        "delta": -0.046511627906976785,
+        "implied_shift": -0.005672149744753274,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bourgoin",
+        "name": "BOURGOIN",
+        "number": 6,
+        "odds_pdf": 6.8,
+        "odds_latest": 6.6,
+        "delta": -0.02941176470588238,
+        "implied_shift": -0.00445632798573975,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pen-and-sword",
+        "name": "PEN AND SWORD",
+        "number": 7,
+        "odds_pdf": 20.0,
+        "odds_latest": 21.0,
+        "delta": 0.05,
+        "implied_shift": 0.0023809523809523864,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sayville",
+        "name": "SAYVILLE",
+        "number": 8,
+        "odds_pdf": 4.3,
+        "odds_latest": 4.1,
+        "delta": -0.046511627906976785,
+        "implied_shift": -0.011344299489506549,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "charming-zel",
+        "name": "CHARMING ZEL",
+        "number": 9,
+        "odds_pdf": 14.0,
+        "odds_latest": 14.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "balakirev",
+      "ikotofetsy",
+      "taxi-rose",
+      "wadi",
+      "pas-dansant",
+      "bourgoin",
+      "pen-and-sword",
+      "sayville",
+      "charming-zel"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "balakirev",
+        "name": "BALAKIREV",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.652834473277158,
+          "forme": 7.508474576271185,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.7093,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sayville",
+        "name": "SAYVILLE",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.381247802832554,
+          "forme": 7.470149253731344,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5404,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "taxi-rose",
+        "name": "TAXI ROSE",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.346063374032472,
+          "forme": 5.591836734693877,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.6942,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "charming-zel",
+        "name": "CHARMING ZEL",
+        "number": 9,
+        "dimensions": {
+          "historique": 9.292797887734501,
+          "forme": 4.591836734693877,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.2244,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pas-dansant",
+        "name": "PAS DANSANT",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.333333333333334,
+          "forme": 5.3731343283582085,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0308,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bourgoin",
+        "name": "BOURGOIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.4050042372277245,
+          "forme": 4.5820895522388065,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1629,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "wadi",
+        "name": "WADI",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.205411633618941,
+          "forme": 3.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5914,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pen-and-sword",
+        "name": "PEN AND SWORD",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.154489040174828,
+          "forme": 4.313432835820895,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3444,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ikotofetsy",
+        "name": "IKOTOFETSY",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.69948206993844,
+          "forme": 1.1343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6908,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "balakirev",
+      "sayville",
+      "taxi-rose",
+      "charming-zel",
+      "pas-dansant",
+      "bourgoin",
+      "wadi",
+      "pen-and-sword",
+      "ikotofetsy"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "balakirev": {
+          "horse_id": "balakirev",
+          "name": "BALAKIREV",
+          "p_win": 0.23688,
+          "p_top3": 0.62894,
+          "p_top5": 0.87722,
+          "expected_position": 3.1052,
+          "position_distribution": {
+            "1": 0.23688,
+            "2": 0.21268,
+            "3": 0.17938,
+            "4": 0.14428,
+            "5": 0.104,
+            "6": 0.07084,
+            "7": 0.0353,
+            "8": 0.01416,
+            "9": 0.00248
+          }
+        },
+        "ikotofetsy": {
+          "horse_id": "ikotofetsy",
+          "name": "IKOTOFETSY",
+          "p_win": 0.01898,
+          "p_top3": 0.07024,
+          "p_top5": 0.15126,
+          "expected_position": 7.6063,
+          "position_distribution": {
+            "1": 0.01898,
+            "2": 0.02316,
+            "3": 0.0281,
+            "4": 0.0351,
+            "5": 0.04592,
+            "6": 0.06414,
+            "7": 0.09606,
+            "8": 0.16738,
+            "9": 0.52116
+          }
+        },
+        "taxi-rose": {
+          "horse_id": "taxi-rose",
+          "name": "TAXI ROSE",
+          "p_win": 0.14188,
+          "p_top3": 0.43808,
+          "p_top5": 0.72992,
+          "expected_position": 4.0358,
+          "position_distribution": {
+            "1": 0.14188,
+            "2": 0.1468,
+            "3": 0.1494,
+            "4": 0.15118,
+            "5": 0.14066,
+            "6": 0.12128,
+            "7": 0.0873,
+            "8": 0.04818,
+            "9": 0.01332
+          }
+        },
+        "wadi": {
+          "horse_id": "wadi",
+          "name": "WADI",
+          "p_win": 0.04826,
+          "p_top3": 0.17458,
+          "p_top5": 0.35322,
+          "expected_position": 6.076,
+          "position_distribution": {
+            "1": 0.04826,
+            "2": 0.05784,
+            "3": 0.06848,
+            "4": 0.07902,
+            "5": 0.09962,
+            "6": 0.12864,
+            "7": 0.16644,
+            "8": 0.20978,
+            "9": 0.14192
+          }
+        },
+        "pas-dansant": {
+          "horse_id": "pas-dansant",
+          "name": "PAS DANSANT",
+          "p_win": 0.1036,
+          "p_top3": 0.33758,
+          "p_top5": 0.61278,
+          "expected_position": 4.6591,
+          "position_distribution": {
+            "1": 0.1036,
+            "2": 0.11146,
+            "3": 0.12252,
+            "4": 0.13336,
+            "5": 0.14184,
+            "6": 0.13948,
+            "7": 0.1282,
+            "8": 0.08776,
+            "9": 0.03178
+          }
+        },
+        "bourgoin": {
+          "horse_id": "bourgoin",
+          "name": "BOURGOIN",
+          "p_win": 0.0693,
+          "p_top3": 0.23036,
+          "p_top5": 0.44932,
+          "expected_position": 5.5071,
+          "position_distribution": {
+            "1": 0.0693,
+            "2": 0.07428,
+            "3": 0.08678,
+            "4": 0.09834,
+            "5": 0.12062,
+            "6": 0.1459,
+            "7": 0.16504,
+            "8": 0.15586,
+            "9": 0.08388
+          }
+        },
+        "pen-and-sword": {
+          "horse_id": "pen-and-sword",
+          "name": "PEN AND SWORD",
+          "p_win": 0.04454,
+          "p_top3": 0.15702,
+          "p_top5": 0.32126,
+          "expected_position": 6.2915,
+          "position_distribution": {
+            "1": 0.04454,
+            "2": 0.05112,
+            "3": 0.06136,
+            "4": 0.07362,
+            "5": 0.09062,
+            "6": 0.11586,
+            "7": 0.16122,
+            "8": 0.22556,
+            "9": 0.1761
+          }
+        },
+        "sayville": {
+          "horse_id": "sayville",
+          "name": "SAYVILLE",
+          "p_win": 0.22182,
+          "p_top3": 0.59846,
+          "p_top5": 0.85826,
+          "expected_position": 3.2426,
+          "position_distribution": {
+            "1": 0.22182,
+            "2": 0.20072,
+            "3": 0.17592,
+            "4": 0.14648,
+            "5": 0.11332,
+            "6": 0.0771,
+            "7": 0.04402,
+            "8": 0.01722,
+            "9": 0.0034
+          }
+        },
+        "charming-zel": {
+          "horse_id": "charming-zel",
+          "name": "CHARMING ZEL",
+          "p_win": 0.11474,
+          "p_top3": 0.36474,
+          "p_top5": 0.64676,
+          "expected_position": 4.4762,
+          "position_distribution": {
+            "1": 0.11474,
+            "2": 0.12194,
+            "3": 0.12806,
+            "4": 0.13862,
+            "5": 0.1434,
+            "6": 0.13676,
+            "7": 0.11642,
+            "8": 0.0741,
+            "9": 0.02596
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "balakirev",
+          "sayville",
+          "taxi-rose"
+        ],
+        "23": [
+          "balakirev",
+          "sayville",
+          "taxi-rose"
+        ],
+        "37": [
+          "balakirev",
+          "sayville",
+          "taxi-rose"
+        ],
+        "51": [
+          "balakirev",
+          "sayville",
+          "taxi-rose"
+        ],
+        "73": [
+          "balakirev",
+          "sayville",
+          "taxi-rose"
+        ]
+      },
+      "reference_top": [
+        "balakirev",
+        "sayville",
+        "taxi-rose"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "balakirev": 10.0,
+        "sayville": 5.0,
+        "taxi-rose": 0.0
+      },
+      "order": [
+        "balakirev",
+        "sayville",
+        "taxi-rose"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "balakirev": 8.0,
+        "sayville": 7.0,
+        "taxi-rose": 6.0,
+        "charming-zel": 5.0,
+        "pas-dansant": 4.0,
+        "bourgoin": 3.0,
+        "wadi": 2.0,
+        "pen-and-sword": 1.0,
+        "ikotofetsy": 0.0
+      },
+      "order": [
+        "balakirev",
+        "sayville",
+        "taxi-rose",
+        "charming-zel",
+        "pas-dansant",
+        "bourgoin",
+        "wadi",
+        "pen-and-sword",
+        "ikotofetsy"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "balakirev",
+        "sayville",
+        "taxi-rose",
+        "charming-zel",
+        "pas-dansant",
+        "bourgoin",
+        "wadi",
+        "pen-and-sword",
+        "ikotofetsy"
+      ],
+      "copeland": {
+        "balakirev": 8.0,
+        "sayville": 6.0,
+        "taxi-rose": 4.0,
+        "charming-zel": 2.0,
+        "pas-dansant": 0.0,
+        "bourgoin": -2.0,
+        "wadi": -4.0,
+        "pen-and-sword": -6.0,
+        "ikotofetsy": -8.0
+      },
+      "normalized": {
+        "balakirev": 1.0,
+        "sayville": 0.875,
+        "taxi-rose": 0.75,
+        "charming-zel": 0.625,
+        "pas-dansant": 0.5,
+        "bourgoin": 0.375,
+        "wadi": 0.25,
+        "pen-and-sword": 0.125,
+        "ikotofetsy": 0.0
+      },
+      "mean_rank": {
+        "balakirev": 0.0,
+        "sayville": 1.0,
+        "taxi-rose": 2.0,
+        "charming-zel": 3.0,
+        "pas-dansant": 4.0,
+        "bourgoin": 5.0,
+        "wadi": 6.0,
+        "pen-and-sword": 7.0,
+        "ikotofetsy": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "balakirev",
+        "name": "BALAKIREV",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ikotofetsy",
+        "name": "IKOTOFETSY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "taxi-rose",
+        "name": "TAXI ROSE",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "wadi",
+        "name": "WADI",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pas-dansant",
+        "name": "PAS DANSANT",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bourgoin",
+        "name": "BOURGOIN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pen-and-sword",
+        "name": "PEN AND SWORD",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sayville",
+        "name": "SAYVILLE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "charming-zel",
+        "name": "CHARMING ZEL",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "taxi-rose",
+      "charming-zel"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [
+          "bourgoin"
+        ],
+        "coverage": 0.111,
+        "usable": false,
+        "note": "couverture insuffisante (11%)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "balakirev",
+          "taxi-rose",
+          "bourgoin",
+          "pen-and-sword",
+          "pas-dansant",
+          "ikotofetsy",
+          "wadi",
+          "sayville",
+          "charming-zel"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:45:18.181511+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "balakirev": 0.257486,
+      "ikotofetsy": 0.02741,
+      "taxi-rose": 0.085829,
+      "wadi": 0.088511,
+      "pas-dansant": 0.103622,
+      "bourgoin": 0.128743,
+      "pen-and-sword": 0.040462,
+      "sayville": 0.207245,
+      "charming-zel": 0.060693
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "balakirev",
+      "sayville",
+      "taxi-rose",
+      "charming-zel",
+      "pas-dansant"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.753,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8448,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · BALAKIREV : aptitude",
+      "n°2 · IKOTOFETSY : aptitude",
+      "n°3 · TAXI ROSE : aptitude",
+      "n°4 · WADI : aptitude",
+      "n°5 · PAS DANSANT : aptitude",
+      "n°6 · BOURGOIN : aptitude",
+      "n°7 · PEN AND SWORD : aptitude",
+      "n°8 · SAYVILLE : aptitude",
+      "n°9 · CHARMING ZEL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.17 (saturé à 2.0) → 0.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-08T10:42:00+00:00",
+    "betting_close": "2026-12-08T10:32:00+00:00",
+    "race_started": false,
+    "now": "2026-12-08T09:45:22.043522+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 46.63,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T10:42:00+00:00",
+      "start_paris": "2026-12-08T11:42:00+01:00",
+      "close_lonab": "2026-12-08T10:32:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "balakirev",
+          "number": 1,
+          "name": "BALAKIREV",
+          "odds": 3.3,
+          "p_win": 0.2714527388390004,
+          "p_top3": 0.56155,
+          "p_top5": 0.78855,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "sayville",
+          "number": 8,
+          "name": "SAYVILLE",
+          "odds": 4.1,
+          "p_win": 0.214524726532483,
+          "p_top3": 0.498,
+          "p_top5": 0.746,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "balakirev",
+          "number": 1,
+          "name": "BALAKIREV",
+          "odds": 3.3,
+          "p_win": 0.2714527388390004,
+          "p_top3": 0.56155,
+          "p_top5": 0.78855,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "sayville",
+          "number": 8,
+          "name": "SAYVILLE",
+          "odds": 4.1,
+          "p_win": 0.214524726532483,
+          "p_top3": 0.498,
+          "p_top5": 0.746,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "balakirev",
+        "number": 1,
+        "name": "BALAKIREV",
+        "odds": 3.3,
+        "p_win": 0.2714527388390004,
+        "p_top3": 0.56155,
+        "p_top5": 0.78855,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "sayville",
+        "number": 8,
+        "name": "SAYVILLE",
+        "odds": 4.1,
+        "p_win": 0.214524726532483,
+        "p_top3": 0.498,
+        "p_top5": 0.746,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "bourgoin",
+        "number": 6,
+        "name": "BOURGOIN",
+        "odds": 6.6,
+        "p_win": 0.1280228241995237,
+        "p_top3": 0.3915,
+        "p_top5": 0.63485,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "pas-dansant",
+        "number": 5,
+        "name": "PAS DANSANT",
+        "odds": 8.2,
+        "p_win": 0.10117437557927164,
+        "p_top3": 0.3371,
+        "p_top5": 0.57605,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "wadi",
+        "number": 4,
+        "name": "WADI",
+        "odds": 9.6,
+        "p_win": 0.08527901881110213,
+        "p_top3": 0.31275,
+        "p_top5": 0.54865,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "balakirev",
+            "number": 1,
+            "name": "BALAKIREV",
+            "odds": 3.3,
+            "p_win": 0.2714527388390004,
+            "p_top3": 0.56155,
+            "p_top5": 0.78855,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "sayville",
+            "number": 8,
+            "name": "SAYVILLE",
+            "odds": 4.1,
+            "p_win": 0.214524726532483,
+            "p_top3": 0.498,
+            "p_top5": 0.746,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "balakirev",
+            "number": 1,
+            "name": "BALAKIREV",
+            "odds": 3.3,
+            "p_win": 0.2714527388390004,
+            "p_top3": 0.56155,
+            "p_top5": 0.78855,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "sayville",
+            "number": 8,
+            "name": "SAYVILLE",
+            "odds": 4.1,
+            "p_win": 0.214524726532483,
+            "p_top3": 0.498,
+            "p_top5": 0.746,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "BALAKIREV",
+      "horse_id": "balakirev"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "SAYVILLE",
+      "horse_id": "sayville"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "TAXI ROSE",
+      "horse_id": "taxi-rose"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "CHARMING ZEL",
+      "horse_id": "charming-zel"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "PAS DANSANT",
+      "horse_id": "pas-dansant"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "BOURGOIN",
+      "horse_id": "bourgoin"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "WADI",
+      "horse_id": "wadi"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "PEN AND SWORD",
+      "horse_id": "pen-and-sword"
+    },
+    {
+      "rang": 9,
+      "numero": 2,
+      "cheval": "IKOTOFETSY",
+      "horse_id": "ikotofetsy"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "BALAKIREV",
+      "score": 8.7093
+    },
+    {
+      "numero": 8,
+      "cheval": "SAYVILLE",
+      "score": 8.5404
+    },
+    {
+      "numero": 3,
+      "cheval": "TAXI ROSE",
+      "score": 7.6942
+    },
+    {
+      "numero": 9,
+      "cheval": "CHARMING ZEL",
+      "score": 7.2244
+    },
+    {
+      "numero": 5,
+      "cheval": "PAS DANSANT",
+      "score": 7.0308
+    },
+    {
+      "numero": 6,
+      "cheval": "BOURGOIN",
+      "score": 6.1629
+    },
+    {
+      "numero": 4,
+      "cheval": "WADI",
+      "score": 5.5914
+    },
+    {
+      "numero": 7,
+      "cheval": "PEN AND SWORD",
+      "score": 5.3444
+    },
+    {
+      "numero": 2,
+      "cheval": "IKOTOFETSY",
+      "score": 3.6908
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 6.0415,
+      "entropie_norm": 0.8955,
+      "p_favori": 0.2715,
+      "ratio_1_2": 1.2654
+    },
+    "p_gagnant_dans_selection": 0.7973,
+    "nb_attendu_dans_top5": 3.294,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9945,
+      "3": 0.8662,
+      "4": 0.3931,
+      "5": 0.0403
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T09:30:40+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "87 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "BALAKIREV",
+        "cote": 3.3,
+        "p_gagne": 0.2715,
+        "p_top3": 0.5615,
+        "p_top5": 0.7885,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "SAYVILLE",
+        "cote": 4.1,
+        "p_gagne": 0.2145,
+        "p_top3": 0.498,
+        "p_top5": 0.746,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "BOURGOIN",
+        "cote": 6.6,
+        "p_gagne": 0.128,
+        "p_top3": 0.3915,
+        "p_top5": 0.6349,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 5,
+        "cheval": "PAS DANSANT",
+        "cote": 8.2,
+        "p_gagne": 0.1012,
+        "p_top3": 0.3371,
+        "p_top5": 0.576,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 4,
+        "cheval": "WADI",
+        "cote": 9.6,
+        "p_gagne": 0.0853,
+        "p_top3": 0.3127,
+        "p_top5": 0.5486,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R3C1",
+  "stored_at": "2026-12-08T09:45:22.055311+00:00"
+}
