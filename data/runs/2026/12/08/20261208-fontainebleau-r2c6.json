@@ -1,0 +1,1227 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-fontainebleau-r2c6",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "FONTAINEBLEAU",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T12:41:00+00:00",
+    "race_number": 6,
+    "name": "PRIX DES LIEVRES",
+    "distance_m": 3600,
+    "terrain": null,
+    "prize": 28000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T11:20:39.167584+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "miss-de-balgo",
+        "name": "MISS DE BALGO",
+        "number": 1,
+        "odds_pdf": 16.0,
+        "odds_latest": 18.0,
+        "delta": 0.125,
+        "implied_shift": 0.0069444444444444475,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "volika-jelois",
+        "name": "VOLIKA JELOIS",
+        "number": 2,
+        "odds_pdf": 17.0,
+        "odds_latest": 20.0,
+        "delta": 0.17647058823529413,
+        "implied_shift": 0.008823529411764702,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nadurra",
+        "name": "NADURRA",
+        "number": 3,
+        "odds_pdf": 5.4,
+        "odds_latest": 4.7,
+        "delta": -0.12962962962962965,
+        "implied_shift": -0.027580772261623338,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sautern-de-houelle",
+        "name": "SAUTERN DE HOUELLE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "joyeuse-blue",
+        "name": "JOYEUSE BLUE",
+        "number": 5,
+        "odds_pdf": 2.8,
+        "odds_latest": 2.8,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lunarosa",
+        "name": "LUNAROSA",
+        "number": 6,
+        "odds_pdf": 2.9,
+        "odds_latest": 3.0,
+        "delta": 0.03448275862068969,
+        "implied_shift": 0.01149425287356326,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "monnaie-courante",
+        "name": "MONNAIE COURANTE",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "just-happy",
+        "name": "JUST HAPPY",
+        "number": 8,
+        "odds_pdf": 5.5,
+        "odds_latest": 5.7,
+        "delta": 0.0363636363636364,
+        "implied_shift": 0.006379585326953763,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "sautern-de-houelle",
+      "monnaie-courante"
+    ],
+    "warnings": [
+      "SAUTERN DE HOUELLE (sautern-de-houelle) : aucune cote récente disponible",
+      "MONNAIE COURANTE (monnaie-courante) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "miss-de-balgo",
+      "volika-jelois",
+      "nadurra",
+      "joyeuse-blue",
+      "lunarosa",
+      "just-happy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lunarosa",
+        "name": "LUNAROSA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.871531827367384,
+          "forme": 5.671641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.1134,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "joyeuse-blue",
+        "name": "JOYEUSE BLUE",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.881982841730062,
+          "forme": 4.8955223880597005,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0504,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nadurra",
+        "name": "NADURRA",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.474223646490357,
+          "forme": 3.5522388059701493,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.8325,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "just-happy",
+        "name": "JUST HAPPY",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.666666666666668,
+          "forme": 4.014925373134329,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.5566,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "volika-jelois",
+        "name": "VOLIKA JELOIS",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.04569590885812,
+          "forme": 4.313432835820895,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3206,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-de-balgo",
+        "name": "MISS DE BALGO",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.001092814301755,
+          "forme": 3.626865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.8444,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lunarosa",
+      "joyeuse-blue",
+      "nadurra",
+      "just-happy",
+      "volika-jelois",
+      "miss-de-balgo"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "miss-de-balgo": {
+          "horse_id": "miss-de-balgo",
+          "name": "MISS DE BALGO",
+          "p_win": 0.05166,
+          "p_top3": 0.21218,
+          "p_top5": 0.52424,
+          "expected_position": 4.7566,
+          "position_distribution": {
+            "1": 0.05166,
+            "2": 0.06846,
+            "3": 0.09206,
+            "4": 0.123,
+            "5": 0.18906,
+            "6": 0.47576
+          }
+        },
+        "volika-jelois": {
+          "horse_id": "volika-jelois",
+          "name": "VOLIKA JELOIS",
+          "p_win": 0.10488,
+          "p_top3": 0.41318,
+          "p_top5": 0.82626,
+          "expected_position": 3.8034,
+          "position_distribution": {
+            "1": 0.10488,
+            "2": 0.14026,
+            "3": 0.16804,
+            "4": 0.19398,
+            "5": 0.2191,
+            "6": 0.17374
+          }
+        },
+        "nadurra": {
+          "horse_id": "nadurra",
+          "name": "NADURRA",
+          "p_win": 0.13744,
+          "p_top3": 0.5003,
+          "p_top5": 0.88958,
+          "expected_position": 3.4633,
+          "position_distribution": {
+            "1": 0.13744,
+            "2": 0.16918,
+            "3": 0.19368,
+            "4": 0.20246,
+            "5": 0.18682,
+            "6": 0.11042
+          }
+        },
+        "joyeuse-blue": {
+          "horse_id": "joyeuse-blue",
+          "name": "JOYEUSE BLUE",
+          "p_win": 0.15052,
+          "p_top3": 0.54596,
+          "p_top5": 0.90958,
+          "expected_position": 3.3115,
+          "position_distribution": {
+            "1": 0.15052,
+            "2": 0.18908,
+            "3": 0.20636,
+            "4": 0.19684,
+            "5": 0.16678,
+            "6": 0.09042
+          }
+        },
+        "lunarosa": {
+          "horse_id": "lunarosa",
+          "name": "LUNAROSA",
+          "p_win": 0.43444,
+          "p_top3": 0.87844,
+          "p_top5": 0.99228,
+          "expected_position": 2.0203,
+          "position_distribution": {
+            "1": 0.43444,
+            "2": 0.27958,
+            "3": 0.16442,
+            "4": 0.08206,
+            "5": 0.03178,
+            "6": 0.00772
+          }
+        },
+        "just-happy": {
+          "horse_id": "just-happy",
+          "name": "JUST HAPPY",
+          "p_win": 0.12106,
+          "p_top3": 0.44994,
+          "p_top5": 0.85806,
+          "expected_position": 3.6448,
+          "position_distribution": {
+            "1": 0.12106,
+            "2": 0.15344,
+            "3": 0.17544,
+            "4": 0.20166,
+            "5": 0.20646,
+            "6": 0.14194
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lunarosa",
+          "joyeuse-blue",
+          "nadurra"
+        ],
+        "23": [
+          "lunarosa",
+          "joyeuse-blue",
+          "nadurra"
+        ],
+        "37": [
+          "lunarosa",
+          "joyeuse-blue",
+          "nadurra"
+        ],
+        "51": [
+          "lunarosa",
+          "joyeuse-blue",
+          "nadurra"
+        ],
+        "73": [
+          "lunarosa",
+          "joyeuse-blue",
+          "nadurra"
+        ]
+      },
+      "reference_top": [
+        "joyeuse-blue",
+        "lunarosa",
+        "nadurra"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lunarosa": 10.0,
+        "joyeuse-blue": 5.0,
+        "nadurra": 0.0
+      },
+      "order": [
+        "lunarosa",
+        "joyeuse-blue",
+        "nadurra"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lunarosa": 5.0,
+        "joyeuse-blue": 4.0,
+        "nadurra": 3.0,
+        "just-happy": 2.0,
+        "volika-jelois": 1.0,
+        "miss-de-balgo": 0.0
+      },
+      "order": [
+        "lunarosa",
+        "joyeuse-blue",
+        "nadurra",
+        "just-happy",
+        "volika-jelois",
+        "miss-de-balgo"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lunarosa",
+        "joyeuse-blue",
+        "nadurra",
+        "just-happy",
+        "volika-jelois",
+        "miss-de-balgo"
+      ],
+      "copeland": {
+        "lunarosa": 5.0,
+        "joyeuse-blue": 3.0,
+        "nadurra": 1.0,
+        "just-happy": -1.0,
+        "volika-jelois": -3.0,
+        "miss-de-balgo": -5.0
+      },
+      "normalized": {
+        "lunarosa": 1.0,
+        "joyeuse-blue": 0.8,
+        "nadurra": 0.6,
+        "just-happy": 0.4,
+        "volika-jelois": 0.2,
+        "miss-de-balgo": 0.0
+      },
+      "mean_rank": {
+        "lunarosa": 0.0,
+        "joyeuse-blue": 1.0,
+        "nadurra": 2.0,
+        "just-happy": 3.0,
+        "volika-jelois": 4.0,
+        "miss-de-balgo": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "miss-de-balgo",
+        "name": "MISS DE BALGO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "volika-jelois",
+        "name": "VOLIKA JELOIS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nadurra",
+        "name": "NADURRA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "joyeuse-blue",
+        "name": "JOYEUSE BLUE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lunarosa",
+        "name": "LUNAROSA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "just-happy",
+        "name": "JUST HAPPY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lunarosa",
+          "joyeuse-blue",
+          "nadurra",
+          "just-happy",
+          "miss-de-balgo",
+          "volika-jelois"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:35.143329+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "miss-de-balgo": 0.046913,
+      "volika-jelois": 0.042221,
+      "nadurra": 0.179665,
+      "joyeuse-blue": 0.301581,
+      "lunarosa": 0.281475,
+      "just-happy": 0.148145
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lunarosa",
+      "joyeuse-blue",
+      "nadurra",
+      "just-happy",
+      "volika-jelois"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · MISS DE BALGO : aptitude",
+      "n°2 · VOLIKA JELOIS : aptitude",
+      "n°3 · NADURRA : aptitude",
+      "n°5 · JOYEUSE BLUE : aptitude",
+      "n°6 · LUNAROSA : aptitude",
+      "n°8 · JUST HAPPY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.06 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-08T12:41:00+00:00",
+    "betting_close": "2026-12-08T12:31:00+00:00",
+    "race_started": false,
+    "now": "2026-12-08T11:20:39.189262+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 70.35,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T12:41:00+00:00",
+      "start_paris": "2026-12-08T13:41:00+01:00",
+      "close_lonab": "2026-12-08T12:31:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "joyeuse-blue",
+          "number": 5,
+          "name": "JOYEUSE BLUE",
+          "odds": 2.8,
+          "p_win": 0.31128803822025586,
+          "p_top3": 0.6993,
+          "p_top5": 0.9518,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "lunarosa",
+          "number": 6,
+          "name": "LUNAROSA",
+          "odds": 3.0,
+          "p_win": 0.2888506235355595,
+          "p_top3": 0.68125,
+          "p_top5": 0.9497,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "joyeuse-blue",
+          "number": 5,
+          "name": "JOYEUSE BLUE",
+          "odds": 2.8,
+          "p_win": 0.31128803822025586,
+          "p_top3": 0.6993,
+          "p_top5": 0.9518,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "lunarosa",
+          "number": 6,
+          "name": "LUNAROSA",
+          "odds": 3.0,
+          "p_win": 0.2888506235355595,
+          "p_top3": 0.68125,
+          "p_top5": 0.9497,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "joyeuse-blue",
+        "number": 5,
+        "name": "JOYEUSE BLUE",
+        "odds": 2.8,
+        "p_win": 0.31128803822025586,
+        "p_top3": 0.6993,
+        "p_top5": 0.9518,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "lunarosa",
+        "number": 6,
+        "name": "LUNAROSA",
+        "odds": 3.0,
+        "p_win": 0.2888506235355595,
+        "p_top3": 0.68125,
+        "p_top5": 0.9497,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "nadurra",
+        "number": 3,
+        "name": "NADURRA",
+        "odds": 4.7,
+        "p_win": 0.1775252686384466,
+        "p_top3": 0.56075,
+        "p_top5": 0.90555,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "just-happy",
+        "number": 8,
+        "name": "JUST HAPPY",
+        "odds": 5.7,
+        "p_win": 0.1440193279049334,
+        "p_top3": 0.5195,
+        "p_top5": 0.881,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "miss-de-balgo",
+        "number": 1,
+        "name": "MISS DE BALGO",
+        "odds": 18.0,
+        "p_win": 0.04139271455544429,
+        "p_top3": 0.27525,
+        "p_top5": 0.66595,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "joyeuse-blue",
+            "number": 5,
+            "name": "JOYEUSE BLUE",
+            "odds": 2.8,
+            "p_win": 0.31128803822025586,
+            "p_top3": 0.6993,
+            "p_top5": 0.9518,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "lunarosa",
+            "number": 6,
+            "name": "LUNAROSA",
+            "odds": 3.0,
+            "p_win": 0.2888506235355595,
+            "p_top3": 0.68125,
+            "p_top5": 0.9497,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "joyeuse-blue",
+            "number": 5,
+            "name": "JOYEUSE BLUE",
+            "odds": 2.8,
+            "p_win": 0.31128803822025586,
+            "p_top3": 0.6993,
+            "p_top5": 0.9518,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "lunarosa",
+            "number": 6,
+            "name": "LUNAROSA",
+            "odds": 3.0,
+            "p_win": 0.2888506235355595,
+            "p_top3": 0.68125,
+            "p_top5": 0.9497,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "LUNAROSA",
+      "horse_id": "lunarosa"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "JOYEUSE BLUE",
+      "horse_id": "joyeuse-blue"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "NADURRA",
+      "horse_id": "nadurra"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "JUST HAPPY",
+      "horse_id": "just-happy"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "VOLIKA JELOIS",
+      "horse_id": "volika-jelois"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "MISS DE BALGO",
+      "horse_id": "miss-de-balgo"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "LUNAROSA",
+      "score": 8.1134
+    },
+    {
+      "numero": 5,
+      "cheval": "JOYEUSE BLUE",
+      "score": 6.0504
+    },
+    {
+      "numero": 3,
+      "cheval": "NADURRA",
+      "score": 5.8325
+    },
+    {
+      "numero": 8,
+      "cheval": "JUST HAPPY",
+      "score": 5.5566
+    },
+    {
+      "numero": 2,
+      "cheval": "VOLIKA JELOIS",
+      "score": 5.3206
+    },
+    {
+      "numero": 1,
+      "cheval": "MISS DE BALGO",
+      "score": 3.8444
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.2432,
+      "entropie_norm": 0.8715,
+      "p_favori": 0.3113,
+      "ratio_1_2": 1.0777
+    },
+    "p_gagnant_dans_selection": 0.9617,
+    "nb_attendu_dans_top5": 4.354,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.354
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T11:15:17+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "JOYEUSE BLUE",
+        "cote": 2.8,
+        "p_gagne": 0.3113,
+        "p_top3": 0.6993,
+        "p_top5": 0.9518,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "LUNAROSA",
+        "cote": 3.0,
+        "p_gagne": 0.2889,
+        "p_top3": 0.6813,
+        "p_top5": 0.9497,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "NADURRA",
+        "cote": 4.7,
+        "p_gagne": 0.1775,
+        "p_top3": 0.5607,
+        "p_top5": 0.9055,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 8,
+        "cheval": "JUST HAPPY",
+        "cote": 5.7,
+        "p_gagne": 0.144,
+        "p_top3": 0.5195,
+        "p_top5": 0.881,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "MISS DE BALGO",
+        "cote": 18.0,
+        "p_gagne": 0.0414,
+        "p_top3": 0.2752,
+        "p_top5": 0.666,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R2C6",
+  "stored_at": "2026-12-08T11:20:39.195240+00:00"
+}
