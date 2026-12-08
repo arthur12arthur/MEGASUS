@@ -1,0 +1,1509 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-fontainebleau-r2c8",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "FONTAINEBLEAU",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T13:41:00+00:00",
+    "race_number": 8,
+    "name": "PRIX COLONEL BEAUJEAN - CHALLENGE DE L'OBSTACLE EQUINAXY",
+    "distance_m": 4600,
+    "terrain": null,
+    "prize": 24000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T12:50:07.250898+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "elcond-or-forlonge",
+        "name": "ELCOND'OR FORLONGE",
+        "number": 1,
+        "odds_pdf": 8.1,
+        "odds_latest": 8.5,
+        "delta": 0.04938271604938276,
+        "implied_shift": 0.005809731299927387,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "girolle-de-sivola",
+        "name": "GIROLLE DE SIVOLA",
+        "number": 2,
+        "odds_pdf": 6.7,
+        "odds_latest": 5.6,
+        "delta": -0.16417910447761203,
+        "implied_shift": -0.029317697228145007,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "beau-charentais",
+        "name": "BEAU CHARENTAIS",
+        "number": 3,
+        "odds_pdf": 2.3,
+        "odds_latest": 2.4,
+        "delta": 0.04347826086956526,
+        "implied_shift": 0.018115942028985532,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "belabra",
+        "name": "BELABRA",
+        "number": 4,
+        "odds_pdf": 13.0,
+        "odds_latest": 13.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hillico-conti",
+        "name": "HILLICO CONTI",
+        "number": 5,
+        "odds_pdf": 9.0,
+        "odds_latest": 9.1,
+        "delta": 0.011111111111111072,
+        "implied_shift": 0.0012210012210012167,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "karmix",
+        "name": "KARMIX",
+        "number": 6,
+        "odds_pdf": 6.6,
+        "odds_latest": 6.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kushinda",
+        "name": "KUSHINDA",
+        "number": 7,
+        "odds_pdf": 18.0,
+        "odds_latest": 17.0,
+        "delta": -0.05555555555555555,
+        "implied_shift": -0.0032679738562091526,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kaldoum-du-rocher",
+        "name": "KALDOUM DU ROCHER",
+        "number": 8,
+        "odds_pdf": 29.0,
+        "odds_latest": 27.0,
+        "delta": -0.06896551724137931,
+        "implied_shift": -0.0025542784163473803,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "adsum",
+        "name": "ADSUM",
+        "number": 9,
+        "odds_pdf": 32.0,
+        "odds_latest": 29.0,
+        "delta": -0.09375,
+        "implied_shift": -0.0032327586206896547,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "elcond-or-forlonge",
+      "girolle-de-sivola",
+      "beau-charentais",
+      "belabra",
+      "hillico-conti",
+      "karmix",
+      "kushinda",
+      "kaldoum-du-rocher",
+      "adsum"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "beau-charentais",
+        "name": "BEAU CHARENTAIS",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.718535538289599,
+          "forme": 9.522388059701491,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.6364,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "girolle-de-sivola",
+        "name": "GIROLLE DE SIVOLA",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.706690162244762,
+          "forme": 5.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.0801,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "karmix",
+        "name": "KARMIX",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.105243813588813,
+          "forme": 6.029850746268656,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.6551,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "elcond-or-forlonge",
+        "name": "ELCOND'OR FORLONGE",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.937984496124031,
+          "forme": 4.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.983,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kushinda",
+        "name": "KUSHINDA",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.827437122037172,
+          "forme": 6.149253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.9622,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hillico-conti",
+        "name": "HILLICO CONTI",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.633011638447535,
+          "forme": 5.26865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.4805,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "adsum",
+        "name": "ADSUM",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.544611770765849,
+          "forme": 2.8507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.9983,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "belabra",
+        "name": "BELABRA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.409110394880023,
+          "forme": 2.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8383,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kaldoum-du-rocher",
+        "name": "KALDOUM DU ROCHER",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.042589542895928,
+          "forme": 3.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.6749,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "beau-charentais",
+      "girolle-de-sivola",
+      "karmix",
+      "elcond-or-forlonge",
+      "kushinda",
+      "hillico-conti",
+      "adsum",
+      "belabra",
+      "kaldoum-du-rocher"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "elcond-or-forlonge": {
+          "horse_id": "elcond-or-forlonge",
+          "name": "ELCOND'OR FORLONGE",
+          "p_win": 0.06832,
+          "p_top3": 0.26848,
+          "p_top5": 0.54758,
+          "expected_position": 5.0953,
+          "position_distribution": {
+            "1": 0.06832,
+            "2": 0.08866,
+            "3": 0.1115,
+            "4": 0.13312,
+            "5": 0.14598,
+            "6": 0.14588,
+            "7": 0.13508,
+            "8": 0.1112,
+            "9": 0.06026
+          }
+        },
+        "girolle-de-sivola": {
+          "horse_id": "girolle-de-sivola",
+          "name": "GIROLLE DE SIVOLA",
+          "p_win": 0.19538,
+          "p_top3": 0.61748,
+          "p_top5": 0.88388,
+          "expected_position": 3.1789,
+          "position_distribution": {
+            "1": 0.19538,
+            "2": 0.22222,
+            "3": 0.19988,
+            "4": 0.15692,
+            "5": 0.10948,
+            "6": 0.06636,
+            "7": 0.03428,
+            "8": 0.0131,
+            "9": 0.00238
+          }
+        },
+        "beau-charentais": {
+          "horse_id": "beau-charentais",
+          "name": "BEAU CHARENTAIS",
+          "p_win": 0.4188,
+          "p_top3": 0.85566,
+          "p_top5": 0.9794,
+          "expected_position": 2.1169,
+          "position_distribution": {
+            "1": 0.4188,
+            "2": 0.27598,
+            "3": 0.16088,
+            "4": 0.08516,
+            "5": 0.03858,
+            "6": 0.01524,
+            "7": 0.00448,
+            "8": 0.00078,
+            "9": 0.0001
+          }
+        },
+        "belabra": {
+          "horse_id": "belabra",
+          "name": "BELABRA",
+          "p_win": 0.03714,
+          "p_top3": 0.15488,
+          "p_top5": 0.3466,
+          "expected_position": 6.2052,
+          "position_distribution": {
+            "1": 0.03714,
+            "2": 0.05132,
+            "3": 0.06642,
+            "4": 0.08558,
+            "5": 0.10614,
+            "6": 0.12978,
+            "7": 0.15346,
+            "8": 0.19122,
+            "9": 0.17894
+          }
+        },
+        "hillico-conti": {
+          "horse_id": "hillico-conti",
+          "name": "HILLICO CONTI",
+          "p_win": 0.05296,
+          "p_top3": 0.2118,
+          "p_top5": 0.45566,
+          "expected_position": 5.584,
+          "position_distribution": {
+            "1": 0.05296,
+            "2": 0.06804,
+            "3": 0.0908,
+            "4": 0.11396,
+            "5": 0.1299,
+            "6": 0.14356,
+            "7": 0.15258,
+            "8": 0.14598,
+            "9": 0.10222
+          }
+        },
+        "karmix": {
+          "horse_id": "karmix",
+          "name": "KARMIX",
+          "p_win": 0.09666,
+          "p_top3": 0.36428,
+          "p_top5": 0.67184,
+          "expected_position": 4.4407,
+          "position_distribution": {
+            "1": 0.09666,
+            "2": 0.12022,
+            "3": 0.1474,
+            "4": 0.15508,
+            "5": 0.15248,
+            "6": 0.13436,
+            "7": 0.10312,
+            "8": 0.06542,
+            "9": 0.02526
+          }
+        },
+        "kushinda": {
+          "horse_id": "kushinda",
+          "name": "KUSHINDA",
+          "p_win": 0.06766,
+          "p_top3": 0.26924,
+          "p_top5": 0.53956,
+          "expected_position": 5.1142,
+          "position_distribution": {
+            "1": 0.06766,
+            "2": 0.09062,
+            "3": 0.11096,
+            "4": 0.12844,
+            "5": 0.14188,
+            "6": 0.14712,
+            "7": 0.14014,
+            "8": 0.11306,
+            "9": 0.06012
+          }
+        },
+        "kaldoum-du-rocher": {
+          "horse_id": "kaldoum-du-rocher",
+          "name": "KALDOUM DU ROCHER",
+          "p_win": 0.02102,
+          "p_top3": 0.08798,
+          "p_top5": 0.20438,
+          "expected_position": 7.2096,
+          "position_distribution": {
+            "1": 0.02102,
+            "2": 0.0286,
+            "3": 0.03836,
+            "4": 0.04982,
+            "5": 0.06658,
+            "6": 0.08626,
+            "7": 0.11998,
+            "8": 0.17768,
+            "9": 0.4117
+          }
+        },
+        "adsum": {
+          "horse_id": "adsum",
+          "name": "ADSUM",
+          "p_win": 0.04206,
+          "p_top3": 0.1702,
+          "p_top5": 0.3711,
+          "expected_position": 6.0552,
+          "position_distribution": {
+            "1": 0.04206,
+            "2": 0.05434,
+            "3": 0.0738,
+            "4": 0.09192,
+            "5": 0.10898,
+            "6": 0.13144,
+            "7": 0.15688,
+            "8": 0.18156,
+            "9": 0.15902
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "beau-charentais",
+          "girolle-de-sivola",
+          "karmix"
+        ],
+        "23": [
+          "beau-charentais",
+          "girolle-de-sivola",
+          "karmix"
+        ],
+        "37": [
+          "beau-charentais",
+          "girolle-de-sivola",
+          "karmix"
+        ],
+        "51": [
+          "beau-charentais",
+          "girolle-de-sivola",
+          "karmix"
+        ],
+        "73": [
+          "beau-charentais",
+          "girolle-de-sivola",
+          "karmix"
+        ]
+      },
+      "reference_top": [
+        "beau-charentais",
+        "girolle-de-sivola",
+        "karmix"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "beau-charentais": 10.0,
+        "girolle-de-sivola": 5.0,
+        "karmix": 0.0
+      },
+      "order": [
+        "beau-charentais",
+        "girolle-de-sivola",
+        "karmix"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "beau-charentais": 8.0,
+        "girolle-de-sivola": 7.0,
+        "karmix": 6.0,
+        "elcond-or-forlonge": 5.0,
+        "kushinda": 4.0,
+        "hillico-conti": 3.0,
+        "adsum": 2.0,
+        "belabra": 1.0,
+        "kaldoum-du-rocher": 0.0
+      },
+      "order": [
+        "beau-charentais",
+        "girolle-de-sivola",
+        "karmix",
+        "elcond-or-forlonge",
+        "kushinda",
+        "hillico-conti",
+        "adsum",
+        "belabra",
+        "kaldoum-du-rocher"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "beau-charentais",
+        "girolle-de-sivola",
+        "karmix",
+        "elcond-or-forlonge",
+        "kushinda",
+        "hillico-conti",
+        "adsum",
+        "belabra",
+        "kaldoum-du-rocher"
+      ],
+      "copeland": {
+        "beau-charentais": 8.0,
+        "girolle-de-sivola": 6.0,
+        "karmix": 4.0,
+        "elcond-or-forlonge": 2.0,
+        "kushinda": 0.0,
+        "hillico-conti": -2.0,
+        "adsum": -4.0,
+        "belabra": -6.0,
+        "kaldoum-du-rocher": -8.0
+      },
+      "normalized": {
+        "beau-charentais": 1.0,
+        "girolle-de-sivola": 0.875,
+        "karmix": 0.75,
+        "elcond-or-forlonge": 0.625,
+        "kushinda": 0.5,
+        "hillico-conti": 0.375,
+        "adsum": 0.25,
+        "belabra": 0.125,
+        "kaldoum-du-rocher": 0.0
+      },
+      "mean_rank": {
+        "beau-charentais": 0.0,
+        "girolle-de-sivola": 1.0,
+        "karmix": 2.0,
+        "elcond-or-forlonge": 3.0,
+        "kushinda": 4.0,
+        "hillico-conti": 5.0,
+        "adsum": 6.0,
+        "belabra": 7.0,
+        "kaldoum-du-rocher": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "elcond-or-forlonge",
+        "name": "ELCOND'OR FORLONGE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "girolle-de-sivola",
+        "name": "GIROLLE DE SIVOLA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "beau-charentais",
+        "name": "BEAU CHARENTAIS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "belabra",
+        "name": "BELABRA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hillico-conti",
+        "name": "HILLICO CONTI",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "karmix",
+        "name": "KARMIX",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kushinda",
+        "name": "KUSHINDA",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kaldoum-du-rocher",
+        "name": "KALDOUM DU ROCHER",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "adsum",
+        "name": "ADSUM",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "beau-charentais",
+          "elcond-or-forlonge",
+          "girolle-de-sivola",
+          "karmix",
+          "hillico-conti",
+          "belabra",
+          "kushinda",
+          "kaldoum-du-rocher",
+          "adsum"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T12:50:04.046285+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "elcond-or-forlonge": 0.09957,
+      "girolle-de-sivola": 0.151132,
+      "beau-charentais": 0.352642,
+      "belabra": 0.065103,
+      "hillico-conti": 0.093005,
+      "karmix": 0.128233,
+      "kushinda": 0.049785,
+      "kaldoum-du-rocher": 0.031346,
+      "adsum": 0.029184
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "beau-charentais",
+      "girolle-de-sivola",
+      "karmix",
+      "elcond-or-forlonge",
+      "kushinda"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 7.7817,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ELCOND'OR FORLONGE : aptitude",
+      "n°2 · GIROLLE DE SIVOLA : aptitude",
+      "n°3 · BEAU CHARENTAIS : aptitude",
+      "n°4 · BELABRA : aptitude",
+      "n°5 · HILLICO CONTI : aptitude",
+      "n°6 · KARMIX : aptitude",
+      "n°7 · KUSHINDA : aptitude",
+      "n°8 · KALDOUM DU ROCHER : aptitude",
+      "n°9 · ADSUM : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.56 (saturé à 2.0) → 7.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-08T13:41:00+00:00",
+    "betting_close": "2026-12-08T13:31:00+00:00",
+    "race_started": false,
+    "now": "2026-12-08T12:50:07.273528+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 40.88,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T13:41:00+00:00",
+      "start_paris": "2026-12-08T14:41:00+01:00",
+      "close_lonab": "2026-12-08T13:31:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "beau-charentais",
+          "number": 3,
+          "name": "BEAU CHARENTAIS",
+          "odds": 2.4,
+          "p_win": 0.37852738468039016,
+          "p_top3": 0.66395,
+          "p_top5": 0.86495,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "girolle-de-sivola",
+          "number": 2,
+          "name": "GIROLLE DE SIVOLA",
+          "odds": 5.6,
+          "p_win": 0.15104281667877706,
+          "p_top3": 0.43435,
+          "p_top5": 0.6879,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "beau-charentais",
+          "number": 3,
+          "name": "BEAU CHARENTAIS",
+          "odds": 2.4,
+          "p_win": 0.37852738468039016,
+          "p_top3": 0.66395,
+          "p_top5": 0.86495,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "girolle-de-sivola",
+          "number": 2,
+          "name": "GIROLLE DE SIVOLA",
+          "odds": 5.6,
+          "p_win": 0.15104281667877706,
+          "p_top3": 0.43435,
+          "p_top5": 0.6879,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "beau-charentais",
+        "number": 3,
+        "name": "BEAU CHARENTAIS",
+        "odds": 2.4,
+        "p_win": 0.37852738468039016,
+        "p_top3": 0.66395,
+        "p_top5": 0.86495,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "girolle-de-sivola",
+        "number": 2,
+        "name": "GIROLLE DE SIVOLA",
+        "odds": 5.6,
+        "p_win": 0.15104281667877706,
+        "p_top3": 0.43435,
+        "p_top5": 0.6879,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "karmix",
+        "number": 6,
+        "name": "KARMIX",
+        "odds": 6.6,
+        "p_win": 0.12639470022954397,
+        "p_top3": 0.399,
+        "p_top5": 0.64645,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "elcond-or-forlonge",
+        "number": 1,
+        "name": "ELCOND'OR FORLONGE",
+        "odds": 8.5,
+        "p_win": 0.0960708011517401,
+        "p_top3": 0.33895,
+        "p_top5": 0.5889,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "hillico-conti",
+        "number": 5,
+        "name": "HILLICO CONTI",
+        "odds": 9.1,
+        "p_win": 0.08922196254332862,
+        "p_top3": 0.3242,
+        "p_top5": 0.57165,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "beau-charentais",
+            "number": 3,
+            "name": "BEAU CHARENTAIS",
+            "odds": 2.4,
+            "p_win": 0.37852738468039016,
+            "p_top3": 0.66395,
+            "p_top5": 0.86495,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "girolle-de-sivola",
+            "number": 2,
+            "name": "GIROLLE DE SIVOLA",
+            "odds": 5.6,
+            "p_win": 0.15104281667877706,
+            "p_top3": 0.43435,
+            "p_top5": 0.6879,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "beau-charentais",
+            "number": 3,
+            "name": "BEAU CHARENTAIS",
+            "odds": 2.4,
+            "p_win": 0.37852738468039016,
+            "p_top3": 0.66395,
+            "p_top5": 0.86495,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "girolle-de-sivola",
+            "number": 2,
+            "name": "GIROLLE DE SIVOLA",
+            "odds": 5.6,
+            "p_win": 0.15104281667877706,
+            "p_top3": 0.43435,
+            "p_top5": 0.6879,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "BEAU CHARENTAIS",
+      "horse_id": "beau-charentais"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "GIROLLE DE SIVOLA",
+      "horse_id": "girolle-de-sivola"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "KARMIX",
+      "horse_id": "karmix"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "ELCOND'OR FORLONGE",
+      "horse_id": "elcond-or-forlonge"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "KUSHINDA",
+      "horse_id": "kushinda"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "HILLICO CONTI",
+      "horse_id": "hillico-conti"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "ADSUM",
+      "horse_id": "adsum"
+    },
+    {
+      "rang": 8,
+      "numero": 4,
+      "cheval": "BELABRA",
+      "horse_id": "belabra"
+    },
+    {
+      "rang": 9,
+      "numero": 8,
+      "cheval": "KALDOUM DU ROCHER",
+      "horse_id": "kaldoum-du-rocher"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "BEAU CHARENTAIS",
+      "score": 9.6364
+    },
+    {
+      "numero": 2,
+      "cheval": "GIROLLE DE SIVOLA",
+      "score": 8.0801
+    },
+    {
+      "numero": 6,
+      "cheval": "KARMIX",
+      "score": 6.6551
+    },
+    {
+      "numero": 1,
+      "cheval": "ELCOND'OR FORLONGE",
+      "score": 5.983
+    },
+    {
+      "numero": 7,
+      "cheval": "KUSHINDA",
+      "score": 5.9622
+    },
+    {
+      "numero": 5,
+      "cheval": "HILLICO CONTI",
+      "score": 5.4805
+    },
+    {
+      "numero": 9,
+      "cheval": "ADSUM",
+      "score": 4.9983
+    },
+    {
+      "numero": 4,
+      "cheval": "BELABRA",
+      "score": 4.8383
+    },
+    {
+      "numero": 8,
+      "cheval": "KALDOUM DU ROCHER",
+      "score": 3.6749
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 4.8453,
+      "entropie_norm": 0.8453,
+      "p_favori": 0.3785,
+      "ratio_1_2": 2.5061
+    },
+    "p_gagnant_dans_selection": 0.8425,
+    "nb_attendu_dans_top5": 3.36,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9944,
+      "3": 0.8852,
+      "4": 0.4313,
+      "5": 0.049
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T12:45:14+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "89 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "BEAU CHARENTAIS",
+        "cote": 2.4,
+        "p_gagne": 0.3785,
+        "p_top3": 0.664,
+        "p_top5": 0.8649,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "GIROLLE DE SIVOLA",
+        "cote": 5.6,
+        "p_gagne": 0.151,
+        "p_top3": 0.4344,
+        "p_top5": 0.6879,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "KARMIX",
+        "cote": 6.6,
+        "p_gagne": 0.1264,
+        "p_top3": 0.399,
+        "p_top5": 0.6464,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "ELCOND'OR FORLONGE",
+        "cote": 8.5,
+        "p_gagne": 0.0961,
+        "p_top3": 0.3389,
+        "p_top5": 0.5889,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "HILLICO CONTI",
+        "cote": 9.1,
+        "p_gagne": 0.0892,
+        "p_top3": 0.3242,
+        "p_top5": 0.5716,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R2C8",
+  "stored_at": "2026-12-08T12:50:07.281387+00:00"
+}
