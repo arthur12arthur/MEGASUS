@@ -1,0 +1,1425 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-fontainebleau-r2c1",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "FONTAINEBLEAU",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T09:54:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DU FER A CHEVAL",
+    "distance_m": 3550,
+    "terrain": null,
+    "prize": 24000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T09:44:51.346055+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "success-steps",
+        "name": "SUCCESS STEPS",
+        "number": 1,
+        "odds_pdf": 1.8,
+        "odds_latest": 1.8,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "notre-decima-mas",
+        "name": "NOTRE DECIMA MAS",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "never-mind-sivola",
+        "name": "NEVER MIND SIVOLA",
+        "number": 3,
+        "odds_pdf": 26.0,
+        "odds_latest": 31.0,
+        "delta": 0.19230769230769232,
+        "implied_shift": 0.006203473945409432,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maranne",
+        "name": "MARANNE",
+        "number": 4,
+        "odds_pdf": 8.2,
+        "odds_latest": 7.7,
+        "delta": -0.060975609756097456,
+        "implied_shift": -0.007918910357934725,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "adollarandadream",
+        "name": "ADOLLARANDADREAM",
+        "number": 5,
+        "odds_pdf": 12.0,
+        "odds_latest": 13.0,
+        "delta": 0.08333333333333333,
+        "implied_shift": 0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "miralis",
+        "name": "MIRALIS",
+        "number": 6,
+        "odds_pdf": 28.0,
+        "odds_latest": 29.0,
+        "delta": 0.03571428571428571,
+        "implied_shift": 0.0012315270935960576,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "malice-de-veguy",
+        "name": "MALICE DE VEGUY",
+        "number": 7,
+        "odds_pdf": 27.0,
+        "odds_latest": 29.0,
+        "delta": 0.07407407407407407,
+        "implied_shift": 0.0025542784163473803,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fleuve-rouge",
+        "name": "FLEUVE ROUGE",
+        "number": 8,
+        "odds_pdf": 16.0,
+        "odds_latest": 13.0,
+        "delta": -0.1875,
+        "implied_shift": -0.014423076923076927,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "pastor-and-collux",
+        "name": "PASTOR AND COLLUX",
+        "number": 9,
+        "odds_pdf": 4.0,
+        "odds_latest": 3.9,
+        "delta": -0.025000000000000022,
+        "implied_shift": -0.006410256410256443,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "notre-decima-mas"
+    ],
+    "warnings": [
+      "NOTRE DECIMA MAS (notre-decima-mas) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "success-steps",
+      "never-mind-sivola",
+      "maranne",
+      "adollarandadream",
+      "miralis",
+      "malice-de-veguy",
+      "fleuve-rouge",
+      "pastor-and-collux"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "success-steps",
+        "name": "SUCCESS STEPS",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 8.88888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.5349,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maranne",
+        "name": "MARANNE",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.1199041216836525,
+          "forme": 5.222222222222222,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.5813,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "malice-de-veguy",
+        "name": "MALICE DE VEGUY",
+        "number": 7,
+        "dimensions": {
+          "historique": 3.203440901932513,
+          "forme": 2.9999999999999996,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.1183,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "never-mind-sivola",
+        "name": "NEVER MIND SIVOLA",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "adollarandadream",
+        "name": "ADOLLARANDADREAM",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miralis",
+        "name": "MIRALIS",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fleuve-rouge",
+        "name": "FLEUVE ROUGE",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pastor-and-collux",
+        "name": "PASTOR AND COLLUX",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "success-steps",
+      "maranne",
+      "malice-de-veguy",
+      "adollarandadream",
+      "never-mind-sivola",
+      "miralis",
+      "pastor-and-collux",
+      "fleuve-rouge"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "success-steps": {
+          "horse_id": "success-steps",
+          "name": "SUCCESS STEPS",
+          "p_win": 0.85668,
+          "p_top3": 0.99906,
+          "p_top5": 1.0,
+          "expected_position": 1.1582,
+          "position_distribution": {
+            "1": 0.85668,
+            "2": 0.12944,
+            "3": 0.01294,
+            "4": 0.0009,
+            "5": 4e-05
+          }
+        },
+        "never-mind-sivola": {
+          "horse_id": "never-mind-sivola",
+          "name": "NEVER MIND SIVOLA",
+          "p_win": 0.0074,
+          "p_top3": 0.12694,
+          "p_top5": 0.4176,
+          "expected_position": 5.7441,
+          "position_distribution": {
+            "1": 0.0074,
+            "2": 0.04368,
+            "3": 0.07586,
+            "4": 0.126,
+            "5": 0.16466,
+            "6": 0.18516,
+            "7": 0.19446,
+            "8": 0.20278
+          }
+        },
+        "maranne": {
+          "horse_id": "maranne",
+          "name": "MARANNE",
+          "p_win": 0.07096,
+          "p_top3": 0.79684,
+          "p_top5": 0.98284,
+          "expected_position": 2.711,
+          "position_distribution": {
+            "1": 0.07096,
+            "2": 0.43764,
+            "3": 0.28824,
+            "4": 0.13596,
+            "5": 0.05004,
+            "6": 0.01444,
+            "7": 0.00244,
+            "8": 0.00028
+          }
+        },
+        "adollarandadream": {
+          "horse_id": "adollarandadream",
+          "name": "ADOLLARANDADREAM",
+          "p_win": 0.0073,
+          "p_top3": 0.13188,
+          "p_top5": 0.42432,
+          "expected_position": 5.7128,
+          "position_distribution": {
+            "1": 0.0073,
+            "2": 0.04506,
+            "3": 0.07952,
+            "4": 0.12828,
+            "5": 0.16416,
+            "6": 0.18502,
+            "7": 0.19252,
+            "8": 0.19814
+          }
+        },
+        "miralis": {
+          "horse_id": "miralis",
+          "name": "MIRALIS",
+          "p_win": 0.00736,
+          "p_top3": 0.12808,
+          "p_top5": 0.4205,
+          "expected_position": 5.729,
+          "position_distribution": {
+            "1": 0.00736,
+            "2": 0.04422,
+            "3": 0.0765,
+            "4": 0.12796,
+            "5": 0.16446,
+            "6": 0.18456,
+            "7": 0.19734,
+            "8": 0.1976
+          }
+        },
+        "malice-de-veguy": {
+          "horse_id": "malice-de-veguy",
+          "name": "MALICE DE VEGUY",
+          "p_win": 0.03538,
+          "p_top3": 0.55574,
+          "p_top5": 0.91252,
+          "expected_position": 3.5001,
+          "position_distribution": {
+            "1": 0.03538,
+            "2": 0.21084,
+            "3": 0.30952,
+            "4": 0.22504,
+            "5": 0.13174,
+            "6": 0.06142,
+            "7": 0.02138,
+            "8": 0.00468
+          }
+        },
+        "fleuve-rouge": {
+          "horse_id": "fleuve-rouge",
+          "name": "FLEUVE ROUGE",
+          "p_win": 0.007,
+          "p_top3": 0.12822,
+          "p_top5": 0.41956,
+          "expected_position": 5.7316,
+          "position_distribution": {
+            "1": 0.007,
+            "2": 0.0436,
+            "3": 0.07762,
+            "4": 0.12816,
+            "5": 0.16318,
+            "6": 0.18584,
+            "7": 0.1958,
+            "8": 0.1988
+          }
+        },
+        "pastor-and-collux": {
+          "horse_id": "pastor-and-collux",
+          "name": "PASTOR AND COLLUX",
+          "p_win": 0.00792,
+          "p_top3": 0.13324,
+          "p_top5": 0.42266,
+          "expected_position": 5.7133,
+          "position_distribution": {
+            "1": 0.00792,
+            "2": 0.04552,
+            "3": 0.0798,
+            "4": 0.1277,
+            "5": 0.16172,
+            "6": 0.18356,
+            "7": 0.19606,
+            "8": 0.19772
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "success-steps",
+          "maranne",
+          "malice-de-veguy"
+        ],
+        "23": [
+          "success-steps",
+          "maranne",
+          "malice-de-veguy"
+        ],
+        "37": [
+          "success-steps",
+          "maranne",
+          "malice-de-veguy"
+        ],
+        "51": [
+          "success-steps",
+          "maranne",
+          "malice-de-veguy"
+        ],
+        "73": [
+          "success-steps",
+          "maranne",
+          "malice-de-veguy"
+        ]
+      },
+      "reference_top": [
+        "malice-de-veguy",
+        "maranne",
+        "success-steps"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "success-steps": 10.0,
+        "maranne": 5.0,
+        "malice-de-veguy": 0.0
+      },
+      "order": [
+        "success-steps",
+        "maranne",
+        "malice-de-veguy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "success-steps": 7.0,
+        "maranne": 6.0,
+        "malice-de-veguy": 5.0,
+        "never-mind-sivola": 4.0,
+        "adollarandadream": 3.0,
+        "miralis": 2.0,
+        "fleuve-rouge": 1.0,
+        "pastor-and-collux": 0.0
+      },
+      "order": [
+        "success-steps",
+        "maranne",
+        "malice-de-veguy",
+        "never-mind-sivola",
+        "adollarandadream",
+        "miralis",
+        "fleuve-rouge",
+        "pastor-and-collux"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "success-steps",
+        "maranne",
+        "malice-de-veguy",
+        "adollarandadream",
+        "never-mind-sivola",
+        "miralis",
+        "pastor-and-collux",
+        "fleuve-rouge"
+      ],
+      "copeland": {
+        "success-steps": 7.0,
+        "maranne": 5.0,
+        "malice-de-veguy": 3.0,
+        "adollarandadream": 0.5,
+        "pastor-and-collux": -2.5,
+        "miralis": -2.0,
+        "fleuve-rouge": -4.0,
+        "never-mind-sivola": -1.0
+      },
+      "normalized": {
+        "success-steps": 1.0,
+        "maranne": 0.8571,
+        "malice-de-veguy": 0.7143,
+        "adollarandadream": 0.5357,
+        "pastor-and-collux": 0.3214,
+        "miralis": 0.3571,
+        "fleuve-rouge": 0.2143,
+        "never-mind-sivola": 0.4286
+      },
+      "mean_rank": {
+        "success-steps": 0.0,
+        "maranne": 1.0,
+        "malice-de-veguy": 2.0,
+        "adollarandadream": 3.5,
+        "pastor-and-collux": 5.5,
+        "miralis": 5.0,
+        "fleuve-rouge": 6.0,
+        "never-mind-sivola": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "success-steps",
+        "name": "SUCCESS STEPS",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "never-mind-sivola",
+        "name": "NEVER MIND SIVOLA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maranne",
+        "name": "MARANNE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "adollarandadream",
+        "name": "ADOLLARANDADREAM",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miralis",
+        "name": "MIRALIS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "malice-de-veguy",
+        "name": "MALICE DE VEGUY",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fleuve-rouge",
+        "name": "FLEUVE ROUGE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pastor-and-collux",
+        "name": "PASTOR AND COLLUX",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "malice-de-veguy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "success-steps",
+          "maranne",
+          "pastor-and-collux",
+          "fleuve-rouge",
+          "adollarandadream",
+          "never-mind-sivola",
+          "miralis",
+          "malice-de-veguy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T09:44:46.248533+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "success-steps": 0.46416,
+      "never-mind-sivola": 0.026951,
+      "maranne": 0.108505,
+      "adollarandadream": 0.064268,
+      "miralis": 0.02881,
+      "malice-de-veguy": 0.02881,
+      "fleuve-rouge": 0.064268,
+      "pastor-and-collux": 0.214228
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "success-steps",
+      "maranne",
+      "malice-de-veguy",
+      "adollarandadream",
+      "never-mind-sivola"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.0
+    },
+    "missing_data": [
+      "n°1 · SUCCESS STEPS : aptitude",
+      "n°3 · NEVER MIND SIVOLA : aptitude",
+      "n°4 · MARANNE : aptitude",
+      "n°5 · ADOLLARANDADREAM : recent_places",
+      "n°5 · ADOLLARANDADREAM : aptitude",
+      "n°6 · MIRALIS : recent_places",
+      "n°6 · MIRALIS : aptitude",
+      "n°7 · MALICE DE VEGUY : aptitude",
+      "n°8 · FLEUVE ROUGE : recent_places",
+      "n°8 · FLEUVE ROUGE : aptitude",
+      "n°9 · PASTOR AND COLLUX : recent_places",
+      "n°9 · PASTOR AND COLLUX : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 4.95 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 70% (12 champ(s) manquant(s)) → 7.0/10",
+      "couverture du score = 34% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 34% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-08T09:54:00+00:00",
+    "betting_close": "2026-12-08T09:44:00+00:00",
+    "race_started": false,
+    "now": "2026-12-08T09:44:51.430249+00:00",
+    "minutes_late": 0.86,
+    "minutes_to_close": -0.86,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T09:54:00+00:00",
+      "start_paris": "2026-12-08T10:54:00+01:00",
+      "close_lonab": "2026-12-08T09:44:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "success-steps",
+          "number": 1,
+          "name": "SUCCESS STEPS",
+          "odds": 1.8,
+          "p_win": 0.49565851292424923,
+          "p_top3": 0.79265,
+          "p_top5": 0.9482,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "pastor-and-collux",
+          "number": 9,
+          "name": "PASTOR AND COLLUX",
+          "odds": 3.9,
+          "p_win": 0.21433011326147205,
+          "p_top3": 0.58575,
+          "p_top5": 0.85095,
+          "system_rank": 7
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "success-steps",
+          "number": 1,
+          "name": "SUCCESS STEPS",
+          "odds": 1.8,
+          "p_win": 0.49565851292424923,
+          "p_top3": 0.79265,
+          "p_top5": 0.9482,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "pastor-and-collux",
+          "number": 9,
+          "name": "PASTOR AND COLLUX",
+          "odds": 3.9,
+          "p_win": 0.21433011326147205,
+          "p_top3": 0.58575,
+          "p_top5": 0.85095,
+          "system_rank": 7
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "success-steps",
+        "number": 1,
+        "name": "SUCCESS STEPS",
+        "odds": 1.8,
+        "p_win": 0.49565851292424923,
+        "p_top3": 0.79265,
+        "p_top5": 0.9482,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "pastor-and-collux",
+        "number": 9,
+        "name": "PASTOR AND COLLUX",
+        "odds": 3.9,
+        "p_win": 0.21433011326147205,
+        "p_top3": 0.58575,
+        "p_top5": 0.85095,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "maranne",
+        "number": 4,
+        "name": "MARANNE",
+        "odds": 7.7,
+        "p_win": 0.10250679466290896,
+        "p_top3": 0.41115,
+        "p_top5": 0.7199,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "adollarandadream",
+        "number": 5,
+        "name": "ADOLLARANDADREAM",
+        "odds": 13.0,
+        "p_win": 0.05809326289413359,
+        "p_top3": 0.311,
+        "p_top5": 0.6018,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "fleuve-rouge",
+        "number": 8,
+        "name": "FLEUVE ROUGE",
+        "odds": 13.0,
+        "p_win": 0.05809326289413359,
+        "p_top3": 0.31305,
+        "p_top5": 0.60045,
+        "system_rank": 8
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "success-steps",
+            "number": 1,
+            "name": "SUCCESS STEPS",
+            "odds": 1.8,
+            "p_win": 0.49565851292424923,
+            "p_top3": 0.79265,
+            "p_top5": 0.9482,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "pastor-and-collux",
+            "number": 9,
+            "name": "PASTOR AND COLLUX",
+            "odds": 3.9,
+            "p_win": 0.21433011326147205,
+            "p_top3": 0.58575,
+            "p_top5": 0.85095,
+            "system_rank": 7
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "success-steps",
+            "number": 1,
+            "name": "SUCCESS STEPS",
+            "odds": 1.8,
+            "p_win": 0.49565851292424923,
+            "p_top3": 0.79265,
+            "p_top5": 0.9482,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "pastor-and-collux",
+            "number": 9,
+            "name": "PASTOR AND COLLUX",
+            "odds": 3.9,
+            "p_win": 0.21433011326147205,
+            "p_top3": 0.58575,
+            "p_top5": 0.85095,
+            "system_rank": 7
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "SUCCESS STEPS",
+      "horse_id": "success-steps"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "MARANNE",
+      "horse_id": "maranne"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "MALICE DE VEGUY",
+      "horse_id": "malice-de-veguy"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "ADOLLARANDADREAM",
+      "horse_id": "adollarandadream"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "NEVER MIND SIVOLA",
+      "horse_id": "never-mind-sivola"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "MIRALIS",
+      "horse_id": "miralis"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "PASTOR AND COLLUX",
+      "horse_id": "pastor-and-collux"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "FLEUVE ROUGE",
+      "horse_id": "fleuve-rouge"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "SUCCESS STEPS",
+      "score": 9.5349
+    },
+    {
+      "numero": 4,
+      "cheval": "MARANNE",
+      "score": 4.5813
+    },
+    {
+      "numero": 7,
+      "cheval": "MALICE DE VEGUY",
+      "score": 3.1183
+    },
+    {
+      "numero": 3,
+      "cheval": "NEVER MIND SIVOLA",
+      "score": 0.0
+    },
+    {
+      "numero": 5,
+      "cheval": "ADOLLARANDADREAM",
+      "score": 0.0
+    },
+    {
+      "numero": 6,
+      "cheval": "MIRALIS",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "FLEUVE ROUGE",
+      "score": 0.0
+    },
+    {
+      "numero": 9,
+      "cheval": "PASTOR AND COLLUX",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.2199,
+      "entropie_norm": 0.7256,
+      "p_favori": 0.4957,
+      "ratio_1_2": 2.3126
+    },
+    "p_gagnant_dans_selection": 0.9281,
+    "nb_attendu_dans_top5": 3.721,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9738,
+      "4": 0.6425,
+      "5": 0.105
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T09:44:29+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "SUCCESS STEPS",
+        "cote": 1.8,
+        "p_gagne": 0.4957,
+        "p_top3": 0.7926,
+        "p_top5": 0.9482,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 9,
+        "cheval": "PASTOR AND COLLUX",
+        "cote": 3.9,
+        "p_gagne": 0.2143,
+        "p_top3": 0.5857,
+        "p_top5": 0.8509,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "MARANNE",
+        "cote": 7.7,
+        "p_gagne": 0.1025,
+        "p_top3": 0.4112,
+        "p_top5": 0.7199,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "ADOLLARANDADREAM",
+        "cote": 13.0,
+        "p_gagne": 0.0581,
+        "p_top3": 0.311,
+        "p_top5": 0.6018,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 8,
+        "cheval": "FLEUVE ROUGE",
+        "cote": 13.0,
+        "p_gagne": 0.0581,
+        "p_top3": 0.313,
+        "p_top5": 0.6005,
+        "rang_systeme": 8
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R2C1",
+  "stored_at": "2026-12-08T09:44:51.476898+00:00"
+}
