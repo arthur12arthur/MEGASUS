@@ -1,0 +1,1512 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-chantilly-r3c4",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T12:27:00+00:00",
+    "race_number": 4,
+    "name": "PRIX DU CHEMIN DU VIADUC",
+    "distance_m": 1300,
+    "terrain": null,
+    "prize": 24700.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T11:20:28.659068+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sweet-chop",
+        "name": "SWEET CHOP",
+        "number": 1,
+        "odds_pdf": 7.1,
+        "odds_latest": 7.7,
+        "delta": 0.08450704225352121,
+        "implied_shift": 0.01097494055240536,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "my-universe",
+        "name": "MY UNIVERSE",
+        "number": 2,
+        "odds_pdf": 50.0,
+        "odds_latest": 48.0,
+        "delta": -0.04,
+        "implied_shift": -0.0008333333333333318,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "skylight-brochard",
+        "name": "SKYLIGHT BROCHARD",
+        "number": 3,
+        "odds_pdf": 8.4,
+        "odds_latest": 8.1,
+        "delta": -0.035714285714285796,
+        "implied_shift": -0.004409171075837756,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "quasar",
+        "name": "QUASAR",
+        "number": 4,
+        "odds_pdf": 7.7,
+        "odds_latest": 8.2,
+        "delta": 0.06493506493506482,
+        "implied_shift": 0.007918910357934725,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "profumo-di-iena",
+        "name": "PROFUMO DI IENA",
+        "number": 5,
+        "odds_pdf": 8.3,
+        "odds_latest": 6.5,
+        "delta": -0.21686746987951813,
+        "implied_shift": -0.033364226135310496,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "alem",
+        "name": "ALEM",
+        "number": 6,
+        "odds_pdf": 13.0,
+        "odds_latest": 14.0,
+        "delta": 0.07692307692307693,
+        "implied_shift": 0.005494505494505503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "summer-sail",
+        "name": "SUMMER SAIL",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "siam-paragon",
+        "name": "SIAM PARAGON",
+        "number": 8,
+        "odds_pdf": 5.3,
+        "odds_latest": 4.9,
+        "delta": -0.07547169811320745,
+        "implied_shift": -0.01540238737004232,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hatfaville",
+        "name": "HATFAVILLE",
+        "number": 9,
+        "odds_pdf": 14.0,
+        "odds_latest": 16.0,
+        "delta": 0.14285714285714285,
+        "implied_shift": 0.008928571428571425,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tales-of-the-heart",
+        "name": "TALES OF THE HEART",
+        "number": 10,
+        "odds_pdf": 4.8,
+        "odds_latest": 5.1,
+        "delta": 0.062499999999999965,
+        "implied_shift": 0.012254901960784298,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "sweet-chop",
+      "my-universe",
+      "skylight-brochard",
+      "quasar",
+      "profumo-di-iena",
+      "alem",
+      "summer-sail",
+      "siam-paragon",
+      "hatfaville",
+      "tales-of-the-heart"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "siam-paragon",
+        "name": "SIAM PARAGON",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.567164179104477,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.0496,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "profumo-di-iena",
+        "name": "PROFUMO DI IENA",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.972613734444174,
+          "forme": 6.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.796,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "alem",
+        "name": "ALEM",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.75844388768307,
+          "forme": 5.813432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4626,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hatfaville",
+        "name": "HATFAVILLE",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.234010495768794,
+          "forme": 8.119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0636,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "skylight-brochard",
+        "name": "SKYLIGHT BROCHARD",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.9718922239529215,
+          "forme": 5.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1305,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "quasar",
+        "name": "QUASAR",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.431581598266103,
+          "forme": 3.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1139,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "summer-sail",
+        "name": "SUMMER SAIL",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.599179133853955,
+          "forme": 2.5373134328358207,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.932,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tales-of-the-heart",
+        "name": "TALES OF THE HEART",
+        "number": 10,
+        "dimensions": {
+          "historique": 6.654663549430925,
+          "forme": 4.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7033,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sweet-chop",
+        "name": "SWEET CHOP",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.827063730169022,
+          "forme": 5.223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5617,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-universe",
+        "name": "MY UNIVERSE",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.326774040837185,
+          "forme": 4.485074626865671,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5164,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "siam-paragon",
+      "profumo-di-iena",
+      "alem",
+      "hatfaville",
+      "skylight-brochard",
+      "quasar",
+      "summer-sail",
+      "tales-of-the-heart",
+      "sweet-chop",
+      "my-universe"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sweet-chop": {
+          "horse_id": "sweet-chop",
+          "name": "SWEET CHOP",
+          "p_win": 0.05388,
+          "p_top3": 0.17798,
+          "p_top5": 0.332,
+          "expected_position": 6.6446,
+          "position_distribution": {
+            "1": 0.05388,
+            "2": 0.05862,
+            "3": 0.06548,
+            "4": 0.07292,
+            "5": 0.0811,
+            "6": 0.09348,
+            "7": 0.10712,
+            "8": 0.12656,
+            "9": 0.15176,
+            "10": 0.18908
+          }
+        },
+        "my-universe": {
+          "horse_id": "my-universe",
+          "name": "MY UNIVERSE",
+          "p_win": 0.05382,
+          "p_top3": 0.17688,
+          "p_top5": 0.33016,
+          "expected_position": 6.6736,
+          "position_distribution": {
+            "1": 0.05382,
+            "2": 0.05738,
+            "3": 0.06568,
+            "4": 0.07158,
+            "5": 0.0817,
+            "6": 0.09152,
+            "7": 0.10602,
+            "8": 0.12592,
+            "9": 0.14924,
+            "10": 0.19714
+          }
+        },
+        "skylight-brochard": {
+          "horse_id": "skylight-brochard",
+          "name": "SKYLIGHT BROCHARD",
+          "p_win": 0.07406,
+          "p_top3": 0.23516,
+          "p_top5": 0.42208,
+          "expected_position": 5.9638,
+          "position_distribution": {
+            "1": 0.07406,
+            "2": 0.0792,
+            "3": 0.0819,
+            "4": 0.09046,
+            "5": 0.09646,
+            "6": 0.10664,
+            "7": 0.11304,
+            "8": 0.12448,
+            "9": 0.12308,
+            "10": 0.11068
+          }
+        },
+        "quasar": {
+          "horse_id": "quasar",
+          "name": "QUASAR",
+          "p_win": 0.07286,
+          "p_top3": 0.23534,
+          "p_top5": 0.42066,
+          "expected_position": 5.9781,
+          "position_distribution": {
+            "1": 0.07286,
+            "2": 0.07794,
+            "3": 0.08454,
+            "4": 0.08882,
+            "5": 0.0965,
+            "6": 0.10596,
+            "7": 0.1138,
+            "8": 0.12322,
+            "9": 0.12376,
+            "10": 0.1126
+          }
+        },
+        "profumo-di-iena": {
+          "horse_id": "profumo-di-iena",
+          "name": "PROFUMO DI IENA",
+          "p_win": 0.16916,
+          "p_top3": 0.47212,
+          "p_top5": 0.72498,
+          "expected_position": 4.029,
+          "position_distribution": {
+            "1": 0.16916,
+            "2": 0.15828,
+            "3": 0.14468,
+            "4": 0.13446,
+            "5": 0.1184,
+            "6": 0.1004,
+            "7": 0.07778,
+            "8": 0.0522,
+            "9": 0.03144,
+            "10": 0.0132
+          }
+        },
+        "alem": {
+          "horse_id": "alem",
+          "name": "ALEM",
+          "p_win": 0.14388,
+          "p_top3": 0.41842,
+          "p_top5": 0.66314,
+          "expected_position": 4.4101,
+          "position_distribution": {
+            "1": 0.14388,
+            "2": 0.139,
+            "3": 0.13554,
+            "4": 0.12622,
+            "5": 0.1185,
+            "6": 0.10636,
+            "7": 0.09096,
+            "8": 0.06864,
+            "9": 0.04878,
+            "10": 0.02212
+          }
+        },
+        "summer-sail": {
+          "horse_id": "summer-sail",
+          "name": "SUMMER SAIL",
+          "p_win": 0.06544,
+          "p_top3": 0.2144,
+          "p_top5": 0.3909,
+          "expected_position": 6.2042,
+          "position_distribution": {
+            "1": 0.06544,
+            "2": 0.07084,
+            "3": 0.07812,
+            "4": 0.08524,
+            "5": 0.09126,
+            "6": 0.10162,
+            "7": 0.11216,
+            "8": 0.12376,
+            "9": 0.1351,
+            "10": 0.13646
+          }
+        },
+        "siam-paragon": {
+          "horse_id": "siam-paragon",
+          "name": "SIAM PARAGON",
+          "p_win": 0.19078,
+          "p_top3": 0.52114,
+          "p_top5": 0.76792,
+          "expected_position": 3.7632,
+          "position_distribution": {
+            "1": 0.19078,
+            "2": 0.1736,
+            "3": 0.15676,
+            "4": 0.13498,
+            "5": 0.1118,
+            "6": 0.08882,
+            "7": 0.06536,
+            "8": 0.04448,
+            "9": 0.02444,
+            "10": 0.00898
+          }
+        },
+        "hatfaville": {
+          "horse_id": "hatfaville",
+          "name": "HATFAVILLE",
+          "p_win": 0.11644,
+          "p_top3": 0.35584,
+          "p_top5": 0.59154,
+          "expected_position": 4.8642,
+          "position_distribution": {
+            "1": 0.11644,
+            "2": 0.12062,
+            "3": 0.11878,
+            "4": 0.11752,
+            "5": 0.11818,
+            "6": 0.10944,
+            "7": 0.10528,
+            "8": 0.08722,
+            "9": 0.0674,
+            "10": 0.03912
+          }
+        },
+        "tales-of-the-heart": {
+          "horse_id": "tales-of-the-heart",
+          "name": "TALES OF THE HEART",
+          "p_win": 0.05968,
+          "p_top3": 0.19272,
+          "p_top5": 0.35662,
+          "expected_position": 6.4693,
+          "position_distribution": {
+            "1": 0.05968,
+            "2": 0.06452,
+            "3": 0.06852,
+            "4": 0.0778,
+            "5": 0.0861,
+            "6": 0.09576,
+            "7": 0.10848,
+            "8": 0.12352,
+            "9": 0.145,
+            "10": 0.17062
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "siam-paragon",
+          "profumo-di-iena",
+          "alem"
+        ],
+        "23": [
+          "siam-paragon",
+          "profumo-di-iena",
+          "alem"
+        ],
+        "37": [
+          "siam-paragon",
+          "profumo-di-iena",
+          "alem"
+        ],
+        "51": [
+          "siam-paragon",
+          "profumo-di-iena",
+          "alem"
+        ],
+        "73": [
+          "siam-paragon",
+          "profumo-di-iena",
+          "alem"
+        ]
+      },
+      "reference_top": [
+        "alem",
+        "profumo-di-iena",
+        "siam-paragon"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "siam-paragon": 10.0,
+        "profumo-di-iena": 5.0,
+        "alem": 0.0
+      },
+      "order": [
+        "siam-paragon",
+        "profumo-di-iena",
+        "alem"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "siam-paragon": 9.0,
+        "profumo-di-iena": 8.0,
+        "alem": 7.0,
+        "hatfaville": 6.0,
+        "skylight-brochard": 5.0,
+        "quasar": 4.0,
+        "summer-sail": 3.0,
+        "tales-of-the-heart": 2.0,
+        "sweet-chop": 1.0,
+        "my-universe": 0.0
+      },
+      "order": [
+        "siam-paragon",
+        "profumo-di-iena",
+        "alem",
+        "hatfaville",
+        "skylight-brochard",
+        "quasar",
+        "summer-sail",
+        "tales-of-the-heart",
+        "sweet-chop",
+        "my-universe"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "siam-paragon",
+        "profumo-di-iena",
+        "alem",
+        "hatfaville",
+        "skylight-brochard",
+        "quasar",
+        "summer-sail",
+        "tales-of-the-heart",
+        "sweet-chop",
+        "my-universe"
+      ],
+      "copeland": {
+        "siam-paragon": 9.0,
+        "profumo-di-iena": 7.0,
+        "alem": 5.0,
+        "hatfaville": 3.0,
+        "skylight-brochard": 1.0,
+        "quasar": -1.0,
+        "summer-sail": -3.0,
+        "tales-of-the-heart": -5.0,
+        "sweet-chop": -7.0,
+        "my-universe": -9.0
+      },
+      "normalized": {
+        "siam-paragon": 1.0,
+        "profumo-di-iena": 0.8889,
+        "alem": 0.7778,
+        "hatfaville": 0.6667,
+        "skylight-brochard": 0.5556,
+        "quasar": 0.4444,
+        "summer-sail": 0.3333,
+        "tales-of-the-heart": 0.2222,
+        "sweet-chop": 0.1111,
+        "my-universe": 0.0
+      },
+      "mean_rank": {
+        "siam-paragon": 0.0,
+        "profumo-di-iena": 1.0,
+        "alem": 2.0,
+        "hatfaville": 3.0,
+        "skylight-brochard": 4.0,
+        "quasar": 5.0,
+        "summer-sail": 6.0,
+        "tales-of-the-heart": 7.0,
+        "sweet-chop": 8.0,
+        "my-universe": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sweet-chop",
+        "name": "SWEET CHOP",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-universe",
+        "name": "MY UNIVERSE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "skylight-brochard",
+        "name": "SKYLIGHT BROCHARD",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "quasar",
+        "name": "QUASAR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "profumo-di-iena",
+        "name": "PROFUMO DI IENA",
+        "number": 5,
+        "signals": [
+          "cote fondue de -22% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "alem",
+        "name": "ALEM",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "summer-sail",
+        "name": "SUMMER SAIL",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "siam-paragon",
+        "name": "SIAM PARAGON",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hatfaville",
+        "name": "HATFAVILLE",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 4 vs marché 9)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tales-of-the-heart",
+        "name": "TALES OF THE HEART",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "profumo-di-iena",
+      "alem",
+      "hatfaville"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [
+          "alem"
+        ],
+        "coverage": 0.1,
+        "usable": false,
+        "note": "couverture insuffisante (10%)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "profumo-di-iena",
+          "tales-of-the-heart",
+          "skylight-brochard",
+          "siam-paragon",
+          "sweet-chop",
+          "quasar",
+          "alem",
+          "my-universe",
+          "summer-sail",
+          "hatfaville"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T11:20:26.411282+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "sweet-chop": 0.109683,
+      "my-universe": 0.017595,
+      "skylight-brochard": 0.104267,
+      "quasar": 0.102995,
+      "profumo-di-iena": 0.129933,
+      "alem": 0.060326,
+      "summer-sail": 0.084456,
+      "siam-paragon": 0.17236,
+      "hatfaville": 0.052785,
+      "tales-of-the-heart": 0.1656
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "siam-paragon",
+      "profumo-di-iena",
+      "alem",
+      "hatfaville",
+      "skylight-brochard"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.88,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.2677,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SWEET CHOP : aptitude",
+      "n°2 · MY UNIVERSE : aptitude",
+      "n°3 · SKYLIGHT BROCHARD : aptitude",
+      "n°4 · QUASAR : aptitude",
+      "n°5 · PROFUMO DI IENA : aptitude",
+      "n°6 · ALEM : aptitude",
+      "n°7 · SUMMER SAIL : aptitude",
+      "n°8 · SIAM PARAGON : aptitude",
+      "n°9 · HATFAVILLE : aptitude",
+      "n°10 · TALES OF THE HEART : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.25 (saturé à 2.0) → 1.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (10 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-08T12:27:00+00:00",
+    "betting_close": "2026-12-08T12:17:00+00:00",
+    "race_started": false,
+    "now": "2026-12-08T11:20:28.692567+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 56.52,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T12:27:00+00:00",
+      "start_paris": "2026-12-08T13:27:00+01:00",
+      "close_lonab": "2026-12-08T12:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "siam-paragon",
+        "number": 8,
+        "name": "SIAM PARAGON",
+        "odds": 4.9,
+        "p_win": 0.17852697231658873,
+        "p_top3": 0.4332,
+        "p_top5": 0.6549,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "tales-of-the-heart",
+        "number": 10,
+        "name": "TALES OF THE HEART",
+        "odds": 5.1,
+        "p_win": 0.17094842638044633,
+        "p_top3": 0.41305,
+        "p_top5": 0.6367,
+        "system_rank": 8
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "profumo-di-iena",
+        "number": 5,
+        "name": "PROFUMO DI IENA",
+        "odds": 6.5,
+        "p_win": 0.1314139582677728,
+        "p_top3": 0.3665,
+        "p_top5": 0.58335,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "sweet-chop",
+        "number": 1,
+        "name": "SWEET CHOP",
+        "odds": 7.7,
+        "p_win": 0.10936076914571323,
+        "p_top3": 0.32775,
+        "p_top5": 0.5447,
+        "system_rank": 9
+      },
+      {
+        "horse_id": "skylight-brochard",
+        "number": 3,
+        "name": "SKYLIGHT BROCHARD",
+        "odds": 8.1,
+        "p_win": 0.10351734943507078,
+        "p_top3": 0.31425,
+        "p_top5": 0.5303,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "SIAM PARAGON",
+      "horse_id": "siam-paragon"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "PROFUMO DI IENA",
+      "horse_id": "profumo-di-iena"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "ALEM",
+      "horse_id": "alem"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "HATFAVILLE",
+      "horse_id": "hatfaville"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "SKYLIGHT BROCHARD",
+      "horse_id": "skylight-brochard"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "QUASAR",
+      "horse_id": "quasar"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "SUMMER SAIL",
+      "horse_id": "summer-sail"
+    },
+    {
+      "rang": 8,
+      "numero": 10,
+      "cheval": "TALES OF THE HEART",
+      "horse_id": "tales-of-the-heart"
+    },
+    {
+      "rang": 9,
+      "numero": 1,
+      "cheval": "SWEET CHOP",
+      "horse_id": "sweet-chop"
+    },
+    {
+      "rang": 10,
+      "numero": 2,
+      "cheval": "MY UNIVERSE",
+      "horse_id": "my-universe"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "SIAM PARAGON",
+      "score": 8.0496
+    },
+    {
+      "numero": 5,
+      "cheval": "PROFUMO DI IENA",
+      "score": 7.796
+    },
+    {
+      "numero": 6,
+      "cheval": "ALEM",
+      "score": 7.4626
+    },
+    {
+      "numero": 9,
+      "cheval": "HATFAVILLE",
+      "score": 7.0636
+    },
+    {
+      "numero": 3,
+      "cheval": "SKYLIGHT BROCHARD",
+      "score": 6.1305
+    },
+    {
+      "numero": 4,
+      "cheval": "QUASAR",
+      "score": 6.1139
+    },
+    {
+      "numero": 7,
+      "cheval": "SUMMER SAIL",
+      "score": 5.932
+    },
+    {
+      "numero": 10,
+      "cheval": "TALES OF THE HEART",
+      "score": 5.7033
+    },
+    {
+      "numero": 1,
+      "cheval": "SWEET CHOP",
+      "score": 5.5617
+    },
+    {
+      "numero": 2,
+      "cheval": "MY UNIVERSE",
+      "score": 5.5164
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 8.0512,
+      "entropie_norm": 0.9412,
+      "p_favori": 0.1785,
+      "ratio_1_2": 1.0443
+    },
+    "p_gagnant_dans_selection": 0.6907,
+    "nb_attendu_dans_top5": 2.95,
+    "p_au_moins": {
+      "1": 0.9998,
+      "2": 0.9704,
+      "3": 0.7201,
+      "4": 0.2416,
+      "5": 0.0181
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T11:15:33+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "72 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "SIAM PARAGON",
+        "cote": 4.9,
+        "p_gagne": 0.1785,
+        "p_top3": 0.4332,
+        "p_top5": 0.6549,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 10,
+        "cheval": "TALES OF THE HEART",
+        "cote": 5.1,
+        "p_gagne": 0.1709,
+        "p_top3": 0.413,
+        "p_top5": 0.6367,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 5,
+        "cheval": "PROFUMO DI IENA",
+        "cote": 6.5,
+        "p_gagne": 0.1314,
+        "p_top3": 0.3665,
+        "p_top5": 0.5834,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "SWEET CHOP",
+        "cote": 7.7,
+        "p_gagne": 0.1094,
+        "p_top3": 0.3277,
+        "p_top5": 0.5447,
+        "rang_systeme": 9
+      },
+      {
+        "numero": 3,
+        "cheval": "SKYLIGHT BROCHARD",
+        "cote": 8.1,
+        "p_gagne": 0.1035,
+        "p_top3": 0.3142,
+        "p_top5": 0.5303,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R3C4",
+  "stored_at": "2026-12-08T11:20:28.700192+00:00"
+}
