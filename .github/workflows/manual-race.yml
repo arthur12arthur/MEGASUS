@@ -30,11 +30,13 @@ concurrency:
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   analyse:
     permissions:
       contents: write
+      actions: write
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -85,4 +87,31 @@ jobs:
             git commit -m "chore(runs): analyse manuelle ${{ inputs.race }}"
             git pull --rebase -q origin main
             git push
+          fi
+
+      - name: Réveiller le rattrapage intermédiaire si une course est due
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_DATE: ${{ inputs.date }}
+          RUN_MODE: ${{ inputs.mode }}
+        run: |
+          set -e
+          DATE="${TARGET_DATE:-$(date -u +%F)}"
+          git pull --rebase -q origin main
+          if [ ! -f "data/schedules/${DATE}.json" ]; then
+            echo "Aucun tableau intermédiaire pour ${DATE}; aucun déclenchement nécessaire."
+            exit 0
+          fi
+          python scripts/orchestration_guard.py \
+            --date "$DATE" \
+            --schedule "data/schedules/${DATE}.json" \
+            --state "data/state/intermediate/${DATE}.json" > /tmp/orchestration-guard.json
+          cat /tmp/orchestration-guard.json
+          if python -c 'import json,sys; sys.exit(0 if json.load(open("/tmp/orchestration-guard.json"))["due"] else 1)'; then
+            echo "Une course intermédiaire est due : déclenchement du rattrapage."
+            gh workflow run intermediate-run.yml --repo "$GITHUB_REPOSITORY" --ref main \
+              -f date="$DATE" -f mode="$RUN_MODE"
+          else
+            echo "Aucune course intermédiaire due; aucun déclenchement."
           fi

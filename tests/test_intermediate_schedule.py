@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 
 from hyperion.intermediate_schedule import (
     build_schedule,
@@ -8,6 +9,7 @@ from hyperion.intermediate_schedule import (
     render_status_message,
     select_due,
 )
+from scripts.orchestration_guard import due_course
 
 
 def stamp(hour: int, minute: int) -> int:
@@ -78,3 +80,35 @@ def test_render_status_signale_absence_de_course_due():
     message = render_status_message("2026-12-07", None)
     assert "Aucune course restante n'est due ou à rattraper" in message
     assert "départ − 90 min" in message
+
+
+def test_orchestration_guard_detecte_une_course_due(tmp_path):
+    schedule = tmp_path / "schedule.json"
+    state = tmp_path / "state.json"
+    rows = build_schedule(payload(), dt.date(2026, 12, 7))
+    schedule.write_text(json.dumps({"date": "2026-12-07", "courses": rows}))
+    state.write_text(json.dumps({"completed": []}))
+
+    selected = due_course(
+        schedule,
+        state,
+        dt.datetime(2026, 12, 7, 8, 35, tzinfo=dt.timezone.utc),
+    )
+
+    assert selected["automatic_key"] == "2026-12-07:R2C1"
+
+
+def test_orchestration_guard_ignore_les_courses_deja_terminees(tmp_path):
+    schedule = tmp_path / "schedule.json"
+    state = tmp_path / "state.json"
+    rows = build_schedule(payload(), dt.date(2026, 12, 7))
+    schedule.write_text(json.dumps({"date": "2026-12-07", "courses": rows}))
+    state.write_text(json.dumps({"completed": ["2026-12-07:R2C1", "2026-12-07:R2C2"]}))
+
+    selected = due_course(
+        schedule,
+        state,
+        dt.datetime(2026, 12, 7, 8, 35, tzinfo=dt.timezone.utc),
+    )
+
+    assert selected is None
