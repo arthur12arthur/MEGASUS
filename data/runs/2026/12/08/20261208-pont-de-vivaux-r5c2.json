@@ -1,0 +1,1542 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261208-pont-de-vivaux-r5c2",
+  "date": "2026-12-08",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "PONT DE VIVAUX",
+    "date": "2026-12-08",
+    "start_time": "2026-12-08T17:07:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DE LA SAMBUC",
+    "distance_m": 2650,
+    "terrain": null,
+    "prize": 28000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/08122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-08T23:50:39.864278+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "jilou-du-radon",
+        "name": "JILOU DU RADON",
+        "number": 1,
+        "odds_pdf": 64.0,
+        "odds_latest": 168.0,
+        "delta": 1.625,
+        "implied_shift": 0.009672619047619048,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jack-tejy",
+        "name": "JACK TEJY",
+        "number": 2,
+        "odds_pdf": 12.0,
+        "odds_latest": 16.0,
+        "delta": 0.3333333333333333,
+        "implied_shift": 0.02083333333333333,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "kiss-d-erevan",
+        "name": "KISS D'EREVAN",
+        "number": 3,
+        "odds_pdf": 5.5,
+        "odds_latest": 6.1,
+        "delta": 0.10909090909090903,
+        "implied_shift": 0.01788375558867361,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "krakito-bello",
+        "name": "KRAKITO BELLO",
+        "number": 4,
+        "odds_pdf": 4.0,
+        "odds_latest": 3.5,
+        "delta": -0.125,
+        "implied_shift": -0.0357142857142857,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "korede",
+        "name": "KOREDE",
+        "number": 5,
+        "odds_pdf": 17.0,
+        "odds_latest": 28.0,
+        "delta": 0.6470588235294118,
+        "implied_shift": 0.023109243697478993,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jolikova-d-ariane",
+        "name": "JOLIKOVA D'ARIANE",
+        "number": 6,
+        "odds_pdf": 36.0,
+        "odds_latest": 50.0,
+        "delta": 0.3888888888888889,
+        "implied_shift": 0.007777777777777776,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gaetan",
+        "name": "GAETAN",
+        "number": 7,
+        "odds_pdf": 14.0,
+        "odds_latest": 27.0,
+        "delta": 0.9285714285714286,
+        "implied_shift": 0.03439153439153439,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jo-de-cazoulene",
+        "name": "JO DE CAZOULENE",
+        "number": 8,
+        "odds_pdf": 10.0,
+        "odds_latest": 24.0,
+        "delta": 1.4,
+        "implied_shift": 0.05833333333333334,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jilanza-du-moulin",
+        "name": "JILANZA DU MOULIN",
+        "number": 9,
+        "odds_pdf": 2.5,
+        "odds_latest": 1.9,
+        "delta": -0.24000000000000005,
+        "implied_shift": -0.12631578947368416,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "jilou-du-radon",
+      "jack-tejy",
+      "kiss-d-erevan",
+      "krakito-bello",
+      "korede",
+      "jolikova-d-ariane",
+      "gaetan",
+      "jo-de-cazoulene",
+      "jilanza-du-moulin"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "krakito-bello",
+        "name": "KRAKITO BELLO",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.169375399402668,
+          "forme": 8.507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.3196,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jilanza-du-moulin",
+        "name": "JILANZA DU MOULIN",
+        "number": 9,
+        "dimensions": {
+          "historique": 7.777777777777778,
+          "forme": 7.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7571,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jo-de-cazoulene",
+        "name": "JO DE CAZOULENE",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.269263853000703,
+          "forme": 6.186567164179105,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2325,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gaetan",
+        "name": "GAETAN",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.6464380084985,
+          "forme": 2.8059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0507,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kiss-d-erevan",
+        "name": "KISS D'EREVAN",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.511688210768744,
+          "forme": 4.007462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3987,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "korede",
+        "name": "KOREDE",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.944430928015598,
+          "forme": 3.6865671641791047,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.9409,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jack-tejy",
+        "name": "JACK TEJY",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.3106797321472445,
+          "forme": 2.3582089552238807,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.554,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jolikova-d-ariane",
+        "name": "JOLIKOVA D'ARIANE",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.250631255030706,
+          "forme": 2.1194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.859,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jilou-du-radon",
+        "name": "JILOU DU RADON",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.981639907003145,
+          "forme": 2.1492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.7228,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "krakito-bello",
+      "jilanza-du-moulin",
+      "jo-de-cazoulene",
+      "gaetan",
+      "kiss-d-erevan",
+      "korede",
+      "jack-tejy",
+      "jolikova-d-ariane",
+      "jilou-du-radon"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "jilou-du-radon": {
+          "horse_id": "jilou-du-radon",
+          "name": "JILOU DU RADON",
+          "p_win": 0.03078,
+          "p_top3": 0.11768,
+          "p_top5": 0.25542,
+          "expected_position": 6.8021,
+          "position_distribution": {
+            "1": 0.03078,
+            "2": 0.03798,
+            "3": 0.04892,
+            "4": 0.06034,
+            "5": 0.0774,
+            "6": 0.10434,
+            "7": 0.13688,
+            "8": 0.19422,
+            "9": 0.30914
+          }
+        },
+        "jack-tejy": {
+          "horse_id": "jack-tejy",
+          "name": "JACK TEJY",
+          "p_win": 0.04868,
+          "p_top3": 0.17598,
+          "p_top5": 0.37116,
+          "expected_position": 6.0354,
+          "position_distribution": {
+            "1": 0.04868,
+            "2": 0.05654,
+            "3": 0.07076,
+            "4": 0.08672,
+            "5": 0.10846,
+            "6": 0.13218,
+            "7": 0.15526,
+            "8": 0.18036,
+            "9": 0.16104
+          }
+        },
+        "kiss-d-erevan": {
+          "horse_id": "kiss-d-erevan",
+          "name": "KISS D'EREVAN",
+          "p_win": 0.07136,
+          "p_top3": 0.2546,
+          "p_top5": 0.51372,
+          "expected_position": 5.2379,
+          "position_distribution": {
+            "1": 0.07136,
+            "2": 0.08394,
+            "3": 0.0993,
+            "4": 0.11986,
+            "5": 0.13926,
+            "6": 0.14666,
+            "7": 0.14452,
+            "8": 0.12246,
+            "9": 0.07264
+          }
+        },
+        "krakito-bello": {
+          "horse_id": "krakito-bello",
+          "name": "KRAKITO BELLO",
+          "p_win": 0.3116,
+          "p_top3": 0.74736,
+          "p_top5": 0.9426,
+          "expected_position": 2.5924,
+          "position_distribution": {
+            "1": 0.3116,
+            "2": 0.25102,
+            "3": 0.18474,
+            "4": 0.12178,
+            "5": 0.07346,
+            "6": 0.03774,
+            "7": 0.0144,
+            "8": 0.00446,
+            "9": 0.0008
+          }
+        },
+        "korede": {
+          "horse_id": "korede",
+          "name": "KOREDE",
+          "p_win": 0.05716,
+          "p_top3": 0.208,
+          "p_top5": 0.43546,
+          "expected_position": 5.6661,
+          "position_distribution": {
+            "1": 0.05716,
+            "2": 0.06738,
+            "3": 0.08346,
+            "4": 0.10508,
+            "5": 0.12238,
+            "6": 0.1416,
+            "7": 0.15724,
+            "8": 0.15002,
+            "9": 0.11568
+          }
+        },
+        "jolikova-d-ariane": {
+          "horse_id": "jolikova-d-ariane",
+          "name": "JOLIKOVA D'ARIANE",
+          "p_win": 0.0342,
+          "p_top3": 0.12674,
+          "p_top5": 0.27458,
+          "expected_position": 6.6688,
+          "position_distribution": {
+            "1": 0.0342,
+            "2": 0.04166,
+            "3": 0.05088,
+            "4": 0.06532,
+            "5": 0.08252,
+            "6": 0.10828,
+            "7": 0.14122,
+            "8": 0.1967,
+            "9": 0.27922
+          }
+        },
+        "gaetan": {
+          "horse_id": "gaetan",
+          "name": "GAETAN",
+          "p_win": 0.1019,
+          "p_top3": 0.34682,
+          "p_top5": 0.638,
+          "expected_position": 4.5756,
+          "position_distribution": {
+            "1": 0.1019,
+            "2": 0.11356,
+            "3": 0.13136,
+            "4": 0.14268,
+            "5": 0.1485,
+            "6": 0.13724,
+            "7": 0.1155,
+            "8": 0.07598,
+            "9": 0.03328
+          }
+        },
+        "jo-de-cazoulene": {
+          "horse_id": "jo-de-cazoulene",
+          "name": "JO DE CAZOULENE",
+          "p_win": 0.10954,
+          "p_top3": 0.37396,
+          "p_top5": 0.67456,
+          "expected_position": 4.3928,
+          "position_distribution": {
+            "1": 0.10954,
+            "2": 0.12436,
+            "3": 0.14006,
+            "4": 0.1525,
+            "5": 0.1481,
+            "6": 0.13122,
+            "7": 0.1033,
+            "8": 0.06488,
+            "9": 0.02604
+          }
+        },
+        "jilanza-du-moulin": {
+          "horse_id": "jilanza-du-moulin",
+          "name": "JILANZA DU MOULIN",
+          "p_win": 0.23478,
+          "p_top3": 0.64886,
+          "p_top5": 0.8945,
+          "expected_position": 3.0289,
+          "position_distribution": {
+            "1": 0.23478,
+            "2": 0.22356,
+            "3": 0.19052,
+            "4": 0.14572,
+            "5": 0.09992,
+            "6": 0.06074,
+            "7": 0.03168,
+            "8": 0.01092,
+            "9": 0.00216
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "krakito-bello",
+          "jilanza-du-moulin",
+          "jo-de-cazoulene"
+        ],
+        "23": [
+          "krakito-bello",
+          "jilanza-du-moulin",
+          "jo-de-cazoulene"
+        ],
+        "37": [
+          "krakito-bello",
+          "jilanza-du-moulin",
+          "jo-de-cazoulene"
+        ],
+        "51": [
+          "krakito-bello",
+          "jilanza-du-moulin",
+          "jo-de-cazoulene"
+        ],
+        "73": [
+          "krakito-bello",
+          "jilanza-du-moulin",
+          "jo-de-cazoulene"
+        ]
+      },
+      "reference_top": [
+        "jilanza-du-moulin",
+        "jo-de-cazoulene",
+        "krakito-bello"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "krakito-bello": 10.0,
+        "jilanza-du-moulin": 5.0,
+        "jo-de-cazoulene": 0.0
+      },
+      "order": [
+        "krakito-bello",
+        "jilanza-du-moulin",
+        "jo-de-cazoulene"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "krakito-bello": 8.0,
+        "jilanza-du-moulin": 7.0,
+        "jo-de-cazoulene": 6.0,
+        "gaetan": 5.0,
+        "kiss-d-erevan": 4.0,
+        "korede": 3.0,
+        "jack-tejy": 2.0,
+        "jolikova-d-ariane": 1.0,
+        "jilou-du-radon": 0.0
+      },
+      "order": [
+        "krakito-bello",
+        "jilanza-du-moulin",
+        "jo-de-cazoulene",
+        "gaetan",
+        "kiss-d-erevan",
+        "korede",
+        "jack-tejy",
+        "jolikova-d-ariane",
+        "jilou-du-radon"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "krakito-bello",
+        "jilanza-du-moulin",
+        "jo-de-cazoulene",
+        "gaetan",
+        "kiss-d-erevan",
+        "korede",
+        "jack-tejy",
+        "jolikova-d-ariane",
+        "jilou-du-radon"
+      ],
+      "copeland": {
+        "krakito-bello": 8.0,
+        "jilanza-du-moulin": 6.0,
+        "jo-de-cazoulene": 4.0,
+        "gaetan": 2.0,
+        "kiss-d-erevan": 0.0,
+        "korede": -2.0,
+        "jack-tejy": -4.0,
+        "jolikova-d-ariane": -6.0,
+        "jilou-du-radon": -8.0
+      },
+      "normalized": {
+        "krakito-bello": 1.0,
+        "jilanza-du-moulin": 0.875,
+        "jo-de-cazoulene": 0.75,
+        "gaetan": 0.625,
+        "kiss-d-erevan": 0.5,
+        "korede": 0.375,
+        "jack-tejy": 0.25,
+        "jolikova-d-ariane": 0.125,
+        "jilou-du-radon": 0.0
+      },
+      "mean_rank": {
+        "krakito-bello": 0.0,
+        "jilanza-du-moulin": 1.0,
+        "jo-de-cazoulene": 2.0,
+        "gaetan": 3.0,
+        "kiss-d-erevan": 4.0,
+        "korede": 5.0,
+        "jack-tejy": 6.0,
+        "jolikova-d-ariane": 7.0,
+        "jilou-du-radon": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "jilou-du-radon",
+        "name": "JILOU DU RADON",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jack-tejy",
+        "name": "JACK TEJY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kiss-d-erevan",
+        "name": "KISS D'EREVAN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "krakito-bello",
+        "name": "KRAKITO BELLO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "korede",
+        "name": "KOREDE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jolikova-d-ariane",
+        "name": "JOLIKOVA D'ARIANE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gaetan",
+        "name": "GAETAN",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jo-de-cazoulene",
+        "name": "JO DE CAZOULENE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jilanza-du-moulin",
+        "name": "JILANZA DU MOULIN",
+        "number": 9,
+        "signals": [
+          "cote fondue de -24% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "jilanza-du-moulin"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "jilanza-du-moulin",
+          "kiss-d-erevan",
+          "jo-de-cazoulene",
+          "jack-tejy",
+          "krakito-bello",
+          "korede",
+          "gaetan",
+          "jolikova-d-ariane",
+          "jilou-du-radon"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-08T23:50:34.616786+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "jilou-du-radon": 0.005049,
+      "jack-tejy": 0.053018,
+      "kiss-d-erevan": 0.139065,
+      "krakito-bello": 0.24237,
+      "korede": 0.030296,
+      "jolikova-d-ariane": 0.016966,
+      "gaetan": 0.031418,
+      "jo-de-cazoulene": 0.035346,
+      "jilanza-du-moulin": 0.446471
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "krakito-bello",
+      "jilanza-du-moulin",
+      "jo-de-cazoulene",
+      "gaetan",
+      "kiss-d-erevan"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.8125,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · JILOU DU RADON : aptitude",
+      "n°1 · JILOU DU RADON : shoeing",
+      "n°2 · JACK TEJY : aptitude",
+      "n°2 · JACK TEJY : shoeing",
+      "n°3 · KISS D'EREVAN : aptitude",
+      "n°3 · KISS D'EREVAN : shoeing",
+      "n°4 · KRAKITO BELLO : aptitude",
+      "n°4 · KRAKITO BELLO : shoeing",
+      "n°5 · KOREDE : aptitude",
+      "n°5 · KOREDE : shoeing",
+      "n°6 · JOLIKOVA D'ARIANE : aptitude",
+      "n°6 · JOLIKOVA D'ARIANE : shoeing",
+      "n°7 · GAETAN : aptitude",
+      "n°7 · GAETAN : shoeing",
+      "n°8 · JO DE CAZOULENE : aptitude",
+      "n°8 · JO DE CAZOULENE : shoeing",
+      "n°9 · JILANZA DU MOULIN : aptitude",
+      "n°9 · JILANZA DU MOULIN : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.56 (saturé à 2.0) → 2.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-08T17:07:00+00:00",
+    "betting_close": "2026-12-08T16:57:00+00:00",
+    "race_started": true,
+    "now": "2026-12-08T23:50:39.882524+00:00",
+    "minutes_late": 413.66,
+    "minutes_to_close": -413.66,
+    "schedule": {
+      "start_ouagadougou": "2026-12-08T17:07:00+00:00",
+      "start_paris": "2026-12-08T18:07:00+01:00",
+      "close_lonab": "2026-12-08T16:57:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "jilanza-du-moulin",
+          "number": 9,
+          "name": "JILANZA DU MOULIN",
+          "odds": 1.9,
+          "p_win": 0.4743803203038039,
+          "p_top3": 0.7852,
+          "p_top5": 0.94285,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "krakito-bello",
+          "number": 4,
+          "name": "KRAKITO BELLO",
+          "odds": 3.5,
+          "p_win": 0.2445942329546956,
+          "p_top3": 0.6164,
+          "p_top5": 0.8574,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "jilanza-du-moulin",
+          "number": 9,
+          "name": "JILANZA DU MOULIN",
+          "odds": 1.9,
+          "p_win": 0.4743803203038039,
+          "p_top3": 0.7852,
+          "p_top5": 0.94285,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "krakito-bello",
+          "number": 4,
+          "name": "KRAKITO BELLO",
+          "odds": 3.5,
+          "p_win": 0.2445942329546956,
+          "p_top3": 0.6164,
+          "p_top5": 0.8574,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "jilanza-du-moulin",
+        "number": 9,
+        "name": "JILANZA DU MOULIN",
+        "odds": 1.9,
+        "p_win": 0.4743803203038039,
+        "p_top3": 0.7852,
+        "p_top5": 0.94285,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "krakito-bello",
+        "number": 4,
+        "name": "KRAKITO BELLO",
+        "odds": 3.5,
+        "p_win": 0.2445942329546956,
+        "p_top3": 0.6164,
+        "p_top5": 0.8574,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "kiss-d-erevan",
+        "number": 3,
+        "name": "KISS D'EREVAN",
+        "odds": 6.1,
+        "p_win": 0.133920188951822,
+        "p_top3": 0.467,
+        "p_top5": 0.7638,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "jack-tejy",
+        "number": 2,
+        "name": "JACK TEJY",
+        "odds": 16.0,
+        "p_win": 0.04707083433833733,
+        "p_top3": 0.2794,
+        "p_top5": 0.55985,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "jo-de-cazoulene",
+        "number": 8,
+        "name": "JO DE CAZOULENE",
+        "odds": 24.0,
+        "p_win": 0.030326070769909504,
+        "p_top3": 0.2234,
+        "p_top5": 0.47285,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "jilanza-du-moulin",
+            "number": 9,
+            "name": "JILANZA DU MOULIN",
+            "odds": 1.9,
+            "p_win": 0.4743803203038039,
+            "p_top3": 0.7852,
+            "p_top5": 0.94285,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "krakito-bello",
+            "number": 4,
+            "name": "KRAKITO BELLO",
+            "odds": 3.5,
+            "p_win": 0.2445942329546956,
+            "p_top3": 0.6164,
+            "p_top5": 0.8574,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "jilanza-du-moulin",
+            "number": 9,
+            "name": "JILANZA DU MOULIN",
+            "odds": 1.9,
+            "p_win": 0.4743803203038039,
+            "p_top3": 0.7852,
+            "p_top5": 0.94285,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "krakito-bello",
+            "number": 4,
+            "name": "KRAKITO BELLO",
+            "odds": 3.5,
+            "p_win": 0.2445942329546956,
+            "p_top3": 0.6164,
+            "p_top5": 0.8574,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "KRAKITO BELLO",
+      "horse_id": "krakito-bello"
+    },
+    {
+      "rang": 2,
+      "numero": 9,
+      "cheval": "JILANZA DU MOULIN",
+      "horse_id": "jilanza-du-moulin"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "JO DE CAZOULENE",
+      "horse_id": "jo-de-cazoulene"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "GAETAN",
+      "horse_id": "gaetan"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "KISS D'EREVAN",
+      "horse_id": "kiss-d-erevan"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "KOREDE",
+      "horse_id": "korede"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "JACK TEJY",
+      "horse_id": "jack-tejy"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "JOLIKOVA D'ARIANE",
+      "horse_id": "jolikova-d-ariane"
+    },
+    {
+      "rang": 9,
+      "numero": 1,
+      "cheval": "JILOU DU RADON",
+      "horse_id": "jilou-du-radon"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "KRAKITO BELLO",
+      "score": 8.3196
+    },
+    {
+      "numero": 9,
+      "cheval": "JILANZA DU MOULIN",
+      "score": 7.7571
+    },
+    {
+      "numero": 8,
+      "cheval": "JO DE CAZOULENE",
+      "score": 6.2325
+    },
+    {
+      "numero": 7,
+      "cheval": "GAETAN",
+      "score": 6.0507
+    },
+    {
+      "numero": 3,
+      "cheval": "KISS D'EREVAN",
+      "score": 5.3987
+    },
+    {
+      "numero": 5,
+      "cheval": "KOREDE",
+      "score": 4.9409
+    },
+    {
+      "numero": 2,
+      "cheval": "JACK TEJY",
+      "score": 4.554
+    },
+    {
+      "numero": 6,
+      "cheval": "JOLIKOVA D'ARIANE",
+      "score": 3.859
+    },
+    {
+      "numero": 1,
+      "cheval": "JILOU DU RADON",
+      "score": 3.7228
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.252,
+      "entropie_norm": 0.6769,
+      "p_favori": 0.4744,
+      "ratio_1_2": 1.9395
+    },
+    "p_gagnant_dans_selection": 0.9302,
+    "nb_attendu_dans_top5": 3.597,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9991,
+      "3": 0.9488,
+      "4": 0.5726,
+      "5": 0.0762
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-08T17:09:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "JILANZA DU MOULIN",
+        "cote": 1.9,
+        "p_gagne": 0.4744,
+        "p_top3": 0.7852,
+        "p_top5": 0.9428,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "KRAKITO BELLO",
+        "cote": 3.5,
+        "p_gagne": 0.2446,
+        "p_top3": 0.6164,
+        "p_top5": 0.8574,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "KISS D'EREVAN",
+        "cote": 6.1,
+        "p_gagne": 0.1339,
+        "p_top3": 0.467,
+        "p_top5": 0.7638,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "JACK TEJY",
+        "cote": 16.0,
+        "p_gagne": 0.0471,
+        "p_top3": 0.2794,
+        "p_top5": 0.5598,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 8,
+        "cheval": "JO DE CAZOULENE",
+        "cote": 24.0,
+        "p_gagne": 0.0303,
+        "p_top3": 0.2234,
+        "p_top5": 0.4728,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-08:R5C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-08T23:50:39.888028+00:00"
+}
