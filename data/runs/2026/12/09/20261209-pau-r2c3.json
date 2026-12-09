@@ -1,0 +1,1395 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-pau-r2c3",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T11:49:00+00:00",
+    "race_number": 3,
+    "name": "PRIX HUBERT DE NAVAILLES",
+    "distance_m": 4700,
+    "terrain": null,
+    "prize": 33000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T10:57:46.721758+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "irundo",
+        "name": "IRUNDO",
+        "number": 1,
+        "odds_pdf": 7.5,
+        "odds_latest": 7.3,
+        "delta": -0.02666666666666669,
+        "implied_shift": -0.0036529680365296746,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "riskman",
+        "name": "RISKMAN",
+        "number": 2,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.1,
+        "delta": 0.05128205128205122,
+        "implied_shift": 0.012507817385866177,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hard-roc-de-kerser",
+        "name": "HARD ROC DE KERSER",
+        "number": 3,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "karre-d-as",
+        "name": "KARRE D'AS",
+        "number": 4,
+        "odds_pdf": 4.7,
+        "odds_latest": 3.8,
+        "delta": -0.19148936170212774,
+        "implied_shift": -0.05039193729003358,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "job-d-ete",
+        "name": "JOB D'ETE",
+        "number": 5,
+        "odds_pdf": 12.0,
+        "odds_latest": 12.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "illico",
+        "name": "ILLICO",
+        "number": 6,
+        "odds_pdf": 9.5,
+        "odds_latest": 10.0,
+        "delta": 0.05263157894736842,
+        "implied_shift": 0.005263157894736831,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jargauder",
+        "name": "JARGAUDER",
+        "number": 7,
+        "odds_pdf": 44.0,
+        "odds_latest": 47.0,
+        "delta": 0.06818181818181818,
+        "implied_shift": 0.0014506769825918774,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fraga-has",
+        "name": "FRAGA HAS",
+        "number": 8,
+        "odds_pdf": 4.9,
+        "odds_latest": 5.5,
+        "delta": 0.12244897959183665,
+        "implied_shift": 0.022263450834879378,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "joliedexe",
+        "name": "JOLIEDEXE",
+        "number": 9,
+        "odds_pdf": 16.0,
+        "odds_latest": 17.0,
+        "delta": 0.0625,
+        "implied_shift": 0.003676470588235295,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "irundo",
+      "riskman",
+      "hard-roc-de-kerser",
+      "karre-d-as",
+      "job-d-ete",
+      "illico",
+      "jargauder",
+      "fraga-has",
+      "joliedexe"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "irundo",
+        "name": "IRUNDO",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.687816045814758,
+          "forme": 5.567164179104477,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.9629,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "karre-d-as",
+        "name": "KARRE D'AS",
+        "number": 4,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.7758,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fraga-has",
+        "name": "FRAGA HAS",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.336315977630981,
+          "forme": 6.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.7269,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hard-roc-de-kerser",
+        "name": "HARD ROC DE KERSER",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.249601137451583,
+          "forme": 6.395522388059701,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4735,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "riskman",
+        "name": "RISKMAN",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.498015993660793,
+          "forme": 6.761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.1896,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "joliedexe",
+        "name": "JOLIEDEXE",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.512930999703278,
+          "forme": 7.477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.9168,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "illico",
+        "name": "ILLICO",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.07432049867728,
+          "forme": 5.0820895522388065,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.8218,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jargauder",
+        "name": "JARGAUDER",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.346548796526954,
+          "forme": 6.567164179104477,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.4389,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "job-d-ete",
+        "name": "JOB D'ETE",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.114008238942424,
+          "forme": 5.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7785,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "irundo",
+      "karre-d-as",
+      "fraga-has",
+      "hard-roc-de-kerser",
+      "riskman",
+      "joliedexe",
+      "illico",
+      "jargauder",
+      "job-d-ete"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "irundo": {
+          "horse_id": "irundo",
+          "name": "IRUNDO",
+          "p_win": 0.16286,
+          "p_top3": 0.46636,
+          "p_top5": 0.72314,
+          "expected_position": 4.0111,
+          "position_distribution": {
+            "1": 0.16286,
+            "2": 0.15674,
+            "3": 0.14676,
+            "4": 0.13282,
+            "5": 0.12396,
+            "6": 0.10634,
+            "7": 0.0842,
+            "8": 0.06094,
+            "9": 0.02538
+          }
+        },
+        "riskman": {
+          "horse_id": "riskman",
+          "name": "RISKMAN",
+          "p_win": 0.11276,
+          "p_top3": 0.34164,
+          "p_top5": 0.57924,
+          "expected_position": 4.8256,
+          "position_distribution": {
+            "1": 0.11276,
+            "2": 0.114,
+            "3": 0.11488,
+            "4": 0.1164,
+            "5": 0.1212,
+            "6": 0.12276,
+            "7": 0.11886,
+            "8": 0.1122,
+            "9": 0.06694
+          }
+        },
+        "hard-roc-de-kerser": {
+          "horse_id": "hard-roc-de-kerser",
+          "name": "HARD ROC DE KERSER",
+          "p_win": 0.1269,
+          "p_top3": 0.37892,
+          "p_top5": 0.6312,
+          "expected_position": 4.545,
+          "position_distribution": {
+            "1": 0.1269,
+            "2": 0.127,
+            "3": 0.12502,
+            "4": 0.12708,
+            "5": 0.1252,
+            "6": 0.11588,
+            "7": 0.11212,
+            "8": 0.09256,
+            "9": 0.04824
+          }
+        },
+        "karre-d-as": {
+          "horse_id": "karre-d-as",
+          "name": "KARRE D'AS",
+          "p_win": 0.14632,
+          "p_top3": 0.43502,
+          "p_top5": 0.68832,
+          "expected_position": 4.2102,
+          "position_distribution": {
+            "1": 0.14632,
+            "2": 0.14622,
+            "3": 0.14248,
+            "4": 0.1298,
+            "5": 0.1235,
+            "6": 0.11106,
+            "7": 0.09604,
+            "8": 0.07252,
+            "9": 0.03206
+          }
+        },
+        "job-d-ete": {
+          "horse_id": "job-d-ete",
+          "name": "JOB D'ETE",
+          "p_win": 0.0342,
+          "p_top3": 0.10964,
+          "p_top5": 0.21788,
+          "expected_position": 7.2,
+          "position_distribution": {
+            "1": 0.0342,
+            "2": 0.03464,
+            "3": 0.0408,
+            "4": 0.05108,
+            "5": 0.05716,
+            "6": 0.07096,
+            "7": 0.0948,
+            "8": 0.15258,
+            "9": 0.46378
+          }
+        },
+        "illico": {
+          "horse_id": "illico",
+          "name": "ILLICO",
+          "p_win": 0.09488,
+          "p_top3": 0.2924,
+          "p_top5": 0.51136,
+          "expected_position": 5.2095,
+          "position_distribution": {
+            "1": 0.09488,
+            "2": 0.09668,
+            "3": 0.10084,
+            "4": 0.1061,
+            "5": 0.11286,
+            "6": 0.1225,
+            "7": 0.13082,
+            "8": 0.13862,
+            "9": 0.0967
+          }
+        },
+        "jargauder": {
+          "horse_id": "jargauder",
+          "name": "JARGAUDER",
+          "p_win": 0.07806,
+          "p_top3": 0.2469,
+          "p_top5": 0.4417,
+          "expected_position": 5.6237,
+          "position_distribution": {
+            "1": 0.07806,
+            "2": 0.08184,
+            "3": 0.087,
+            "4": 0.09482,
+            "5": 0.09998,
+            "6": 0.11478,
+            "7": 0.1357,
+            "8": 0.16722,
+            "9": 0.1406
+          }
+        },
+        "fraga-has": {
+          "horse_id": "fraga-has",
+          "name": "FRAGA HAS",
+          "p_win": 0.1467,
+          "p_top3": 0.4257,
+          "p_top5": 0.68088,
+          "expected_position": 4.2524,
+          "position_distribution": {
+            "1": 0.1467,
+            "2": 0.14252,
+            "3": 0.13648,
+            "4": 0.13242,
+            "5": 0.12276,
+            "6": 0.11192,
+            "7": 0.09792,
+            "8": 0.07274,
+            "9": 0.03654
+          }
+        },
+        "joliedexe": {
+          "horse_id": "joliedexe",
+          "name": "JOLIEDEXE",
+          "p_win": 0.09732,
+          "p_top3": 0.30342,
+          "p_top5": 0.52628,
+          "expected_position": 5.1225,
+          "position_distribution": {
+            "1": 0.09732,
+            "2": 0.10036,
+            "3": 0.10574,
+            "4": 0.10948,
+            "5": 0.11338,
+            "6": 0.1238,
+            "7": 0.12954,
+            "8": 0.13062,
+            "9": 0.08976
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "irundo",
+          "karre-d-as",
+          "fraga-has"
+        ],
+        "23": [
+          "irundo",
+          "karre-d-as",
+          "fraga-has"
+        ],
+        "37": [
+          "irundo",
+          "karre-d-as",
+          "fraga-has"
+        ],
+        "51": [
+          "irundo",
+          "karre-d-as",
+          "fraga-has"
+        ],
+        "73": [
+          "irundo",
+          "karre-d-as",
+          "fraga-has"
+        ]
+      },
+      "reference_top": [
+        "fraga-has",
+        "irundo",
+        "karre-d-as"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "irundo": 10.0,
+        "karre-d-as": 5.0,
+        "fraga-has": 0.0
+      },
+      "order": [
+        "irundo",
+        "karre-d-as",
+        "fraga-has"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "irundo": 8.0,
+        "karre-d-as": 7.0,
+        "fraga-has": 6.0,
+        "hard-roc-de-kerser": 5.0,
+        "riskman": 4.0,
+        "joliedexe": 3.0,
+        "illico": 2.0,
+        "jargauder": 1.0,
+        "job-d-ete": 0.0
+      },
+      "order": [
+        "irundo",
+        "karre-d-as",
+        "fraga-has",
+        "hard-roc-de-kerser",
+        "riskman",
+        "joliedexe",
+        "illico",
+        "jargauder",
+        "job-d-ete"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "irundo",
+        "karre-d-as",
+        "fraga-has",
+        "hard-roc-de-kerser",
+        "riskman",
+        "joliedexe",
+        "illico",
+        "jargauder",
+        "job-d-ete"
+      ],
+      "copeland": {
+        "irundo": 8.0,
+        "karre-d-as": 6.0,
+        "fraga-has": 4.0,
+        "hard-roc-de-kerser": 2.0,
+        "riskman": 0.0,
+        "joliedexe": -2.0,
+        "illico": -4.0,
+        "jargauder": -6.0,
+        "job-d-ete": -8.0
+      },
+      "normalized": {
+        "irundo": 1.0,
+        "karre-d-as": 0.875,
+        "fraga-has": 0.75,
+        "hard-roc-de-kerser": 0.625,
+        "riskman": 0.5,
+        "joliedexe": 0.375,
+        "illico": 0.25,
+        "jargauder": 0.125,
+        "job-d-ete": 0.0
+      },
+      "mean_rank": {
+        "irundo": 0.0,
+        "karre-d-as": 1.0,
+        "fraga-has": 2.0,
+        "hard-roc-de-kerser": 3.0,
+        "riskman": 4.0,
+        "joliedexe": 5.0,
+        "illico": 6.0,
+        "jargauder": 7.0,
+        "job-d-ete": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "irundo",
+        "name": "IRUNDO",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "riskman",
+        "name": "RISKMAN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hard-roc-de-kerser",
+        "name": "HARD ROC DE KERSER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "karre-d-as",
+        "name": "KARRE D'AS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "job-d-ete",
+        "name": "JOB D'ETE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "illico",
+        "name": "ILLICO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jargauder",
+        "name": "JARGAUDER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fraga-has",
+        "name": "FRAGA HAS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "joliedexe",
+        "name": "JOLIEDEXE",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "irundo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "riskman",
+          "irundo",
+          "illico",
+          "hard-roc-de-kerser",
+          "karre-d-as",
+          "job-d-ete",
+          "jargauder",
+          "fraga-has",
+          "joliedexe"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:57:44.364868+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "irundo": 0.11607,
+      "riskman": 0.206661,
+      "hard-roc-de-kerser": 0.077028,
+      "karre-d-as": 0.222976,
+      "job-d-ete": 0.070609,
+      "illico": 0.084731,
+      "jargauder": 0.018028,
+      "fraga-has": 0.154056,
+      "joliedexe": 0.049842
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "irundo",
+      "karre-d-as",
+      "fraga-has",
+      "hard-roc-de-kerser",
+      "riskman"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.781,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.9356,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · IRUNDO : aptitude",
+      "n°2 · RISKMAN : aptitude",
+      "n°3 · HARD ROC DE KERSER : aptitude",
+      "n°4 · KARRE D'AS : aptitude",
+      "n°5 · JOB D'ETE : aptitude",
+      "n°6 · ILLICO : aptitude",
+      "n°7 · JARGAUDER : aptitude",
+      "n°8 · FRAGA HAS : aptitude",
+      "n°9 · JOLIEDEXE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.19 (saturé à 2.0) → 0.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-09T11:49:00+00:00",
+    "betting_close": "2026-12-09T11:39:00+00:00",
+    "race_started": false,
+    "now": "2026-12-09T10:57:46.756416+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 41.22,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T11:49:00+00:00",
+      "start_paris": "2026-12-09T12:49:00+01:00",
+      "close_lonab": "2026-12-09T11:39:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "karre-d-as",
+        "number": 4,
+        "name": "KARRE D'AS",
+        "odds": 3.8,
+        "p_win": 0.2326017083101882,
+        "p_top3": 0.5226,
+        "p_top5": 0.75785,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "riskman",
+        "number": 2,
+        "name": "RISKMAN",
+        "odds": 4.1,
+        "p_win": 0.2142055494625844,
+        "p_top3": 0.5047,
+        "p_top5": 0.7421,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "fraga-has",
+        "number": 8,
+        "name": "FRAGA HAS",
+        "odds": 5.5,
+        "p_win": 0.15577472369945994,
+        "p_top3": 0.42355,
+        "p_top5": 0.6757,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "irundo",
+        "number": 1,
+        "name": "IRUNDO",
+        "odds": 7.3,
+        "p_win": 0.11459647967304563,
+        "p_top3": 0.3555,
+        "p_top5": 0.60455,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "illico",
+        "number": 6,
+        "name": "ILLICO",
+        "odds": 10.0,
+        "p_win": 0.08146522359231675,
+        "p_top3": 0.30785,
+        "p_top5": 0.5409,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "IRUNDO",
+      "horse_id": "irundo"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "KARRE D'AS",
+      "horse_id": "karre-d-as"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "FRAGA HAS",
+      "horse_id": "fraga-has"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "HARD ROC DE KERSER",
+      "horse_id": "hard-roc-de-kerser"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "RISKMAN",
+      "horse_id": "riskman"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "JOLIEDEXE",
+      "horse_id": "joliedexe"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "ILLICO",
+      "horse_id": "illico"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "JARGAUDER",
+      "horse_id": "jargauder"
+    },
+    {
+      "rang": 9,
+      "numero": 5,
+      "cheval": "JOB D'ETE",
+      "horse_id": "job-d-ete"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "IRUNDO",
+      "score": 7.9629
+    },
+    {
+      "numero": 4,
+      "cheval": "KARRE D'AS",
+      "score": 7.7758
+    },
+    {
+      "numero": 8,
+      "cheval": "FRAGA HAS",
+      "score": 7.7269
+    },
+    {
+      "numero": 3,
+      "cheval": "HARD ROC DE KERSER",
+      "score": 7.4735
+    },
+    {
+      "numero": 2,
+      "cheval": "RISKMAN",
+      "score": 7.1896
+    },
+    {
+      "numero": 9,
+      "cheval": "JOLIEDEXE",
+      "score": 6.9168
+    },
+    {
+      "numero": 6,
+      "cheval": "ILLICO",
+      "score": 6.8218
+    },
+    {
+      "numero": 7,
+      "cheval": "JARGAUDER",
+      "score": 6.4389
+    },
+    {
+      "numero": 5,
+      "cheval": "JOB D'ETE",
+      "score": 4.7785
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.4012,
+      "entropie_norm": 0.9053,
+      "p_favori": 0.2326,
+      "ratio_1_2": 1.0859
+    },
+    "p_gagnant_dans_selection": 0.798,
+    "nb_attendu_dans_top5": 3.321,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9941,
+      "3": 0.8766,
+      "4": 0.4104,
+      "5": 0.0399
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T10:45:00+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "88 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "KARRE D'AS",
+        "cote": 3.8,
+        "p_gagne": 0.2326,
+        "p_top3": 0.5226,
+        "p_top5": 0.7579,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "RISKMAN",
+        "cote": 4.1,
+        "p_gagne": 0.2142,
+        "p_top3": 0.5047,
+        "p_top5": 0.7421,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 8,
+        "cheval": "FRAGA HAS",
+        "cote": 5.5,
+        "p_gagne": 0.1558,
+        "p_top3": 0.4235,
+        "p_top5": 0.6757,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "IRUNDO",
+        "cote": 7.3,
+        "p_gagne": 0.1146,
+        "p_top3": 0.3555,
+        "p_top5": 0.6046,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "ILLICO",
+        "cote": 10.0,
+        "p_gagne": 0.0815,
+        "p_top3": 0.3079,
+        "p_top5": 0.5409,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R2C3",
+  "stored_at": "2026-12-09T10:57:46.768347+00:00"
+}
