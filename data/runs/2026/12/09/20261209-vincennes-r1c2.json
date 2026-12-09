@@ -1,0 +1,1534 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-vincennes-r1c2",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T13:30:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DE GASCOGNE",
+    "distance_m": 2850,
+    "terrain": null,
+    "prize": 41000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T12:26:39.954849+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "luther",
+        "name": "LUTHER",
+        "number": 1,
+        "odds_pdf": 42.0,
+        "odds_latest": 40.0,
+        "delta": -0.047619047619047616,
+        "implied_shift": -0.0011904761904761932,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "loustic-des-mace",
+        "name": "LOUSTIC DES MACE",
+        "number": 2,
+        "odds_pdf": 8.7,
+        "odds_latest": 8.6,
+        "delta": -0.011494252873563178,
+        "implied_shift": -0.0013365410318096627,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lucky-number",
+        "name": "LUCKY NUMBER",
+        "number": 3,
+        "odds_pdf": 21.0,
+        "odds_latest": 18.0,
+        "delta": -0.14285714285714285,
+        "implied_shift": -0.007936507936507936,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "loviou-josselyn",
+        "name": "LOVIOU JOSSELYN",
+        "number": 4,
+        "odds_pdf": 48.0,
+        "odds_latest": 37.0,
+        "delta": -0.22916666666666666,
+        "implied_shift": -0.006193693693693696,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "louison-de-forgan",
+        "name": "LOUISON DE FORGAN",
+        "number": 5,
+        "odds_pdf": 2.3,
+        "odds_latest": 2.7,
+        "delta": 0.17391304347826103,
+        "implied_shift": 0.06441223832528187,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "l-original",
+        "name": "L'ORIGINAL",
+        "number": 6,
+        "odds_pdf": 5.1,
+        "odds_latest": 4.7,
+        "delta": -0.07843137254901951,
+        "implied_shift": -0.016687526074259468,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "leon-du-clos",
+        "name": "LEON DU CLOS",
+        "number": 7,
+        "odds_pdf": 24.0,
+        "odds_latest": 24.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lord-sun-draliam",
+        "name": "LORD SUN DRALIAM",
+        "number": 8,
+        "odds_pdf": 8.4,
+        "odds_latest": 8.0,
+        "delta": -0.04761904761904766,
+        "implied_shift": -0.005952380952380959,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lascaux-del-phedo",
+        "name": "LASCAUX DEL PHEDO",
+        "number": 9,
+        "odds_pdf": 5.2,
+        "odds_latest": 5.0,
+        "delta": -0.03846153846153849,
+        "implied_shift": -0.0076923076923077205,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "luther",
+      "loustic-des-mace",
+      "lucky-number",
+      "loviou-josselyn",
+      "louison-de-forgan",
+      "l-original",
+      "leon-du-clos",
+      "lord-sun-draliam",
+      "lascaux-del-phedo"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "l-original",
+        "name": "L'ORIGINAL",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.281963855905125,
+          "forme": 7.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.621,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "louison-de-forgan",
+        "name": "LOUISON DE FORGAN",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.197520161463688,
+          "forme": 5.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.4796,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "loustic-des-mace",
+        "name": "LOUSTIC DES MACE",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.485290054370168,
+          "forme": 4.507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.6063,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lascaux-del-phedo",
+        "name": "LASCAUX DEL PHEDO",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.075268817204301,
+          "forme": 4.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.478,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lucky-number",
+        "name": "LUCKY NUMBER",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.727606152770351,
+          "forme": 3.9104477611940296,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.4755,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "loviou-josselyn",
+        "name": "LOVIOU JOSSELYN",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.404899618833992,
+          "forme": 2.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.739,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "leon-du-clos",
+        "name": "LEON DU CLOS",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.108036857085731,
+          "forme": 1.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.599,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lord-sun-draliam",
+        "name": "LORD SUN DRALIAM",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.9512302102918335,
+          "forme": 2.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.5268,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "luther",
+        "name": "LUTHER",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.315243492724887,
+          "forme": 0.7164179104477613,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.2713,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "l-original",
+      "louison-de-forgan",
+      "loustic-des-mace",
+      "lascaux-del-phedo",
+      "lucky-number",
+      "loviou-josselyn",
+      "leon-du-clos",
+      "lord-sun-draliam",
+      "luther"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "luther": {
+          "horse_id": "luther",
+          "name": "LUTHER",
+          "p_win": 0.0386,
+          "p_top3": 0.12674,
+          "p_top5": 0.25044,
+          "expected_position": 6.9291,
+          "position_distribution": {
+            "1": 0.0386,
+            "2": 0.04092,
+            "3": 0.04722,
+            "4": 0.05592,
+            "5": 0.06778,
+            "6": 0.08398,
+            "7": 0.11268,
+            "8": 0.16434,
+            "9": 0.38856
+          }
+        },
+        "loustic-des-mace": {
+          "horse_id": "loustic-des-mace",
+          "name": "LOUSTIC DES MACE",
+          "p_win": 0.12122,
+          "p_top3": 0.37248,
+          "p_top5": 0.62836,
+          "expected_position": 4.5719,
+          "position_distribution": {
+            "1": 0.12122,
+            "2": 0.12558,
+            "3": 0.12568,
+            "4": 0.12686,
+            "5": 0.12902,
+            "6": 0.11958,
+            "7": 0.11372,
+            "8": 0.08862,
+            "9": 0.04972
+          }
+        },
+        "lucky-number": {
+          "horse_id": "lucky-number",
+          "name": "LUCKY NUMBER",
+          "p_win": 0.1136,
+          "p_top3": 0.3468,
+          "p_top5": 0.59698,
+          "expected_position": 4.7352,
+          "position_distribution": {
+            "1": 0.1136,
+            "2": 0.1159,
+            "3": 0.1173,
+            "4": 0.12616,
+            "5": 0.12402,
+            "6": 0.12646,
+            "7": 0.1165,
+            "8": 0.10168,
+            "9": 0.05838
+          }
+        },
+        "loviou-josselyn": {
+          "horse_id": "loviou-josselyn",
+          "name": "LOVIOU JOSSELYN",
+          "p_win": 0.078,
+          "p_top3": 0.25286,
+          "p_top5": 0.465,
+          "expected_position": 5.4986,
+          "position_distribution": {
+            "1": 0.078,
+            "2": 0.08254,
+            "3": 0.09232,
+            "4": 0.10168,
+            "5": 0.11046,
+            "6": 0.12406,
+            "7": 0.1365,
+            "8": 0.15024,
+            "9": 0.1242
+          }
+        },
+        "louison-de-forgan": {
+          "horse_id": "louison-de-forgan",
+          "name": "LOUISON DE FORGAN",
+          "p_win": 0.18864,
+          "p_top3": 0.52598,
+          "p_top5": 0.78262,
+          "expected_position": 3.6674,
+          "position_distribution": {
+            "1": 0.18864,
+            "2": 0.17674,
+            "3": 0.1606,
+            "4": 0.1386,
+            "5": 0.11804,
+            "6": 0.09424,
+            "7": 0.06686,
+            "8": 0.04112,
+            "9": 0.01516
+          }
+        },
+        "l-original": {
+          "horse_id": "l-original",
+          "name": "L'ORIGINAL",
+          "p_win": 0.20218,
+          "p_top3": 0.54886,
+          "p_top5": 0.80428,
+          "expected_position": 3.535,
+          "position_distribution": {
+            "1": 0.20218,
+            "2": 0.18516,
+            "3": 0.16152,
+            "4": 0.13922,
+            "5": 0.1162,
+            "6": 0.08816,
+            "7": 0.06122,
+            "8": 0.03448,
+            "9": 0.01186
+          }
+        },
+        "leon-du-clos": {
+          "horse_id": "leon-du-clos",
+          "name": "LEON DU CLOS",
+          "p_win": 0.07454,
+          "p_top3": 0.24416,
+          "p_top5": 0.4414,
+          "expected_position": 5.6308,
+          "position_distribution": {
+            "1": 0.07454,
+            "2": 0.07916,
+            "3": 0.09046,
+            "4": 0.09282,
+            "5": 0.10442,
+            "6": 0.12018,
+            "7": 0.13716,
+            "8": 0.15932,
+            "9": 0.14194
+          }
+        },
+        "lord-sun-draliam": {
+          "horse_id": "lord-sun-draliam",
+          "name": "LORD SUN DRALIAM",
+          "p_win": 0.0698,
+          "p_top3": 0.23018,
+          "p_top5": 0.42792,
+          "expected_position": 5.7203,
+          "position_distribution": {
+            "1": 0.0698,
+            "2": 0.07658,
+            "3": 0.0838,
+            "4": 0.09452,
+            "5": 0.10322,
+            "6": 0.119,
+            "7": 0.13894,
+            "8": 0.16208,
+            "9": 0.15206
+          }
+        },
+        "lascaux-del-phedo": {
+          "horse_id": "lascaux-del-phedo",
+          "name": "LASCAUX DEL PHEDO",
+          "p_win": 0.11342,
+          "p_top3": 0.35194,
+          "p_top5": 0.603,
+          "expected_position": 4.7117,
+          "position_distribution": {
+            "1": 0.11342,
+            "2": 0.11742,
+            "3": 0.1211,
+            "4": 0.12422,
+            "5": 0.12684,
+            "6": 0.12434,
+            "7": 0.11642,
+            "8": 0.09812,
+            "9": 0.05812
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "l-original",
+          "louison-de-forgan",
+          "loustic-des-mace"
+        ],
+        "23": [
+          "l-original",
+          "louison-de-forgan",
+          "loustic-des-mace"
+        ],
+        "37": [
+          "l-original",
+          "louison-de-forgan",
+          "loustic-des-mace"
+        ],
+        "51": [
+          "l-original",
+          "louison-de-forgan",
+          "loustic-des-mace"
+        ],
+        "73": [
+          "l-original",
+          "louison-de-forgan",
+          "loustic-des-mace"
+        ]
+      },
+      "reference_top": [
+        "l-original",
+        "louison-de-forgan",
+        "loustic-des-mace"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "l-original": 10.0,
+        "louison-de-forgan": 5.0,
+        "loustic-des-mace": 0.0
+      },
+      "order": [
+        "l-original",
+        "louison-de-forgan",
+        "loustic-des-mace"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "l-original": 8.0,
+        "louison-de-forgan": 7.0,
+        "loustic-des-mace": 6.0,
+        "lascaux-del-phedo": 5.0,
+        "lucky-number": 4.0,
+        "loviou-josselyn": 3.0,
+        "leon-du-clos": 2.0,
+        "lord-sun-draliam": 1.0,
+        "luther": 0.0
+      },
+      "order": [
+        "l-original",
+        "louison-de-forgan",
+        "loustic-des-mace",
+        "lascaux-del-phedo",
+        "lucky-number",
+        "loviou-josselyn",
+        "leon-du-clos",
+        "lord-sun-draliam",
+        "luther"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "l-original",
+        "louison-de-forgan",
+        "loustic-des-mace",
+        "lascaux-del-phedo",
+        "lucky-number",
+        "loviou-josselyn",
+        "leon-du-clos",
+        "lord-sun-draliam",
+        "luther"
+      ],
+      "copeland": {
+        "l-original": 8.0,
+        "louison-de-forgan": 6.0,
+        "loustic-des-mace": 4.0,
+        "lascaux-del-phedo": 2.0,
+        "lucky-number": 0.0,
+        "loviou-josselyn": -2.0,
+        "leon-du-clos": -4.0,
+        "lord-sun-draliam": -6.0,
+        "luther": -8.0
+      },
+      "normalized": {
+        "l-original": 1.0,
+        "louison-de-forgan": 0.875,
+        "loustic-des-mace": 0.75,
+        "lascaux-del-phedo": 0.625,
+        "lucky-number": 0.5,
+        "loviou-josselyn": 0.375,
+        "leon-du-clos": 0.25,
+        "lord-sun-draliam": 0.125,
+        "luther": 0.0
+      },
+      "mean_rank": {
+        "l-original": 0.0,
+        "louison-de-forgan": 1.0,
+        "loustic-des-mace": 2.0,
+        "lascaux-del-phedo": 3.0,
+        "lucky-number": 4.0,
+        "loviou-josselyn": 5.0,
+        "leon-du-clos": 6.0,
+        "lord-sun-draliam": 7.0,
+        "luther": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "luther",
+        "name": "LUTHER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "loustic-des-mace",
+        "name": "LOUSTIC DES MACE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lucky-number",
+        "name": "LUCKY NUMBER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "loviou-josselyn",
+        "name": "LOVIOU JOSSELYN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "louison-de-forgan",
+        "name": "LOUISON DE FORGAN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "l-original",
+        "name": "L'ORIGINAL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "leon-du-clos",
+        "name": "LEON DU CLOS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lord-sun-draliam",
+        "name": "LORD SUN DRALIAM",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lascaux-del-phedo",
+        "name": "LASCAUX DEL PHEDO",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lord-sun-draliam",
+          "lascaux-del-phedo",
+          "loustic-des-mace",
+          "l-original",
+          "louison-de-forgan",
+          "luther",
+          "lucky-number",
+          "loviou-josselyn",
+          "leon-du-clos"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:35.340960+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "luther": 0.021301,
+      "loustic-des-mace": 0.099074,
+      "lucky-number": 0.047335,
+      "loviou-josselyn": 0.023028,
+      "louison-de-forgan": 0.315567,
+      "l-original": 0.181283,
+      "leon-du-clos": 0.035501,
+      "lord-sun-draliam": 0.106504,
+      "lascaux-del-phedo": 0.170406
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "l-original",
+      "louison-de-forgan",
+      "loustic-des-mace",
+      "lascaux-del-phedo",
+      "lucky-number"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.379,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.7072,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · LUTHER : aptitude",
+      "n°1 · LUTHER : shoeing",
+      "n°2 · LOUSTIC DES MACE : aptitude",
+      "n°2 · LOUSTIC DES MACE : shoeing",
+      "n°3 · LUCKY NUMBER : aptitude",
+      "n°3 · LUCKY NUMBER : shoeing",
+      "n°4 · LOVIOU JOSSELYN : aptitude",
+      "n°4 · LOVIOU JOSSELYN : shoeing",
+      "n°5 · LOUISON DE FORGAN : aptitude",
+      "n°5 · LOUISON DE FORGAN : shoeing",
+      "n°6 · L'ORIGINAL : aptitude",
+      "n°6 · L'ORIGINAL : shoeing",
+      "n°7 · LEON DU CLOS : aptitude",
+      "n°7 · LEON DU CLOS : shoeing",
+      "n°8 · LORD SUN DRALIAM : aptitude",
+      "n°8 · LORD SUN DRALIAM : shoeing",
+      "n°9 · LASCAUX DEL PHEDO : aptitude",
+      "n°9 · LASCAUX DEL PHEDO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.14 (saturé à 2.0) → 0.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-09T13:30:00+00:00",
+    "betting_close": "2026-12-09T13:20:00+00:00",
+    "race_started": false,
+    "now": "2026-12-09T12:26:39.989711+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 53.33,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T13:30:00+00:00",
+      "start_paris": "2026-12-09T14:30:00+01:00",
+      "close_lonab": "2026-12-09T13:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "louison-de-forgan",
+          "number": 5,
+          "name": "LOUISON DE FORGAN",
+          "odds": 2.7,
+          "p_win": 0.3347473455200948,
+          "p_top3": 0.6396,
+          "p_top5": 0.851,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "l-original",
+          "number": 6,
+          "name": "L'ORIGINAL",
+          "odds": 4.7,
+          "p_win": 0.183522435454057,
+          "p_top3": 0.4865,
+          "p_top5": 0.7397,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "louison-de-forgan",
+          "number": 5,
+          "name": "LOUISON DE FORGAN",
+          "odds": 2.7,
+          "p_win": 0.3347473455200948,
+          "p_top3": 0.6396,
+          "p_top5": 0.851,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "l-original",
+          "number": 6,
+          "name": "L'ORIGINAL",
+          "odds": 4.7,
+          "p_win": 0.183522435454057,
+          "p_top3": 0.4865,
+          "p_top5": 0.7397,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "louison-de-forgan",
+        "number": 5,
+        "name": "LOUISON DE FORGAN",
+        "odds": 2.7,
+        "p_win": 0.3347473455200948,
+        "p_top3": 0.6396,
+        "p_top5": 0.851,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "l-original",
+        "number": 6,
+        "name": "L'ORIGINAL",
+        "odds": 4.7,
+        "p_win": 0.183522435454057,
+        "p_top3": 0.4865,
+        "p_top5": 0.7397,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "lascaux-del-phedo",
+        "number": 9,
+        "name": "LASCAUX DEL PHEDO",
+        "odds": 5.0,
+        "p_win": 0.17161359756850844,
+        "p_top3": 0.46545,
+        "p_top5": 0.72905,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "lord-sun-draliam",
+        "number": 8,
+        "name": "LORD SUN DRALIAM",
+        "odds": 8.0,
+        "p_win": 0.10309186548453254,
+        "p_top3": 0.35865,
+        "p_top5": 0.6244,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "loustic-des-mace",
+        "number": 2,
+        "name": "LOUSTIC DES MACE",
+        "odds": 8.6,
+        "p_win": 0.09531652498704098,
+        "p_top3": 0.3512,
+        "p_top5": 0.60785,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "louison-de-forgan",
+            "number": 5,
+            "name": "LOUISON DE FORGAN",
+            "odds": 2.7,
+            "p_win": 0.3347473455200948,
+            "p_top3": 0.6396,
+            "p_top5": 0.851,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "l-original",
+            "number": 6,
+            "name": "L'ORIGINAL",
+            "odds": 4.7,
+            "p_win": 0.183522435454057,
+            "p_top3": 0.4865,
+            "p_top5": 0.7397,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "louison-de-forgan",
+            "number": 5,
+            "name": "LOUISON DE FORGAN",
+            "odds": 2.7,
+            "p_win": 0.3347473455200948,
+            "p_top3": 0.6396,
+            "p_top5": 0.851,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "l-original",
+            "number": 6,
+            "name": "L'ORIGINAL",
+            "odds": 4.7,
+            "p_win": 0.183522435454057,
+            "p_top3": 0.4865,
+            "p_top5": 0.7397,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "L'ORIGINAL",
+      "horse_id": "l-original"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "LOUISON DE FORGAN",
+      "horse_id": "louison-de-forgan"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "LOUSTIC DES MACE",
+      "horse_id": "loustic-des-mace"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "LASCAUX DEL PHEDO",
+      "horse_id": "lascaux-del-phedo"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "LUCKY NUMBER",
+      "horse_id": "lucky-number"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "LOVIOU JOSSELYN",
+      "horse_id": "loviou-josselyn"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "LEON DU CLOS",
+      "horse_id": "leon-du-clos"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "LORD SUN DRALIAM",
+      "horse_id": "lord-sun-draliam"
+    },
+    {
+      "rang": 9,
+      "numero": 1,
+      "cheval": "LUTHER",
+      "horse_id": "luther"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "L'ORIGINAL",
+      "score": 6.621
+    },
+    {
+      "numero": 5,
+      "cheval": "LOUISON DE FORGAN",
+      "score": 6.4796
+    },
+    {
+      "numero": 2,
+      "cheval": "LOUSTIC DES MACE",
+      "score": 5.6063
+    },
+    {
+      "numero": 9,
+      "cheval": "LASCAUX DEL PHEDO",
+      "score": 5.478
+    },
+    {
+      "numero": 3,
+      "cheval": "LUCKY NUMBER",
+      "score": 5.4755
+    },
+    {
+      "numero": 4,
+      "cheval": "LOVIOU JOSSELYN",
+      "score": 4.739
+    },
+    {
+      "numero": 7,
+      "cheval": "LEON DU CLOS",
+      "score": 4.599
+    },
+    {
+      "numero": 8,
+      "cheval": "LORD SUN DRALIAM",
+      "score": 4.5268
+    },
+    {
+      "numero": 1,
+      "cheval": "LUTHER",
+      "score": 3.2713
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.0398,
+      "entropie_norm": 0.8333,
+      "p_favori": 0.3347,
+      "ratio_1_2": 1.824
+    },
+    "p_gagnant_dans_selection": 0.8885,
+    "nb_attendu_dans_top5": 3.552,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9975,
+      "3": 0.9294,
+      "4": 0.5444,
+      "5": 0.0806
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T12:15:36+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "93 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "LOUISON DE FORGAN",
+        "cote": 2.7,
+        "p_gagne": 0.3347,
+        "p_top3": 0.6396,
+        "p_top5": 0.851,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "L'ORIGINAL",
+        "cote": 4.7,
+        "p_gagne": 0.1835,
+        "p_top3": 0.4865,
+        "p_top5": 0.7397,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 9,
+        "cheval": "LASCAUX DEL PHEDO",
+        "cote": 5.0,
+        "p_gagne": 0.1716,
+        "p_top3": 0.4654,
+        "p_top5": 0.729,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 8,
+        "cheval": "LORD SUN DRALIAM",
+        "cote": 8.0,
+        "p_gagne": 0.1031,
+        "p_top3": 0.3587,
+        "p_top5": 0.6244,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 2,
+        "cheval": "LOUSTIC DES MACE",
+        "cote": 8.6,
+        "p_gagne": 0.0953,
+        "p_top3": 0.3512,
+        "p_top5": 0.6079,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R1C2",
+  "stored_at": "2026-12-09T12:26:40.002173+00:00"
+}
