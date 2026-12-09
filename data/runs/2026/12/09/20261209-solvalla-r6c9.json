@@ -1,0 +1,1214 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-solvalla-r6c9",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T20:26:00+00:00",
+    "race_number": 9,
+    "name": "PRIX DE NANCY                           SUEDE",
+    "distance_m": 2140,
+    "terrain": null,
+    "prize": 20380.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T23:50:50.587292+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "solo-traveler",
+        "name": "SOLO TRAVELER",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "flotilla",
+        "name": "FLOTILLA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "frank-s.h.",
+        "name": "FRANK S.H.",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "carl-halbak",
+        "name": "CARL HALBAK",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "preacherman",
+        "name": "PREACHERMAN",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "romulus-tooma",
+        "name": "ROMULUS TOOMA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "immortal-doc",
+        "name": "IMMORTAL DOC",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "keep-asking",
+        "name": "KEEP ASKING",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "staro-mack-crowe",
+        "name": "STARO MACK CROWE",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "immortal-doc"
+    ],
+    "warnings": [
+      "SOLO TRAVELER (solo-traveler) : aucune cote récente disponible",
+      "FLOTILLA (flotilla) : aucune cote récente disponible",
+      "FRANK S.H. (frank-s.h.) : aucune cote récente disponible",
+      "CARL HALBAK (carl-halbak) : aucune cote récente disponible",
+      "PREACHERMAN (preacherman) : aucune cote récente disponible",
+      "ROMULUS TOOMA (romulus-tooma) : aucune cote récente disponible",
+      "IMMORTAL DOC (immortal-doc) : aucune cote récente disponible",
+      "KEEP ASKING (keep-asking) : aucune cote récente disponible",
+      "STARO MACK CROWE (staro-mack-crowe) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "solo-traveler",
+      "flotilla",
+      "frank-s.h.",
+      "carl-halbak",
+      "preacherman",
+      "romulus-tooma",
+      "keep-asking",
+      "staro-mack-crowe"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "keep-asking",
+        "name": "KEEP ASKING",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 8.537313432835822,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.3499,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "frank-s.h.",
+        "name": "FRANK S.H.",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.818331564605721,
+          "forme": 7.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.0168,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "preacherman",
+        "name": "PREACHERMAN",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.96655107268667,
+          "forme": 6.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.6879,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "solo-traveler",
+        "name": "SOLO TRAVELER",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.685309975525133,
+          "forme": 5.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.1602,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "staro-mack-crowe",
+        "name": "STARO MACK CROWE",
+        "number": 9,
+        "dimensions": {
+          "historique": 9.560413733300926,
+          "forme": 3.423728813559322,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.833,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "flotilla",
+        "name": "FLOTILLA",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.739457696467657,
+          "forme": 3.8656716417910446,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.5733,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "carl-halbak",
+        "name": "CARL HALBAK",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.908645289490876,
+          "forme": 3.3983050847457625,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.4596,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "romulus-tooma",
+        "name": "ROMULUS TOOMA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.004443954313038,
+          "forme": 2.6343283582089554,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.1733,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "keep-asking",
+      "frank-s.h.",
+      "preacherman",
+      "solo-traveler",
+      "staro-mack-crowe",
+      "flotilla",
+      "carl-halbak",
+      "romulus-tooma"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "solo-traveler": {
+          "horse_id": "solo-traveler",
+          "name": "SOLO TRAVELER",
+          "p_win": 0.10216,
+          "p_top3": 0.33898,
+          "p_top5": 0.61272,
+          "expected_position": 4.61,
+          "position_distribution": {
+            "1": 0.10216,
+            "2": 0.11294,
+            "3": 0.12388,
+            "4": 0.13344,
+            "5": 0.1403,
+            "6": 0.14268,
+            "7": 0.13784,
+            "8": 0.10676
+          }
+        },
+        "flotilla": {
+          "horse_id": "flotilla",
+          "name": "FLOTILLA",
+          "p_win": 0.07494,
+          "p_top3": 0.26044,
+          "p_top5": 0.50044,
+          "expected_position": 5.1683,
+          "position_distribution": {
+            "1": 0.07494,
+            "2": 0.08706,
+            "3": 0.09844,
+            "4": 0.11346,
+            "5": 0.12654,
+            "6": 0.1454,
+            "7": 0.16832,
+            "8": 0.18584
+          }
+        },
+        "frank-s.h.": {
+          "horse_id": "frank-s.h.",
+          "name": "FRANK S.H.",
+          "p_win": 0.15886,
+          "p_top3": 0.47984,
+          "p_top5": 0.7687,
+          "expected_position": 3.8062,
+          "position_distribution": {
+            "1": 0.15886,
+            "2": 0.1612,
+            "3": 0.15978,
+            "4": 0.15058,
+            "5": 0.13828,
+            "6": 0.10976,
+            "7": 0.079,
+            "8": 0.04254
+          }
+        },
+        "carl-halbak": {
+          "horse_id": "carl-halbak",
+          "name": "CARL HALBAK",
+          "p_win": 0.07264,
+          "p_top3": 0.25188,
+          "p_top5": 0.48464,
+          "expected_position": 5.2417,
+          "position_distribution": {
+            "1": 0.07264,
+            "2": 0.0846,
+            "3": 0.09464,
+            "4": 0.11064,
+            "5": 0.12212,
+            "6": 0.14564,
+            "7": 0.1688,
+            "8": 0.20092
+          }
+        },
+        "preacherman": {
+          "horse_id": "preacherman",
+          "name": "PREACHERMAN",
+          "p_win": 0.13308,
+          "p_top3": 0.42558,
+          "p_top5": 0.7154,
+          "expected_position": 4.0966,
+          "position_distribution": {
+            "1": 0.13308,
+            "2": 0.1423,
+            "3": 0.1502,
+            "4": 0.14572,
+            "5": 0.1441,
+            "6": 0.1262,
+            "7": 0.09944,
+            "8": 0.05896
+          }
+        },
+        "romulus-tooma": {
+          "horse_id": "romulus-tooma",
+          "name": "ROMULUS TOOMA",
+          "p_win": 0.06234,
+          "p_top3": 0.21818,
+          "p_top5": 0.43378,
+          "expected_position": 5.5134,
+          "position_distribution": {
+            "1": 0.06234,
+            "2": 0.0722,
+            "3": 0.08364,
+            "4": 0.10038,
+            "5": 0.11522,
+            "6": 0.13838,
+            "7": 0.17486,
+            "8": 0.25298
+          }
+        },
+        "keep-asking": {
+          "horse_id": "keep-asking",
+          "name": "KEEP ASKING",
+          "p_win": 0.30706,
+          "p_top3": 0.72682,
+          "p_top5": 0.93058,
+          "expected_position": 2.6669,
+          "position_distribution": {
+            "1": 0.30706,
+            "2": 0.24168,
+            "3": 0.17808,
+            "4": 0.12458,
+            "5": 0.07918,
+            "6": 0.04396,
+            "7": 0.01938,
+            "8": 0.00608
+          }
+        },
+        "staro-mack-crowe": {
+          "horse_id": "staro-mack-crowe",
+          "name": "STARO MACK CROWE",
+          "p_win": 0.08892,
+          "p_top3": 0.29828,
+          "p_top5": 0.55374,
+          "expected_position": 4.8968,
+          "position_distribution": {
+            "1": 0.08892,
+            "2": 0.09802,
+            "3": 0.11134,
+            "4": 0.1212,
+            "5": 0.13426,
+            "6": 0.14798,
+            "7": 0.15236,
+            "8": 0.14592
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "keep-asking",
+          "frank-s.h.",
+          "preacherman"
+        ],
+        "23": [
+          "keep-asking",
+          "frank-s.h.",
+          "preacherman"
+        ],
+        "37": [
+          "keep-asking",
+          "frank-s.h.",
+          "preacherman"
+        ],
+        "51": [
+          "keep-asking",
+          "frank-s.h.",
+          "preacherman"
+        ],
+        "73": [
+          "keep-asking",
+          "frank-s.h.",
+          "preacherman"
+        ]
+      },
+      "reference_top": [
+        "frank-s.h.",
+        "keep-asking",
+        "preacherman"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "keep-asking": 10.0,
+        "frank-s.h.": 5.0,
+        "preacherman": 0.0
+      },
+      "order": [
+        "keep-asking",
+        "frank-s.h.",
+        "preacherman"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "keep-asking": 7.0,
+        "frank-s.h.": 6.0,
+        "preacherman": 5.0,
+        "solo-traveler": 4.0,
+        "staro-mack-crowe": 3.0,
+        "flotilla": 2.0,
+        "carl-halbak": 1.0,
+        "romulus-tooma": 0.0
+      },
+      "order": [
+        "keep-asking",
+        "frank-s.h.",
+        "preacherman",
+        "solo-traveler",
+        "staro-mack-crowe",
+        "flotilla",
+        "carl-halbak",
+        "romulus-tooma"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "keep-asking",
+        "frank-s.h.",
+        "preacherman",
+        "solo-traveler",
+        "staro-mack-crowe",
+        "flotilla",
+        "carl-halbak",
+        "romulus-tooma"
+      ],
+      "copeland": {
+        "keep-asking": 7.0,
+        "frank-s.h.": 5.0,
+        "preacherman": 3.0,
+        "solo-traveler": 1.0,
+        "staro-mack-crowe": -1.0,
+        "flotilla": -3.0,
+        "carl-halbak": -5.0,
+        "romulus-tooma": -7.0
+      },
+      "normalized": {
+        "keep-asking": 1.0,
+        "frank-s.h.": 0.8571,
+        "preacherman": 0.7143,
+        "solo-traveler": 0.5714,
+        "staro-mack-crowe": 0.4286,
+        "flotilla": 0.2857,
+        "carl-halbak": 0.1429,
+        "romulus-tooma": 0.0
+      },
+      "mean_rank": {
+        "keep-asking": 0.0,
+        "frank-s.h.": 1.0,
+        "preacherman": 2.0,
+        "solo-traveler": 3.0,
+        "staro-mack-crowe": 4.0,
+        "flotilla": 5.0,
+        "carl-halbak": 6.0,
+        "romulus-tooma": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "solo-traveler",
+        "name": "SOLO TRAVELER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "flotilla",
+        "name": "FLOTILLA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "frank-s.h.",
+        "name": "FRANK S.H.",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "carl-halbak",
+        "name": "CARL HALBAK",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "preacherman",
+        "name": "PREACHERMAN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "romulus-tooma",
+        "name": "ROMULUS TOOMA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "keep-asking",
+        "name": "KEEP ASKING",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "staro-mack-crowe",
+        "name": "STARO MACK CROWE",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "keep-asking"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "keep-asking",
+          "preacherman",
+          "staro-mack-crowe",
+          "flotilla",
+          "solo-traveler",
+          "frank-s.h.",
+          "carl-halbak",
+          "romulus-tooma"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:46:56.557295+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "keep-asking",
+      "frank-s.h.",
+      "preacherman",
+      "solo-traveler",
+      "staro-mack-crowe"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 6.6655,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · SOLO TRAVELER : odds",
+      "n°1 · SOLO TRAVELER : aptitude",
+      "n°1 · SOLO TRAVELER : shoeing",
+      "n°2 · FLOTILLA : odds",
+      "n°2 · FLOTILLA : aptitude",
+      "n°2 · FLOTILLA : shoeing",
+      "n°3 · FRANK S.H. : odds",
+      "n°3 · FRANK S.H. : aptitude",
+      "n°3 · FRANK S.H. : shoeing",
+      "n°4 · CARL HALBAK : odds",
+      "n°4 · CARL HALBAK : aptitude",
+      "n°4 · CARL HALBAK : shoeing",
+      "n°5 · PREACHERMAN : odds",
+      "n°5 · PREACHERMAN : aptitude",
+      "n°5 · PREACHERMAN : shoeing",
+      "n°6 · ROMULUS TOOMA : odds",
+      "n°6 · ROMULUS TOOMA : aptitude",
+      "n°6 · ROMULUS TOOMA : shoeing",
+      "n°8 · KEEP ASKING : odds",
+      "n°8 · KEEP ASKING : aptitude",
+      "n°8 · KEEP ASKING : shoeing",
+      "n°9 · STARO MACK CROWE : odds",
+      "n°9 · STARO MACK CROWE : aptitude",
+      "n°9 · STARO MACK CROWE : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.33 (saturé à 2.0) → 6.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (24 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T20:26:00+00:00",
+    "betting_close": "2026-12-09T20:16:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T23:50:50.613189+00:00",
+    "minutes_late": 214.84,
+    "minutes_to_close": -214.84,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T20:26:00+00:00",
+      "start_paris": "2026-12-09T21:26:00+01:00",
+      "close_lonab": "2026-12-09T20:16:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "KEEP ASKING",
+      "horse_id": "keep-asking"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "FRANK S.H.",
+      "horse_id": "frank-s.h."
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "PREACHERMAN",
+      "horse_id": "preacherman"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "SOLO TRAVELER",
+      "horse_id": "solo-traveler"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "STARO MACK CROWE",
+      "horse_id": "staro-mack-crowe"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "FLOTILLA",
+      "horse_id": "flotilla"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "CARL HALBAK",
+      "horse_id": "carl-halbak"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "ROMULUS TOOMA",
+      "horse_id": "romulus-tooma"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "KEEP ASKING",
+      "score": 9.3499
+    },
+    {
+      "numero": 3,
+      "cheval": "FRANK S.H.",
+      "score": 8.0168
+    },
+    {
+      "numero": 5,
+      "cheval": "PREACHERMAN",
+      "score": 7.6879
+    },
+    {
+      "numero": 1,
+      "cheval": "SOLO TRAVELER",
+      "score": 7.1602
+    },
+    {
+      "numero": 9,
+      "cheval": "STARO MACK CROWE",
+      "score": 6.833
+    },
+    {
+      "numero": 2,
+      "cheval": "FLOTILLA",
+      "score": 6.5733
+    },
+    {
+      "numero": 4,
+      "cheval": "CARL HALBAK",
+      "score": 6.4596
+    },
+    {
+      "numero": 6,
+      "cheval": "ROMULUS TOOMA",
+      "score": 6.1733
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R6C9",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T23:50:50.614443+00:00"
+}
