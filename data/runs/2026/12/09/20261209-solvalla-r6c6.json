@@ -1,0 +1,1111 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-solvalla-r6c6",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T19:13:00+00:00",
+    "race_number": 6,
+    "name": "PRIX DE MORLAIX                         SUEDE",
+    "distance_m": 2140,
+    "terrain": null,
+    "prize": 16718.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T23:32:03.228245+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "good-lord",
+        "name": "GOOD LORD",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bruce-braylon",
+        "name": "BRUCE BRAYLON",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "appia-express",
+        "name": "APPIA EXPRESS",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gibson-brick",
+        "name": "GIBSON BRICK",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mellby-mammon",
+        "name": "MELLBY MAMMON",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "phantom-le-soleil",
+        "name": "PHANTOM LE SOLEIL",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "quick-bo",
+        "name": "QUICK BO",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nigel-di-quattro",
+        "name": "NIGEL DI QUATTRO",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "bruce-braylon"
+    ],
+    "warnings": [
+      "GOOD LORD (good-lord) : aucune cote récente disponible",
+      "BRUCE BRAYLON (bruce-braylon) : aucune cote récente disponible",
+      "APPIA EXPRESS (appia-express) : aucune cote récente disponible",
+      "GIBSON BRICK (gibson-brick) : aucune cote récente disponible",
+      "MELLBY MAMMON (mellby-mammon) : aucune cote récente disponible",
+      "PHANTOM LE SOLEIL (phantom-le-soleil) : aucune cote récente disponible",
+      "QUICK BO (quick-bo) : aucune cote récente disponible",
+      "NIGEL DI QUATTRO (nigel-di-quattro) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "good-lord",
+      "appia-express",
+      "gibson-brick",
+      "mellby-mammon",
+      "phantom-le-soleil",
+      "quick-bo",
+      "nigel-di-quattro"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "mellby-mammon",
+        "name": "MELLBY MAMMON",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.867091905295533,
+          "forme": 5.850746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.082,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nigel-di-quattro",
+        "name": "NIGEL DI QUATTRO",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.845866832076538,
+          "forme": 5.507462686567163,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.9177,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "quick-bo",
+        "name": "QUICK BO",
+        "number": 7,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.268656716417911,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.8972,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "phantom-le-soleil",
+        "name": "PHANTOM LE SOLEIL",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.716633968894122,
+          "forme": 4.8955223880597005,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5739,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "good-lord",
+        "name": "GOOD LORD",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.85605215539827,
+          "forme": 4.223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.3529,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gibson-brick",
+        "name": "GIBSON BRICK",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.945870073672051,
+          "forme": 3.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.1175,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "appia-express",
+        "name": "APPIA EXPRESS",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.838807408599857,
+          "forme": 1.6119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.1824,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "mellby-mammon",
+      "nigel-di-quattro",
+      "quick-bo",
+      "phantom-le-soleil",
+      "good-lord",
+      "gibson-brick",
+      "appia-express"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "good-lord": {
+          "horse_id": "good-lord",
+          "name": "GOOD LORD",
+          "p_win": 0.12826,
+          "p_top3": 0.40328,
+          "p_top5": 0.70164,
+          "expected_position": 4.097,
+          "position_distribution": {
+            "1": 0.12826,
+            "2": 0.13584,
+            "3": 0.13918,
+            "4": 0.145,
+            "5": 0.15336,
+            "6": 0.15584,
+            "7": 0.14252
+          }
+        },
+        "appia-express": {
+          "horse_id": "appia-express",
+          "name": "APPIA EXPRESS",
+          "p_win": 0.0727,
+          "p_top3": 0.24536,
+          "p_top5": 0.47778,
+          "expected_position": 5.0464,
+          "position_distribution": {
+            "1": 0.0727,
+            "2": 0.08144,
+            "3": 0.09122,
+            "4": 0.10292,
+            "5": 0.1295,
+            "6": 0.17758,
+            "7": 0.34464
+          }
+        },
+        "gibson-brick": {
+          "horse_id": "gibson-brick",
+          "name": "GIBSON BRICK",
+          "p_win": 0.11634,
+          "p_top3": 0.36952,
+          "p_top5": 0.66032,
+          "expected_position": 4.2773,
+          "position_distribution": {
+            "1": 0.11634,
+            "2": 0.12244,
+            "3": 0.13074,
+            "4": 0.13884,
+            "5": 0.15196,
+            "6": 0.16906,
+            "7": 0.17062
+          }
+        },
+        "mellby-mammon": {
+          "horse_id": "mellby-mammon",
+          "name": "MELLBY MAMMON",
+          "p_win": 0.18894,
+          "p_top3": 0.53462,
+          "p_top5": 0.82696,
+          "expected_position": 3.4574,
+          "position_distribution": {
+            "1": 0.18894,
+            "2": 0.17896,
+            "3": 0.16672,
+            "4": 0.15582,
+            "5": 0.13652,
+            "6": 0.10678,
+            "7": 0.06626
+          }
+        },
+        "phantom-le-soleil": {
+          "horse_id": "phantom-le-soleil",
+          "name": "PHANTOM LE SOLEIL",
+          "p_win": 0.14566,
+          "p_top3": 0.44274,
+          "p_top5": 0.73986,
+          "expected_position": 3.8971,
+          "position_distribution": {
+            "1": 0.14566,
+            "2": 0.14798,
+            "3": 0.1491,
+            "4": 0.15202,
+            "5": 0.1451,
+            "6": 0.1464,
+            "7": 0.11374
+          }
+        },
+        "quick-bo": {
+          "horse_id": "quick-bo",
+          "name": "QUICK BO",
+          "p_win": 0.17242,
+          "p_top3": 0.49846,
+          "p_top5": 0.79466,
+          "expected_position": 3.6238,
+          "position_distribution": {
+            "1": 0.17242,
+            "2": 0.166,
+            "3": 0.16004,
+            "4": 0.15398,
+            "5": 0.14222,
+            "6": 0.12518,
+            "7": 0.08016
+          }
+        },
+        "nigel-di-quattro": {
+          "horse_id": "nigel-di-quattro",
+          "name": "NIGEL DI QUATTRO",
+          "p_win": 0.17568,
+          "p_top3": 0.50602,
+          "p_top5": 0.79878,
+          "expected_position": 3.6011,
+          "position_distribution": {
+            "1": 0.17568,
+            "2": 0.16734,
+            "3": 0.163,
+            "4": 0.15142,
+            "5": 0.14134,
+            "6": 0.11916,
+            "7": 0.08206
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "mellby-mammon",
+          "nigel-di-quattro",
+          "quick-bo"
+        ],
+        "23": [
+          "mellby-mammon",
+          "nigel-di-quattro",
+          "quick-bo"
+        ],
+        "37": [
+          "mellby-mammon",
+          "nigel-di-quattro",
+          "quick-bo"
+        ],
+        "51": [
+          "mellby-mammon",
+          "nigel-di-quattro",
+          "quick-bo"
+        ],
+        "73": [
+          "mellby-mammon",
+          "nigel-di-quattro",
+          "quick-bo"
+        ]
+      },
+      "reference_top": [
+        "mellby-mammon",
+        "nigel-di-quattro",
+        "quick-bo"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "mellby-mammon": 10.0,
+        "nigel-di-quattro": 5.0,
+        "quick-bo": 0.0
+      },
+      "order": [
+        "mellby-mammon",
+        "nigel-di-quattro",
+        "quick-bo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "mellby-mammon": 6.0,
+        "nigel-di-quattro": 5.0,
+        "quick-bo": 4.0,
+        "phantom-le-soleil": 3.0,
+        "good-lord": 2.0,
+        "gibson-brick": 1.0,
+        "appia-express": 0.0
+      },
+      "order": [
+        "mellby-mammon",
+        "nigel-di-quattro",
+        "quick-bo",
+        "phantom-le-soleil",
+        "good-lord",
+        "gibson-brick",
+        "appia-express"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "mellby-mammon",
+        "nigel-di-quattro",
+        "quick-bo",
+        "phantom-le-soleil",
+        "good-lord",
+        "gibson-brick",
+        "appia-express"
+      ],
+      "copeland": {
+        "mellby-mammon": 6.0,
+        "nigel-di-quattro": 4.0,
+        "quick-bo": 2.0,
+        "phantom-le-soleil": 0.0,
+        "good-lord": -2.0,
+        "gibson-brick": -4.0,
+        "appia-express": -6.0
+      },
+      "normalized": {
+        "mellby-mammon": 1.0,
+        "nigel-di-quattro": 0.8333,
+        "quick-bo": 0.6667,
+        "phantom-le-soleil": 0.5,
+        "good-lord": 0.3333,
+        "gibson-brick": 0.1667,
+        "appia-express": 0.0
+      },
+      "mean_rank": {
+        "mellby-mammon": 0.0,
+        "nigel-di-quattro": 1.0,
+        "quick-bo": 2.0,
+        "phantom-le-soleil": 3.0,
+        "good-lord": 4.0,
+        "gibson-brick": 5.0,
+        "appia-express": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "good-lord",
+        "name": "GOOD LORD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "appia-express",
+        "name": "APPIA EXPRESS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gibson-brick",
+        "name": "GIBSON BRICK",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mellby-mammon",
+        "name": "MELLBY MAMMON",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "phantom-le-soleil",
+        "name": "PHANTOM LE SOLEIL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "quick-bo",
+        "name": "QUICK BO",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nigel-di-quattro",
+        "name": "NIGEL DI QUATTRO",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "mellby-mammon",
+      "quick-bo",
+      "nigel-di-quattro"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "mellby-mammon",
+          "nigel-di-quattro",
+          "gibson-brick",
+          "appia-express",
+          "good-lord",
+          "quick-bo",
+          "phantom-le-soleil"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:30:26.798040+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "mellby-mammon",
+      "nigel-di-quattro",
+      "quick-bo",
+      "phantom-le-soleil",
+      "good-lord"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 3.997,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8218,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · GOOD LORD : odds",
+      "n°1 · GOOD LORD : aptitude",
+      "n°1 · GOOD LORD : shoeing",
+      "n°3 · APPIA EXPRESS : odds",
+      "n°3 · APPIA EXPRESS : aptitude",
+      "n°3 · APPIA EXPRESS : shoeing",
+      "n°4 · GIBSON BRICK : odds",
+      "n°4 · GIBSON BRICK : aptitude",
+      "n°4 · GIBSON BRICK : shoeing",
+      "n°5 · MELLBY MAMMON : odds",
+      "n°5 · MELLBY MAMMON : aptitude",
+      "n°5 · MELLBY MAMMON : shoeing",
+      "n°6 · PHANTOM LE SOLEIL : odds",
+      "n°6 · PHANTOM LE SOLEIL : aptitude",
+      "n°6 · PHANTOM LE SOLEIL : shoeing",
+      "n°7 · QUICK BO : odds",
+      "n°7 · QUICK BO : aptitude",
+      "n°7 · QUICK BO : shoeing",
+      "n°8 · NIGEL DI QUATTRO : odds",
+      "n°8 · NIGEL DI QUATTRO : aptitude",
+      "n°8 · NIGEL DI QUATTRO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.16 (saturé à 2.0) → 0.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (21 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T19:13:00+00:00",
+    "betting_close": "2026-12-09T19:03:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T23:32:03.255641+00:00",
+    "minutes_late": 269.05,
+    "minutes_to_close": -269.05,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T19:13:00+00:00",
+      "start_paris": "2026-12-09T20:13:00+01:00",
+      "close_lonab": "2026-12-09T19:03:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "MELLBY MAMMON",
+      "horse_id": "mellby-mammon"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "NIGEL DI QUATTRO",
+      "horse_id": "nigel-di-quattro"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "QUICK BO",
+      "horse_id": "quick-bo"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "PHANTOM LE SOLEIL",
+      "horse_id": "phantom-le-soleil"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "GOOD LORD",
+      "horse_id": "good-lord"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "GIBSON BRICK",
+      "horse_id": "gibson-brick"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "APPIA EXPRESS",
+      "horse_id": "appia-express"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "MELLBY MAMMON",
+      "score": 8.082
+    },
+    {
+      "numero": 8,
+      "cheval": "NIGEL DI QUATTRO",
+      "score": 7.9177
+    },
+    {
+      "numero": 7,
+      "cheval": "QUICK BO",
+      "score": 7.8972
+    },
+    {
+      "numero": 6,
+      "cheval": "PHANTOM LE SOLEIL",
+      "score": 7.5739
+    },
+    {
+      "numero": 1,
+      "cheval": "GOOD LORD",
+      "score": 7.3529
+    },
+    {
+      "numero": 4,
+      "cheval": "GIBSON BRICK",
+      "score": 7.1175
+    },
+    {
+      "numero": 3,
+      "cheval": "APPIA EXPRESS",
+      "score": 6.1824
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R6C6",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T23:32:03.256950+00:00"
+}
