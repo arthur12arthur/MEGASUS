@@ -1,0 +1,867 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-san-isidro-r7c8",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T20:45:00+00:00",
+    "race_number": 8,
+    "name": "TINY",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 9619.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T23:57:03.858685+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "reina-casada",
+        "name": "REINA CASADA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "aspra",
+        "name": "ASPRA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "charambita",
+        "name": "CHARAMBITA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "holy-valley",
+        "name": "HOLY VALLEY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "garbine",
+        "name": "GARBINE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "REINA CASADA (reina-casada) : aucune cote récente disponible",
+      "ASPRA (aspra) : aucune cote récente disponible",
+      "CHARAMBITA (charambita) : aucune cote récente disponible",
+      "HOLY VALLEY (holy-valley) : aucune cote récente disponible",
+      "GARBINE (garbine) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "reina-casada",
+      "aspra",
+      "charambita",
+      "holy-valley",
+      "garbine"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "holy-valley",
+        "name": "HOLY VALLEY",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.545454545454547,
+          "forme": 8.54237288135593,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.1041,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "garbine",
+        "name": "GARBINE",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.857744943351443,
+          "forme": 6.271186440677965,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2797,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "aspra",
+        "name": "ASPRA",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.403603064404129,
+          "forme": 7.59322033898305,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.927,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "charambita",
+        "name": "CHARAMBITA",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.823651487804643,
+          "forme": 4.203389830508474,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6707,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "reina-casada",
+        "name": "REINA CASADA",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.354446241888809,
+          "forme": 3.084745762711864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4758,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "holy-valley",
+      "garbine",
+      "aspra",
+      "charambita",
+      "reina-casada"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "reina-casada": {
+          "horse_id": "reina-casada",
+          "name": "REINA CASADA",
+          "p_win": 0.06882,
+          "p_top3": 0.31876,
+          "p_top5": 1.0,
+          "expected_position": 3.8644,
+          "position_distribution": {
+            "1": 0.06882,
+            "2": 0.0948,
+            "3": 0.15514,
+            "4": 0.26566,
+            "5": 0.41558
+          }
+        },
+        "aspra": {
+          "horse_id": "aspra",
+          "name": "ASPRA",
+          "p_win": 0.14266,
+          "p_top3": 0.59472,
+          "p_top5": 1.0,
+          "expected_position": 3.0867,
+          "position_distribution": {
+            "1": 0.14266,
+            "2": 0.1869,
+            "3": 0.26516,
+            "4": 0.2516,
+            "5": 0.15368
+          }
+        },
+        "charambita": {
+          "horse_id": "charambita",
+          "name": "CHARAMBITA",
+          "p_win": 0.07584,
+          "p_top3": 0.35126,
+          "p_top5": 1.0,
+          "expected_position": 3.7635,
+          "position_distribution": {
+            "1": 0.07584,
+            "2": 0.1045,
+            "3": 0.17092,
+            "4": 0.27776,
+            "5": 0.37098
+          }
+        },
+        "holy-valley": {
+          "horse_id": "holy-valley",
+          "name": "HOLY VALLEY",
+          "p_win": 0.427,
+          "p_top3": 0.90976,
+          "p_top5": 1.0,
+          "expected_position": 1.9439,
+          "position_distribution": {
+            "1": 0.427,
+            "2": 0.3091,
+            "3": 0.17366,
+            "4": 0.07346,
+            "5": 0.01678
+          }
+        },
+        "garbine": {
+          "horse_id": "garbine",
+          "name": "GARBINE",
+          "p_win": 0.28568,
+          "p_top3": 0.8255,
+          "p_top5": 1.0,
+          "expected_position": 2.3414,
+          "position_distribution": {
+            "1": 0.28568,
+            "2": 0.3047,
+            "3": 0.23512,
+            "4": 0.13152,
+            "5": 0.04298
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "holy-valley",
+          "garbine",
+          "aspra"
+        ],
+        "23": [
+          "holy-valley",
+          "garbine",
+          "aspra"
+        ],
+        "37": [
+          "holy-valley",
+          "garbine",
+          "aspra"
+        ],
+        "51": [
+          "holy-valley",
+          "garbine",
+          "aspra"
+        ],
+        "73": [
+          "holy-valley",
+          "garbine",
+          "aspra"
+        ]
+      },
+      "reference_top": [
+        "aspra",
+        "garbine",
+        "holy-valley"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "holy-valley": 10.0,
+        "garbine": 5.0,
+        "aspra": 0.0
+      },
+      "order": [
+        "holy-valley",
+        "garbine",
+        "aspra"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "holy-valley": 4.0,
+        "garbine": 3.0,
+        "aspra": 2.0,
+        "charambita": 1.0,
+        "reina-casada": 0.0
+      },
+      "order": [
+        "holy-valley",
+        "garbine",
+        "aspra",
+        "charambita",
+        "reina-casada"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "holy-valley",
+        "garbine",
+        "aspra",
+        "charambita",
+        "reina-casada"
+      ],
+      "copeland": {
+        "holy-valley": 4.0,
+        "garbine": 2.0,
+        "aspra": 0.0,
+        "charambita": -2.0,
+        "reina-casada": -4.0
+      },
+      "normalized": {
+        "holy-valley": 1.0,
+        "garbine": 0.75,
+        "aspra": 0.5,
+        "charambita": 0.25,
+        "reina-casada": 0.0
+      },
+      "mean_rank": {
+        "holy-valley": 0.0,
+        "garbine": 1.0,
+        "aspra": 2.0,
+        "charambita": 3.0,
+        "reina-casada": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "reina-casada",
+        "name": "REINA CASADA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "aspra",
+        "name": "ASPRA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "charambita",
+        "name": "CHARAMBITA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "holy-valley",
+        "name": "HOLY VALLEY",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "garbine",
+        "name": "GARBINE",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "holy-valley",
+      "garbine"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "garbine",
+          "aspra",
+          "reina-casada",
+          "holy-valley",
+          "charambita"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T23:54:33.244683+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "holy-valley",
+      "garbine",
+      "aspra",
+      "charambita",
+      "reina-casada"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.237,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 4.1222,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · REINA CASADA : odds",
+      "n°1 · REINA CASADA : aptitude",
+      "n°2 · ASPRA : odds",
+      "n°2 · ASPRA : aptitude",
+      "n°3 · CHARAMBITA : odds",
+      "n°3 · CHARAMBITA : aptitude",
+      "n°4 · HOLY VALLEY : odds",
+      "n°4 · HOLY VALLEY : aptitude",
+      "n°5 · GARBINE : odds",
+      "n°5 · GARBINE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.82 (saturé à 2.0) → 4.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (10 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T20:45:00+00:00",
+    "betting_close": "2026-12-09T20:35:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T23:57:03.878851+00:00",
+    "minutes_late": 202.06,
+    "minutes_to_close": -202.06,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T20:45:00+00:00",
+      "start_paris": "2026-12-09T21:45:00+01:00",
+      "close_lonab": "2026-12-09T20:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "HOLY VALLEY",
+      "horse_id": "holy-valley"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "GARBINE",
+      "horse_id": "garbine"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "ASPRA",
+      "horse_id": "aspra"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "CHARAMBITA",
+      "horse_id": "charambita"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "REINA CASADA",
+      "horse_id": "reina-casada"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "HOLY VALLEY",
+      "score": 9.1041
+    },
+    {
+      "numero": 5,
+      "cheval": "GARBINE",
+      "score": 8.2797
+    },
+    {
+      "numero": 2,
+      "cheval": "ASPRA",
+      "score": 6.927
+    },
+    {
+      "numero": 3,
+      "cheval": "CHARAMBITA",
+      "score": 5.6707
+    },
+    {
+      "numero": 1,
+      "cheval": "REINA CASADA",
+      "score": 5.4758
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R7C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T23:57:03.880165+00:00"
+}
