@@ -1,0 +1,1423 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-pau-r2c1",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T10:45:00+00:00",
+    "race_number": 1,
+    "name": "PRIX JEAN D'ARISTE",
+    "distance_m": 3500,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T10:56:42.473990+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "name": "NINJA D'AUBRELLE",
+        "number": 1,
+        "odds_pdf": 4.6,
+        "odds_latest": 3.6,
+        "delta": -0.217391304347826,
+        "implied_shift": -0.06038647342995168,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "master-raptor",
+        "name": "MASTER RAPTOR",
+        "number": 2,
+        "odds_pdf": 13.0,
+        "odds_latest": 15.0,
+        "delta": 0.15384615384615385,
+        "implied_shift": 0.010256410256410262,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "katarakt",
+        "name": "KATARAKT",
+        "number": 3,
+        "odds_pdf": 7.7,
+        "odds_latest": 6.4,
+        "delta": -0.1688311688311688,
+        "implied_shift": -0.026379870129870142,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "name": "ROSES NIRVANA",
+        "number": 4,
+        "odds_pdf": 8.8,
+        "odds_latest": 10.0,
+        "delta": 0.13636363636363627,
+        "implied_shift": 0.013636363636363627,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zagarry",
+        "name": "ZAGARRY",
+        "number": 5,
+        "odds_pdf": 45.0,
+        "odds_latest": 45.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nautilus-du-banco",
+        "name": "NAUTILUS DU BANCO",
+        "number": 6,
+        "odds_pdf": 2.3,
+        "odds_latest": 2.9,
+        "delta": 0.26086956521739135,
+        "implied_shift": 0.08995502248875564,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "glorio",
+        "name": "GLORIO",
+        "number": 7,
+        "odds_pdf": 12.0,
+        "odds_latest": 11.0,
+        "delta": -0.08333333333333333,
+        "implied_shift": -0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "no-limit-du-seuil",
+        "name": "NO LIMIT DU SEUIL",
+        "number": 8,
+        "odds_pdf": 9.7,
+        "odds_latest": 7.7,
+        "delta": -0.2061855670103092,
+        "implied_shift": -0.02677734636497521,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "ninja-d-aubrelle",
+      "master-raptor",
+      "katarakt",
+      "roses-nirvana",
+      "zagarry",
+      "nautilus-du-banco",
+      "glorio",
+      "no-limit-du-seuil"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "glorio",
+        "name": "GLORIO",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 6.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.7365,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nautilus-du-banco",
+        "name": "NAUTILUS DU BANCO",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 4.224489795918367,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 1.7684,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zagarry",
+        "name": "ZAGARRY",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 2.888888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 1.2093,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "name": "NINJA D'AUBRELLE",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "master-raptor",
+        "name": "MASTER RAPTOR",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "katarakt",
+        "name": "KATARAKT",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "name": "ROSES NIRVANA",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "no-limit-du-seuil",
+        "name": "NO LIMIT DU SEUIL",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "glorio",
+      "nautilus-du-banco",
+      "zagarry",
+      "ninja-d-aubrelle",
+      "no-limit-du-seuil",
+      "roses-nirvana",
+      "katarakt",
+      "master-raptor"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ninja-d-aubrelle": {
+          "horse_id": "ninja-d-aubrelle",
+          "name": "NINJA D'AUBRELLE",
+          "p_win": 0.07468,
+          "p_top3": 0.26,
+          "p_top5": 0.5028,
+          "expected_position": 5.1595,
+          "position_distribution": {
+            "1": 0.07468,
+            "2": 0.08718,
+            "3": 0.09814,
+            "4": 0.11256,
+            "5": 0.13024,
+            "6": 0.14822,
+            "7": 0.16654,
+            "8": 0.18244
+          }
+        },
+        "master-raptor": {
+          "horse_id": "master-raptor",
+          "name": "MASTER RAPTOR",
+          "p_win": 0.07442,
+          "p_top3": 0.25846,
+          "p_top5": 0.50094,
+          "expected_position": 5.1739,
+          "position_distribution": {
+            "1": 0.07442,
+            "2": 0.0843,
+            "3": 0.09974,
+            "4": 0.11198,
+            "5": 0.1305,
+            "6": 0.14766,
+            "7": 0.16594,
+            "8": 0.18546
+          }
+        },
+        "katarakt": {
+          "horse_id": "katarakt",
+          "name": "KATARAKT",
+          "p_win": 0.0758,
+          "p_top3": 0.25988,
+          "p_top5": 0.50326,
+          "expected_position": 5.1601,
+          "position_distribution": {
+            "1": 0.0758,
+            "2": 0.08404,
+            "3": 0.10004,
+            "4": 0.1133,
+            "5": 0.13008,
+            "6": 0.14778,
+            "7": 0.16582,
+            "8": 0.18314
+          }
+        },
+        "roses-nirvana": {
+          "horse_id": "roses-nirvana",
+          "name": "ROSES NIRVANA",
+          "p_win": 0.07576,
+          "p_top3": 0.26218,
+          "p_top5": 0.50548,
+          "expected_position": 5.1434,
+          "position_distribution": {
+            "1": 0.07576,
+            "2": 0.08782,
+            "3": 0.0986,
+            "4": 0.11682,
+            "5": 0.12648,
+            "6": 0.1482,
+            "7": 0.16328,
+            "8": 0.18304
+          }
+        },
+        "zagarry": {
+          "horse_id": "zagarry",
+          "name": "ZAGARRY",
+          "p_win": 0.13762,
+          "p_top3": 0.43802,
+          "p_top5": 0.73386,
+          "expected_position": 4.0138,
+          "position_distribution": {
+            "1": 0.13762,
+            "2": 0.14762,
+            "3": 0.15278,
+            "4": 0.15218,
+            "5": 0.14366,
+            "6": 0.12086,
+            "7": 0.09186,
+            "8": 0.05342
+          }
+        },
+        "nautilus-du-banco": {
+          "horse_id": "nautilus-du-banco",
+          "name": "NAUTILUS DU BANCO",
+          "p_win": 0.18514,
+          "p_top3": 0.54232,
+          "p_top5": 0.81994,
+          "expected_position": 3.5014,
+          "position_distribution": {
+            "1": 0.18514,
+            "2": 0.18374,
+            "3": 0.17344,
+            "4": 0.15082,
+            "5": 0.1268,
+            "6": 0.09522,
+            "7": 0.0589,
+            "8": 0.02594
+          }
+        },
+        "glorio": {
+          "horse_id": "glorio",
+          "name": "GLORIO",
+          "p_win": 0.29854,
+          "p_top3": 0.71548,
+          "p_top5": 0.92734,
+          "expected_position": 2.7091,
+          "position_distribution": {
+            "1": 0.29854,
+            "2": 0.2389,
+            "3": 0.17804,
+            "4": 0.12918,
+            "5": 0.08268,
+            "6": 0.04598,
+            "7": 0.02076,
+            "8": 0.00592
+          }
+        },
+        "no-limit-du-seuil": {
+          "horse_id": "no-limit-du-seuil",
+          "name": "NO LIMIT DU SEUIL",
+          "p_win": 0.07804,
+          "p_top3": 0.26366,
+          "p_top5": 0.50638,
+          "expected_position": 5.1388,
+          "position_distribution": {
+            "1": 0.07804,
+            "2": 0.0864,
+            "3": 0.09922,
+            "4": 0.11316,
+            "5": 0.12956,
+            "6": 0.14608,
+            "7": 0.1669,
+            "8": 0.18064
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "glorio",
+          "nautilus-du-banco",
+          "zagarry"
+        ],
+        "23": [
+          "glorio",
+          "nautilus-du-banco",
+          "zagarry"
+        ],
+        "37": [
+          "glorio",
+          "nautilus-du-banco",
+          "zagarry"
+        ],
+        "51": [
+          "glorio",
+          "nautilus-du-banco",
+          "zagarry"
+        ],
+        "73": [
+          "glorio",
+          "nautilus-du-banco",
+          "zagarry"
+        ]
+      },
+      "reference_top": [
+        "glorio",
+        "nautilus-du-banco",
+        "zagarry"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "glorio": 10.0,
+        "nautilus-du-banco": 5.0,
+        "zagarry": 0.0
+      },
+      "order": [
+        "glorio",
+        "nautilus-du-banco",
+        "zagarry"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "glorio": 7.0,
+        "nautilus-du-banco": 6.0,
+        "zagarry": 5.0,
+        "ninja-d-aubrelle": 4.0,
+        "master-raptor": 3.0,
+        "katarakt": 2.0,
+        "roses-nirvana": 1.0,
+        "no-limit-du-seuil": 0.0
+      },
+      "order": [
+        "glorio",
+        "nautilus-du-banco",
+        "zagarry",
+        "ninja-d-aubrelle",
+        "master-raptor",
+        "katarakt",
+        "roses-nirvana",
+        "no-limit-du-seuil"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "glorio",
+        "nautilus-du-banco",
+        "zagarry",
+        "ninja-d-aubrelle",
+        "no-limit-du-seuil",
+        "roses-nirvana",
+        "katarakt",
+        "master-raptor"
+      ],
+      "copeland": {
+        "glorio": 7.0,
+        "nautilus-du-banco": 5.0,
+        "zagarry": 3.0,
+        "no-limit-du-seuil": -1.0,
+        "roses-nirvana": -1.0,
+        "ninja-d-aubrelle": 0.0,
+        "katarakt": -2.5,
+        "master-raptor": -2.5
+      },
+      "normalized": {
+        "glorio": 1.0,
+        "nautilus-du-banco": 0.8571,
+        "zagarry": 0.7143,
+        "no-limit-du-seuil": 0.4286,
+        "roses-nirvana": 0.4286,
+        "ninja-d-aubrelle": 0.5,
+        "katarakt": 0.3214,
+        "master-raptor": 0.3214
+      },
+      "mean_rank": {
+        "glorio": 0.0,
+        "nautilus-du-banco": 1.0,
+        "zagarry": 2.0,
+        "no-limit-du-seuil": 5.0,
+        "roses-nirvana": 5.0,
+        "ninja-d-aubrelle": 4.0,
+        "katarakt": 5.5,
+        "master-raptor": 5.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "name": "NINJA D'AUBRELLE",
+        "number": 1,
+        "signals": [
+          "cote fondue de -22% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "master-raptor",
+        "name": "MASTER RAPTOR",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "katarakt",
+        "name": "KATARAKT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "name": "ROSES NIRVANA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zagarry",
+        "name": "ZAGARRY",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nautilus-du-banco",
+        "name": "NAUTILUS DU BANCO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "glorio",
+        "name": "GLORIO",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "no-limit-du-seuil",
+        "name": "NO LIMIT DU SEUIL",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "ninja-d-aubrelle",
+      "zagarry",
+      "glorio"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "katarakt",
+          "ninja-d-aubrelle",
+          "no-limit-du-seuil",
+          "nautilus-du-banco",
+          "zagarry",
+          "roses-nirvana",
+          "master-raptor",
+          "glorio"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:56:39.855245+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ninja-d-aubrelle": 0.233717,
+      "master-raptor": 0.056092,
+      "katarakt": 0.131466,
+      "roses-nirvana": 0.084138,
+      "zagarry": 0.018697,
+      "nautilus-du-banco": 0.290131,
+      "glorio": 0.076489,
+      "no-limit-du-seuil": 0.10927
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "glorio",
+      "nautilus-du-banco",
+      "zagarry",
+      "ninja-d-aubrelle",
+      "no-limit-du-seuil"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.8408,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.75
+    },
+    "missing_data": [
+      "n°1 · NINJA D'AUBRELLE : recent_places",
+      "n°1 · NINJA D'AUBRELLE : aptitude",
+      "n°2 · MASTER RAPTOR : recent_places",
+      "n°2 · MASTER RAPTOR : aptitude",
+      "n°3 · KATARAKT : recent_places",
+      "n°3 · KATARAKT : aptitude",
+      "n°4 · ROSES NIRVANA : recent_places",
+      "n°4 · ROSES NIRVANA : aptitude",
+      "n°5 · ZAGARRY : aptitude",
+      "n°6 · NAUTILUS DU BANCO : aptitude",
+      "n°7 · GLORIO : aptitude",
+      "n°8 · NO LIMIT DU SEUIL : recent_places",
+      "n°8 · NO LIMIT DU SEUIL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.97 (saturé à 2.0) → 4.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 68% (13 champ(s) manquant(s)) → 6.8/10",
+      "couverture du score = 32% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 32% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T10:45:00+00:00",
+    "betting_close": "2026-12-09T10:35:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T10:56:42.505987+00:00",
+    "minutes_late": 21.71,
+    "minutes_to_close": -21.71,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T10:45:00+00:00",
+      "start_paris": "2026-12-09T11:45:00+01:00",
+      "close_lonab": "2026-12-09T10:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nautilus-du-banco",
+          "number": 6,
+          "name": "NAUTILUS DU BANCO",
+          "odds": 2.9,
+          "p_win": 0.3050563521001813,
+          "p_top3": 0.62085,
+          "p_top5": 0.85545,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "ninja-d-aubrelle",
+          "number": 1,
+          "name": "NINJA D'AUBRELLE",
+          "odds": 3.6,
+          "p_win": 0.24130116581500122,
+          "p_top3": 0.564,
+          "p_top5": 0.8171,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nautilus-du-banco",
+          "number": 6,
+          "name": "NAUTILUS DU BANCO",
+          "odds": 2.9,
+          "p_win": 0.3050563521001813,
+          "p_top3": 0.62085,
+          "p_top5": 0.85545,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "ninja-d-aubrelle",
+          "number": 1,
+          "name": "NINJA D'AUBRELLE",
+          "odds": 3.6,
+          "p_win": 0.24130116581500122,
+          "p_top3": 0.564,
+          "p_top5": 0.8171,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nautilus-du-banco",
+        "number": 6,
+        "name": "NAUTILUS DU BANCO",
+        "odds": 2.9,
+        "p_win": 0.3050563521001813,
+        "p_top3": 0.62085,
+        "p_top5": 0.85545,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "number": 1,
+        "name": "NINJA D'AUBRELLE",
+        "odds": 3.6,
+        "p_win": 0.24130116581500122,
+        "p_top3": 0.564,
+        "p_top5": 0.8171,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "katarakt",
+        "number": 3,
+        "name": "KATARAKT",
+        "odds": 6.4,
+        "p_win": 0.1293055827663335,
+        "p_top3": 0.41045,
+        "p_top5": 0.6967,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "no-limit-du-seuil",
+        "number": 8,
+        "name": "NO LIMIT DU SEUIL",
+        "odds": 7.7,
+        "p_win": 0.10581234235752648,
+        "p_top3": 0.38055,
+        "p_top5": 0.6577,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "number": 4,
+        "name": "ROSES NIRVANA",
+        "odds": 10.0,
+        "p_win": 0.07969998171018157,
+        "p_top3": 0.3257,
+        "p_top5": 0.5964,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nautilus-du-banco",
+            "number": 6,
+            "name": "NAUTILUS DU BANCO",
+            "odds": 2.9,
+            "p_win": 0.3050563521001813,
+            "p_top3": 0.62085,
+            "p_top5": 0.85545,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "ninja-d-aubrelle",
+            "number": 1,
+            "name": "NINJA D'AUBRELLE",
+            "odds": 3.6,
+            "p_win": 0.24130116581500122,
+            "p_top3": 0.564,
+            "p_top5": 0.8171,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nautilus-du-banco",
+            "number": 6,
+            "name": "NAUTILUS DU BANCO",
+            "odds": 2.9,
+            "p_win": 0.3050563521001813,
+            "p_top3": 0.62085,
+            "p_top5": 0.85545,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "ninja-d-aubrelle",
+            "number": 1,
+            "name": "NINJA D'AUBRELLE",
+            "odds": 3.6,
+            "p_win": 0.24130116581500122,
+            "p_top3": 0.564,
+            "p_top5": 0.8171,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "GLORIO",
+      "horse_id": "glorio"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "NAUTILUS DU BANCO",
+      "horse_id": "nautilus-du-banco"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "ZAGARRY",
+      "horse_id": "zagarry"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "NINJA D'AUBRELLE",
+      "horse_id": "ninja-d-aubrelle"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "NO LIMIT DU SEUIL",
+      "horse_id": "no-limit-du-seuil"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "ROSES NIRVANA",
+      "horse_id": "roses-nirvana"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "KATARAKT",
+      "horse_id": "katarakt"
+    },
+    {
+      "rang": 8,
+      "numero": 2,
+      "cheval": "MASTER RAPTOR",
+      "horse_id": "master-raptor"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "GLORIO",
+      "score": 2.7365
+    },
+    {
+      "numero": 6,
+      "cheval": "NAUTILUS DU BANCO",
+      "score": 1.7684
+    },
+    {
+      "numero": 5,
+      "cheval": "ZAGARRY",
+      "score": 1.2093
+    },
+    {
+      "numero": 1,
+      "cheval": "NINJA D'AUBRELLE",
+      "score": 0.0
+    },
+    {
+      "numero": 2,
+      "cheval": "MASTER RAPTOR",
+      "score": 0.0
+    },
+    {
+      "numero": 3,
+      "cheval": "KATARAKT",
+      "score": 0.0
+    },
+    {
+      "numero": 4,
+      "cheval": "ROSES NIRVANA",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "NO LIMIT DU SEUIL",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.1653,
+      "entropie_norm": 0.8731,
+      "p_favori": 0.3051,
+      "ratio_1_2": 1.2642
+    },
+    "p_gagnant_dans_selection": 0.8595,
+    "nb_attendu_dans_top5": 3.623,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9587,
+      "4": 0.5832,
+      "5": 0.0814
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T10:48:00+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "NAUTILUS DU BANCO",
+        "cote": 2.9,
+        "p_gagne": 0.3051,
+        "p_top3": 0.6209,
+        "p_top5": 0.8555,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "NINJA D'AUBRELLE",
+        "cote": 3.6,
+        "p_gagne": 0.2413,
+        "p_top3": 0.564,
+        "p_top5": 0.8171,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "KATARAKT",
+        "cote": 6.4,
+        "p_gagne": 0.1293,
+        "p_top3": 0.4104,
+        "p_top5": 0.6967,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 8,
+        "cheval": "NO LIMIT DU SEUIL",
+        "cote": 7.7,
+        "p_gagne": 0.1058,
+        "p_top3": 0.3805,
+        "p_top5": 0.6577,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 4,
+        "cheval": "ROSES NIRVANA",
+        "cote": 10.0,
+        "p_gagne": 0.0797,
+        "p_top3": 0.3257,
+        "p_top5": 0.5964,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R2C1",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T10:56:42.517235+00:00"
+}
