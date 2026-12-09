@@ -1,0 +1,983 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-solvalla-r6c3",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T18:03:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE NANTES                          SUEDE",
+    "distance_m": 2140,
+    "terrain": null,
+    "prize": 20380.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T23:26:27.934475+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "slivovitz-lover",
+        "name": "SLIVOVITZ LOVER",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "shogun-r.r.",
+        "name": "SHOGUN R.R.",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "goldie-home",
+        "name": "GOLDIE HOME",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "currency-artist",
+        "name": "CURRENCY ARTIST",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tiberius-victory",
+        "name": "TIBERIUS VICTORY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gaudi-laksmy",
+        "name": "GAUDI LAKSMY",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "SLIVOVITZ LOVER (slivovitz-lover) : aucune cote récente disponible",
+      "SHOGUN R.R. (shogun-r.r.) : aucune cote récente disponible",
+      "GOLDIE HOME (goldie-home) : aucune cote récente disponible",
+      "CURRENCY ARTIST (currency-artist) : aucune cote récente disponible",
+      "TIBERIUS VICTORY (tiberius-victory) : aucune cote récente disponible",
+      "GAUDI LAKSMY (gaudi-laksmy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "slivovitz-lover",
+      "shogun-r.r.",
+      "goldie-home",
+      "currency-artist",
+      "tiberius-victory",
+      "gaudi-laksmy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "shogun-r.r.",
+        "name": "SHOGUN R.R.",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.789456883509473,
+          "forme": 7.9402985074626855,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.9676,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gaudi-laksmy",
+        "name": "GAUDI LAKSMY",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.516629340042304,
+          "forme": 7.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.7232,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tiberius-victory",
+        "name": "TIBERIUS VICTORY",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.398732864881616,
+          "forme": 7.850746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.7107,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "slivovitz-lover",
+        "name": "SLIVOVITZ LOVER",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.471408753196199,
+          "forme": 6.634328358208956,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.2105,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "currency-artist",
+        "name": "CURRENCY ARTIST",
+        "number": 4,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.8375,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "goldie-home",
+        "name": "GOLDIE HOME",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.841945057180167,
+          "forme": 3.3731343283582085,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.9669,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "shogun-r.r.",
+      "gaudi-laksmy",
+      "tiberius-victory",
+      "slivovitz-lover",
+      "currency-artist",
+      "goldie-home"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "slivovitz-lover": {
+          "horse_id": "slivovitz-lover",
+          "name": "SLIVOVITZ LOVER",
+          "p_win": 0.15548,
+          "p_top3": 0.4883,
+          "p_top5": 0.8509,
+          "expected_position": 3.5223,
+          "position_distribution": {
+            "1": 0.15548,
+            "2": 0.16192,
+            "3": 0.1709,
+            "4": 0.1773,
+            "5": 0.1853,
+            "6": 0.1491
+          }
+        },
+        "shogun-r.r.": {
+          "horse_id": "shogun-r.r.",
+          "name": "SHOGUN R.R.",
+          "p_win": 0.22798,
+          "p_top3": 0.63396,
+          "p_top5": 0.92652,
+          "expected_position": 2.9722,
+          "position_distribution": {
+            "1": 0.22798,
+            "2": 0.2148,
+            "3": 0.19118,
+            "4": 0.16264,
+            "5": 0.12992,
+            "6": 0.07348
+          }
+        },
+        "goldie-home": {
+          "horse_id": "goldie-home",
+          "name": "GOLDIE HOME",
+          "p_win": 0.08436,
+          "p_top3": 0.28796,
+          "p_top5": 0.6179,
+          "expected_position": 4.4069,
+          "position_distribution": {
+            "1": 0.08436,
+            "2": 0.09282,
+            "3": 0.11078,
+            "4": 0.13776,
+            "5": 0.19218,
+            "6": 0.3821
+          }
+        },
+        "currency-artist": {
+          "horse_id": "currency-artist",
+          "name": "CURRENCY ARTIST",
+          "p_win": 0.129,
+          "p_top3": 0.4208,
+          "p_top5": 0.79334,
+          "expected_position": 3.7952,
+          "position_distribution": {
+            "1": 0.129,
+            "2": 0.1397,
+            "3": 0.1521,
+            "4": 0.17216,
+            "5": 0.20038,
+            "6": 0.20666
+          }
+        },
+        "tiberius-victory": {
+          "horse_id": "tiberius-victory",
+          "name": "TIBERIUS VICTORY",
+          "p_win": 0.19918,
+          "p_top3": 0.58334,
+          "p_top5": 0.90614,
+          "expected_position": 3.1554,
+          "position_distribution": {
+            "1": 0.19918,
+            "2": 0.19652,
+            "3": 0.18764,
+            "4": 0.17694,
+            "5": 0.14586,
+            "6": 0.09386
+          }
+        },
+        "gaudi-laksmy": {
+          "horse_id": "gaudi-laksmy",
+          "name": "GAUDI LAKSMY",
+          "p_win": 0.204,
+          "p_top3": 0.58564,
+          "p_top5": 0.9052,
+          "expected_position": 3.1481,
+          "position_distribution": {
+            "1": 0.204,
+            "2": 0.19424,
+            "3": 0.1874,
+            "4": 0.1732,
+            "5": 0.14636,
+            "6": 0.0948
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "shogun-r.r.",
+          "gaudi-laksmy",
+          "tiberius-victory"
+        ],
+        "23": [
+          "shogun-r.r.",
+          "gaudi-laksmy",
+          "tiberius-victory"
+        ],
+        "37": [
+          "shogun-r.r.",
+          "tiberius-victory",
+          "gaudi-laksmy"
+        ],
+        "51": [
+          "shogun-r.r.",
+          "tiberius-victory",
+          "gaudi-laksmy"
+        ],
+        "73": [
+          "shogun-r.r.",
+          "tiberius-victory",
+          "gaudi-laksmy"
+        ]
+      },
+      "reference_top": [
+        "gaudi-laksmy",
+        "shogun-r.r.",
+        "tiberius-victory"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "shogun-r.r.": 10.0,
+        "gaudi-laksmy": 2.0,
+        "tiberius-victory": 3.0
+      },
+      "order": [
+        "shogun-r.r.",
+        "tiberius-victory",
+        "gaudi-laksmy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "shogun-r.r.": 5.0,
+        "gaudi-laksmy": 4.0,
+        "tiberius-victory": 3.0,
+        "slivovitz-lover": 2.0,
+        "currency-artist": 1.0,
+        "goldie-home": 0.0
+      },
+      "order": [
+        "shogun-r.r.",
+        "gaudi-laksmy",
+        "tiberius-victory",
+        "slivovitz-lover",
+        "currency-artist",
+        "goldie-home"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "shogun-r.r.",
+        "gaudi-laksmy",
+        "tiberius-victory",
+        "slivovitz-lover",
+        "currency-artist",
+        "goldie-home"
+      ],
+      "copeland": {
+        "shogun-r.r.": 5.0,
+        "gaudi-laksmy": 3.0,
+        "tiberius-victory": 1.0,
+        "slivovitz-lover": -1.0,
+        "currency-artist": -3.0,
+        "goldie-home": -5.0
+      },
+      "normalized": {
+        "shogun-r.r.": 1.0,
+        "gaudi-laksmy": 0.8,
+        "tiberius-victory": 0.6,
+        "slivovitz-lover": 0.4,
+        "currency-artist": 0.2,
+        "goldie-home": 0.0
+      },
+      "mean_rank": {
+        "shogun-r.r.": 0.0,
+        "gaudi-laksmy": 1.3333,
+        "tiberius-victory": 1.6667,
+        "slivovitz-lover": 3.0,
+        "currency-artist": 4.0,
+        "goldie-home": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "slivovitz-lover",
+        "name": "SLIVOVITZ LOVER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "shogun-r.r.",
+        "name": "SHOGUN R.R.",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "goldie-home",
+        "name": "GOLDIE HOME",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "currency-artist",
+        "name": "CURRENCY ARTIST",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tiberius-victory",
+        "name": "TIBERIUS VICTORY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gaudi-laksmy",
+        "name": "GAUDI LAKSMY",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "gaudi-laksmy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "tiberius-victory",
+          "currency-artist",
+          "goldie-home",
+          "slivovitz-lover",
+          "shogun-r.r.",
+          "gaudi-laksmy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T23:26:25.018015+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "shogun-r.r.",
+      "gaudi-laksmy",
+      "tiberius-victory",
+      "slivovitz-lover",
+      "currency-artist"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.117,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.2222,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · SLIVOVITZ LOVER : odds",
+      "n°1 · SLIVOVITZ LOVER : aptitude",
+      "n°1 · SLIVOVITZ LOVER : shoeing",
+      "n°2 · SHOGUN R.R. : odds",
+      "n°2 · SHOGUN R.R. : aptitude",
+      "n°2 · SHOGUN R.R. : shoeing",
+      "n°3 · GOLDIE HOME : odds",
+      "n°3 · GOLDIE HOME : aptitude",
+      "n°3 · GOLDIE HOME : shoeing",
+      "n°4 · CURRENCY ARTIST : odds",
+      "n°4 · CURRENCY ARTIST : aptitude",
+      "n°4 · CURRENCY ARTIST : shoeing",
+      "n°5 · TIBERIUS VICTORY : odds",
+      "n°5 · TIBERIUS VICTORY : aptitude",
+      "n°5 · TIBERIUS VICTORY : shoeing",
+      "n°6 · GAUDI LAKSMY : odds",
+      "n°6 · GAUDI LAKSMY : aptitude",
+      "n°6 · GAUDI LAKSMY : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.24 (saturé à 2.0) → 1.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (18 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T18:03:00+00:00",
+    "betting_close": "2026-12-09T17:53:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T23:26:27.956407+00:00",
+    "minutes_late": 333.47,
+    "minutes_to_close": -333.47,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T18:03:00+00:00",
+      "start_paris": "2026-12-09T19:03:00+01:00",
+      "close_lonab": "2026-12-09T17:53:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "SHOGUN R.R.",
+      "horse_id": "shogun-r.r."
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "GAUDI LAKSMY",
+      "horse_id": "gaudi-laksmy"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "TIBERIUS VICTORY",
+      "horse_id": "tiberius-victory"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "SLIVOVITZ LOVER",
+      "horse_id": "slivovitz-lover"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "CURRENCY ARTIST",
+      "horse_id": "currency-artist"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "GOLDIE HOME",
+      "horse_id": "goldie-home"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "SHOGUN R.R.",
+      "score": 8.9676
+    },
+    {
+      "numero": 6,
+      "cheval": "GAUDI LAKSMY",
+      "score": 8.7232
+    },
+    {
+      "numero": 5,
+      "cheval": "TIBERIUS VICTORY",
+      "score": 8.7107
+    },
+    {
+      "numero": 1,
+      "cheval": "SLIVOVITZ LOVER",
+      "score": 8.2105
+    },
+    {
+      "numero": 4,
+      "cheval": "CURRENCY ARTIST",
+      "score": 7.8375
+    },
+    {
+      "numero": 3,
+      "cheval": "GOLDIE HOME",
+      "score": 6.9669
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R6C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T23:26:27.957687+00:00"
+}
