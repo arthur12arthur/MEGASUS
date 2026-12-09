@@ -1,0 +1,1231 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-pau-r2c6",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T13:47:00+00:00",
+    "race_number": 6,
+    "name": "PRIX CHARLES DU BREIL",
+    "distance_m": 3500,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T12:27:07.242087+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mon-coeur-du-nord",
+        "name": "MON COEUR DU NORD",
+        "number": 1,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.6,
+        "delta": 0.16129032258064516,
+        "implied_shift": 0.044802867383512524,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mustang-de-jade",
+        "name": "MUSTANG DE JADE",
+        "number": 2,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.6,
+        "delta": 0.17948717948717943,
+        "implied_shift": 0.039018952062430334,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mogambo",
+        "name": "MOGAMBO",
+        "number": 3,
+        "odds_pdf": 4.2,
+        "odds_latest": 2.8,
+        "delta": -0.3333333333333334,
+        "implied_shift": -0.11904761904761907,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kings-decree",
+        "name": "KINGS DECREE",
+        "number": 4,
+        "odds_pdf": 11.0,
+        "odds_latest": 12.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mosley",
+        "name": "MOSLEY",
+        "number": 5,
+        "odds_pdf": 5.5,
+        "odds_latest": 6.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.015151515151515166,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "madelio",
+        "name": "MADELIO",
+        "number": 6,
+        "odds_pdf": 24.0,
+        "odds_latest": 32.0,
+        "delta": 0.3333333333333333,
+        "implied_shift": 0.010416666666666664,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "villequier",
+        "name": "VILLEQUIER",
+        "number": 7,
+        "odds_pdf": 19.0,
+        "odds_latest": 22.0,
+        "delta": 0.15789473684210525,
+        "implied_shift": 0.007177033492822962,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "mon-coeur-du-nord",
+      "mustang-de-jade",
+      "mogambo",
+      "kings-decree",
+      "mosley",
+      "villequier"
+    ],
+    "excluded": [
+      {
+        "horse_id": "madelio",
+        "name": "MADELIO",
+        "number": 6,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "mustang-de-jade",
+        "name": "MUSTANG DE JADE",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.736068463514817,
+          "forme": 9.071428571428571,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.4578,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mon-coeur-du-nord",
+        "name": "MON COEUR DU NORD",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 7.777777777777778,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.0698,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mosley",
+        "name": "MOSLEY",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.204477509250613,
+          "forme": 8.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.7933,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mogambo",
+        "name": "MOGAMBO",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.413755851499145,
+          "forme": 4.163265306122448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.3089,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kings-decree",
+        "name": "KINGS DECREE",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.258737749642492,
+          "forme": 3.6666666666666665,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0109,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "villequier",
+        "name": "VILLEQUIER",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.074626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.1243,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "mustang-de-jade",
+      "mon-coeur-du-nord",
+      "mosley",
+      "mogambo",
+      "kings-decree",
+      "villequier"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mon-coeur-du-nord": {
+          "horse_id": "mon-coeur-du-nord",
+          "name": "MON COEUR DU NORD",
+          "p_win": 0.38392,
+          "p_top3": 0.948,
+          "p_top5": 0.9994,
+          "expected_position": 1.8978,
+          "position_distribution": {
+            "1": 0.38392,
+            "2": 0.39418,
+            "3": 0.1699,
+            "4": 0.04482,
+            "5": 0.00658,
+            "6": 0.0006
+          }
+        },
+        "mustang-de-jade": {
+          "horse_id": "mustang-de-jade",
+          "name": "MUSTANG DE JADE",
+          "p_win": 0.46682,
+          "p_top3": 0.96568,
+          "p_top5": 0.99984,
+          "expected_position": 1.7418,
+          "position_distribution": {
+            "1": 0.46682,
+            "2": 0.3632,
+            "3": 0.13566,
+            "4": 0.03014,
+            "5": 0.00402,
+            "6": 0.00016
+          }
+        },
+        "mogambo": {
+          "horse_id": "mogambo",
+          "name": "MOGAMBO",
+          "p_win": 0.03416,
+          "p_top3": 0.25374,
+          "p_top5": 0.84256,
+          "expected_position": 4.2434,
+          "position_distribution": {
+            "1": 0.03416,
+            "2": 0.05782,
+            "3": 0.16176,
+            "4": 0.28038,
+            "5": 0.30844,
+            "6": 0.15744
+          }
+        },
+        "kings-decree": {
+          "horse_id": "kings-decree",
+          "name": "KINGS DECREE",
+          "p_win": 0.02918,
+          "p_top3": 0.21994,
+          "p_top5": 0.80362,
+          "expected_position": 4.3959,
+          "position_distribution": {
+            "1": 0.02918,
+            "2": 0.04858,
+            "3": 0.14218,
+            "4": 0.25366,
+            "5": 0.33002,
+            "6": 0.19638
+          }
+        },
+        "mosley": {
+          "horse_id": "mosley",
+          "name": "MOSLEY",
+          "p_win": 0.07374,
+          "p_top3": 0.5252,
+          "p_top5": 0.95922,
+          "expected_position": 3.4466,
+          "position_distribution": {
+            "1": 0.07374,
+            "2": 0.11598,
+            "3": 0.33548,
+            "4": 0.28032,
+            "5": 0.1537,
+            "6": 0.04078
+          }
+        },
+        "villequier": {
+          "horse_id": "villequier",
+          "name": "VILLEQUIER",
+          "p_win": 0.01218,
+          "p_top3": 0.08744,
+          "p_top5": 0.39536,
+          "expected_position": 5.2745,
+          "position_distribution": {
+            "1": 0.01218,
+            "2": 0.02024,
+            "3": 0.05502,
+            "4": 0.11068,
+            "5": 0.19724,
+            "6": 0.60464
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "mustang-de-jade",
+          "mon-coeur-du-nord",
+          "mosley"
+        ],
+        "23": [
+          "mustang-de-jade",
+          "mon-coeur-du-nord",
+          "mosley"
+        ],
+        "37": [
+          "mustang-de-jade",
+          "mon-coeur-du-nord",
+          "mosley"
+        ],
+        "51": [
+          "mustang-de-jade",
+          "mon-coeur-du-nord",
+          "mosley"
+        ],
+        "73": [
+          "mustang-de-jade",
+          "mon-coeur-du-nord",
+          "mosley"
+        ]
+      },
+      "reference_top": [
+        "mon-coeur-du-nord",
+        "mosley",
+        "mustang-de-jade"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "mustang-de-jade": 10.0,
+        "mon-coeur-du-nord": 5.0,
+        "mosley": 0.0
+      },
+      "order": [
+        "mustang-de-jade",
+        "mon-coeur-du-nord",
+        "mosley"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "mustang-de-jade": 5.0,
+        "mon-coeur-du-nord": 4.0,
+        "mosley": 3.0,
+        "mogambo": 2.0,
+        "kings-decree": 1.0,
+        "villequier": 0.0
+      },
+      "order": [
+        "mustang-de-jade",
+        "mon-coeur-du-nord",
+        "mosley",
+        "mogambo",
+        "kings-decree",
+        "villequier"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "mustang-de-jade",
+        "mon-coeur-du-nord",
+        "mosley",
+        "mogambo",
+        "kings-decree",
+        "villequier"
+      ],
+      "copeland": {
+        "mustang-de-jade": 5.0,
+        "mon-coeur-du-nord": 3.0,
+        "mosley": 1.0,
+        "mogambo": -1.0,
+        "kings-decree": -3.0,
+        "villequier": -5.0
+      },
+      "normalized": {
+        "mustang-de-jade": 1.0,
+        "mon-coeur-du-nord": 0.8,
+        "mosley": 0.6,
+        "mogambo": 0.4,
+        "kings-decree": 0.2,
+        "villequier": 0.0
+      },
+      "mean_rank": {
+        "mustang-de-jade": 0.0,
+        "mon-coeur-du-nord": 1.0,
+        "mosley": 2.0,
+        "mogambo": 3.0,
+        "kings-decree": 4.0,
+        "villequier": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mon-coeur-du-nord",
+        "name": "MON COEUR DU NORD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mustang-de-jade",
+        "name": "MUSTANG DE JADE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mogambo",
+        "name": "MOGAMBO",
+        "number": 3,
+        "signals": [
+          "cote fondue de -33% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kings-decree",
+        "name": "KINGS DECREE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mosley",
+        "name": "MOSLEY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "madelio",
+        "name": "MADELIO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "villequier",
+        "name": "VILLEQUIER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "mogambo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "mogambo",
+          "mustang-de-jade",
+          "mosley",
+          "kings-decree",
+          "mon-coeur-du-nord",
+          "madelio",
+          "villequier"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:27:02.386064+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "mon-coeur-du-nord": 0.235601,
+      "mustang-de-jade": 0.184384,
+      "mogambo": 0.302916,
+      "kings-decree": 0.07068,
+      "mosley": 0.141361,
+      "madelio": 0.026505,
+      "villequier": 0.038553
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "mustang-de-jade",
+      "mon-coeur-du-nord",
+      "mosley",
+      "mogambo",
+      "kings-decree"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9404,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · MON COEUR DU NORD : aptitude",
+      "n°2 · MUSTANG DE JADE : aptitude",
+      "n°3 · MOGAMBO : aptitude",
+      "n°4 · KINGS DECREE : aptitude",
+      "n°5 · MOSLEY : aptitude",
+      "n°6 · MADELIO : aptitude",
+      "n°7 · VILLEQUIER : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.39 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-09T13:47:00+00:00",
+    "betting_close": "2026-12-09T13:37:00+00:00",
+    "race_started": false,
+    "now": "2026-12-09T12:27:07.269315+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 69.88,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T13:47:00+00:00",
+      "start_paris": "2026-12-09T14:47:00+01:00",
+      "close_lonab": "2026-12-09T13:37:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "mogambo",
+          "number": 3,
+          "name": "MOGAMBO",
+          "odds": 2.8,
+          "p_win": 0.31570956364059843,
+          "p_top3": 0.67105,
+          "p_top5": 0.90965,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "mon-coeur-du-nord",
+          "number": 1,
+          "name": "MON COEUR DU NORD",
+          "odds": 3.6,
+          "p_win": 0.2404043876535476,
+          "p_top3": 0.60675,
+          "p_top5": 0.87805,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "mogambo",
+          "number": 3,
+          "name": "MOGAMBO",
+          "odds": 2.8,
+          "p_win": 0.31570956364059843,
+          "p_top3": 0.67105,
+          "p_top5": 0.90965,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "mon-coeur-du-nord",
+          "number": 1,
+          "name": "MON COEUR DU NORD",
+          "odds": 3.6,
+          "p_win": 0.2404043876535476,
+          "p_top3": 0.60675,
+          "p_top5": 0.87805,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "mogambo",
+        "number": 3,
+        "name": "MOGAMBO",
+        "odds": 2.8,
+        "p_win": 0.31570956364059843,
+        "p_top3": 0.67105,
+        "p_top5": 0.90965,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "mon-coeur-du-nord",
+        "number": 1,
+        "name": "MON COEUR DU NORD",
+        "odds": 3.6,
+        "p_win": 0.2404043876535476,
+        "p_top3": 0.60675,
+        "p_top5": 0.87805,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mustang-de-jade",
+        "number": 2,
+        "name": "MUSTANG DE JADE",
+        "odds": 4.6,
+        "p_win": 0.18429471214840898,
+        "p_top3": 0.5294,
+        "p_top5": 0.8346,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "mosley",
+        "number": 5,
+        "name": "MOSLEY",
+        "odds": 6.0,
+        "p_win": 0.1381630114064867,
+        "p_top3": 0.46515,
+        "p_top5": 0.7934,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "kings-decree",
+        "number": 4,
+        "name": "KINGS DECREE",
+        "odds": 12.0,
+        "p_win": 0.06516058373852054,
+        "p_top3": 0.3154,
+        "p_top5": 0.64785,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "mogambo",
+            "number": 3,
+            "name": "MOGAMBO",
+            "odds": 2.8,
+            "p_win": 0.31570956364059843,
+            "p_top3": 0.67105,
+            "p_top5": 0.90965,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "mon-coeur-du-nord",
+            "number": 1,
+            "name": "MON COEUR DU NORD",
+            "odds": 3.6,
+            "p_win": 0.2404043876535476,
+            "p_top3": 0.60675,
+            "p_top5": 0.87805,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "mogambo",
+            "number": 3,
+            "name": "MOGAMBO",
+            "odds": 2.8,
+            "p_win": 0.31570956364059843,
+            "p_top3": 0.67105,
+            "p_top5": 0.90965,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "mon-coeur-du-nord",
+            "number": 1,
+            "name": "MON COEUR DU NORD",
+            "odds": 3.6,
+            "p_win": 0.2404043876535476,
+            "p_top3": 0.60675,
+            "p_top5": 0.87805,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "MUSTANG DE JADE",
+      "horse_id": "mustang-de-jade"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "MON COEUR DU NORD",
+      "horse_id": "mon-coeur-du-nord"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "MOSLEY",
+      "horse_id": "mosley"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "MOGAMBO",
+      "horse_id": "mogambo"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "KINGS DECREE",
+      "horse_id": "kings-decree"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "VILLEQUIER",
+      "horse_id": "villequier"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "MUSTANG DE JADE",
+      "score": 9.4578
+    },
+    {
+      "numero": 1,
+      "cheval": "MON COEUR DU NORD",
+      "score": 9.0698
+    },
+    {
+      "numero": 5,
+      "cheval": "MOSLEY",
+      "score": 5.7933
+    },
+    {
+      "numero": 3,
+      "cheval": "MOGAMBO",
+      "score": 4.3089
+    },
+    {
+      "numero": 4,
+      "cheval": "KINGS DECREE",
+      "score": 4.0109
+    },
+    {
+      "numero": 7,
+      "cheval": "VILLEQUIER",
+      "score": 2.1243
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.6208,
+      "entropie_norm": 0.858,
+      "p_favori": 0.3157,
+      "ratio_1_2": 1.3132
+    },
+    "p_gagnant_dans_selection": 0.9398,
+    "nb_attendu_dans_top5": 4.064,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.841,
+      "5": 0.2225
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T12:15:03+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "MOGAMBO",
+        "cote": 2.8,
+        "p_gagne": 0.3157,
+        "p_top3": 0.6711,
+        "p_top5": 0.9096,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "MON COEUR DU NORD",
+        "cote": 3.6,
+        "p_gagne": 0.2404,
+        "p_top3": 0.6068,
+        "p_top5": 0.878,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "MUSTANG DE JADE",
+        "cote": 4.6,
+        "p_gagne": 0.1843,
+        "p_top3": 0.5294,
+        "p_top5": 0.8346,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "MOSLEY",
+        "cote": 6.0,
+        "p_gagne": 0.1382,
+        "p_top3": 0.4652,
+        "p_top5": 0.7934,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "KINGS DECREE",
+        "cote": 12.0,
+        "p_gagne": 0.0652,
+        "p_top3": 0.3154,
+        "p_top5": 0.6479,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R2C6",
+  "stored_at": "2026-12-09T12:27:07.280348+00:00"
+}
