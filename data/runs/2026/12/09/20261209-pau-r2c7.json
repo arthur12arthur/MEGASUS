@@ -1,0 +1,1440 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-pau-r2c7",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T14:22:00+00:00",
+    "race_number": 7,
+    "name": "PRIX ANDRE TOULET",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 32000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T15:55:43.345734+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "provokateur",
+        "name": "PROVOKATEUR",
+        "number": 1,
+        "odds_pdf": 4.3,
+        "odds_latest": 5.3,
+        "delta": 0.23255813953488372,
+        "implied_shift": 0.043878894251864836,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "guido-d-oneix",
+        "name": "GUIDO D'ONEIX",
+        "number": 2,
+        "odds_pdf": 25.0,
+        "odds_latest": 26.0,
+        "delta": 0.04,
+        "implied_shift": 0.0015384615384615372,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "metronomy",
+        "name": "METRONOMY",
+        "number": 3,
+        "odds_pdf": 30.0,
+        "odds_latest": 42.0,
+        "delta": 0.4,
+        "implied_shift": 0.009523809523809525,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "merlin-du-quartier",
+        "name": "MERLIN DU QUARTIER",
+        "number": 4,
+        "odds_pdf": 17.0,
+        "odds_latest": 32.0,
+        "delta": 0.8823529411764706,
+        "implied_shift": 0.027573529411764705,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "leopard-du-berlais",
+        "name": "LEOPARD DU BERLAIS",
+        "number": 5,
+        "odds_pdf": 2.5,
+        "odds_latest": 2.2,
+        "delta": -0.11999999999999993,
+        "implied_shift": -0.05454545454545451,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mon-pote",
+        "name": "MON POTE",
+        "number": 6,
+        "odds_pdf": 46.0,
+        "odds_latest": 64.0,
+        "delta": 0.391304347826087,
+        "implied_shift": 0.006114130434782608,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "la-lettre",
+        "name": "LA LETTRE",
+        "number": 7,
+        "odds_pdf": 23.0,
+        "odds_latest": 21.0,
+        "delta": -0.08695652173913043,
+        "implied_shift": -0.0041407867494824,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mayra-du-pecos",
+        "name": "MAYRA DU PECOS",
+        "number": 8,
+        "odds_pdf": 18.0,
+        "odds_latest": 14.0,
+        "delta": -0.2222222222222222,
+        "implied_shift": -0.015873015873015872,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "silaway",
+        "name": "SILAWAY",
+        "number": 9,
+        "odds_pdf": 3.3,
+        "odds_latest": 3.1,
+        "delta": -0.06060606060606053,
+        "implied_shift": -0.019550342130987275,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "provokateur",
+      "guido-d-oneix",
+      "metronomy",
+      "leopard-du-berlais",
+      "mon-pote",
+      "la-lettre",
+      "mayra-du-pecos",
+      "silaway"
+    ],
+    "excluded": [
+      {
+        "horse_id": "merlin-du-quartier",
+        "name": "MERLIN DU QUARTIER",
+        "number": 4,
+        "reason": "score de risque 4 ≥ seuil 3",
+        "risk_points": 4
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "silaway",
+        "name": "SILAWAY",
+        "number": 9,
+        "dimensions": {
+          "historique": 9.331544116407297,
+          "forme": 6.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2681,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "leopard-du-berlais",
+        "name": "LEOPARD DU BERLAIS",
+        "number": 5,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 2.9925373134328357,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.0666,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "metronomy",
+        "name": "METRONOMY",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.594183167945317,
+          "forme": 4.865671641791045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.0334,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mayra-du-pecos",
+        "name": "MAYRA DU PECOS",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.3920821010514395,
+          "forme": 7.23134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.7434,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-lettre",
+        "name": "LA LETTRE",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.057128352687546,
+          "forme": 5.880597014925374,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8204,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "provokateur",
+        "name": "PROVOKATEUR",
+        "number": 1,
+        "dimensions": {
+          "historique": 3.68993772493345,
+          "forme": 5.969387755102041,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.6441,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "guido-d-oneix",
+        "name": "GUIDO D'ONEIX",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.028172441862936,
+          "forme": 5.350746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.5818,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mon-pote",
+        "name": "MON POTE",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.4176728752618084,
+          "forme": 3.4626865671641793,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.4365,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "silaway",
+      "leopard-du-berlais",
+      "metronomy",
+      "mayra-du-pecos",
+      "la-lettre",
+      "provokateur",
+      "guido-d-oneix",
+      "mon-pote"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "provokateur": {
+          "horse_id": "provokateur",
+          "name": "PROVOKATEUR",
+          "p_win": 0.05262,
+          "p_top3": 0.19046,
+          "p_top5": 0.42204,
+          "expected_position": 5.5116,
+          "position_distribution": {
+            "1": 0.05262,
+            "2": 0.06128,
+            "3": 0.07656,
+            "4": 0.09838,
+            "5": 0.1332,
+            "6": 0.18038,
+            "7": 0.21574,
+            "8": 0.18184
+          }
+        },
+        "guido-d-oneix": {
+          "horse_id": "guido-d-oneix",
+          "name": "GUIDO D'ONEIX",
+          "p_win": 0.04984,
+          "p_top3": 0.18296,
+          "p_top5": 0.4116,
+          "expected_position": 5.5744,
+          "position_distribution": {
+            "1": 0.04984,
+            "2": 0.05912,
+            "3": 0.074,
+            "4": 0.09504,
+            "5": 0.1336,
+            "6": 0.17672,
+            "7": 0.21758,
+            "8": 0.1941
+          }
+        },
+        "metronomy": {
+          "horse_id": "metronomy",
+          "name": "METRONOMY",
+          "p_win": 0.17028,
+          "p_top3": 0.53286,
+          "p_top5": 0.8462,
+          "expected_position": 3.4666,
+          "position_distribution": {
+            "1": 0.17028,
+            "2": 0.18082,
+            "3": 0.18176,
+            "4": 0.17214,
+            "5": 0.1412,
+            "6": 0.09504,
+            "7": 0.04544,
+            "8": 0.01332
+          }
+        },
+        "leopard-du-berlais": {
+          "horse_id": "leopard-du-berlais",
+          "name": "LEOPARD DU BERLAIS",
+          "p_win": 0.17758,
+          "p_top3": 0.54546,
+          "p_top5": 0.8514,
+          "expected_position": 3.4212,
+          "position_distribution": {
+            "1": 0.17758,
+            "2": 0.18372,
+            "3": 0.18416,
+            "4": 0.1681,
+            "5": 0.13784,
+            "6": 0.0909,
+            "7": 0.04492,
+            "8": 0.01278
+          }
+        },
+        "mon-pote": {
+          "horse_id": "mon-pote",
+          "name": "MON POTE",
+          "p_win": 0.0281,
+          "p_top3": 0.10688,
+          "p_top5": 0.25038,
+          "expected_position": 6.4271,
+          "position_distribution": {
+            "1": 0.0281,
+            "2": 0.03436,
+            "3": 0.04442,
+            "4": 0.05902,
+            "5": 0.08448,
+            "6": 0.12826,
+            "7": 0.20186,
+            "8": 0.4195
+          }
+        },
+        "la-lettre": {
+          "horse_id": "la-lettre",
+          "name": "LA LETTRE",
+          "p_win": 0.05642,
+          "p_top3": 0.20646,
+          "p_top5": 0.4576,
+          "expected_position": 5.3569,
+          "position_distribution": {
+            "1": 0.05642,
+            "2": 0.06772,
+            "3": 0.08232,
+            "4": 0.10706,
+            "5": 0.14408,
+            "6": 0.18378,
+            "7": 0.2022,
+            "8": 0.15642
+          }
+        },
+        "mayra-du-pecos": {
+          "horse_id": "mayra-du-pecos",
+          "name": "MAYRA DU PECOS",
+          "p_win": 0.14444,
+          "p_top3": 0.4773,
+          "p_top5": 0.80638,
+          "expected_position": 3.7151,
+          "position_distribution": {
+            "1": 0.14444,
+            "2": 0.16188,
+            "3": 0.17098,
+            "4": 0.17552,
+            "5": 0.15356,
+            "6": 0.11166,
+            "7": 0.06152,
+            "8": 0.02044
+          }
+        },
+        "silaway": {
+          "horse_id": "silaway",
+          "name": "SILAWAY",
+          "p_win": 0.32072,
+          "p_top3": 0.75762,
+          "p_top5": 0.9544,
+          "expected_position": 2.527,
+          "position_distribution": {
+            "1": 0.32072,
+            "2": 0.2511,
+            "3": 0.1858,
+            "4": 0.12474,
+            "5": 0.07204,
+            "6": 0.03326,
+            "7": 0.01074,
+            "8": 0.0016
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "silaway",
+          "leopard-du-berlais",
+          "metronomy"
+        ],
+        "23": [
+          "silaway",
+          "leopard-du-berlais",
+          "metronomy"
+        ],
+        "37": [
+          "silaway",
+          "leopard-du-berlais",
+          "metronomy"
+        ],
+        "51": [
+          "silaway",
+          "leopard-du-berlais",
+          "metronomy"
+        ],
+        "73": [
+          "silaway",
+          "leopard-du-berlais",
+          "metronomy"
+        ]
+      },
+      "reference_top": [
+        "leopard-du-berlais",
+        "metronomy",
+        "silaway"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "silaway": 10.0,
+        "leopard-du-berlais": 5.0,
+        "metronomy": 0.0
+      },
+      "order": [
+        "silaway",
+        "leopard-du-berlais",
+        "metronomy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "silaway": 7.0,
+        "leopard-du-berlais": 6.0,
+        "metronomy": 5.0,
+        "mayra-du-pecos": 4.0,
+        "la-lettre": 3.0,
+        "provokateur": 2.0,
+        "guido-d-oneix": 1.0,
+        "mon-pote": 0.0
+      },
+      "order": [
+        "silaway",
+        "leopard-du-berlais",
+        "metronomy",
+        "mayra-du-pecos",
+        "la-lettre",
+        "provokateur",
+        "guido-d-oneix",
+        "mon-pote"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "silaway",
+        "leopard-du-berlais",
+        "metronomy",
+        "mayra-du-pecos",
+        "la-lettre",
+        "provokateur",
+        "guido-d-oneix",
+        "mon-pote"
+      ],
+      "copeland": {
+        "silaway": 7.0,
+        "leopard-du-berlais": 5.0,
+        "metronomy": 3.0,
+        "mayra-du-pecos": 1.0,
+        "la-lettre": -1.0,
+        "provokateur": -3.0,
+        "guido-d-oneix": -5.0,
+        "mon-pote": -7.0
+      },
+      "normalized": {
+        "silaway": 1.0,
+        "leopard-du-berlais": 0.8571,
+        "metronomy": 0.7143,
+        "mayra-du-pecos": 0.5714,
+        "la-lettre": 0.4286,
+        "provokateur": 0.2857,
+        "guido-d-oneix": 0.1429,
+        "mon-pote": 0.0
+      },
+      "mean_rank": {
+        "silaway": 0.0,
+        "leopard-du-berlais": 1.0,
+        "metronomy": 2.0,
+        "mayra-du-pecos": 3.0,
+        "la-lettre": 4.0,
+        "provokateur": 5.0,
+        "guido-d-oneix": 6.0,
+        "mon-pote": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "provokateur",
+        "name": "PROVOKATEUR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "guido-d-oneix",
+        "name": "GUIDO D'ONEIX",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "metronomy",
+        "name": "METRONOMY",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "merlin-du-quartier",
+        "name": "MERLIN DU QUARTIER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "leopard-du-berlais",
+        "name": "LEOPARD DU BERLAIS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mon-pote",
+        "name": "MON POTE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-lettre",
+        "name": "LA LETTRE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mayra-du-pecos",
+        "name": "MAYRA DU PECOS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "silaway",
+        "name": "SILAWAY",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "metronomy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "leopard-du-berlais",
+          "provokateur",
+          "silaway",
+          "la-lettre",
+          "metronomy",
+          "mon-pote",
+          "mayra-du-pecos",
+          "merlin-du-quartier",
+          "guido-d-oneix"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T15:55:37.700012+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "provokateur": 0.158023,
+      "guido-d-oneix": 0.032212,
+      "metronomy": 0.019941,
+      "merlin-du-quartier": 0.026173,
+      "leopard-du-berlais": 0.380692,
+      "mon-pote": 0.013086,
+      "la-lettre": 0.039882,
+      "mayra-du-pecos": 0.059823,
+      "silaway": 0.270168
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "silaway",
+      "leopard-du-berlais",
+      "metronomy",
+      "mayra-du-pecos",
+      "la-lettre"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 6.0072,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · PROVOKATEUR : aptitude",
+      "n°2 · GUIDO D'ONEIX : aptitude",
+      "n°3 · METRONOMY : aptitude",
+      "n°4 · MERLIN DU QUARTIER : aptitude",
+      "n°5 · LEOPARD DU BERLAIS : aptitude",
+      "n°6 · MON POTE : aptitude",
+      "n°7 · LA LETTRE : aptitude",
+      "n°8 · MAYRA DU PECOS : aptitude",
+      "n°9 · SILAWAY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.20 (saturé à 2.0) → 6.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T14:22:00+00:00",
+    "betting_close": "2026-12-09T14:12:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T15:55:45.010454+00:00",
+    "minutes_late": 103.75,
+    "minutes_to_close": -103.75,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T14:22:00+00:00",
+      "start_paris": "2026-12-09T15:22:00+01:00",
+      "close_lonab": "2026-12-09T14:12:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "leopard-du-berlais",
+          "number": 5,
+          "name": "LEOPARD DU BERLAIS",
+          "odds": 2.2,
+          "p_win": 0.40221188289068377,
+          "p_top3": 0.7242,
+          "p_top5": 0.9092,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "silaway",
+          "number": 9,
+          "name": "SILAWAY",
+          "odds": 3.1,
+          "p_win": 0.27730667617887217,
+          "p_top3": 0.62965,
+          "p_top5": 0.8631,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "leopard-du-berlais",
+          "number": 5,
+          "name": "LEOPARD DU BERLAIS",
+          "odds": 2.2,
+          "p_win": 0.40221188289068377,
+          "p_top3": 0.7242,
+          "p_top5": 0.9092,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "silaway",
+          "number": 9,
+          "name": "SILAWAY",
+          "odds": 3.1,
+          "p_win": 0.27730667617887217,
+          "p_top3": 0.62965,
+          "p_top5": 0.8631,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "leopard-du-berlais",
+        "number": 5,
+        "name": "LEOPARD DU BERLAIS",
+        "odds": 2.2,
+        "p_win": 0.40221188289068377,
+        "p_top3": 0.7242,
+        "p_top5": 0.9092,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "silaway",
+        "number": 9,
+        "name": "SILAWAY",
+        "odds": 3.1,
+        "p_win": 0.27730667617887217,
+        "p_top3": 0.62965,
+        "p_top5": 0.8631,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "provokateur",
+        "number": 1,
+        "name": "PROVOKATEUR",
+        "odds": 5.3,
+        "p_win": 0.15502847844481835,
+        "p_top3": 0.4835,
+        "p_top5": 0.76525,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "mayra-du-pecos",
+        "number": 8,
+        "name": "MAYRA DU PECOS",
+        "odds": 14.0,
+        "p_win": 0.05407508128207735,
+        "p_top3": 0.28435,
+        "p_top5": 0.5575,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "la-lettre",
+        "number": 7,
+        "name": "LA LETTRE",
+        "odds": 21.0,
+        "p_win": 0.03483865890418827,
+        "p_top3": 0.22565,
+        "p_top5": 0.47035,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "leopard-du-berlais",
+            "number": 5,
+            "name": "LEOPARD DU BERLAIS",
+            "odds": 2.2,
+            "p_win": 0.40221188289068377,
+            "p_top3": 0.7242,
+            "p_top5": 0.9092,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "silaway",
+            "number": 9,
+            "name": "SILAWAY",
+            "odds": 3.1,
+            "p_win": 0.27730667617887217,
+            "p_top3": 0.62965,
+            "p_top5": 0.8631,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "leopard-du-berlais",
+            "number": 5,
+            "name": "LEOPARD DU BERLAIS",
+            "odds": 2.2,
+            "p_win": 0.40221188289068377,
+            "p_top3": 0.7242,
+            "p_top5": 0.9092,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "silaway",
+            "number": 9,
+            "name": "SILAWAY",
+            "odds": 3.1,
+            "p_win": 0.27730667617887217,
+            "p_top3": 0.62965,
+            "p_top5": 0.8631,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "SILAWAY",
+      "horse_id": "silaway"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "LEOPARD DU BERLAIS",
+      "horse_id": "leopard-du-berlais"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "METRONOMY",
+      "horse_id": "metronomy"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "MAYRA DU PECOS",
+      "horse_id": "mayra-du-pecos"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "LA LETTRE",
+      "horse_id": "la-lettre"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "PROVOKATEUR",
+      "horse_id": "provokateur"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "GUIDO D'ONEIX",
+      "horse_id": "guido-d-oneix"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "MON POTE",
+      "horse_id": "mon-pote"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "SILAWAY",
+      "score": 8.2681
+    },
+    {
+      "numero": 5,
+      "cheval": "LEOPARD DU BERLAIS",
+      "score": 7.0666
+    },
+    {
+      "numero": 3,
+      "cheval": "METRONOMY",
+      "score": 7.0334
+    },
+    {
+      "numero": 8,
+      "cheval": "MAYRA DU PECOS",
+      "score": 6.7434
+    },
+    {
+      "numero": 7,
+      "cheval": "LA LETTRE",
+      "score": 4.8204
+    },
+    {
+      "numero": 1,
+      "cheval": "PROVOKATEUR",
+      "score": 4.6441
+    },
+    {
+      "numero": 2,
+      "cheval": "GUIDO D'ONEIX",
+      "score": 4.5818
+    },
+    {
+      "numero": 6,
+      "cheval": "MON POTE",
+      "score": 3.4365
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.7248,
+      "entropie_norm": 0.7209,
+      "p_favori": 0.4022,
+      "ratio_1_2": 1.4504
+    },
+    "p_gagnant_dans_selection": 0.9233,
+    "nb_attendu_dans_top5": 3.565,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9991,
+      "3": 0.9417,
+      "4": 0.5493,
+      "5": 0.0753
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T14:22:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "LEOPARD DU BERLAIS",
+        "cote": 2.2,
+        "p_gagne": 0.4022,
+        "p_top3": 0.7242,
+        "p_top5": 0.9092,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 9,
+        "cheval": "SILAWAY",
+        "cote": 3.1,
+        "p_gagne": 0.2773,
+        "p_top3": 0.6297,
+        "p_top5": 0.8631,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "PROVOKATEUR",
+        "cote": 5.3,
+        "p_gagne": 0.155,
+        "p_top3": 0.4835,
+        "p_top5": 0.7652,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 8,
+        "cheval": "MAYRA DU PECOS",
+        "cote": 14.0,
+        "p_gagne": 0.0541,
+        "p_top3": 0.2843,
+        "p_top5": 0.5575,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 7,
+        "cheval": "LA LETTRE",
+        "cote": 21.0,
+        "p_gagne": 0.0348,
+        "p_top3": 0.2256,
+        "p_top5": 0.4703,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R2C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T15:55:45.059143+00:00"
+}
