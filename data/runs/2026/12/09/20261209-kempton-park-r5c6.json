@@ -1,0 +1,1414 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-kempton-park-r5c6",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "KEMPTON PARK",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T19:02:00+00:00",
+    "race_number": 6,
+    "name": "HYDE STAKES (LISTED RACE)",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 72287.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T23:30:19.956915+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ebt-s-guard",
+        "name": "EBT'S GUARD",
+        "number": 1,
+        "odds_pdf": 14.0,
+        "odds_latest": 16.0,
+        "delta": 0.14285714285714285,
+        "implied_shift": 0.008928571428571425,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "palmar-bay",
+        "name": "PALMAR BAY",
+        "number": 2,
+        "odds_pdf": 32.0,
+        "odds_latest": 81.0,
+        "delta": 1.53125,
+        "implied_shift": 0.01890432098765432,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "room-service",
+        "name": "ROOM SERVICE",
+        "number": 3,
+        "odds_pdf": 34.0,
+        "odds_latest": 37.0,
+        "delta": 0.08823529411764706,
+        "implied_shift": 0.002384737678855324,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "seacruiser",
+        "name": "SEACRUISER",
+        "number": 4,
+        "odds_pdf": 31.0,
+        "odds_latest": 23.0,
+        "delta": -0.25806451612903225,
+        "implied_shift": -0.011220196353436185,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "the-lost-king",
+        "name": "THE LOST KING",
+        "number": 5,
+        "odds_pdf": 6.4,
+        "odds_latest": 3.1,
+        "delta": -0.515625,
+        "implied_shift": -0.1663306451612903,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "tyrrhenian-sea",
+        "name": "TYRRHENIAN SEA",
+        "number": 6,
+        "odds_pdf": 15.0,
+        "odds_latest": 7.6,
+        "delta": -0.49333333333333335,
+        "implied_shift": -0.06491228070175438,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "beaujon",
+        "name": "BEAUJON",
+        "number": 7,
+        "odds_pdf": 25.0,
+        "odds_latest": 25.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "time-to-turn",
+        "name": "TIME TO TURN",
+        "number": 8,
+        "odds_pdf": 1.3,
+        "odds_latest": 1.8,
+        "delta": 0.3846153846153846,
+        "implied_shift": 0.21367521367521358,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "ebt-s-guard",
+      "palmar-bay",
+      "room-service",
+      "seacruiser",
+      "the-lost-king",
+      "tyrrhenian-sea",
+      "beaujon",
+      "time-to-turn"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "the-lost-king",
+        "name": "THE LOST KING",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.897171060384109,
+          "forme": 8.537313432835822,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.2988,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tyrrhenian-sea",
+        "name": "TYRRHENIAN SEA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.134535115223928,
+          "forme": 8.42372881355932,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.8218,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "beaujon",
+        "name": "BEAUJON",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.463917877890884,
+          "forme": 8.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.4553,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "time-to-turn",
+        "name": "TIME TO TURN",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.527943241174029,
+          "forme": 6.474576271186441,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1845,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "room-service",
+        "name": "ROOM SERVICE",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.349409804498157,
+          "forme": 4.203389830508474,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0852,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "seacruiser",
+        "name": "SEACRUISER",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.002885994728504,
+          "forme": 5.635593220338983,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4013,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ebt-s-guard",
+        "name": "EBT'S GUARD",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.587301587301587,
+          "forme": 5.932835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2993,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "palmar-bay",
+        "name": "PALMAR BAY",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.968153386914958,
+          "forme": 3.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8872,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "the-lost-king",
+      "tyrrhenian-sea",
+      "beaujon",
+      "time-to-turn",
+      "room-service",
+      "seacruiser",
+      "ebt-s-guard",
+      "palmar-bay"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ebt-s-guard": {
+          "horse_id": "ebt-s-guard",
+          "name": "EBT'S GUARD",
+          "p_win": 0.05684,
+          "p_top3": 0.1945,
+          "p_top5": 0.40208,
+          "expected_position": 5.6253,
+          "position_distribution": {
+            "1": 0.05684,
+            "2": 0.0633,
+            "3": 0.07436,
+            "4": 0.09108,
+            "5": 0.1165,
+            "6": 0.1547,
+            "7": 0.20202,
+            "8": 0.2412
+          }
+        },
+        "palmar-bay": {
+          "horse_id": "palmar-bay",
+          "name": "PALMAR BAY",
+          "p_win": 0.04428,
+          "p_top3": 0.15928,
+          "p_top5": 0.33642,
+          "expected_position": 5.9772,
+          "position_distribution": {
+            "1": 0.04428,
+            "2": 0.05216,
+            "3": 0.06284,
+            "4": 0.07664,
+            "5": 0.1005,
+            "6": 0.13928,
+            "7": 0.19902,
+            "8": 0.32528
+          }
+        },
+        "room-service": {
+          "horse_id": "room-service",
+          "name": "ROOM SERVICE",
+          "p_win": 0.08236,
+          "p_top3": 0.28024,
+          "p_top5": 0.54342,
+          "expected_position": 4.9376,
+          "position_distribution": {
+            "1": 0.08236,
+            "2": 0.09166,
+            "3": 0.10622,
+            "4": 0.11858,
+            "5": 0.1446,
+            "6": 0.1642,
+            "7": 0.16828,
+            "8": 0.1241
+          }
+        },
+        "seacruiser": {
+          "horse_id": "seacruiser",
+          "name": "SEACRUISER",
+          "p_win": 0.06022,
+          "p_top3": 0.2054,
+          "p_top5": 0.42234,
+          "expected_position": 5.5231,
+          "position_distribution": {
+            "1": 0.06022,
+            "2": 0.06658,
+            "3": 0.0786,
+            "4": 0.09688,
+            "5": 0.12006,
+            "6": 0.15794,
+            "7": 0.1993,
+            "8": 0.22042
+          }
+        },
+        "the-lost-king": {
+          "horse_id": "the-lost-king",
+          "name": "THE LOST KING",
+          "p_win": 0.25048,
+          "p_top3": 0.6528,
+          "p_top5": 0.9017,
+          "expected_position": 2.9703,
+          "position_distribution": {
+            "1": 0.25048,
+            "2": 0.2194,
+            "3": 0.18292,
+            "4": 0.14546,
+            "5": 0.10344,
+            "6": 0.06226,
+            "7": 0.02866,
+            "8": 0.00738
+          }
+        },
+        "tyrrhenian-sea": {
+          "horse_id": "tyrrhenian-sea",
+          "name": "TYRRHENIAN SEA",
+          "p_win": 0.1966,
+          "p_top3": 0.5656,
+          "p_top5": 0.8467,
+          "expected_position": 3.3615,
+          "position_distribution": {
+            "1": 0.1966,
+            "2": 0.19308,
+            "3": 0.17592,
+            "4": 0.1559,
+            "5": 0.1252,
+            "6": 0.08798,
+            "7": 0.0491,
+            "8": 0.01622
+          }
+        },
+        "beaujon": {
+          "horse_id": "beaujon",
+          "name": "BEAUJON",
+          "p_win": 0.1627,
+          "p_top3": 0.4951,
+          "p_top5": 0.79704,
+          "expected_position": 3.6861,
+          "position_distribution": {
+            "1": 0.1627,
+            "2": 0.16426,
+            "3": 0.16814,
+            "4": 0.15932,
+            "5": 0.14262,
+            "6": 0.1086,
+            "7": 0.06636,
+            "8": 0.028
+          }
+        },
+        "time-to-turn": {
+          "horse_id": "time-to-turn",
+          "name": "TIME TO TURN",
+          "p_win": 0.14652,
+          "p_top3": 0.44708,
+          "p_top5": 0.7503,
+          "expected_position": 3.9189,
+          "position_distribution": {
+            "1": 0.14652,
+            "2": 0.14956,
+            "3": 0.151,
+            "4": 0.15614,
+            "5": 0.14708,
+            "6": 0.12504,
+            "7": 0.08726,
+            "8": 0.0374
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "the-lost-king",
+          "tyrrhenian-sea",
+          "beaujon"
+        ],
+        "23": [
+          "the-lost-king",
+          "tyrrhenian-sea",
+          "beaujon"
+        ],
+        "37": [
+          "the-lost-king",
+          "tyrrhenian-sea",
+          "beaujon"
+        ],
+        "51": [
+          "the-lost-king",
+          "tyrrhenian-sea",
+          "beaujon"
+        ],
+        "73": [
+          "the-lost-king",
+          "tyrrhenian-sea",
+          "beaujon"
+        ]
+      },
+      "reference_top": [
+        "beaujon",
+        "the-lost-king",
+        "tyrrhenian-sea"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "the-lost-king": 10.0,
+        "tyrrhenian-sea": 5.0,
+        "beaujon": 0.0
+      },
+      "order": [
+        "the-lost-king",
+        "tyrrhenian-sea",
+        "beaujon"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "the-lost-king": 7.0,
+        "tyrrhenian-sea": 6.0,
+        "beaujon": 5.0,
+        "time-to-turn": 4.0,
+        "room-service": 3.0,
+        "seacruiser": 2.0,
+        "ebt-s-guard": 1.0,
+        "palmar-bay": 0.0
+      },
+      "order": [
+        "the-lost-king",
+        "tyrrhenian-sea",
+        "beaujon",
+        "time-to-turn",
+        "room-service",
+        "seacruiser",
+        "ebt-s-guard",
+        "palmar-bay"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "the-lost-king",
+        "tyrrhenian-sea",
+        "beaujon",
+        "time-to-turn",
+        "room-service",
+        "seacruiser",
+        "ebt-s-guard",
+        "palmar-bay"
+      ],
+      "copeland": {
+        "the-lost-king": 7.0,
+        "tyrrhenian-sea": 5.0,
+        "beaujon": 3.0,
+        "time-to-turn": 1.0,
+        "room-service": -1.0,
+        "seacruiser": -3.0,
+        "ebt-s-guard": -5.0,
+        "palmar-bay": -7.0
+      },
+      "normalized": {
+        "the-lost-king": 1.0,
+        "tyrrhenian-sea": 0.8571,
+        "beaujon": 0.7143,
+        "time-to-turn": 0.5714,
+        "room-service": 0.4286,
+        "seacruiser": 0.2857,
+        "ebt-s-guard": 0.1429,
+        "palmar-bay": 0.0
+      },
+      "mean_rank": {
+        "the-lost-king": 0.0,
+        "tyrrhenian-sea": 1.0,
+        "beaujon": 2.0,
+        "time-to-turn": 3.0,
+        "room-service": 4.0,
+        "seacruiser": 5.0,
+        "ebt-s-guard": 6.0,
+        "palmar-bay": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ebt-s-guard",
+        "name": "EBT'S GUARD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "palmar-bay",
+        "name": "PALMAR BAY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "room-service",
+        "name": "ROOM SERVICE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "seacruiser",
+        "name": "SEACRUISER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "the-lost-king",
+        "name": "THE LOST KING",
+        "number": 5,
+        "signals": [
+          "cote fondue de -52% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tyrrhenian-sea",
+        "name": "TYRRHENIAN SEA",
+        "number": 6,
+        "signals": [
+          "cote fondue de -49% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "beaujon",
+        "name": "BEAUJON",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "time-to-turn",
+        "name": "TIME TO TURN",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "the-lost-king",
+      "tyrrhenian-sea",
+      "beaujon"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "the-lost-king",
+          "time-to-turn",
+          "ebt-s-guard",
+          "seacruiser",
+          "beaujon",
+          "room-service",
+          "palmar-bay",
+          "tyrrhenian-sea"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T23:28:44.030863+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ebt-s-guard": 0.052298,
+      "palmar-bay": 0.010331,
+      "room-service": 0.022616,
+      "seacruiser": 0.036381,
+      "the-lost-king": 0.269927,
+      "tyrrhenian-sea": 0.110102,
+      "beaujon": 0.033471,
+      "time-to-turn": 0.464874
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "the-lost-king",
+      "tyrrhenian-sea",
+      "beaujon",
+      "time-to-turn",
+      "room-service"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.216,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 2.3853,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · EBT'S GUARD : aptitude",
+      "n°2 · PALMAR BAY : aptitude",
+      "n°3 · ROOM SERVICE : aptitude",
+      "n°4 · SEACRUISER : aptitude",
+      "n°5 · THE LOST KING : aptitude",
+      "n°6 · TYRRHENIAN SEA : aptitude",
+      "n°7 · BEAUJON : aptitude",
+      "n°8 · TIME TO TURN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.48 (saturé à 2.0) → 2.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T19:02:00+00:00",
+    "betting_close": "2026-12-09T18:52:00+00:00",
+    "race_started": true,
+    "now": "2026-12-09T23:30:19.986650+00:00",
+    "minutes_late": 278.33,
+    "minutes_to_close": -278.33,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T19:02:00+00:00",
+      "start_paris": "2026-12-09T20:02:00+01:00",
+      "close_lonab": "2026-12-09T18:52:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "time-to-turn",
+          "number": 8,
+          "name": "TIME TO TURN",
+          "odds": 1.8,
+          "p_win": 0.4919775803265997,
+          "p_top3": 0.81335,
+          "p_top5": 0.96085,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "the-lost-king",
+          "number": 5,
+          "name": "THE LOST KING",
+          "odds": 3.1,
+          "p_win": 0.272868752163337,
+          "p_top3": 0.66535,
+          "p_top5": 0.90525,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "time-to-turn",
+          "number": 8,
+          "name": "TIME TO TURN",
+          "odds": 1.8,
+          "p_win": 0.4919775803265997,
+          "p_top3": 0.81335,
+          "p_top5": 0.96085,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "the-lost-king",
+          "number": 5,
+          "name": "THE LOST KING",
+          "odds": 3.1,
+          "p_win": 0.272868752163337,
+          "p_top3": 0.66535,
+          "p_top5": 0.90525,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "time-to-turn",
+        "number": 8,
+        "name": "TIME TO TURN",
+        "odds": 1.8,
+        "p_win": 0.4919775803265997,
+        "p_top3": 0.81335,
+        "p_top5": 0.96085,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "the-lost-king",
+        "number": 5,
+        "name": "THE LOST KING",
+        "odds": 3.1,
+        "p_win": 0.272868752163337,
+        "p_top3": 0.66535,
+        "p_top5": 0.90525,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "tyrrhenian-sea",
+        "number": 6,
+        "name": "TYRRHENIAN SEA",
+        "odds": 7.6,
+        "p_win": 0.10319795977464492,
+        "p_top3": 0.4388,
+        "p_top5": 0.7643,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "ebt-s-guard",
+        "number": 1,
+        "name": "EBT'S GUARD",
+        "odds": 16.0,
+        "p_win": 0.0460373155957706,
+        "p_top3": 0.29945,
+        "p_top5": 0.61035,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "seacruiser",
+        "number": 4,
+        "name": "SEACRUISER",
+        "odds": 23.0,
+        "p_win": 0.0310610259819511,
+        "p_top3": 0.24065,
+        "p_top5": 0.5256,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "time-to-turn",
+            "number": 8,
+            "name": "TIME TO TURN",
+            "odds": 1.8,
+            "p_win": 0.4919775803265997,
+            "p_top3": 0.81335,
+            "p_top5": 0.96085,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "the-lost-king",
+            "number": 5,
+            "name": "THE LOST KING",
+            "odds": 3.1,
+            "p_win": 0.272868752163337,
+            "p_top3": 0.66535,
+            "p_top5": 0.90525,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "time-to-turn",
+            "number": 8,
+            "name": "TIME TO TURN",
+            "odds": 1.8,
+            "p_win": 0.4919775803265997,
+            "p_top3": 0.81335,
+            "p_top5": 0.96085,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "the-lost-king",
+            "number": 5,
+            "name": "THE LOST KING",
+            "odds": 3.1,
+            "p_win": 0.272868752163337,
+            "p_top3": 0.66535,
+            "p_top5": 0.90525,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "THE LOST KING",
+      "horse_id": "the-lost-king"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "TYRRHENIAN SEA",
+      "horse_id": "tyrrhenian-sea"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "BEAUJON",
+      "horse_id": "beaujon"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "TIME TO TURN",
+      "horse_id": "time-to-turn"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "ROOM SERVICE",
+      "horse_id": "room-service"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "SEACRUISER",
+      "horse_id": "seacruiser"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "EBT'S GUARD",
+      "horse_id": "ebt-s-guard"
+    },
+    {
+      "rang": 8,
+      "numero": 2,
+      "cheval": "PALMAR BAY",
+      "horse_id": "palmar-bay"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "THE LOST KING",
+      "score": 9.2988
+    },
+    {
+      "numero": 6,
+      "cheval": "TYRRHENIAN SEA",
+      "score": 8.8218
+    },
+    {
+      "numero": 7,
+      "cheval": "BEAUJON",
+      "score": 8.4553
+    },
+    {
+      "numero": 8,
+      "cheval": "TIME TO TURN",
+      "score": 8.1845
+    },
+    {
+      "numero": 3,
+      "cheval": "ROOM SERVICE",
+      "score": 7.0852
+    },
+    {
+      "numero": 4,
+      "cheval": "SEACRUISER",
+      "score": 6.4013
+    },
+    {
+      "numero": 1,
+      "cheval": "EBT'S GUARD",
+      "score": 6.2993
+    },
+    {
+      "numero": 2,
+      "cheval": "PALMAR BAY",
+      "score": 5.8872
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.0171,
+      "entropie_norm": 0.6736,
+      "p_favori": 0.492,
+      "ratio_1_2": 1.803
+    },
+    "p_gagnant_dans_selection": 0.9444,
+    "nb_attendu_dans_top5": 3.766,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9782,
+      "4": 0.6754,
+      "5": 0.1127
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T19:03:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "98 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "TIME TO TURN",
+        "cote": 1.8,
+        "p_gagne": 0.492,
+        "p_top3": 0.8134,
+        "p_top5": 0.9608,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "THE LOST KING",
+        "cote": 3.1,
+        "p_gagne": 0.2729,
+        "p_top3": 0.6653,
+        "p_top5": 0.9052,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "TYRRHENIAN SEA",
+        "cote": 7.6,
+        "p_gagne": 0.1032,
+        "p_top3": 0.4388,
+        "p_top5": 0.7643,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "EBT'S GUARD",
+        "cote": 16.0,
+        "p_gagne": 0.046,
+        "p_top3": 0.2994,
+        "p_top5": 0.6103,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "SEACRUISER",
+        "cote": 23.0,
+        "p_gagne": 0.0311,
+        "p_top3": 0.2407,
+        "p_top5": 0.5256,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R5C6",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-09T23:30:19.993511+00:00"
+}
