@@ -1,0 +1,1517 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-pau-r2c4",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T12:27:00+00:00",
+    "race_number": 4,
+    "name": "PRIX D'HASTINGUES",
+    "distance_m": 3500,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T10:58:19.739303+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "molotof-cocktail",
+        "name": "MOLOTOF COCKTAIL",
+        "number": 1,
+        "odds_pdf": 17.0,
+        "odds_latest": 17.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "alhena",
+        "name": "ALHENA",
+        "number": 2,
+        "odds_pdf": 2.4,
+        "odds_latest": 2.4,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "magie-d-estruval",
+        "name": "MAGIE D'ESTRUVAL",
+        "number": 3,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.0,
+        "delta": 0.025641025641025664,
+        "implied_shift": 0.006410256410256443,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sameness",
+        "name": "SAMENESS",
+        "number": 4,
+        "odds_pdf": 4.4,
+        "odds_latest": 4.3,
+        "delta": -0.022727272727272846,
+        "implied_shift": -0.0052854122621564525,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maritza-de-la-cere",
+        "name": "MARITZA DE LA CERE",
+        "number": 5,
+        "odds_pdf": 18.0,
+        "odds_latest": 18.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "playful",
+        "name": "PLAYFUL",
+        "number": 6,
+        "odds_pdf": 12.0,
+        "odds_latest": 12.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mesange",
+        "name": "MESANGE",
+        "number": 7,
+        "odds_pdf": 57.0,
+        "odds_latest": 61.0,
+        "delta": 0.07017543859649122,
+        "implied_shift": 0.0011504170261719855,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "la-vicomtesse",
+        "name": "LA VICOMTESSE",
+        "number": 8,
+        "odds_pdf": 60.0,
+        "odds_latest": 64.0,
+        "delta": 0.06666666666666667,
+        "implied_shift": 0.0010416666666666664,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "isi-dora",
+        "name": "ISI DORA",
+        "number": 9,
+        "odds_pdf": 16.0,
+        "odds_latest": 17.0,
+        "delta": 0.0625,
+        "implied_shift": 0.003676470588235295,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "molotof-cocktail",
+      "alhena",
+      "magie-d-estruval",
+      "sameness",
+      "maritza-de-la-cere",
+      "playful",
+      "mesange",
+      "la-vicomtesse",
+      "isi-dora"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "sameness",
+        "name": "SAMENESS",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.910447761194029,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.9625,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maritza-de-la-cere",
+        "name": "MARITZA DE LA CERE",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.491744166471293,
+          "forme": 3.5932203389830506,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.1156,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "magie-d-estruval",
+        "name": "MAGIE D'ESTRUVAL",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.319517531345282,
+          "forme": 3.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.7672,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "alhena",
+        "name": "ALHENA",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.644067796610169,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.3626,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "isi-dora",
+        "name": "ISI DORA",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.222222222222222,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.186,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "molotof-cocktail",
+        "name": "MOLOTOF COCKTAIL",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.093,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "playful",
+        "name": "PLAYFUL",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mesange",
+        "name": "MESANGE",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-vicomtesse",
+        "name": "LA VICOMTESSE",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "sameness",
+      "maritza-de-la-cere",
+      "magie-d-estruval",
+      "alhena",
+      "isi-dora",
+      "molotof-cocktail",
+      "mesange",
+      "playful",
+      "la-vicomtesse"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "molotof-cocktail": {
+          "horse_id": "molotof-cocktail",
+          "name": "MOLOTOF COCKTAIL",
+          "p_win": 0.07332,
+          "p_top3": 0.26276,
+          "p_top5": 0.53784,
+          "expected_position": 5.0677,
+          "position_distribution": {
+            "1": 0.07332,
+            "2": 0.08662,
+            "3": 0.10282,
+            "4": 0.12708,
+            "5": 0.148,
+            "6": 0.16334,
+            "7": 0.15074,
+            "8": 0.10354,
+            "9": 0.04454
+          }
+        },
+        "alhena": {
+          "horse_id": "alhena",
+          "name": "ALHENA",
+          "p_win": 0.08578,
+          "p_top3": 0.29762,
+          "p_top5": 0.59062,
+          "expected_position": 4.8024,
+          "position_distribution": {
+            "1": 0.08578,
+            "2": 0.09756,
+            "3": 0.11428,
+            "4": 0.13826,
+            "5": 0.15474,
+            "6": 0.15952,
+            "7": 0.13498,
+            "8": 0.08396,
+            "9": 0.03092
+          }
+        },
+        "magie-d-estruval": {
+          "horse_id": "magie-d-estruval",
+          "name": "MAGIE D'ESTRUVAL",
+          "p_win": 0.16858,
+          "p_top3": 0.52324,
+          "p_top5": 0.8268,
+          "expected_position": 3.5527,
+          "position_distribution": {
+            "1": 0.16858,
+            "2": 0.17692,
+            "3": 0.17774,
+            "4": 0.16746,
+            "5": 0.1361,
+            "6": 0.09528,
+            "7": 0.05284,
+            "8": 0.0206,
+            "9": 0.00448
+          }
+        },
+        "sameness": {
+          "horse_id": "sameness",
+          "name": "SAMENESS",
+          "p_win": 0.31256,
+          "p_top3": 0.7466,
+          "p_top5": 0.94652,
+          "expected_position": 2.5826,
+          "position_distribution": {
+            "1": 0.31256,
+            "2": 0.24776,
+            "3": 0.18628,
+            "4": 0.12522,
+            "5": 0.0747,
+            "6": 0.03698,
+            "7": 0.01302,
+            "8": 0.00306,
+            "9": 0.00042
+          }
+        },
+        "maritza-de-la-cere": {
+          "horse_id": "maritza-de-la-cere",
+          "name": "MARITZA DE LA CERE",
+          "p_win": 0.2026,
+          "p_top3": 0.59722,
+          "p_top5": 0.87436,
+          "expected_position": 3.2277,
+          "position_distribution": {
+            "1": 0.2026,
+            "2": 0.20676,
+            "3": 0.18786,
+            "4": 0.15966,
+            "5": 0.11748,
+            "6": 0.07428,
+            "7": 0.0369,
+            "8": 0.01212,
+            "9": 0.00234
+          }
+        },
+        "playful": {
+          "horse_id": "playful",
+          "name": "PLAYFUL",
+          "p_win": 0.0264,
+          "p_top3": 0.0997,
+          "p_top5": 0.22398,
+          "expected_position": 6.9257,
+          "position_distribution": {
+            "1": 0.0264,
+            "2": 0.03264,
+            "3": 0.04066,
+            "4": 0.05136,
+            "5": 0.07292,
+            "6": 0.10024,
+            "7": 0.1572,
+            "8": 0.22702,
+            "9": 0.29156
+          }
+        },
+        "mesange": {
+          "horse_id": "mesange",
+          "name": "MESANGE",
+          "p_win": 0.02586,
+          "p_top3": 0.09946,
+          "p_top5": 0.22526,
+          "expected_position": 6.9232,
+          "position_distribution": {
+            "1": 0.02586,
+            "2": 0.03164,
+            "3": 0.04196,
+            "4": 0.05284,
+            "5": 0.07296,
+            "6": 0.10248,
+            "7": 0.1539,
+            "8": 0.22538,
+            "9": 0.29298
+          }
+        },
+        "la-vicomtesse": {
+          "horse_id": "la-vicomtesse",
+          "name": "LA VICOMTESSE",
+          "p_win": 0.02578,
+          "p_top3": 0.0965,
+          "p_top5": 0.222,
+          "expected_position": 6.9415,
+          "position_distribution": {
+            "1": 0.02578,
+            "2": 0.03032,
+            "3": 0.0404,
+            "4": 0.05286,
+            "5": 0.07264,
+            "6": 0.10138,
+            "7": 0.15516,
+            "8": 0.22834,
+            "9": 0.29312
+          }
+        },
+        "isi-dora": {
+          "horse_id": "isi-dora",
+          "name": "ISI DORA",
+          "p_win": 0.07912,
+          "p_top3": 0.2769,
+          "p_top5": 0.55262,
+          "expected_position": 4.9764,
+          "position_distribution": {
+            "1": 0.07912,
+            "2": 0.08978,
+            "3": 0.108,
+            "4": 0.12526,
+            "5": 0.15046,
+            "6": 0.1665,
+            "7": 0.14526,
+            "8": 0.09598,
+            "9": 0.03964
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "sameness",
+          "maritza-de-la-cere",
+          "magie-d-estruval"
+        ],
+        "23": [
+          "sameness",
+          "maritza-de-la-cere",
+          "magie-d-estruval"
+        ],
+        "37": [
+          "sameness",
+          "maritza-de-la-cere",
+          "magie-d-estruval"
+        ],
+        "51": [
+          "sameness",
+          "maritza-de-la-cere",
+          "magie-d-estruval"
+        ],
+        "73": [
+          "sameness",
+          "maritza-de-la-cere",
+          "magie-d-estruval"
+        ]
+      },
+      "reference_top": [
+        "magie-d-estruval",
+        "maritza-de-la-cere",
+        "sameness"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "sameness": 10.0,
+        "maritza-de-la-cere": 5.0,
+        "magie-d-estruval": 0.0
+      },
+      "order": [
+        "sameness",
+        "maritza-de-la-cere",
+        "magie-d-estruval"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "sameness": 8.0,
+        "maritza-de-la-cere": 7.0,
+        "magie-d-estruval": 6.0,
+        "alhena": 5.0,
+        "isi-dora": 4.0,
+        "molotof-cocktail": 3.0,
+        "playful": 2.0,
+        "mesange": 1.0,
+        "la-vicomtesse": 0.0
+      },
+      "order": [
+        "sameness",
+        "maritza-de-la-cere",
+        "magie-d-estruval",
+        "alhena",
+        "isi-dora",
+        "molotof-cocktail",
+        "playful",
+        "mesange",
+        "la-vicomtesse"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "sameness",
+        "maritza-de-la-cere",
+        "magie-d-estruval",
+        "alhena",
+        "isi-dora",
+        "molotof-cocktail",
+        "mesange",
+        "playful",
+        "la-vicomtesse"
+      ],
+      "copeland": {
+        "sameness": 8.0,
+        "maritza-de-la-cere": 6.0,
+        "magie-d-estruval": 4.0,
+        "alhena": 2.0,
+        "isi-dora": 0.0,
+        "molotof-cocktail": -2.0,
+        "mesange": -4.5,
+        "playful": -4.5,
+        "la-vicomtesse": -8.0
+      },
+      "normalized": {
+        "sameness": 1.0,
+        "maritza-de-la-cere": 0.875,
+        "magie-d-estruval": 0.75,
+        "alhena": 0.625,
+        "isi-dora": 0.5,
+        "molotof-cocktail": 0.375,
+        "mesange": 0.2188,
+        "playful": 0.2188,
+        "la-vicomtesse": 0.0
+      },
+      "mean_rank": {
+        "sameness": 0.0,
+        "maritza-de-la-cere": 1.0,
+        "magie-d-estruval": 2.0,
+        "alhena": 3.0,
+        "isi-dora": 4.0,
+        "molotof-cocktail": 5.0,
+        "mesange": 6.5,
+        "playful": 6.5,
+        "la-vicomtesse": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "molotof-cocktail",
+        "name": "MOLOTOF COCKTAIL",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "alhena",
+        "name": "ALHENA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "magie-d-estruval",
+        "name": "MAGIE D'ESTRUVAL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sameness",
+        "name": "SAMENESS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maritza-de-la-cere",
+        "name": "MARITZA DE LA CERE",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "playful",
+        "name": "PLAYFUL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mesange",
+        "name": "MESANGE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-vicomtesse",
+        "name": "LA VICOMTESSE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "isi-dora",
+        "name": "ISI DORA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "maritza-de-la-cere"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "alhena",
+          "sameness",
+          "playful",
+          "isi-dora",
+          "molotof-cocktail",
+          "magie-d-estruval",
+          "maritza-de-la-cere",
+          "mesange",
+          "la-vicomtesse"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-09T10:58:14.359380+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "molotof-cocktail": 0.049524,
+      "alhena": 0.350795,
+      "magie-d-estruval": 0.210477,
+      "sameness": 0.195792,
+      "maritza-de-la-cere": 0.046773,
+      "playful": 0.070159,
+      "mesange": 0.013802,
+      "la-vicomtesse": 0.013155,
+      "isi-dora": 0.049524
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "sameness",
+      "maritza-de-la-cere",
+      "magie-d-estruval",
+      "alhena",
+      "isi-dora"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.2345,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.3333
+    },
+    "missing_data": [
+      "n°1 · MOLOTOF COCKTAIL : aptitude",
+      "n°2 · ALHENA : aptitude",
+      "n°3 · MAGIE D'ESTRUVAL : aptitude",
+      "n°4 · SAMENESS : aptitude",
+      "n°5 · MARITZA DE LA CERE : aptitude",
+      "n°6 · PLAYFUL : recent_places",
+      "n°6 · PLAYFUL : aptitude",
+      "n°7 · MESANGE : recent_places",
+      "n°7 · MESANGE : aptitude",
+      "n°8 · LA VICOMTESSE : recent_places",
+      "n°8 · LA VICOMTESSE : aptitude",
+      "n°9 · ISI DORA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.85 (saturé à 2.0) → 4.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 73% (12 champ(s) manquant(s)) → 7.3/10",
+      "couverture du score = 37% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 37% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-09T12:27:00+00:00",
+    "betting_close": "2026-12-09T12:17:00+00:00",
+    "race_started": false,
+    "now": "2026-12-09T10:58:19.772957+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 78.67,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T12:27:00+00:00",
+      "start_paris": "2026-12-09T13:27:00+01:00",
+      "close_lonab": "2026-12-09T12:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "alhena",
+          "number": 2,
+          "name": "ALHENA",
+          "odds": 2.4,
+          "p_win": 0.37161077985014895,
+          "p_top3": 0.6865,
+          "p_top5": 0.8907,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "magie-d-estruval",
+          "number": 3,
+          "name": "MAGIE D'ESTRUVAL",
+          "odds": 4.0,
+          "p_win": 0.21356874937407946,
+          "p_top3": 0.53925,
+          "p_top5": 0.80075,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "alhena",
+          "number": 2,
+          "name": "ALHENA",
+          "odds": 2.4,
+          "p_win": 0.37161077985014895,
+          "p_top3": 0.6865,
+          "p_top5": 0.8907,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "magie-d-estruval",
+          "number": 3,
+          "name": "MAGIE D'ESTRUVAL",
+          "odds": 4.0,
+          "p_win": 0.21356874937407946,
+          "p_top3": 0.53925,
+          "p_top5": 0.80075,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "alhena",
+        "number": 2,
+        "name": "ALHENA",
+        "odds": 2.4,
+        "p_win": 0.37161077985014895,
+        "p_top3": 0.6865,
+        "p_top5": 0.8907,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "magie-d-estruval",
+        "number": 3,
+        "name": "MAGIE D'ESTRUVAL",
+        "odds": 4.0,
+        "p_win": 0.21356874937407946,
+        "p_top3": 0.53925,
+        "p_top5": 0.80075,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "sameness",
+        "number": 4,
+        "name": "SAMENESS",
+        "odds": 4.3,
+        "p_win": 0.19746107940223231,
+        "p_top3": 0.5241,
+        "p_top5": 0.7858,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "playful",
+        "number": 6,
+        "name": "PLAYFUL",
+        "odds": 12.0,
+        "p_win": 0.06489259297302488,
+        "p_top3": 0.3022,
+        "p_top5": 0.56305,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "molotof-cocktail",
+        "number": 1,
+        "name": "MOLOTOF COCKTAIL",
+        "odds": 17.0,
+        "p_win": 0.04448110706821685,
+        "p_top3": 0.24155,
+        "p_top5": 0.4843,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "alhena",
+            "number": 2,
+            "name": "ALHENA",
+            "odds": 2.4,
+            "p_win": 0.37161077985014895,
+            "p_top3": 0.6865,
+            "p_top5": 0.8907,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "magie-d-estruval",
+            "number": 3,
+            "name": "MAGIE D'ESTRUVAL",
+            "odds": 4.0,
+            "p_win": 0.21356874937407946,
+            "p_top3": 0.53925,
+            "p_top5": 0.80075,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "alhena",
+            "number": 2,
+            "name": "ALHENA",
+            "odds": 2.4,
+            "p_win": 0.37161077985014895,
+            "p_top3": 0.6865,
+            "p_top5": 0.8907,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "magie-d-estruval",
+            "number": 3,
+            "name": "MAGIE D'ESTRUVAL",
+            "odds": 4.0,
+            "p_win": 0.21356874937407946,
+            "p_top3": 0.53925,
+            "p_top5": 0.80075,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "SAMENESS",
+      "horse_id": "sameness"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "MARITZA DE LA CERE",
+      "horse_id": "maritza-de-la-cere"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "MAGIE D'ESTRUVAL",
+      "horse_id": "magie-d-estruval"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "ALHENA",
+      "horse_id": "alhena"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "ISI DORA",
+      "horse_id": "isi-dora"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "MOLOTOF COCKTAIL",
+      "horse_id": "molotof-cocktail"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "MESANGE",
+      "horse_id": "mesange"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "PLAYFUL",
+      "horse_id": "playful"
+    },
+    {
+      "rang": 9,
+      "numero": 8,
+      "cheval": "LA VICOMTESSE",
+      "horse_id": "la-vicomtesse"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "SAMENESS",
+      "score": 4.9625
+    },
+    {
+      "numero": 5,
+      "cheval": "MARITZA DE LA CERE",
+      "score": 4.1156
+    },
+    {
+      "numero": 3,
+      "cheval": "MAGIE D'ESTRUVAL",
+      "score": 3.7672
+    },
+    {
+      "numero": 2,
+      "cheval": "ALHENA",
+      "score": 2.3626
+    },
+    {
+      "numero": 9,
+      "cheval": "ISI DORA",
+      "score": 2.186
+    },
+    {
+      "numero": 1,
+      "cheval": "MOLOTOF COCKTAIL",
+      "score": 2.093
+    },
+    {
+      "numero": 6,
+      "cheval": "PLAYFUL",
+      "score": 0.0
+    },
+    {
+      "numero": 7,
+      "cheval": "MESANGE",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "LA VICOMTESSE",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.2946,
+      "entropie_norm": 0.7751,
+      "p_favori": 0.3716,
+      "ratio_1_2": 1.74
+    },
+    "p_gagnant_dans_selection": 0.8915,
+    "nb_attendu_dans_top5": 3.525,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9984,
+      "3": 0.9329,
+      "4": 0.526,
+      "5": 0.0673
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T10:45:36+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "93 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "ALHENA",
+        "cote": 2.4,
+        "p_gagne": 0.3716,
+        "p_top3": 0.6865,
+        "p_top5": 0.8907,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "MAGIE D'ESTRUVAL",
+        "cote": 4.0,
+        "p_gagne": 0.2136,
+        "p_top3": 0.5393,
+        "p_top5": 0.8007,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "SAMENESS",
+        "cote": 4.3,
+        "p_gagne": 0.1975,
+        "p_top3": 0.5241,
+        "p_top5": 0.7858,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "PLAYFUL",
+        "cote": 12.0,
+        "p_gagne": 0.0649,
+        "p_top3": 0.3022,
+        "p_top5": 0.5631,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 1,
+        "cheval": "MOLOTOF COCKTAIL",
+        "cote": 17.0,
+        "p_gagne": 0.0445,
+        "p_top3": 0.2415,
+        "p_top5": 0.4843,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R2C4",
+  "stored_at": "2026-12-09T10:58:19.784963+00:00"
+}
