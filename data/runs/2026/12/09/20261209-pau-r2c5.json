@@ -1,0 +1,1412 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-pau-r2c5",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T13:12:00+00:00",
+    "race_number": 5,
+    "name": "PRIX CHATEAU DE PAU",
+    "distance_m": 4000,
+    "terrain": null,
+    "prize": 60000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T12:26:26.532084+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "belize",
+        "name": "BELIZE",
+        "number": 1,
+        "odds_pdf": 4.8,
+        "odds_latest": 5.4,
+        "delta": 0.1250000000000001,
+        "implied_shift": 0.023148148148148168,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "le-pretendant",
+        "name": "LE PRETENDANT",
+        "number": 2,
+        "odds_pdf": 12.0,
+        "odds_latest": 15.0,
+        "delta": 0.25,
+        "implied_shift": 0.016666666666666663,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lapsus",
+        "name": "LAPSUS",
+        "number": 3,
+        "odds_pdf": 12.0,
+        "odds_latest": 13.0,
+        "delta": 0.08333333333333333,
+        "implied_shift": 0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jojo-lapin",
+        "name": "JOJO LAPIN",
+        "number": 4,
+        "odds_pdf": 6.1,
+        "odds_latest": 5.2,
+        "delta": -0.1475409836065573,
+        "implied_shift": -0.02837326607818408,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kandy-park",
+        "name": "KANDY PARK",
+        "number": 5,
+        "odds_pdf": 2.4,
+        "odds_latest": 2.3,
+        "delta": -0.041666666666666706,
+        "implied_shift": -0.018115942028985532,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "it-s-in-the-rain",
+        "name": "IT'S IN THE RAIN",
+        "number": 6,
+        "odds_pdf": 8.8,
+        "odds_latest": 11.0,
+        "delta": 0.2499999999999999,
+        "implied_shift": 0.02272727272727272,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "loreley-des-places",
+        "name": "LORELEY DES PLACES",
+        "number": 7,
+        "odds_pdf": 23.0,
+        "odds_latest": 25.0,
+        "delta": 0.08695652173913043,
+        "implied_shift": 0.0034782608695652154,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jumping-charlie",
+        "name": "JUMPING CHARLIE",
+        "number": 8,
+        "odds_pdf": 12.0,
+        "odds_latest": 9.7,
+        "delta": -0.19166666666666674,
+        "implied_shift": -0.01975945017182132,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "belize",
+      "le-pretendant",
+      "lapsus",
+      "jojo-lapin",
+      "kandy-park",
+      "it-s-in-the-rain",
+      "loreley-des-places",
+      "jumping-charlie"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lapsus",
+        "name": "LAPSUS",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.339676496303186,
+          "forme": 8.559701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.0132,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kandy-park",
+        "name": "KANDY PARK",
+        "number": 5,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.805970149253731,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2444,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "loreley-des-places",
+        "name": "LORELEY DES PLACES",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.468513874214253,
+          "forme": 4.962686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.001,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "belize",
+        "name": "BELIZE",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.776712025030484,
+          "forme": 4.067164179104478,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.8053,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jumping-charlie",
+        "name": "JUMPING CHARLIE",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.0476061352644,
+          "forme": 3.2238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.6098,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "it-s-in-the-rain",
+        "name": "IT'S IN THE RAIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.985489993786617,
+          "forme": 5.097014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.6136,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jojo-lapin",
+        "name": "JOJO LAPIN",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.305004709702846,
+          "forme": 2.626865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3467,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "le-pretendant",
+        "name": "LE PRETENDANT",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.386328904736187,
+          "forme": 4.462686567164178,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.9997,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lapsus",
+      "kandy-park",
+      "loreley-des-places",
+      "belize",
+      "jumping-charlie",
+      "it-s-in-the-rain",
+      "jojo-lapin",
+      "le-pretendant"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "belize": {
+          "horse_id": "belize",
+          "name": "BELIZE",
+          "p_win": 0.10468,
+          "p_top3": 0.35722,
+          "p_top5": 0.6642,
+          "expected_position": 4.4031,
+          "position_distribution": {
+            "1": 0.10468,
+            "2": 0.11764,
+            "3": 0.1349,
+            "4": 0.14792,
+            "5": 0.15906,
+            "6": 0.14706,
+            "7": 0.12078,
+            "8": 0.06796
+          }
+        },
+        "le-pretendant": {
+          "horse_id": "le-pretendant",
+          "name": "LE PRETENDANT",
+          "p_win": 0.04064,
+          "p_top3": 0.15488,
+          "p_top5": 0.33804,
+          "expected_position": 5.9908,
+          "position_distribution": {
+            "1": 0.04064,
+            "2": 0.05164,
+            "3": 0.0626,
+            "4": 0.07982,
+            "5": 0.10334,
+            "6": 0.1371,
+            "7": 0.19842,
+            "8": 0.32644
+          }
+        },
+        "lapsus": {
+          "horse_id": "lapsus",
+          "name": "LAPSUS",
+          "p_win": 0.31858,
+          "p_top3": 0.75058,
+          "p_top5": 0.94876,
+          "expected_position": 2.5564,
+          "position_distribution": {
+            "1": 0.31858,
+            "2": 0.25058,
+            "3": 0.18142,
+            "4": 0.1239,
+            "5": 0.07428,
+            "6": 0.03556,
+            "7": 0.0134,
+            "8": 0.00228
+          }
+        },
+        "jojo-lapin": {
+          "horse_id": "jojo-lapin",
+          "name": "JOJO LAPIN",
+          "p_win": 0.05162,
+          "p_top3": 0.1869,
+          "p_top5": 0.39526,
+          "expected_position": 5.6748,
+          "position_distribution": {
+            "1": 0.05162,
+            "2": 0.06054,
+            "3": 0.07474,
+            "4": 0.09286,
+            "5": 0.1155,
+            "6": 0.1535,
+            "7": 0.20202,
+            "8": 0.24922
+          }
+        },
+        "kandy-park": {
+          "horse_id": "kandy-park",
+          "name": "KANDY PARK",
+          "p_win": 0.21616,
+          "p_top3": 0.61612,
+          "p_top5": 0.88464,
+          "expected_position": 3.1395,
+          "position_distribution": {
+            "1": 0.21616,
+            "2": 0.21138,
+            "3": 0.18858,
+            "4": 0.15468,
+            "5": 0.11384,
+            "6": 0.07092,
+            "7": 0.03416,
+            "8": 0.01028
+          }
+        },
+        "it-s-in-the-rain": {
+          "horse_id": "it-s-in-the-rain",
+          "name": "IT'S IN THE RAIN",
+          "p_win": 0.0576,
+          "p_top3": 0.21058,
+          "p_top5": 0.4379,
+          "expected_position": 5.459,
+          "position_distribution": {
+            "1": 0.0576,
+            "2": 0.06914,
+            "3": 0.08384,
+            "4": 0.1041,
+            "5": 0.12322,
+            "6": 0.16194,
+            "7": 0.19386,
+            "8": 0.2063
+          }
+        },
+        "loreley-des-places": {
+          "horse_id": "loreley-des-places",
+          "name": "LORELEY DES PLACES",
+          "p_win": 0.11348,
+          "p_top3": 0.39034,
+          "p_top5": 0.7009,
+          "expected_position": 4.2221,
+          "position_distribution": {
+            "1": 0.11348,
+            "2": 0.12936,
+            "3": 0.1475,
+            "4": 0.15468,
+            "5": 0.15588,
+            "6": 0.13838,
+            "7": 0.10672,
+            "8": 0.054
+          }
+        },
+        "jumping-charlie": {
+          "horse_id": "jumping-charlie",
+          "name": "JUMPING CHARLIE",
+          "p_win": 0.09724,
+          "p_top3": 0.33338,
+          "p_top5": 0.6303,
+          "expected_position": 4.5544,
+          "position_distribution": {
+            "1": 0.09724,
+            "2": 0.10972,
+            "3": 0.12642,
+            "4": 0.14204,
+            "5": 0.15488,
+            "6": 0.15554,
+            "7": 0.13064,
+            "8": 0.08352
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lapsus",
+          "kandy-park",
+          "loreley-des-places"
+        ],
+        "23": [
+          "lapsus",
+          "kandy-park",
+          "loreley-des-places"
+        ],
+        "37": [
+          "lapsus",
+          "kandy-park",
+          "loreley-des-places"
+        ],
+        "51": [
+          "lapsus",
+          "kandy-park",
+          "loreley-des-places"
+        ],
+        "73": [
+          "lapsus",
+          "kandy-park",
+          "loreley-des-places"
+        ]
+      },
+      "reference_top": [
+        "kandy-park",
+        "lapsus",
+        "loreley-des-places"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lapsus": 10.0,
+        "kandy-park": 5.0,
+        "loreley-des-places": 0.0
+      },
+      "order": [
+        "lapsus",
+        "kandy-park",
+        "loreley-des-places"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lapsus": 7.0,
+        "kandy-park": 6.0,
+        "loreley-des-places": 5.0,
+        "belize": 4.0,
+        "jumping-charlie": 3.0,
+        "it-s-in-the-rain": 2.0,
+        "jojo-lapin": 1.0,
+        "le-pretendant": 0.0
+      },
+      "order": [
+        "lapsus",
+        "kandy-park",
+        "loreley-des-places",
+        "belize",
+        "jumping-charlie",
+        "it-s-in-the-rain",
+        "jojo-lapin",
+        "le-pretendant"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lapsus",
+        "kandy-park",
+        "loreley-des-places",
+        "belize",
+        "jumping-charlie",
+        "it-s-in-the-rain",
+        "jojo-lapin",
+        "le-pretendant"
+      ],
+      "copeland": {
+        "lapsus": 7.0,
+        "kandy-park": 5.0,
+        "loreley-des-places": 3.0,
+        "belize": 1.0,
+        "jumping-charlie": -1.0,
+        "it-s-in-the-rain": -3.0,
+        "jojo-lapin": -5.0,
+        "le-pretendant": -7.0
+      },
+      "normalized": {
+        "lapsus": 1.0,
+        "kandy-park": 0.8571,
+        "loreley-des-places": 0.7143,
+        "belize": 0.5714,
+        "jumping-charlie": 0.4286,
+        "it-s-in-the-rain": 0.2857,
+        "jojo-lapin": 0.1429,
+        "le-pretendant": 0.0
+      },
+      "mean_rank": {
+        "lapsus": 0.0,
+        "kandy-park": 1.0,
+        "loreley-des-places": 2.0,
+        "belize": 3.0,
+        "jumping-charlie": 4.0,
+        "it-s-in-the-rain": 5.0,
+        "jojo-lapin": 6.0,
+        "le-pretendant": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "belize",
+        "name": "BELIZE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "le-pretendant",
+        "name": "LE PRETENDANT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lapsus",
+        "name": "LAPSUS",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jojo-lapin",
+        "name": "JOJO LAPIN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kandy-park",
+        "name": "KANDY PARK",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "it-s-in-the-rain",
+        "name": "IT'S IN THE RAIN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "loreley-des-places",
+        "name": "LORELEY DES PLACES",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jumping-charlie",
+        "name": "JUMPING CHARLIE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "lapsus",
+      "loreley-des-places"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "kandy-park",
+          "belize",
+          "jumping-charlie",
+          "loreley-des-places",
+          "jojo-lapin",
+          "le-pretendant",
+          "lapsus",
+          "it-s-in-the-rain"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-09T12:26:22.543040+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "belize": 0.155635,
+      "le-pretendant": 0.056029,
+      "lapsus": 0.064648,
+      "jojo-lapin": 0.161621,
+      "kandy-park": 0.365404,
+      "it-s-in-the-rain": 0.076403,
+      "loreley-des-places": 0.033617,
+      "jumping-charlie": 0.086642
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lapsus",
+      "kandy-park",
+      "loreley-des-places",
+      "belize",
+      "jumping-charlie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.8441,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · BELIZE : aptitude",
+      "n°2 · LE PRETENDANT : aptitude",
+      "n°3 · LAPSUS : aptitude",
+      "n°4 · JOJO LAPIN : aptitude",
+      "n°5 · KANDY PARK : aptitude",
+      "n°6 · IT'S IN THE RAIN : aptitude",
+      "n°7 · LORELEY DES PLACES : aptitude",
+      "n°8 · JUMPING CHARLIE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.77 (saturé à 2.0) → 3.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-09T13:12:00+00:00",
+    "betting_close": "2026-12-09T13:02:00+00:00",
+    "race_started": false,
+    "now": "2026-12-09T12:26:26.562335+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 35.56,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T13:12:00+00:00",
+      "start_paris": "2026-12-09T14:12:00+01:00",
+      "close_lonab": "2026-12-09T13:02:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "kandy-park",
+          "number": 5,
+          "name": "KANDY PARK",
+          "odds": 2.3,
+          "p_win": 0.39038401913473947,
+          "p_top3": 0.68945,
+          "p_top5": 0.8919,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "jojo-lapin",
+          "number": 4,
+          "name": "JOJO LAPIN",
+          "odds": 5.2,
+          "p_win": 0.16119482609649355,
+          "p_top3": 0.4694,
+          "p_top5": 0.74465,
+          "system_rank": 7
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "kandy-park",
+          "number": 5,
+          "name": "KANDY PARK",
+          "odds": 2.3,
+          "p_win": 0.39038401913473947,
+          "p_top3": 0.68945,
+          "p_top5": 0.8919,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "jojo-lapin",
+          "number": 4,
+          "name": "JOJO LAPIN",
+          "odds": 5.2,
+          "p_win": 0.16119482609649355,
+          "p_top3": 0.4694,
+          "p_top5": 0.74465,
+          "system_rank": 7
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "kandy-park",
+        "number": 5,
+        "name": "KANDY PARK",
+        "odds": 2.3,
+        "p_win": 0.39038401913473947,
+        "p_top3": 0.68945,
+        "p_top5": 0.8919,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "jojo-lapin",
+        "number": 4,
+        "name": "JOJO LAPIN",
+        "odds": 5.2,
+        "p_win": 0.16119482609649355,
+        "p_top3": 0.4694,
+        "p_top5": 0.74465,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "belize",
+        "number": 1,
+        "name": "BELIZE",
+        "odds": 5.4,
+        "p_win": 0.15473158339863494,
+        "p_top3": 0.4624,
+        "p_top5": 0.7373,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "jumping-charlie",
+        "number": 8,
+        "name": "JUMPING CHARLIE",
+        "odds": 9.7,
+        "p_win": 0.08198925347136089,
+        "p_top3": 0.33585,
+        "p_top5": 0.60375,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "it-s-in-the-rain",
+        "number": 6,
+        "name": "IT'S IN THE RAIN",
+        "odds": 11.0,
+        "p_win": 0.07153711720927994,
+        "p_top3": 0.30455,
+        "p_top5": 0.5747,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "kandy-park",
+            "number": 5,
+            "name": "KANDY PARK",
+            "odds": 2.3,
+            "p_win": 0.39038401913473947,
+            "p_top3": 0.68945,
+            "p_top5": 0.8919,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "jojo-lapin",
+            "number": 4,
+            "name": "JOJO LAPIN",
+            "odds": 5.2,
+            "p_win": 0.16119482609649355,
+            "p_top3": 0.4694,
+            "p_top5": 0.74465,
+            "system_rank": 7
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "kandy-park",
+            "number": 5,
+            "name": "KANDY PARK",
+            "odds": 2.3,
+            "p_win": 0.39038401913473947,
+            "p_top3": 0.68945,
+            "p_top5": 0.8919,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "jojo-lapin",
+            "number": 4,
+            "name": "JOJO LAPIN",
+            "odds": 5.2,
+            "p_win": 0.16119482609649355,
+            "p_top3": 0.4694,
+            "p_top5": 0.74465,
+            "system_rank": 7
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "LAPSUS",
+      "horse_id": "lapsus"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "KANDY PARK",
+      "horse_id": "kandy-park"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "LORELEY DES PLACES",
+      "horse_id": "loreley-des-places"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "BELIZE",
+      "horse_id": "belize"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "JUMPING CHARLIE",
+      "horse_id": "jumping-charlie"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "IT'S IN THE RAIN",
+      "horse_id": "it-s-in-the-rain"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "JOJO LAPIN",
+      "horse_id": "jojo-lapin"
+    },
+    {
+      "rang": 8,
+      "numero": 2,
+      "cheval": "LE PRETENDANT",
+      "horse_id": "le-pretendant"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "LAPSUS",
+      "score": 9.0132
+    },
+    {
+      "numero": 5,
+      "cheval": "KANDY PARK",
+      "score": 8.2444
+    },
+    {
+      "numero": 7,
+      "cheval": "LORELEY DES PLACES",
+      "score": 7.001
+    },
+    {
+      "numero": 1,
+      "cheval": "BELIZE",
+      "score": 6.8053
+    },
+    {
+      "numero": 8,
+      "cheval": "JUMPING CHARLIE",
+      "score": 6.6098
+    },
+    {
+      "numero": 6,
+      "cheval": "IT'S IN THE RAIN",
+      "score": 5.6136
+    },
+    {
+      "numero": 4,
+      "cheval": "JOJO LAPIN",
+      "score": 5.3467
+    },
+    {
+      "numero": 2,
+      "cheval": "LE PRETENDANT",
+      "score": 4.9997
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.5208,
+      "entropie_norm": 0.8501,
+      "p_favori": 0.3904,
+      "ratio_1_2": 2.4218
+    },
+    "p_gagnant_dans_selection": 0.8575,
+    "nb_attendu_dans_top5": 3.552,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.945,
+      "4": 0.5393,
+      "5": 0.068
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-09T12:15:25+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "KANDY PARK",
+        "cote": 2.3,
+        "p_gagne": 0.3904,
+        "p_top3": 0.6895,
+        "p_top5": 0.8919,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "JOJO LAPIN",
+        "cote": 5.2,
+        "p_gagne": 0.1612,
+        "p_top3": 0.4694,
+        "p_top5": 0.7447,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 1,
+        "cheval": "BELIZE",
+        "cote": 5.4,
+        "p_gagne": 0.1547,
+        "p_top3": 0.4624,
+        "p_top5": 0.7373,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 8,
+        "cheval": "JUMPING CHARLIE",
+        "cote": 9.7,
+        "p_gagne": 0.082,
+        "p_top3": 0.3358,
+        "p_top5": 0.6038,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 6,
+        "cheval": "IT'S IN THE RAIN",
+        "cote": 11.0,
+        "p_gagne": 0.0715,
+        "p_top3": 0.3045,
+        "p_top5": 0.5747,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R2C5",
+  "stored_at": "2026-12-09T12:26:26.682840+00:00"
+}
