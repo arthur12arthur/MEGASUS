@@ -1,0 +1,1204 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-solvalla-r6c1",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T17:15:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DE LAVAL                           SUEDE",
+    "distance_m": 2640,
+    "terrain": null,
+    "prize": 12870.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-09T16:07:52.506413+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "gigi-l-amoroso",
+        "name": "GIGI L'AMOROSO",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "echezeaux",
+        "name": "ECHEZEAUX",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pacefull",
+        "name": "PACEFULL",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fame-street",
+        "name": "FAME STREET",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hihi",
+        "name": "HIHI",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lilla-ludde",
+        "name": "LILLA LUDDE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "misteris",
+        "name": "MISTERIS",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rienzi-boko",
+        "name": "RIENZI BOKO",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "GIGI L'AMOROSO (gigi-l-amoroso) : aucune cote récente disponible",
+      "ECHEZEAUX (echezeaux) : aucune cote récente disponible",
+      "PACEFULL (pacefull) : aucune cote récente disponible",
+      "FAME STREET (fame-street) : aucune cote récente disponible",
+      "HIHI (hihi) : aucune cote récente disponible",
+      "LILLA LUDDE (lilla-ludde) : aucune cote récente disponible",
+      "MISTERIS (misteris) : aucune cote récente disponible",
+      "RIENZI BOKO (rienzi-boko) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "gigi-l-amoroso",
+      "echezeaux",
+      "pacefull",
+      "fame-street",
+      "hihi",
+      "lilla-ludde",
+      "misteris",
+      "rienzi-boko"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "hihi",
+        "name": "HIHI",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.893247231817567,
+          "forme": 8.571428571428571,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.3058,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fame-street",
+        "name": "FAME STREET",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.88759985980551,
+          "forme": 6.271186440677965,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.2803,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rienzi-boko",
+        "name": "RIENZI BOKO",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.417910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5191,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "misteris",
+        "name": "MISTERIS",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.98389629082563,
+          "forme": 4.4179104477611935,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5101,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pacefull",
+        "name": "PACEFULL",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.810460711841646,
+          "forme": 4.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.3607,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lilla-ludde",
+        "name": "LILLA LUDDE",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.974618486528051,
+          "forme": 3.6417910447761193,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.16,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "echezeaux",
+        "name": "ECHEZEAUX",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.697065247817166,
+          "forme": 3.8507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.0987,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gigi-l-amoroso",
+        "name": "GIGI L'AMOROSO",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.541075344174692,
+          "forme": 1.9701492537313432,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.1762,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "hihi",
+      "fame-street",
+      "rienzi-boko",
+      "misteris",
+      "pacefull",
+      "lilla-ludde",
+      "echezeaux",
+      "gigi-l-amoroso"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "gigi-l-amoroso": {
+          "horse_id": "gigi-l-amoroso",
+          "name": "GIGI L'AMOROSO",
+          "p_win": 0.05788,
+          "p_top3": 0.19398,
+          "p_top5": 0.3803,
+          "expected_position": 5.776,
+          "position_distribution": {
+            "1": 0.05788,
+            "2": 0.0639,
+            "3": 0.0722,
+            "4": 0.08742,
+            "5": 0.0989,
+            "6": 0.12648,
+            "7": 0.17508,
+            "8": 0.31814
+          }
+        },
+        "echezeaux": {
+          "horse_id": "echezeaux",
+          "name": "ECHEZEAUX",
+          "p_win": 0.08742,
+          "p_top3": 0.29394,
+          "p_top5": 0.54442,
+          "expected_position": 4.9466,
+          "position_distribution": {
+            "1": 0.08742,
+            "2": 0.09944,
+            "3": 0.10708,
+            "4": 0.11738,
+            "5": 0.1331,
+            "6": 0.14182,
+            "7": 0.15692,
+            "8": 0.15684
+          }
+        },
+        "pacefull": {
+          "horse_id": "pacefull",
+          "name": "PACEFULL",
+          "p_win": 0.1028,
+          "p_top3": 0.33328,
+          "p_top5": 0.59384,
+          "expected_position": 4.6823,
+          "position_distribution": {
+            "1": 0.1028,
+            "2": 0.11082,
+            "3": 0.11966,
+            "4": 0.12512,
+            "5": 0.13544,
+            "6": 0.14256,
+            "7": 0.143,
+            "8": 0.1206
+          }
+        },
+        "fame-street": {
+          "horse_id": "fame-street",
+          "name": "FAME STREET",
+          "p_win": 0.16526,
+          "p_top3": 0.48702,
+          "p_top5": 0.7671,
+          "expected_position": 3.7831,
+          "position_distribution": {
+            "1": 0.16526,
+            "2": 0.1648,
+            "3": 0.15696,
+            "4": 0.1486,
+            "5": 0.13148,
+            "6": 0.10834,
+            "7": 0.081,
+            "8": 0.04356
+          }
+        },
+        "hihi": {
+          "horse_id": "hihi",
+          "name": "HIHI",
+          "p_win": 0.26998,
+          "p_top3": 0.67292,
+          "p_top5": 0.9012,
+          "expected_position": 2.9056,
+          "position_distribution": {
+            "1": 0.26998,
+            "2": 0.22506,
+            "3": 0.17788,
+            "4": 0.13358,
+            "5": 0.0947,
+            "6": 0.05802,
+            "7": 0.03032,
+            "8": 0.01046
+          }
+        },
+        "lilla-ludde": {
+          "horse_id": "lilla-ludde",
+          "name": "LILLA LUDDE",
+          "p_win": 0.0936,
+          "p_top3": 0.30676,
+          "p_top5": 0.56026,
+          "expected_position": 4.8582,
+          "position_distribution": {
+            "1": 0.0936,
+            "2": 0.09966,
+            "3": 0.1135,
+            "4": 0.12212,
+            "5": 0.13138,
+            "6": 0.14338,
+            "7": 0.15176,
+            "8": 0.1446
+          }
+        },
+        "misteris": {
+          "horse_id": "misteris",
+          "name": "MISTERIS",
+          "p_win": 0.10916,
+          "p_top3": 0.35308,
+          "p_top5": 0.62632,
+          "expected_position": 4.5376,
+          "position_distribution": {
+            "1": 0.10916,
+            "2": 0.1163,
+            "3": 0.12762,
+            "4": 0.13444,
+            "5": 0.1388,
+            "6": 0.13872,
+            "7": 0.13082,
+            "8": 0.10414
+          }
+        },
+        "rienzi-boko": {
+          "horse_id": "rienzi-boko",
+          "name": "RIENZI BOKO",
+          "p_win": 0.1139,
+          "p_top3": 0.35902,
+          "p_top5": 0.62656,
+          "expected_position": 4.5107,
+          "position_distribution": {
+            "1": 0.1139,
+            "2": 0.12002,
+            "3": 0.1251,
+            "4": 0.13134,
+            "5": 0.1362,
+            "6": 0.14068,
+            "7": 0.1311,
+            "8": 0.10166
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "hihi",
+          "fame-street",
+          "rienzi-boko"
+        ],
+        "23": [
+          "hihi",
+          "fame-street",
+          "rienzi-boko"
+        ],
+        "37": [
+          "hihi",
+          "fame-street",
+          "misteris"
+        ],
+        "51": [
+          "hihi",
+          "fame-street",
+          "rienzi-boko"
+        ],
+        "73": [
+          "hihi",
+          "fame-street",
+          "rienzi-boko"
+        ]
+      },
+      "reference_top": [
+        "fame-street",
+        "hihi",
+        "rienzi-boko"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "hihi": 10.0,
+        "fame-street": 5.0,
+        "rienzi-boko": 0.0,
+        "misteris": 0.0
+      },
+      "order": [
+        "hihi",
+        "fame-street",
+        "misteris",
+        "rienzi-boko"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "hihi": 7.0,
+        "fame-street": 6.0,
+        "rienzi-boko": 5.0,
+        "misteris": 4.0,
+        "pacefull": 3.0,
+        "lilla-ludde": 2.0,
+        "echezeaux": 1.0,
+        "gigi-l-amoroso": 0.0
+      },
+      "order": [
+        "hihi",
+        "fame-street",
+        "rienzi-boko",
+        "misteris",
+        "pacefull",
+        "lilla-ludde",
+        "echezeaux",
+        "gigi-l-amoroso"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "hihi",
+        "fame-street",
+        "rienzi-boko",
+        "misteris",
+        "pacefull",
+        "lilla-ludde",
+        "echezeaux",
+        "gigi-l-amoroso"
+      ],
+      "copeland": {
+        "hihi": 7.0,
+        "fame-street": 5.0,
+        "rienzi-boko": 3.0,
+        "misteris": 1.0,
+        "pacefull": -1.0,
+        "lilla-ludde": -3.0,
+        "echezeaux": -5.0,
+        "gigi-l-amoroso": -7.0
+      },
+      "normalized": {
+        "hihi": 1.0,
+        "fame-street": 0.8571,
+        "rienzi-boko": 0.7143,
+        "misteris": 0.5714,
+        "pacefull": 0.4286,
+        "lilla-ludde": 0.2857,
+        "echezeaux": 0.1429,
+        "gigi-l-amoroso": 0.0
+      },
+      "mean_rank": {
+        "hihi": 0.0,
+        "fame-street": 1.0,
+        "rienzi-boko": 2.3333,
+        "misteris": 2.6667,
+        "pacefull": 4.0,
+        "lilla-ludde": 5.0,
+        "echezeaux": 6.0,
+        "gigi-l-amoroso": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "gigi-l-amoroso",
+        "name": "GIGI L'AMOROSO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "echezeaux",
+        "name": "ECHEZEAUX",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pacefull",
+        "name": "PACEFULL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fame-street",
+        "name": "FAME STREET",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hihi",
+        "name": "HIHI",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lilla-ludde",
+        "name": "LILLA LUDDE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "misteris",
+        "name": "MISTERIS",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rienzi-boko",
+        "name": "RIENZI BOKO",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "hihi",
+      "misteris",
+      "rienzi-boko"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "hihi",
+          "fame-street",
+          "rienzi-boko",
+          "pacefull",
+          "gigi-l-amoroso",
+          "echezeaux",
+          "lilla-ludde",
+          "misteris"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-09T16:05:27.307752+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "hihi",
+      "fame-street",
+      "rienzi-boko",
+      "misteris",
+      "pacefull"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.788,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 5.1273,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · GIGI L'AMOROSO : odds",
+      "n°1 · GIGI L'AMOROSO : aptitude",
+      "n°1 · GIGI L'AMOROSO : shoeing",
+      "n°2 · ECHEZEAUX : odds",
+      "n°2 · ECHEZEAUX : aptitude",
+      "n°2 · ECHEZEAUX : shoeing",
+      "n°3 · PACEFULL : odds",
+      "n°3 · PACEFULL : aptitude",
+      "n°3 · PACEFULL : shoeing",
+      "n°4 · FAME STREET : odds",
+      "n°4 · FAME STREET : aptitude",
+      "n°4 · FAME STREET : shoeing",
+      "n°5 · HIHI : odds",
+      "n°5 · HIHI : aptitude",
+      "n°5 · HIHI : shoeing",
+      "n°6 · LILLA LUDDE : odds",
+      "n°6 · LILLA LUDDE : aptitude",
+      "n°6 · LILLA LUDDE : shoeing",
+      "n°7 · MISTERIS : odds",
+      "n°7 · MISTERIS : aptitude",
+      "n°7 · MISTERIS : shoeing",
+      "n°8 · RIENZI BOKO : odds",
+      "n°8 · RIENZI BOKO : aptitude",
+      "n°8 · RIENZI BOKO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.03 (saturé à 2.0) → 5.1/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (24 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-09T17:15:00+00:00",
+    "betting_close": "2026-12-09T17:05:00+00:00",
+    "race_started": false,
+    "now": "2026-12-09T16:07:52.533373+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 57.12,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T17:15:00+00:00",
+      "start_paris": "2026-12-09T18:15:00+01:00",
+      "close_lonab": "2026-12-09T17:05:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "HIHI",
+      "horse_id": "hihi"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "FAME STREET",
+      "horse_id": "fame-street"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "RIENZI BOKO",
+      "horse_id": "rienzi-boko"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "MISTERIS",
+      "horse_id": "misteris"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "PACEFULL",
+      "horse_id": "pacefull"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "LILLA LUDDE",
+      "horse_id": "lilla-ludde"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "ECHEZEAUX",
+      "horse_id": "echezeaux"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "GIGI L'AMOROSO",
+      "horse_id": "gigi-l-amoroso"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "HIHI",
+      "score": 9.3058
+    },
+    {
+      "numero": 4,
+      "cheval": "FAME STREET",
+      "score": 8.2803
+    },
+    {
+      "numero": 8,
+      "cheval": "RIENZI BOKO",
+      "score": 7.5191
+    },
+    {
+      "numero": 7,
+      "cheval": "MISTERIS",
+      "score": 7.5101
+    },
+    {
+      "numero": 3,
+      "cheval": "PACEFULL",
+      "score": 7.3607
+    },
+    {
+      "numero": 6,
+      "cheval": "LILLA LUDDE",
+      "score": 7.16
+    },
+    {
+      "numero": 2,
+      "cheval": "ECHEZEAUX",
+      "score": 7.0987
+    },
+    {
+      "numero": 1,
+      "cheval": "GIGI L'AMOROSO",
+      "score": 6.1762
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R6C1",
+  "stored_at": "2026-12-09T16:07:52.534805+00:00"
+}
