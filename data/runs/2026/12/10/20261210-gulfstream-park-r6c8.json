@@ -1,0 +1,992 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-gulfstream-park-r6c8",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T20:53:00+00:00",
+    "race_number": 8,
+    "name": "MAIDEN CLAIMING 1600",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 28854.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T20:04:47.872111+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mary-s-memphis",
+        "name": "MARY'S MEMPHIS",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "parnassus",
+        "name": "PARNASSUS",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "charcoal-blue",
+        "name": "CHARCOAL BLUE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "el-de-tocho",
+        "name": "EL DE TOCHO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lex-go-honey",
+        "name": "LEX GO HONEY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "souper-power-tapit",
+        "name": "SOUPER POWER TAPIT",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "rockon-rockall",
+        "name": "ROCKON ROCKALL",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "thunder-zeus",
+        "name": "THUNDER ZEUS",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "charcoal-blue",
+      "souper-power-tapit"
+    ],
+    "warnings": [
+      "MARY'S MEMPHIS (mary-s-memphis) : aucune cote récente disponible",
+      "PARNASSUS (parnassus) : aucune cote récente disponible",
+      "CHARCOAL BLUE (charcoal-blue) : aucune cote récente disponible",
+      "EL DE TOCHO (el-de-tocho) : aucune cote récente disponible",
+      "LEX GO HONEY (lex-go-honey) : aucune cote récente disponible",
+      "SOUPER POWER TAPIT (souper-power-tapit) : aucune cote récente disponible",
+      "ROCKON ROCKALL (rockon-rockall) : aucune cote récente disponible",
+      "THUNDER ZEUS (thunder-zeus) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "mary-s-memphis",
+      "parnassus",
+      "el-de-tocho",
+      "lex-go-honey",
+      "rockon-rockall",
+      "thunder-zeus"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "parnassus",
+        "name": "PARNASSUS",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.826900608028793,
+          "forme": 6.44776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5401,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "thunder-zeus",
+        "name": "THUNDER ZEUS",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.589552238805971,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2594,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lex-go-honey",
+        "name": "LEX GO HONEY",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.223262974672746,
+          "forme": 3.864406779661017,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.0654,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mary-s-memphis",
+        "name": "MARY'S MEMPHIS",
+        "number": 1,
+        "dimensions": {
+          "historique": 3.881403206350731,
+          "forme": 3.5423728813559316,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.7322,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "el-de-tocho",
+        "name": "EL DE TOCHO",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.92038402140626,
+          "forme": 1.847457627118644,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.0083,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rockon-rockall",
+        "name": "ROCKON ROCKALL",
+        "number": 7,
+        "dimensions": {
+          "historique": 3.3001284385511926,
+          "forme": 2.4444444444444446,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.9236,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "parnassus",
+      "thunder-zeus",
+      "lex-go-honey",
+      "mary-s-memphis",
+      "el-de-tocho",
+      "rockon-rockall"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mary-s-memphis": {
+          "horse_id": "mary-s-memphis",
+          "name": "MARY'S MEMPHIS",
+          "p_win": 0.12226,
+          "p_top3": 0.4274,
+          "p_top5": 0.82402,
+          "expected_position": 3.7447,
+          "position_distribution": {
+            "1": 0.12226,
+            "2": 0.14054,
+            "3": 0.1646,
+            "4": 0.19146,
+            "5": 0.20516,
+            "6": 0.17598
+          }
+        },
+        "parnassus": {
+          "horse_id": "parnassus",
+          "name": "PARNASSUS",
+          "p_win": 0.30196,
+          "p_top3": 0.76012,
+          "p_top5": 0.97266,
+          "expected_position": 2.5066,
+          "position_distribution": {
+            "1": 0.30196,
+            "2": 0.26018,
+            "3": 0.19798,
+            "4": 0.13642,
+            "5": 0.07612,
+            "6": 0.02734
+          }
+        },
+        "el-de-tocho": {
+          "horse_id": "el-de-tocho",
+          "name": "EL DE TOCHO",
+          "p_win": 0.08536,
+          "p_top3": 0.31088,
+          "p_top5": 0.69586,
+          "expected_position": 4.2474,
+          "position_distribution": {
+            "1": 0.08536,
+            "2": 0.10066,
+            "3": 0.12486,
+            "4": 0.16362,
+            "5": 0.22136,
+            "6": 0.30414
+          }
+        },
+        "lex-go-honey": {
+          "horse_id": "lex-go-honey",
+          "name": "LEX GO HONEY",
+          "p_win": 0.14428,
+          "p_top3": 0.48708,
+          "p_top5": 0.86638,
+          "expected_position": 3.5153,
+          "position_distribution": {
+            "1": 0.14428,
+            "2": 0.1604,
+            "3": 0.1824,
+            "4": 0.19524,
+            "5": 0.18406,
+            "6": 0.13362
+          }
+        },
+        "rockon-rockall": {
+          "horse_id": "rockon-rockall",
+          "name": "ROCKON ROCKALL",
+          "p_win": 0.08016,
+          "p_top3": 0.30238,
+          "p_top5": 0.6798,
+          "expected_position": 4.2996,
+          "position_distribution": {
+            "1": 0.08016,
+            "2": 0.09726,
+            "3": 0.12496,
+            "4": 0.15826,
+            "5": 0.21916,
+            "6": 0.3202
+          }
+        },
+        "thunder-zeus": {
+          "horse_id": "thunder-zeus",
+          "name": "THUNDER ZEUS",
+          "p_win": 0.26598,
+          "p_top3": 0.71214,
+          "p_top5": 0.96128,
+          "expected_position": 2.6865,
+          "position_distribution": {
+            "1": 0.26598,
+            "2": 0.24096,
+            "3": 0.2052,
+            "4": 0.155,
+            "5": 0.09414,
+            "6": 0.03872
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "parnassus",
+          "thunder-zeus",
+          "lex-go-honey"
+        ],
+        "23": [
+          "parnassus",
+          "thunder-zeus",
+          "lex-go-honey"
+        ],
+        "37": [
+          "parnassus",
+          "thunder-zeus",
+          "lex-go-honey"
+        ],
+        "51": [
+          "parnassus",
+          "thunder-zeus",
+          "lex-go-honey"
+        ],
+        "73": [
+          "parnassus",
+          "thunder-zeus",
+          "lex-go-honey"
+        ]
+      },
+      "reference_top": [
+        "lex-go-honey",
+        "parnassus",
+        "thunder-zeus"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "parnassus": 10.0,
+        "thunder-zeus": 5.0,
+        "lex-go-honey": 0.0
+      },
+      "order": [
+        "parnassus",
+        "thunder-zeus",
+        "lex-go-honey"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "parnassus": 5.0,
+        "thunder-zeus": 4.0,
+        "lex-go-honey": 3.0,
+        "mary-s-memphis": 2.0,
+        "el-de-tocho": 1.0,
+        "rockon-rockall": 0.0
+      },
+      "order": [
+        "parnassus",
+        "thunder-zeus",
+        "lex-go-honey",
+        "mary-s-memphis",
+        "el-de-tocho",
+        "rockon-rockall"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "parnassus",
+        "thunder-zeus",
+        "lex-go-honey",
+        "mary-s-memphis",
+        "el-de-tocho",
+        "rockon-rockall"
+      ],
+      "copeland": {
+        "parnassus": 5.0,
+        "thunder-zeus": 3.0,
+        "lex-go-honey": 1.0,
+        "mary-s-memphis": -1.0,
+        "el-de-tocho": -3.0,
+        "rockon-rockall": -5.0
+      },
+      "normalized": {
+        "parnassus": 1.0,
+        "thunder-zeus": 0.8,
+        "lex-go-honey": 0.6,
+        "mary-s-memphis": 0.4,
+        "el-de-tocho": 0.2,
+        "rockon-rockall": 0.0
+      },
+      "mean_rank": {
+        "parnassus": 0.0,
+        "thunder-zeus": 1.0,
+        "lex-go-honey": 2.0,
+        "mary-s-memphis": 3.0,
+        "el-de-tocho": 4.0,
+        "rockon-rockall": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mary-s-memphis",
+        "name": "MARY'S MEMPHIS",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "parnassus",
+        "name": "PARNASSUS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "el-de-tocho",
+        "name": "EL DE TOCHO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lex-go-honey",
+        "name": "LEX GO HONEY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rockon-rockall",
+        "name": "ROCKON ROCKALL",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "thunder-zeus",
+        "name": "THUNDER ZEUS",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "thunder-zeus"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "rockon-rockall",
+          "parnassus",
+          "thunder-zeus",
+          "mary-s-memphis",
+          "el-de-tocho",
+          "lex-go-honey"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T20:02:23.513560+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "parnassus",
+      "thunder-zeus",
+      "lex-go-honey",
+      "mary-s-memphis",
+      "el-de-tocho"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.421,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.4034,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · MARY'S MEMPHIS : odds",
+      "n°1 · MARY'S MEMPHIS : aptitude",
+      "n°2 · PARNASSUS : odds",
+      "n°2 · PARNASSUS : aptitude",
+      "n°4 · EL DE TOCHO : odds",
+      "n°4 · EL DE TOCHO : aptitude",
+      "n°5 · LEX GO HONEY : odds",
+      "n°5 · LEX GO HONEY : aptitude",
+      "n°7 · ROCKON ROCKALL : odds",
+      "n°7 · ROCKON ROCKALL : aptitude",
+      "n°8 · THUNDER ZEUS : odds",
+      "n°8 · THUNDER ZEUS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.28 (saturé à 2.0) → 1.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-10T20:53:00+00:00",
+    "betting_close": "2026-12-10T20:43:00+00:00",
+    "race_started": false,
+    "now": "2026-12-10T20:04:47.898221+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 38.2,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T20:53:00+00:00",
+      "start_paris": "2026-12-10T21:53:00+01:00",
+      "close_lonab": "2026-12-10T20:43:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "PARNASSUS",
+      "horse_id": "parnassus"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "THUNDER ZEUS",
+      "horse_id": "thunder-zeus"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "LEX GO HONEY",
+      "horse_id": "lex-go-honey"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "MARY'S MEMPHIS",
+      "horse_id": "mary-s-memphis"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "EL DE TOCHO",
+      "horse_id": "el-de-tocho"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "ROCKON ROCKALL",
+      "horse_id": "rockon-rockall"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "PARNASSUS",
+      "score": 5.5401
+    },
+    {
+      "numero": 8,
+      "cheval": "THUNDER ZEUS",
+      "score": 5.2594
+    },
+    {
+      "numero": 5,
+      "cheval": "LEX GO HONEY",
+      "score": 4.0654
+    },
+    {
+      "numero": 1,
+      "cheval": "MARY'S MEMPHIS",
+      "score": 3.7322
+    },
+    {
+      "numero": 4,
+      "cheval": "EL DE TOCHO",
+      "score": 3.0083
+    },
+    {
+      "numero": 7,
+      "cheval": "ROCKON ROCKALL",
+      "score": 2.9236
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R6C8",
+  "stored_at": "2026-12-10T20:04:47.899733+00:00"
+}
