@@ -1,0 +1,1075 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-gulfstream-park-r6c2",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T17:53:00+00:00",
+    "race_number": 2,
+    "name": "CLAIMING 1200",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 22121.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T19:24:05.105032+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "my-mom-forever",
+        "name": "MY MOM FOREVER",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bleu-martini",
+        "name": "BLEU MARTINI",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "brushfire",
+        "name": "BRUSHFIRE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "step-slow",
+        "name": "STEP SLOW",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vinicio",
+        "name": "VINICIO",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "playful-pal",
+        "name": "PLAYFUL PAL",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "g-speedy",
+        "name": "G SPEEDY",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "MY MOM FOREVER (my-mom-forever) : aucune cote récente disponible",
+      "BLEU MARTINI (bleu-martini) : aucune cote récente disponible",
+      "BRUSHFIRE (brushfire) : aucune cote récente disponible",
+      "STEP SLOW (step-slow) : aucune cote récente disponible",
+      "VINICIO (vinicio) : aucune cote récente disponible",
+      "PLAYFUL PAL (playful-pal) : aucune cote récente disponible",
+      "G SPEEDY (g-speedy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "my-mom-forever",
+      "bleu-martini",
+      "brushfire",
+      "step-slow",
+      "vinicio",
+      "playful-pal",
+      "g-speedy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "my-mom-forever",
+        "name": "MY MOM FOREVER",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.294465779835635,
+          "forme": 5.653061224489796,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.6922,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "brushfire",
+        "name": "BRUSHFIRE",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.764154300764462,
+          "forme": 5.228813559322034,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0886,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "playful-pal",
+        "name": "PLAYFUL PAL",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.998639848669052,
+          "forme": 4.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9879,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "g-speedy",
+        "name": "G SPEEDY",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.595238095238095,
+          "forme": 6.44776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9703,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bleu-martini",
+        "name": "BLEU MARTINI",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.670592602852077,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3755,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "step-slow",
+        "name": "STEP SLOW",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.271802329477564,
+          "forme": 4.149253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3379,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vinicio",
+        "name": "VINICIO",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.493994164473741,
+          "forme": 3.4915254237288136,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.6129,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "my-mom-forever",
+      "brushfire",
+      "playful-pal",
+      "g-speedy",
+      "bleu-martini",
+      "step-slow",
+      "vinicio"
+    ],
+    "stability": 0.6,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "my-mom-forever": {
+          "horse_id": "my-mom-forever",
+          "name": "MY MOM FOREVER",
+          "p_win": 0.3165,
+          "p_top3": 0.74944,
+          "p_top5": 0.94928,
+          "expected_position": 2.5559,
+          "position_distribution": {
+            "1": 0.3165,
+            "2": 0.25114,
+            "3": 0.1818,
+            "4": 0.12406,
+            "5": 0.07578,
+            "6": 0.03844,
+            "7": 0.01228
+          }
+        },
+        "bleu-martini": {
+          "horse_id": "bleu-martini",
+          "name": "BLEU MARTINI",
+          "p_win": 0.10132,
+          "p_top3": 0.34194,
+          "p_top5": 0.64322,
+          "expected_position": 4.394,
+          "position_distribution": {
+            "1": 0.10132,
+            "2": 0.11386,
+            "3": 0.12676,
+            "4": 0.14228,
+            "5": 0.159,
+            "6": 0.17686,
+            "7": 0.17992
+          }
+        },
+        "brushfire": {
+          "horse_id": "brushfire",
+          "name": "BRUSHFIRE",
+          "p_win": 0.1457,
+          "p_top3": 0.4599,
+          "p_top5": 0.77294,
+          "expected_position": 3.7936,
+          "position_distribution": {
+            "1": 0.1457,
+            "2": 0.15346,
+            "3": 0.16074,
+            "4": 0.1616,
+            "5": 0.15144,
+            "6": 0.13422,
+            "7": 0.09284
+          }
+        },
+        "step-slow": {
+          "horse_id": "step-slow",
+          "name": "STEP SLOW",
+          "p_win": 0.09762,
+          "p_top3": 0.33316,
+          "p_top5": 0.63664,
+          "expected_position": 4.4358,
+          "position_distribution": {
+            "1": 0.09762,
+            "2": 0.1096,
+            "3": 0.12594,
+            "4": 0.1406,
+            "5": 0.16288,
+            "6": 0.17918,
+            "7": 0.18418
+          }
+        },
+        "vinicio": {
+          "horse_id": "vinicio",
+          "name": "VINICIO",
+          "p_win": 0.06554,
+          "p_top3": 0.23968,
+          "p_top5": 0.49256,
+          "expected_position": 5.0233,
+          "position_distribution": {
+            "1": 0.06554,
+            "2": 0.07996,
+            "3": 0.09418,
+            "4": 0.11652,
+            "5": 0.13636,
+            "6": 0.18468,
+            "7": 0.32276
+          }
+        },
+        "playful-pal": {
+          "horse_id": "playful-pal",
+          "name": "PLAYFUL PAL",
+          "p_win": 0.13626,
+          "p_top3": 0.43778,
+          "p_top5": 0.75318,
+          "expected_position": 3.8959,
+          "position_distribution": {
+            "1": 0.13626,
+            "2": 0.1465,
+            "3": 0.15502,
+            "4": 0.15864,
+            "5": 0.15676,
+            "6": 0.14452,
+            "7": 0.1023
+          }
+        },
+        "g-speedy": {
+          "horse_id": "g-speedy",
+          "name": "G SPEEDY",
+          "p_win": 0.13706,
+          "p_top3": 0.4381,
+          "p_top5": 0.75218,
+          "expected_position": 3.9014,
+          "position_distribution": {
+            "1": 0.13706,
+            "2": 0.14548,
+            "3": 0.15556,
+            "4": 0.1563,
+            "5": 0.15778,
+            "6": 0.1421,
+            "7": 0.10572
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "my-mom-forever",
+          "brushfire",
+          "playful-pal"
+        ],
+        "23": [
+          "my-mom-forever",
+          "brushfire",
+          "playful-pal"
+        ],
+        "37": [
+          "my-mom-forever",
+          "brushfire",
+          "g-speedy"
+        ],
+        "51": [
+          "my-mom-forever",
+          "brushfire",
+          "g-speedy"
+        ],
+        "73": [
+          "my-mom-forever",
+          "brushfire",
+          "playful-pal"
+        ]
+      },
+      "reference_top": [
+        "brushfire",
+        "my-mom-forever",
+        "playful-pal"
+      ],
+      "stable_seeds": 3,
+      "stability": 0.6,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "my-mom-forever": 10.0,
+        "brushfire": 5.0,
+        "playful-pal": 0.0,
+        "g-speedy": 0.0
+      },
+      "order": [
+        "my-mom-forever",
+        "brushfire",
+        "g-speedy",
+        "playful-pal"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "my-mom-forever": 6.0,
+        "brushfire": 5.0,
+        "playful-pal": 4.0,
+        "g-speedy": 3.0,
+        "bleu-martini": 2.0,
+        "step-slow": 1.0,
+        "vinicio": 0.0
+      },
+      "order": [
+        "my-mom-forever",
+        "brushfire",
+        "playful-pal",
+        "g-speedy",
+        "bleu-martini",
+        "step-slow",
+        "vinicio"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "my-mom-forever",
+        "brushfire",
+        "playful-pal",
+        "g-speedy",
+        "bleu-martini",
+        "step-slow",
+        "vinicio"
+      ],
+      "copeland": {
+        "my-mom-forever": 6.0,
+        "brushfire": 4.0,
+        "playful-pal": 2.0,
+        "g-speedy": 0.0,
+        "bleu-martini": -2.0,
+        "step-slow": -4.0,
+        "vinicio": -6.0
+      },
+      "normalized": {
+        "my-mom-forever": 1.0,
+        "brushfire": 0.8333,
+        "playful-pal": 0.6667,
+        "g-speedy": 0.5,
+        "bleu-martini": 0.3333,
+        "step-slow": 0.1667,
+        "vinicio": 0.0
+      },
+      "mean_rank": {
+        "my-mom-forever": 0.0,
+        "brushfire": 1.0,
+        "playful-pal": 2.3333,
+        "g-speedy": 2.6667,
+        "bleu-martini": 4.0,
+        "step-slow": 5.0,
+        "vinicio": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 3/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "my-mom-forever",
+        "name": "MY MOM FOREVER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bleu-martini",
+        "name": "BLEU MARTINI",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "brushfire",
+        "name": "BRUSHFIRE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "step-slow",
+        "name": "STEP SLOW",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vinicio",
+        "name": "VINICIO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "playful-pal",
+        "name": "PLAYFUL PAL",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "g-speedy",
+        "name": "G SPEEDY",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "playful-pal",
+      "g-speedy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "step-slow",
+          "playful-pal",
+          "bleu-martini",
+          "g-speedy",
+          "brushfire",
+          "my-mom-forever",
+          "vinicio"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:21:39.325049+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "my-mom-forever",
+      "brushfire",
+      "playful-pal",
+      "g-speedy",
+      "bleu-martini"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.405,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 8.0182,
+      "stabilite_seeds": 6.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · MY MOM FOREVER : odds",
+      "n°1 · MY MOM FOREVER : aptitude",
+      "n°2 · BLEU MARTINI : odds",
+      "n°2 · BLEU MARTINI : aptitude",
+      "n°3 · BRUSHFIRE : odds",
+      "n°3 · BRUSHFIRE : aptitude",
+      "n°4 · STEP SLOW : odds",
+      "n°4 · STEP SLOW : aptitude",
+      "n°5 · VINICIO : odds",
+      "n°5 · VINICIO : aptitude",
+      "n°6 · PLAYFUL PAL : odds",
+      "n°6 · PLAYFUL PAL : aptitude",
+      "n°7 · G SPEEDY : odds",
+      "n°7 · G SPEEDY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.60 (saturé à 2.0) → 8.0/10",
+      "stabilité inter-seeds = 60% → 6.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-10T17:53:00+00:00",
+    "betting_close": "2026-12-10T17:43:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T19:24:05.132928+00:00",
+    "minutes_late": 101.09,
+    "minutes_to_close": -101.09,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T17:53:00+00:00",
+      "start_paris": "2026-12-10T18:53:00+01:00",
+      "close_lonab": "2026-12-10T17:43:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "MY MOM FOREVER",
+      "horse_id": "my-mom-forever"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "BRUSHFIRE",
+      "horse_id": "brushfire"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "PLAYFUL PAL",
+      "horse_id": "playful-pal"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "G SPEEDY",
+      "horse_id": "g-speedy"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "BLEU MARTINI",
+      "horse_id": "bleu-martini"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "STEP SLOW",
+      "horse_id": "step-slow"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "VINICIO",
+      "horse_id": "vinicio"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "MY MOM FOREVER",
+      "score": 7.6922
+    },
+    {
+      "numero": 3,
+      "cheval": "BRUSHFIRE",
+      "score": 6.0886
+    },
+    {
+      "numero": 6,
+      "cheval": "PLAYFUL PAL",
+      "score": 5.9879
+    },
+    {
+      "numero": 7,
+      "cheval": "G SPEEDY",
+      "score": 5.9703
+    },
+    {
+      "numero": 2,
+      "cheval": "BLEU MARTINI",
+      "score": 5.3755
+    },
+    {
+      "numero": 4,
+      "cheval": "STEP SLOW",
+      "score": 5.3379
+    },
+    {
+      "numero": 5,
+      "cheval": "VINICIO",
+      "score": 4.6129
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R6C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T19:24:05.134414+00:00"
+}
