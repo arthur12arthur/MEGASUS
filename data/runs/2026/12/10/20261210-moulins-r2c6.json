@@ -1,0 +1,1453 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-moulins-r2c6",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "MOULINS",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T12:44:00+00:00",
+    "race_number": 6,
+    "name": "PRIX DE CHEVAGNES",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 24000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T11:28:17.562353+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "serial-winner",
+        "name": "SERIAL WINNER",
+        "number": 1,
+        "odds_pdf": 5.6,
+        "odds_latest": 6.0,
+        "delta": 0.0714285714285715,
+        "implied_shift": 0.011904761904761918,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "volodymyr",
+        "name": "VOLODYMYR",
+        "number": 2,
+        "odds_pdf": 3.9,
+        "odds_latest": 3.2,
+        "delta": -0.17948717948717943,
+        "implied_shift": -0.05608974358974356,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "big-twix",
+        "name": "BIG TWIX",
+        "number": 3,
+        "odds_pdf": 17.0,
+        "odds_latest": 20.0,
+        "delta": 0.17647058823529413,
+        "implied_shift": 0.008823529411764702,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mieux-qu-avant",
+        "name": "MIEUX QU'AVANT",
+        "number": 4,
+        "odds_pdf": 7.2,
+        "odds_latest": 8.0,
+        "delta": 0.11111111111111108,
+        "implied_shift": 0.013888888888888895,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "marbeuf",
+        "name": "MARBEUF",
+        "number": 5,
+        "odds_pdf": 16.0,
+        "odds_latest": 22.0,
+        "delta": 0.375,
+        "implied_shift": 0.017045454545454544,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "it-s-milanna",
+        "name": "IT'S MILANNA",
+        "number": 6,
+        "odds_pdf": 5.7,
+        "odds_latest": 4.3,
+        "delta": -0.24561403508771934,
+        "implied_shift": -0.05711954304365566,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jolly-swagman",
+        "name": "JOLLY SWAGMAN",
+        "number": 7,
+        "odds_pdf": 5.2,
+        "odds_latest": 6.9,
+        "delta": 0.3269230769230769,
+        "implied_shift": 0.04738015607580823,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "madgic-de-lafayete",
+        "name": "MADGIC DE LAFAYETE",
+        "number": 8,
+        "odds_pdf": 34.0,
+        "odds_latest": 46.0,
+        "delta": 0.35294117647058826,
+        "implied_shift": 0.0076726342710997444,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "isula-senam",
+        "name": "ISULA SENAM",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "monnaie-courante",
+        "name": "MONNAIE COURANTE",
+        "number": 10,
+        "odds_pdf": 11.0,
+        "odds_latest": 12.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "isula-senam"
+    ],
+    "warnings": [
+      "ISULA SENAM (isula-senam) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "serial-winner",
+      "volodymyr",
+      "big-twix",
+      "mieux-qu-avant",
+      "marbeuf",
+      "it-s-milanna",
+      "jolly-swagman",
+      "monnaie-courante"
+    ],
+    "excluded": [
+      {
+        "horse_id": "madgic-de-lafayete",
+        "name": "MADGIC DE LAFAYETE",
+        "number": 8,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "it-s-milanna",
+        "name": "IT'S MILANNA",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.66446942824308,
+          "forme": 5.372881355932203,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.2866,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jolly-swagman",
+        "name": "JOLLY SWAGMAN",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.784426513048344,
+          "forme": 3.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2565,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "serial-winner",
+        "name": "SERIAL WINNER",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.645284505721591,
+          "forme": 5.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8937,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "volodymyr",
+        "name": "VOLODYMYR",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8563,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "big-twix",
+        "name": "BIG TWIX",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.267211369709577,
+          "forme": 5.491525423728813,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7797,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mieux-qu-avant",
+        "name": "MIEUX QU'AVANT",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.036971707221041,
+          "forme": 5.777777777777778,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7657,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "monnaie-courante",
+        "name": "MONNAIE COURANTE",
+        "number": 10,
+        "dimensions": {
+          "historique": 4.442932991587842,
+          "forme": 2.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.639,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "marbeuf",
+        "name": "MARBEUF",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.8518575378703153,
+          "forme": 2.6865671641791042,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.3641,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "it-s-milanna",
+      "jolly-swagman",
+      "serial-winner",
+      "volodymyr",
+      "big-twix",
+      "mieux-qu-avant",
+      "monnaie-courante",
+      "marbeuf"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "serial-winner": {
+          "horse_id": "serial-winner",
+          "name": "SERIAL WINNER",
+          "p_win": 0.1066,
+          "p_top3": 0.3601,
+          "p_top5": 0.64824,
+          "expected_position": 4.4484,
+          "position_distribution": {
+            "1": 0.1066,
+            "2": 0.12166,
+            "3": 0.13184,
+            "4": 0.1438,
+            "5": 0.14434,
+            "6": 0.1402,
+            "7": 0.12762,
+            "8": 0.08394
+          }
+        },
+        "volodymyr": {
+          "horse_id": "volodymyr",
+          "name": "VOLODYMYR",
+          "p_win": 0.10284,
+          "p_top3": 0.35366,
+          "p_top5": 0.63882,
+          "expected_position": 4.4991,
+          "position_distribution": {
+            "1": 0.10284,
+            "2": 0.1187,
+            "3": 0.13212,
+            "4": 0.14058,
+            "5": 0.14458,
+            "6": 0.14196,
+            "7": 0.12822,
+            "8": 0.091
+          }
+        },
+        "big-twix": {
+          "horse_id": "big-twix",
+          "name": "BIG TWIX",
+          "p_win": 0.10016,
+          "p_top3": 0.34606,
+          "p_top5": 0.62594,
+          "expected_position": 4.5537,
+          "position_distribution": {
+            "1": 0.10016,
+            "2": 0.11702,
+            "3": 0.12888,
+            "4": 0.13602,
+            "5": 0.14386,
+            "6": 0.145,
+            "7": 0.13296,
+            "8": 0.0961
+          }
+        },
+        "mieux-qu-avant": {
+          "horse_id": "mieux-qu-avant",
+          "name": "MIEUX QU'AVANT",
+          "p_win": 0.1028,
+          "p_top3": 0.34698,
+          "p_top5": 0.62746,
+          "expected_position": 4.5444,
+          "position_distribution": {
+            "1": 0.1028,
+            "2": 0.117,
+            "3": 0.12718,
+            "4": 0.13772,
+            "5": 0.14276,
+            "6": 0.14348,
+            "7": 0.13196,
+            "8": 0.0971
+          }
+        },
+        "marbeuf": {
+          "horse_id": "marbeuf",
+          "name": "MARBEUF",
+          "p_win": 0.04884,
+          "p_top3": 0.17986,
+          "p_top5": 0.37084,
+          "expected_position": 5.8403,
+          "position_distribution": {
+            "1": 0.04884,
+            "2": 0.05786,
+            "3": 0.07316,
+            "4": 0.08784,
+            "5": 0.10314,
+            "6": 0.13068,
+            "7": 0.18274,
+            "8": 0.31574
+          }
+        },
+        "it-s-milanna": {
+          "horse_id": "it-s-milanna",
+          "name": "IT'S MILANNA",
+          "p_win": 0.35518,
+          "p_top3": 0.78118,
+          "p_top5": 0.95382,
+          "expected_position": 2.4267,
+          "position_distribution": {
+            "1": 0.35518,
+            "2": 0.25466,
+            "3": 0.17134,
+            "4": 0.10836,
+            "5": 0.06428,
+            "6": 0.03216,
+            "7": 0.01178,
+            "8": 0.00224
+          }
+        },
+        "jolly-swagman": {
+          "horse_id": "jolly-swagman",
+          "name": "JOLLY SWAGMAN",
+          "p_win": 0.12564,
+          "p_top3": 0.4236,
+          "p_top5": 0.7167,
+          "expected_position": 4.1032,
+          "position_distribution": {
+            "1": 0.12564,
+            "2": 0.1431,
+            "3": 0.15486,
+            "4": 0.15052,
+            "5": 0.14258,
+            "6": 0.12814,
+            "7": 0.09836,
+            "8": 0.0568
+          }
+        },
+        "monnaie-courante": {
+          "horse_id": "monnaie-courante",
+          "name": "MONNAIE COURANTE",
+          "p_win": 0.05794,
+          "p_top3": 0.20856,
+          "p_top5": 0.41818,
+          "expected_position": 5.5842,
+          "position_distribution": {
+            "1": 0.05794,
+            "2": 0.07,
+            "3": 0.08062,
+            "4": 0.09516,
+            "5": 0.11446,
+            "6": 0.13838,
+            "7": 0.18636,
+            "8": 0.25708
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "it-s-milanna",
+          "jolly-swagman",
+          "serial-winner"
+        ],
+        "23": [
+          "it-s-milanna",
+          "jolly-swagman",
+          "serial-winner"
+        ],
+        "37": [
+          "it-s-milanna",
+          "jolly-swagman",
+          "serial-winner"
+        ],
+        "51": [
+          "it-s-milanna",
+          "jolly-swagman",
+          "serial-winner"
+        ],
+        "73": [
+          "it-s-milanna",
+          "jolly-swagman",
+          "serial-winner"
+        ]
+      },
+      "reference_top": [
+        "it-s-milanna",
+        "jolly-swagman",
+        "serial-winner"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "it-s-milanna": 10.0,
+        "jolly-swagman": 5.0,
+        "serial-winner": 0.0
+      },
+      "order": [
+        "it-s-milanna",
+        "jolly-swagman",
+        "serial-winner"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "it-s-milanna": 7.0,
+        "jolly-swagman": 6.0,
+        "serial-winner": 5.0,
+        "volodymyr": 4.0,
+        "big-twix": 3.0,
+        "mieux-qu-avant": 2.0,
+        "monnaie-courante": 1.0,
+        "marbeuf": 0.0
+      },
+      "order": [
+        "it-s-milanna",
+        "jolly-swagman",
+        "serial-winner",
+        "volodymyr",
+        "big-twix",
+        "mieux-qu-avant",
+        "monnaie-courante",
+        "marbeuf"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "it-s-milanna",
+        "jolly-swagman",
+        "serial-winner",
+        "volodymyr",
+        "big-twix",
+        "mieux-qu-avant",
+        "monnaie-courante",
+        "marbeuf"
+      ],
+      "copeland": {
+        "it-s-milanna": 7.0,
+        "jolly-swagman": 5.0,
+        "serial-winner": 3.0,
+        "volodymyr": 1.0,
+        "mieux-qu-avant": -1.5,
+        "big-twix": -1.5,
+        "monnaie-courante": -5.0,
+        "marbeuf": -7.0
+      },
+      "normalized": {
+        "it-s-milanna": 1.0,
+        "jolly-swagman": 0.8571,
+        "serial-winner": 0.7143,
+        "volodymyr": 0.5714,
+        "mieux-qu-avant": 0.3929,
+        "big-twix": 0.3929,
+        "monnaie-courante": 0.1429,
+        "marbeuf": 0.0
+      },
+      "mean_rank": {
+        "it-s-milanna": 0.0,
+        "jolly-swagman": 1.0,
+        "serial-winner": 2.0,
+        "volodymyr": 3.0,
+        "mieux-qu-avant": 4.5,
+        "big-twix": 4.5,
+        "monnaie-courante": 6.0,
+        "marbeuf": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "serial-winner",
+        "name": "SERIAL WINNER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "volodymyr",
+        "name": "VOLODYMYR",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "big-twix",
+        "name": "BIG TWIX",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mieux-qu-avant",
+        "name": "MIEUX QU'AVANT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "marbeuf",
+        "name": "MARBEUF",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "it-s-milanna",
+        "name": "IT'S MILANNA",
+        "number": 6,
+        "signals": [
+          "cote fondue de -25% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jolly-swagman",
+        "name": "JOLLY SWAGMAN",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "madgic-de-lafayete",
+        "name": "MADGIC DE LAFAYETE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "monnaie-courante",
+        "name": "MONNAIE COURANTE",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "it-s-milanna"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "serial-winner",
+          "volodymyr",
+          "monnaie-courante",
+          "jolly-swagman",
+          "big-twix",
+          "mieux-qu-avant",
+          "marbeuf",
+          "it-s-milanna",
+          "madgic-de-lafayete"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-10T11:28:08.075713+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "serial-winner": 0.140983,
+      "volodymyr": 0.264342,
+      "big-twix": 0.042295,
+      "mieux-qu-avant": 0.105737,
+      "marbeuf": 0.03845,
+      "it-s-milanna": 0.19672,
+      "jolly-swagman": 0.122594,
+      "madgic-de-lafayete": 0.018389,
+      "monnaie-courante": 0.070491
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "it-s-milanna",
+      "jolly-swagman",
+      "serial-winner",
+      "volodymyr",
+      "big-twix"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SERIAL WINNER : aptitude",
+      "n°2 · VOLODYMYR : aptitude",
+      "n°3 · BIG TWIX : aptitude",
+      "n°4 · MIEUX QU'AVANT : aptitude",
+      "n°5 · MARBEUF : aptitude",
+      "n°6 · IT'S MILANNA : aptitude",
+      "n°7 · JOLLY SWAGMAN : aptitude",
+      "n°8 · MADGIC DE LAFAYETE : aptitude",
+      "n°10 · MONNAIE COURANTE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.03 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-10T12:44:00+00:00",
+    "betting_close": "2026-12-10T12:34:00+00:00",
+    "race_started": false,
+    "now": "2026-12-10T11:28:17.578690+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 65.71,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T12:44:00+00:00",
+      "start_paris": "2026-12-10T13:44:00+01:00",
+      "close_lonab": "2026-12-10T12:34:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "volodymyr",
+          "number": 2,
+          "name": "VOLODYMYR",
+          "odds": 3.2,
+          "p_win": 0.27843676188502825,
+          "p_top3": 0.57505,
+          "p_top5": 0.80685,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "it-s-milanna",
+          "number": 6,
+          "name": "IT'S MILANNA",
+          "odds": 4.3,
+          "p_win": 0.20211141822341355,
+          "p_top3": 0.4989,
+          "p_top5": 0.7418,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "volodymyr",
+          "number": 2,
+          "name": "VOLODYMYR",
+          "odds": 3.2,
+          "p_win": 0.27843676188502825,
+          "p_top3": 0.57505,
+          "p_top5": 0.80685,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "it-s-milanna",
+          "number": 6,
+          "name": "IT'S MILANNA",
+          "odds": 4.3,
+          "p_win": 0.20211141822341355,
+          "p_top3": 0.4989,
+          "p_top5": 0.7418,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "volodymyr",
+        "number": 2,
+        "name": "VOLODYMYR",
+        "odds": 3.2,
+        "p_win": 0.27843676188502825,
+        "p_top3": 0.57505,
+        "p_top5": 0.80685,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "it-s-milanna",
+        "number": 6,
+        "name": "IT'S MILANNA",
+        "odds": 4.3,
+        "p_win": 0.20211141822341355,
+        "p_top3": 0.4989,
+        "p_top5": 0.7418,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "serial-winner",
+        "number": 1,
+        "name": "SERIAL WINNER",
+        "odds": 6.0,
+        "p_win": 0.14083522603378582,
+        "p_top3": 0.40475,
+        "p_top5": 0.66485,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "jolly-swagman",
+        "number": 7,
+        "name": "JOLLY SWAGMAN",
+        "odds": 6.9,
+        "p_win": 0.1210310014625296,
+        "p_top3": 0.382,
+        "p_top5": 0.6413,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "mieux-qu-avant",
+        "number": 4,
+        "name": "MIEUX QU'AVANT",
+        "odds": 8.0,
+        "p_win": 0.10309562196687926,
+        "p_top3": 0.35215,
+        "p_top5": 0.5995,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "volodymyr",
+            "number": 2,
+            "name": "VOLODYMYR",
+            "odds": 3.2,
+            "p_win": 0.27843676188502825,
+            "p_top3": 0.57505,
+            "p_top5": 0.80685,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "it-s-milanna",
+            "number": 6,
+            "name": "IT'S MILANNA",
+            "odds": 4.3,
+            "p_win": 0.20211141822341355,
+            "p_top3": 0.4989,
+            "p_top5": 0.7418,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "volodymyr",
+            "number": 2,
+            "name": "VOLODYMYR",
+            "odds": 3.2,
+            "p_win": 0.27843676188502825,
+            "p_top3": 0.57505,
+            "p_top5": 0.80685,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "it-s-milanna",
+            "number": 6,
+            "name": "IT'S MILANNA",
+            "odds": 4.3,
+            "p_win": 0.20211141822341355,
+            "p_top3": 0.4989,
+            "p_top5": 0.7418,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "IT'S MILANNA",
+      "horse_id": "it-s-milanna"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "JOLLY SWAGMAN",
+      "horse_id": "jolly-swagman"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "SERIAL WINNER",
+      "horse_id": "serial-winner"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "VOLODYMYR",
+      "horse_id": "volodymyr"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "BIG TWIX",
+      "horse_id": "big-twix"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "MIEUX QU'AVANT",
+      "horse_id": "mieux-qu-avant"
+    },
+    {
+      "rang": 7,
+      "numero": 10,
+      "cheval": "MONNAIE COURANTE",
+      "horse_id": "monnaie-courante"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "MARBEUF",
+      "horse_id": "marbeuf"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "IT'S MILANNA",
+      "score": 7.2866
+    },
+    {
+      "numero": 7,
+      "cheval": "JOLLY SWAGMAN",
+      "score": 5.2565
+    },
+    {
+      "numero": 1,
+      "cheval": "SERIAL WINNER",
+      "score": 4.8937
+    },
+    {
+      "numero": 2,
+      "cheval": "VOLODYMYR",
+      "score": 4.8563
+    },
+    {
+      "numero": 3,
+      "cheval": "BIG TWIX",
+      "score": 4.7797
+    },
+    {
+      "numero": 4,
+      "cheval": "MIEUX QU'AVANT",
+      "score": 4.7657
+    },
+    {
+      "numero": 10,
+      "cheval": "MONNAIE COURANTE",
+      "score": 3.639
+    },
+    {
+      "numero": 5,
+      "cheval": "MARBEUF",
+      "score": 3.3641
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.8554,
+      "entropie_norm": 0.8785,
+      "p_favori": 0.2784,
+      "ratio_1_2": 1.3776
+    },
+    "p_gagnant_dans_selection": 0.8431,
+    "nb_attendu_dans_top5": 3.454,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9971,
+      "3": 0.9113,
+      "4": 0.4871,
+      "5": 0.0588
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-10T11:15:19+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "91 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "VOLODYMYR",
+        "cote": 3.2,
+        "p_gagne": 0.2784,
+        "p_top3": 0.575,
+        "p_top5": 0.8068,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "IT'S MILANNA",
+        "cote": 4.3,
+        "p_gagne": 0.2021,
+        "p_top3": 0.4989,
+        "p_top5": 0.7418,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "SERIAL WINNER",
+        "cote": 6.0,
+        "p_gagne": 0.1408,
+        "p_top3": 0.4047,
+        "p_top5": 0.6649,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 7,
+        "cheval": "JOLLY SWAGMAN",
+        "cote": 6.9,
+        "p_gagne": 0.121,
+        "p_top3": 0.382,
+        "p_top5": 0.6413,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "MIEUX QU'AVANT",
+        "cote": 8.0,
+        "p_gagne": 0.1031,
+        "p_top3": 0.3522,
+        "p_top5": 0.5995,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R2C6",
+  "stored_at": "2026-12-10T11:28:17.584284+00:00"
+}
