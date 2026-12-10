@@ -1,0 +1,993 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261209-san-isidro-r7c10",
+  "date": "2026-12-09",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-09",
+    "start_time": "2026-12-09T21:45:00+00:00",
+    "race_number": 10,
+    "name": "AKI MIRAME",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 4379.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T00:14:06.296027+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sala-de-armas",
+        "name": "SALA DE ARMAS",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "counting-stars",
+        "name": "COUNTING STARS",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dulce-demanda",
+        "name": "DULCE DEMANDA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "leucotea",
+        "name": "LEUCOTEA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "la-dormilona",
+        "name": "LA DORMILONA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nina-regi",
+        "name": "NINA REGI",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "express-beach",
+        "name": "EXPRESS BEACH",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "plancina",
+        "name": "PLANCINA",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "dulce-demanda",
+      "nina-regi"
+    ],
+    "warnings": [
+      "SALA DE ARMAS (sala-de-armas) : aucune cote récente disponible",
+      "COUNTING STARS (counting-stars) : aucune cote récente disponible",
+      "DULCE DEMANDA (dulce-demanda) : aucune cote récente disponible",
+      "LEUCOTEA (leucotea) : aucune cote récente disponible",
+      "LA DORMILONA (la-dormilona) : aucune cote récente disponible",
+      "NINA REGI (nina-regi) : aucune cote récente disponible",
+      "EXPRESS BEACH (express-beach) : aucune cote récente disponible",
+      "PLANCINA (plancina) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "sala-de-armas",
+      "counting-stars",
+      "leucotea",
+      "la-dormilona",
+      "express-beach",
+      "plancina"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "la-dormilona",
+        "name": "LA DORMILONA",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.11851839483084,
+          "forme": 5.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5264,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "leucotea",
+        "name": "LEUCOTEA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.51469469166146,
+          "forme": 6.940677966101695,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.7021,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sala-de-armas",
+        "name": "SALA DE ARMAS",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.878523694158455,
+          "forme": 4.47457627118644,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8208,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "express-beach",
+        "name": "EXPRESS BEACH",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.1582685395323065,
+          "forme": 4.779661016949152,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5517,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "plancina",
+        "name": "PLANCINA",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.851851851851851,
+          "forme": 1.3559322033898304,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4336,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "counting-stars",
+        "name": "COUNTING STARS",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.75704157719594,
+          "forme": 0.847457627118644,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1568,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "la-dormilona",
+      "leucotea",
+      "sala-de-armas",
+      "express-beach",
+      "plancina",
+      "counting-stars"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sala-de-armas": {
+          "horse_id": "sala-de-armas",
+          "name": "SALA DE ARMAS",
+          "p_win": 0.1499,
+          "p_top3": 0.51176,
+          "p_top5": 0.89244,
+          "expected_position": 3.4128,
+          "position_distribution": {
+            "1": 0.1499,
+            "2": 0.16942,
+            "3": 0.19244,
+            "4": 0.20202,
+            "5": 0.17866,
+            "6": 0.10756
+          }
+        },
+        "counting-stars": {
+          "horse_id": "counting-stars",
+          "name": "COUNTING STARS",
+          "p_win": 0.06492,
+          "p_top3": 0.2489,
+          "p_top5": 0.62016,
+          "expected_position": 4.5263,
+          "position_distribution": {
+            "1": 0.06492,
+            "2": 0.07886,
+            "3": 0.10512,
+            "4": 0.14704,
+            "5": 0.22422,
+            "6": 0.37984
+          }
+        },
+        "leucotea": {
+          "horse_id": "leucotea",
+          "name": "LEUCOTEA",
+          "p_win": 0.23102,
+          "p_top3": 0.68084,
+          "p_top5": 0.95756,
+          "expected_position": 2.8141,
+          "position_distribution": {
+            "1": 0.23102,
+            "2": 0.23422,
+            "3": 0.2156,
+            "4": 0.17038,
+            "5": 0.10634,
+            "6": 0.04244
+          }
+        },
+        "la-dormilona": {
+          "horse_id": "la-dormilona",
+          "name": "LA DORMILONA",
+          "p_win": 0.3503,
+          "p_top3": 0.81128,
+          "p_top5": 0.9851,
+          "expected_position": 2.3015,
+          "position_distribution": {
+            "1": 0.3503,
+            "2": 0.2719,
+            "3": 0.18908,
+            "4": 0.11838,
+            "5": 0.05544,
+            "6": 0.0149
+          }
+        },
+        "express-beach": {
+          "horse_id": "express-beach",
+          "name": "EXPRESS BEACH",
+          "p_win": 0.12958,
+          "p_top3": 0.46054,
+          "p_top5": 0.86428,
+          "expected_position": 3.5982,
+          "position_distribution": {
+            "1": 0.12958,
+            "2": 0.1528,
+            "3": 0.17816,
+            "4": 0.20444,
+            "5": 0.1993,
+            "6": 0.13572
+          }
+        },
+        "plancina": {
+          "horse_id": "plancina",
+          "name": "PLANCINA",
+          "p_win": 0.07428,
+          "p_top3": 0.28668,
+          "p_top5": 0.68046,
+          "expected_position": 4.3471,
+          "position_distribution": {
+            "1": 0.07428,
+            "2": 0.0928,
+            "3": 0.1196,
+            "4": 0.15774,
+            "5": 0.23604,
+            "6": 0.31954
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "la-dormilona",
+          "leucotea",
+          "sala-de-armas"
+        ],
+        "23": [
+          "la-dormilona",
+          "leucotea",
+          "sala-de-armas"
+        ],
+        "37": [
+          "la-dormilona",
+          "leucotea",
+          "sala-de-armas"
+        ],
+        "51": [
+          "la-dormilona",
+          "leucotea",
+          "sala-de-armas"
+        ],
+        "73": [
+          "la-dormilona",
+          "leucotea",
+          "sala-de-armas"
+        ]
+      },
+      "reference_top": [
+        "la-dormilona",
+        "leucotea",
+        "sala-de-armas"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "la-dormilona": 10.0,
+        "leucotea": 5.0,
+        "sala-de-armas": 0.0
+      },
+      "order": [
+        "la-dormilona",
+        "leucotea",
+        "sala-de-armas"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "la-dormilona": 5.0,
+        "leucotea": 4.0,
+        "sala-de-armas": 3.0,
+        "express-beach": 2.0,
+        "plancina": 1.0,
+        "counting-stars": 0.0
+      },
+      "order": [
+        "la-dormilona",
+        "leucotea",
+        "sala-de-armas",
+        "express-beach",
+        "plancina",
+        "counting-stars"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "la-dormilona",
+        "leucotea",
+        "sala-de-armas",
+        "express-beach",
+        "plancina",
+        "counting-stars"
+      ],
+      "copeland": {
+        "la-dormilona": 5.0,
+        "leucotea": 3.0,
+        "sala-de-armas": 1.0,
+        "express-beach": -1.0,
+        "plancina": -3.0,
+        "counting-stars": -5.0
+      },
+      "normalized": {
+        "la-dormilona": 1.0,
+        "leucotea": 0.8,
+        "sala-de-armas": 0.6,
+        "express-beach": 0.4,
+        "plancina": 0.2,
+        "counting-stars": 0.0
+      },
+      "mean_rank": {
+        "la-dormilona": 0.0,
+        "leucotea": 1.0,
+        "sala-de-armas": 2.0,
+        "express-beach": 3.0,
+        "plancina": 4.0,
+        "counting-stars": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sala-de-armas",
+        "name": "SALA DE ARMAS",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "counting-stars",
+        "name": "COUNTING STARS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "leucotea",
+        "name": "LEUCOTEA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-dormilona",
+        "name": "LA DORMILONA",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "express-beach",
+        "name": "EXPRESS BEACH",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "plancina",
+        "name": "PLANCINA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "la-dormilona"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "sala-de-armas",
+          "plancina",
+          "leucotea",
+          "counting-stars",
+          "la-dormilona",
+          "express-beach"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T00:10:22.214792+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "la-dormilona",
+      "leucotea",
+      "sala-de-armas",
+      "express-beach",
+      "plancina"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.236,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 4.1212,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · SALA DE ARMAS : odds",
+      "n°1 · SALA DE ARMAS : aptitude",
+      "n°2 · COUNTING STARS : odds",
+      "n°2 · COUNTING STARS : aptitude",
+      "n°4 · LEUCOTEA : odds",
+      "n°4 · LEUCOTEA : aptitude",
+      "n°5 · LA DORMILONA : odds",
+      "n°5 · LA DORMILONA : aptitude",
+      "n°7 · EXPRESS BEACH : odds",
+      "n°7 · EXPRESS BEACH : aptitude",
+      "n°8 · PLANCINA : odds",
+      "n°8 · PLANCINA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.82 (saturé à 2.0) → 4.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-09T21:45:00+00:00",
+    "betting_close": "2026-12-09T21:35:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T00:14:06.317471+00:00",
+    "minutes_late": 159.11,
+    "minutes_to_close": -159.11,
+    "schedule": {
+      "start_ouagadougou": "2026-12-09T21:45:00+00:00",
+      "start_paris": "2026-12-09T22:45:00+01:00",
+      "close_lonab": "2026-12-09T21:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "LA DORMILONA",
+      "horse_id": "la-dormilona"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "LEUCOTEA",
+      "horse_id": "leucotea"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "SALA DE ARMAS",
+      "horse_id": "sala-de-armas"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "EXPRESS BEACH",
+      "horse_id": "express-beach"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "PLANCINA",
+      "horse_id": "plancina"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "COUNTING STARS",
+      "horse_id": "counting-stars"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "LA DORMILONA",
+      "score": 7.5264
+    },
+    {
+      "numero": 4,
+      "cheval": "LEUCOTEA",
+      "score": 6.7021
+    },
+    {
+      "numero": 1,
+      "cheval": "SALA DE ARMAS",
+      "score": 5.8208
+    },
+    {
+      "numero": 7,
+      "cheval": "EXPRESS BEACH",
+      "score": 5.5517
+    },
+    {
+      "numero": 8,
+      "cheval": "PLANCINA",
+      "score": 4.4336
+    },
+    {
+      "numero": 2,
+      "cheval": "COUNTING STARS",
+      "score": 4.1568
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-09:R7C10",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T00:14:06.318744+00:00"
+}
