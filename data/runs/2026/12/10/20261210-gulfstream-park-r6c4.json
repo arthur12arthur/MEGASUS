@@ -1,0 +1,876 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-gulfstream-park-r6c4",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T18:53:00+00:00",
+    "race_number": 4,
+    "name": "MAIDEN CLAIMING 1200",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 24045.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T19:39:24.642631+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "everymomentmatters",
+        "name": "EVERYMOMENTMATTERS",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cryptic-thunder",
+        "name": "CRYPTIC THUNDER",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kim-win-win",
+        "name": "KIM WIN WIN",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "solitary-passion",
+        "name": "SOLITARY PASSION",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "higher-self",
+        "name": "HIGHER SELF",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "memory-of-my-life",
+        "name": "MEMORY OF MY LIFE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "memory-of-my-life"
+    ],
+    "warnings": [
+      "EVERYMOMENTMATTERS (everymomentmatters) : aucune cote récente disponible",
+      "CRYPTIC THUNDER (cryptic-thunder) : aucune cote récente disponible",
+      "KIM WIN WIN (kim-win-win) : aucune cote récente disponible",
+      "SOLITARY PASSION (solitary-passion) : aucune cote récente disponible",
+      "HIGHER SELF (higher-self) : aucune cote récente disponible",
+      "MEMORY OF MY LIFE (memory-of-my-life) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "everymomentmatters",
+      "cryptic-thunder",
+      "kim-win-win",
+      "solitary-passion",
+      "higher-self"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "cryptic-thunder",
+        "name": "CRYPTIC THUNDER",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.989822283583052,
+          "forme": 7.333333333333333,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.021,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "everymomentmatters",
+        "name": "EVERYMOMENTMATTERS",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.881355932203389,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9478,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "solitary-passion",
+        "name": "SOLITARY PASSION",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.437022047342726,
+          "forme": 2.955223880597015,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.785,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "higher-self",
+        "name": "HIGHER SELF",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.387587527126421,
+          "forme": 2.9850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.7705,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kim-win-win",
+        "name": "KIM WIN WIN",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.856099729802348,
+          "forme": 2.2222222222222223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.1372,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "cryptic-thunder",
+      "everymomentmatters",
+      "higher-self",
+      "solitary-passion",
+      "kim-win-win"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "everymomentmatters": {
+          "horse_id": "everymomentmatters",
+          "name": "EVERYMOMENTMATTERS",
+          "p_win": 0.23554,
+          "p_top3": 0.73052,
+          "p_top5": 1.0,
+          "expected_position": 2.6338,
+          "position_distribution": {
+            "1": 0.23554,
+            "2": 0.25834,
+            "3": 0.23664,
+            "4": 0.17576,
+            "5": 0.09372
+          }
+        },
+        "cryptic-thunder": {
+          "horse_id": "cryptic-thunder",
+          "name": "CRYPTIC THUNDER",
+          "p_win": 0.40348,
+          "p_top3": 0.87794,
+          "p_top5": 1.0,
+          "expected_position": 2.053,
+          "position_distribution": {
+            "1": 0.40348,
+            "2": 0.2918,
+            "3": 0.18266,
+            "4": 0.0924,
+            "5": 0.02966
+          }
+        },
+        "kim-win-win": {
+          "horse_id": "kim-win-win",
+          "name": "KIM WIN WIN",
+          "p_win": 0.09586,
+          "p_top3": 0.3847,
+          "p_top5": 1.0,
+          "expected_position": 3.6832,
+          "position_distribution": {
+            "1": 0.09586,
+            "2": 0.12126,
+            "3": 0.16758,
+            "4": 0.2344,
+            "5": 0.3809
+          }
+        },
+        "solitary-passion": {
+          "horse_id": "solitary-passion",
+          "name": "SOLITARY PASSION",
+          "p_win": 0.13262,
+          "p_top3": 0.50256,
+          "p_top5": 1.0,
+          "expected_position": 3.3158,
+          "position_distribution": {
+            "1": 0.13262,
+            "2": 0.16414,
+            "3": 0.2058,
+            "4": 0.24968,
+            "5": 0.24776
+          }
+        },
+        "higher-self": {
+          "horse_id": "higher-self",
+          "name": "HIGHER SELF",
+          "p_win": 0.1325,
+          "p_top3": 0.50428,
+          "p_top5": 1.0,
+          "expected_position": 3.3142,
+          "position_distribution": {
+            "1": 0.1325,
+            "2": 0.16446,
+            "3": 0.20732,
+            "4": 0.24776,
+            "5": 0.24796
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "cryptic-thunder",
+          "everymomentmatters",
+          "solitary-passion"
+        ],
+        "23": [
+          "cryptic-thunder",
+          "everymomentmatters",
+          "higher-self"
+        ],
+        "37": [
+          "cryptic-thunder",
+          "everymomentmatters",
+          "solitary-passion"
+        ],
+        "51": [
+          "cryptic-thunder",
+          "everymomentmatters",
+          "solitary-passion"
+        ],
+        "73": [
+          "cryptic-thunder",
+          "everymomentmatters",
+          "solitary-passion"
+        ]
+      },
+      "reference_top": [
+        "cryptic-thunder",
+        "everymomentmatters",
+        "solitary-passion"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "cryptic-thunder": 10.0,
+        "everymomentmatters": 5.0,
+        "solitary-passion": 0.0,
+        "higher-self": 0.0
+      },
+      "order": [
+        "cryptic-thunder",
+        "everymomentmatters",
+        "higher-self",
+        "solitary-passion"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "cryptic-thunder": 4.0,
+        "everymomentmatters": 3.0,
+        "solitary-passion": 2.0,
+        "higher-self": 1.0,
+        "kim-win-win": 0.0
+      },
+      "order": [
+        "cryptic-thunder",
+        "everymomentmatters",
+        "solitary-passion",
+        "higher-self",
+        "kim-win-win"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "cryptic-thunder",
+        "everymomentmatters",
+        "higher-self",
+        "solitary-passion",
+        "kim-win-win"
+      ],
+      "copeland": {
+        "cryptic-thunder": 4.0,
+        "everymomentmatters": 2.0,
+        "higher-self": 0.0,
+        "solitary-passion": -2.0,
+        "kim-win-win": -4.0
+      },
+      "normalized": {
+        "cryptic-thunder": 1.0,
+        "everymomentmatters": 0.75,
+        "higher-self": 0.5,
+        "solitary-passion": 0.25,
+        "kim-win-win": 0.0
+      },
+      "mean_rank": {
+        "cryptic-thunder": 0.0,
+        "everymomentmatters": 1.0,
+        "higher-self": 2.3333,
+        "solitary-passion": 2.6667,
+        "kim-win-win": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "everymomentmatters",
+        "name": "EVERYMOMENTMATTERS",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cryptic-thunder",
+        "name": "CRYPTIC THUNDER",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kim-win-win",
+        "name": "KIM WIN WIN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "solitary-passion",
+        "name": "SOLITARY PASSION",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "higher-self",
+        "name": "HIGHER SELF",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "cryptic-thunder",
+          "everymomentmatters",
+          "kim-win-win",
+          "higher-self",
+          "solitary-passion"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:36:59.565070+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "cryptic-thunder",
+      "everymomentmatters",
+      "higher-self",
+      "solitary-passion",
+      "kim-win-win"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.11,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 5.3659,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · EVERYMOMENTMATTERS : odds",
+      "n°1 · EVERYMOMENTMATTERS : aptitude",
+      "n°2 · CRYPTIC THUNDER : odds",
+      "n°2 · CRYPTIC THUNDER : aptitude",
+      "n°3 · KIM WIN WIN : odds",
+      "n°3 · KIM WIN WIN : aptitude",
+      "n°4 · SOLITARY PASSION : odds",
+      "n°4 · SOLITARY PASSION : aptitude",
+      "n°5 · HIGHER SELF : odds",
+      "n°5 · HIGHER SELF : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.07 (saturé à 2.0) → 5.4/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (10 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-10T18:53:00+00:00",
+    "betting_close": "2026-12-10T18:43:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T19:39:24.666562+00:00",
+    "minutes_late": 56.41,
+    "minutes_to_close": -56.41,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T18:53:00+00:00",
+      "start_paris": "2026-12-10T19:53:00+01:00",
+      "close_lonab": "2026-12-10T18:43:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "CRYPTIC THUNDER",
+      "horse_id": "cryptic-thunder"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "EVERYMOMENTMATTERS",
+      "horse_id": "everymomentmatters"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "HIGHER SELF",
+      "horse_id": "higher-self"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "SOLITARY PASSION",
+      "horse_id": "solitary-passion"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "KIM WIN WIN",
+      "horse_id": "kim-win-win"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "CRYPTIC THUNDER",
+      "score": 6.021
+    },
+    {
+      "numero": 1,
+      "cheval": "EVERYMOMENTMATTERS",
+      "score": 4.9478
+    },
+    {
+      "numero": 4,
+      "cheval": "SOLITARY PASSION",
+      "score": 3.785
+    },
+    {
+      "numero": 5,
+      "cheval": "HIGHER SELF",
+      "score": 3.7705
+    },
+    {
+      "numero": 3,
+      "cheval": "KIM WIN WIN",
+      "score": 3.1372
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R6C4",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T19:39:24.667995+00:00"
+}
