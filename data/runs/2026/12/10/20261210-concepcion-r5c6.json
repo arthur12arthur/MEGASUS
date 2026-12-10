@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-concepcion-r5c6",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "CONCEPCION",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T20:15:00+00:00",
+    "race_number": 6,
+    "name": "ZAGORA",
+    "distance_m": 1100,
+    "terrain": null,
+    "prize": 1667.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T19:57:11.828322+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "es-brava-la-chica",
+        "name": "ES BRAVA LA CHICA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pampa-bella",
+        "name": "PAMPA BELLA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nina-guerrera",
+        "name": "NINA GUERRERA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "senora-ana",
+        "name": "SENORA ANA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mary-luz",
+        "name": "MARY LUZ",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "bluma",
+        "name": "BLUMA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "manhattan-blonde",
+        "name": "MANHATTAN BLONDE",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "chimichurri",
+        "name": "CHIMICHURRI",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "mary-luz"
+    ],
+    "warnings": [
+      "ES BRAVA LA CHICA (es-brava-la-chica) : aucune cote récente disponible",
+      "PAMPA BELLA (pampa-bella) : aucune cote récente disponible",
+      "NINA GUERRERA (nina-guerrera) : aucune cote récente disponible",
+      "SENORA ANA (senora-ana) : aucune cote récente disponible",
+      "MARY LUZ (mary-luz) : aucune cote récente disponible",
+      "BLUMA (bluma) : aucune cote récente disponible",
+      "MANHATTAN BLONDE (manhattan-blonde) : aucune cote récente disponible",
+      "CHIMICHURRI (chimichurri) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "es-brava-la-chica",
+      "pampa-bella",
+      "nina-guerrera",
+      "senora-ana",
+      "bluma",
+      "manhattan-blonde",
+      "chimichurri"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "es-brava-la-chica",
+        "name": "ES BRAVA LA CHICA",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.709783678728704,
+          "forme": 5.040816326530612,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8554,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "chimichurri",
+        "name": "CHIMICHURRI",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.408163265306122,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7396,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pampa-bella",
+        "name": "PAMPA BELLA",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.7316075733547445,
+          "forme": 4.653061224489796,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.697,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bluma",
+        "name": "BLUMA",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.383812807019239,
+          "forme": 3.877551020408163,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1611,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "manhattan-blonde",
+        "name": "MANHATTAN BLONDE",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.2978124849892385,
+          "forme": 3.9387755102040813,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1398,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nina-guerrera",
+        "name": "NINA GUERRERA",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.8163265306122448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.3592,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "senora-ana",
+        "name": "SENORA ANA",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "es-brava-la-chica",
+      "chimichurri",
+      "pampa-bella",
+      "bluma",
+      "manhattan-blonde",
+      "nina-guerrera",
+      "senora-ana"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "es-brava-la-chica": {
+          "horse_id": "es-brava-la-chica",
+          "name": "ES BRAVA LA CHICA",
+          "p_win": 0.22232,
+          "p_top3": 0.63206,
+          "p_top5": 0.94138,
+          "expected_position": 2.9741,
+          "position_distribution": {
+            "1": 0.22232,
+            "2": 0.21212,
+            "3": 0.19762,
+            "4": 0.17144,
+            "5": 0.13788,
+            "6": 0.05082,
+            "7": 0.0078
+          }
+        },
+        "pampa-bella": {
+          "horse_id": "pampa-bella",
+          "name": "PAMPA BELLA",
+          "p_win": 0.20916,
+          "p_top3": 0.6,
+          "p_top5": 0.93322,
+          "expected_position": 3.0758,
+          "position_distribution": {
+            "1": 0.20916,
+            "2": 0.19884,
+            "3": 0.192,
+            "4": 0.18314,
+            "5": 0.15008,
+            "6": 0.05746,
+            "7": 0.00932
+          }
+        },
+        "nina-guerrera": {
+          "horse_id": "nina-guerrera",
+          "name": "NINA GUERRERA",
+          "p_win": 0.02412,
+          "p_top3": 0.08988,
+          "p_top5": 0.22672,
+          "expected_position": 5.8886,
+          "position_distribution": {
+            "1": 0.02412,
+            "2": 0.02838,
+            "3": 0.03738,
+            "4": 0.05154,
+            "5": 0.0853,
+            "6": 0.35008,
+            "7": 0.4232
+          }
+        },
+        "senora-ana": {
+          "horse_id": "senora-ana",
+          "name": "SENORA ANA",
+          "p_win": 0.01958,
+          "p_top3": 0.07348,
+          "p_top5": 0.18848,
+          "expected_position": 6.0729,
+          "position_distribution": {
+            "1": 0.01958,
+            "2": 0.02304,
+            "3": 0.03086,
+            "4": 0.04392,
+            "5": 0.07108,
+            "6": 0.29706,
+            "7": 0.51446
+          }
+        },
+        "bluma": {
+          "horse_id": "bluma",
+          "name": "BLUMA",
+          "p_win": 0.15332,
+          "p_top3": 0.50032,
+          "p_top5": 0.88772,
+          "expected_position": 3.4637,
+          "position_distribution": {
+            "1": 0.15332,
+            "2": 0.17278,
+            "3": 0.17422,
+            "4": 0.18696,
+            "5": 0.20044,
+            "6": 0.09382,
+            "7": 0.01846
+          }
+        },
+        "manhattan-blonde": {
+          "horse_id": "manhattan-blonde",
+          "name": "MANHATTAN BLONDE",
+          "p_win": 0.15812,
+          "p_top3": 0.49578,
+          "p_top5": 0.8876,
+          "expected_position": 3.4774,
+          "position_distribution": {
+            "1": 0.15812,
+            "2": 0.1617,
+            "3": 0.17596,
+            "4": 0.18346,
+            "5": 0.20836,
+            "6": 0.09446,
+            "7": 0.01794
+          }
+        },
+        "chimichurri": {
+          "horse_id": "chimichurri",
+          "name": "CHIMICHURRI",
+          "p_win": 0.21338,
+          "p_top3": 0.60848,
+          "p_top5": 0.93488,
+          "expected_position": 3.0475,
+          "position_distribution": {
+            "1": 0.21338,
+            "2": 0.20314,
+            "3": 0.19196,
+            "4": 0.17954,
+            "5": 0.14686,
+            "6": 0.0563,
+            "7": 0.00882
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "es-brava-la-chica",
+          "chimichurri",
+          "pampa-bella"
+        ],
+        "23": [
+          "es-brava-la-chica",
+          "chimichurri",
+          "pampa-bella"
+        ],
+        "37": [
+          "es-brava-la-chica",
+          "chimichurri",
+          "pampa-bella"
+        ],
+        "51": [
+          "es-brava-la-chica",
+          "chimichurri",
+          "pampa-bella"
+        ],
+        "73": [
+          "es-brava-la-chica",
+          "chimichurri",
+          "pampa-bella"
+        ]
+      },
+      "reference_top": [
+        "chimichurri",
+        "es-brava-la-chica",
+        "pampa-bella"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "es-brava-la-chica": 10.0,
+        "chimichurri": 5.0,
+        "pampa-bella": 0.0
+      },
+      "order": [
+        "es-brava-la-chica",
+        "chimichurri",
+        "pampa-bella"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "es-brava-la-chica": 6.0,
+        "chimichurri": 5.0,
+        "pampa-bella": 4.0,
+        "bluma": 3.0,
+        "manhattan-blonde": 2.0,
+        "nina-guerrera": 1.0,
+        "senora-ana": 0.0
+      },
+      "order": [
+        "es-brava-la-chica",
+        "chimichurri",
+        "pampa-bella",
+        "bluma",
+        "manhattan-blonde",
+        "nina-guerrera",
+        "senora-ana"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "es-brava-la-chica",
+        "chimichurri",
+        "pampa-bella",
+        "bluma",
+        "manhattan-blonde",
+        "nina-guerrera",
+        "senora-ana"
+      ],
+      "copeland": {
+        "es-brava-la-chica": 6.0,
+        "chimichurri": 4.0,
+        "pampa-bella": 2.0,
+        "bluma": 0.0,
+        "manhattan-blonde": -2.0,
+        "nina-guerrera": -4.0,
+        "senora-ana": -6.0
+      },
+      "normalized": {
+        "es-brava-la-chica": 1.0,
+        "chimichurri": 0.8333,
+        "pampa-bella": 0.6667,
+        "bluma": 0.5,
+        "manhattan-blonde": 0.3333,
+        "nina-guerrera": 0.1667,
+        "senora-ana": 0.0
+      },
+      "mean_rank": {
+        "es-brava-la-chica": 0.0,
+        "chimichurri": 1.0,
+        "pampa-bella": 2.0,
+        "bluma": 3.0,
+        "manhattan-blonde": 4.0,
+        "nina-guerrera": 5.0,
+        "senora-ana": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "es-brava-la-chica",
+        "name": "ES BRAVA LA CHICA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pampa-bella",
+        "name": "PAMPA BELLA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nina-guerrera",
+        "name": "NINA GUERRERA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "senora-ana",
+        "name": "SENORA ANA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bluma",
+        "name": "BLUMA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "manhattan-blonde",
+        "name": "MANHATTAN BLONDE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "chimichurri",
+        "name": "CHIMICHURRI",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "chimichurri"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "chimichurri",
+          "pampa-bella",
+          "manhattan-blonde",
+          "es-brava-la-chica",
+          "nina-guerrera",
+          "senora-ana",
+          "bluma"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:54:47.310522+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "es-brava-la-chica",
+      "chimichurri",
+      "pampa-bella",
+      "bluma",
+      "manhattan-blonde"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.174,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.5792,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · ES BRAVA LA CHICA : odds",
+      "n°1 · ES BRAVA LA CHICA : aptitude",
+      "n°2 · PAMPA BELLA : odds",
+      "n°2 · PAMPA BELLA : aptitude",
+      "n°3 · NINA GUERRERA : odds",
+      "n°3 · NINA GUERRERA : aptitude",
+      "n°4 · SENORA ANA : odds",
+      "n°4 · SENORA ANA : aptitude",
+      "n°6 · BLUMA : odds",
+      "n°6 · BLUMA : aptitude",
+      "n°7 · MANHATTAN BLONDE : odds",
+      "n°7 · MANHATTAN BLONDE : aptitude",
+      "n°8 · CHIMICHURRI : odds",
+      "n°8 · CHIMICHURRI : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.12 (saturé à 2.0) → 0.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-10T20:15:00+00:00",
+    "betting_close": "2026-12-10T20:05:00+00:00",
+    "race_started": false,
+    "now": "2026-12-10T19:57:11.856655+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 7.8,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T20:15:00+00:00",
+      "start_paris": "2026-12-10T21:15:00+01:00",
+      "close_lonab": "2026-12-10T20:05:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "ES BRAVA LA CHICA",
+      "horse_id": "es-brava-la-chica"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "CHIMICHURRI",
+      "horse_id": "chimichurri"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "PAMPA BELLA",
+      "horse_id": "pampa-bella"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "BLUMA",
+      "horse_id": "bluma"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "MANHATTAN BLONDE",
+      "horse_id": "manhattan-blonde"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "NINA GUERRERA",
+      "horse_id": "nina-guerrera"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "SENORA ANA",
+      "horse_id": "senora-ana"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "ES BRAVA LA CHICA",
+      "score": 4.8554
+    },
+    {
+      "numero": 8,
+      "cheval": "CHIMICHURRI",
+      "score": 4.7396
+    },
+    {
+      "numero": 2,
+      "cheval": "PAMPA BELLA",
+      "score": 4.697
+    },
+    {
+      "numero": 6,
+      "cheval": "BLUMA",
+      "score": 4.1611
+    },
+    {
+      "numero": 7,
+      "cheval": "MANHATTAN BLONDE",
+      "score": 4.1398
+    },
+    {
+      "numero": 3,
+      "cheval": "NINA GUERRERA",
+      "score": 0.3592
+    },
+    {
+      "numero": 4,
+      "cheval": "SENORA ANA",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R5C6",
+  "stored_at": "2026-12-10T19:57:11.858138+00:00"
+}
