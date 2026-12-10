@@ -1,0 +1,978 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-gulfstream-park-r6c7",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T20:23:00+00:00",
+    "race_number": 7,
+    "name": "CLAIMING 1200",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 30777.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T19:59:43.119196+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "bodacious-queen",
+        "name": "BODACIOUS QUEEN",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "brenna",
+        "name": "BRENNA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "miss-magical",
+        "name": "MISS MAGICAL",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "noon-time-tide",
+        "name": "NOON TIME TIDE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ubique",
+        "name": "UBIQUE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "warm-up-the-bus",
+        "name": "WARM UP THE BUS",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fully-entitled",
+        "name": "FULLY ENTITLED",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "fully-entitled"
+    ],
+    "warnings": [
+      "BODACIOUS QUEEN (bodacious-queen) : aucune cote récente disponible",
+      "BRENNA (brenna) : aucune cote récente disponible",
+      "MISS MAGICAL (miss-magical) : aucune cote récente disponible",
+      "NOON TIME TIDE (noon-time-tide) : aucune cote récente disponible",
+      "UBIQUE (ubique) : aucune cote récente disponible",
+      "WARM UP THE BUS (warm-up-the-bus) : aucune cote récente disponible",
+      "FULLY ENTITLED (fully-entitled) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "bodacious-queen",
+      "brenna",
+      "miss-magical",
+      "noon-time-tide",
+      "ubique",
+      "warm-up-the-bus"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "ubique",
+        "name": "UBIQUE",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.721726359092917,
+          "forme": 6.20408163265306,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.174,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-magical",
+        "name": "MISS MAGICAL",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.380952380952381,
+          "forme": 8.305970149253731,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.788,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "brenna",
+        "name": "BRENNA",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.974204265802989,
+          "forme": 6.567164179104477,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3551,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "warm-up-the-bus",
+        "name": "WARM UP THE BUS",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.43565951325567,
+          "forme": 6.641791044776118,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0864,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bodacious-queen",
+        "name": "BODACIOUS QUEEN",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.2464741600165805,
+          "forme": 6.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4598,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noon-time-tide",
+        "name": "NOON TIME TIDE",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.78341751329183,
+          "forme": 4.271186440677965,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.238,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "ubique",
+      "miss-magical",
+      "brenna",
+      "warm-up-the-bus",
+      "bodacious-queen",
+      "noon-time-tide"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "bodacious-queen": {
+          "horse_id": "bodacious-queen",
+          "name": "BODACIOUS QUEEN",
+          "p_win": 0.10934,
+          "p_top3": 0.36808,
+          "p_top5": 0.73478,
+          "expected_position": 4.0286,
+          "position_distribution": {
+            "1": 0.10934,
+            "2": 0.11984,
+            "3": 0.1389,
+            "4": 0.16196,
+            "5": 0.20474,
+            "6": 0.26522
+          }
+        },
+        "brenna": {
+          "horse_id": "brenna",
+          "name": "BRENNA",
+          "p_win": 0.17104,
+          "p_top3": 0.52886,
+          "p_top5": 0.87198,
+          "expected_position": 3.3718,
+          "position_distribution": {
+            "1": 0.17104,
+            "2": 0.17772,
+            "3": 0.1801,
+            "4": 0.17872,
+            "5": 0.1644,
+            "6": 0.12802
+          }
+        },
+        "miss-magical": {
+          "horse_id": "miss-magical",
+          "name": "MISS MAGICAL",
+          "p_win": 0.21194,
+          "p_top3": 0.60748,
+          "p_top5": 0.9172,
+          "expected_position": 3.0693,
+          "position_distribution": {
+            "1": 0.21194,
+            "2": 0.2036,
+            "3": 0.19194,
+            "4": 0.1711,
+            "5": 0.13862,
+            "6": 0.0828
+          }
+        },
+        "noon-time-tide": {
+          "horse_id": "noon-time-tide",
+          "name": "NOON TIME TIDE",
+          "p_win": 0.09712,
+          "p_top3": 0.33442,
+          "p_top5": 0.6924,
+          "expected_position": 4.1777,
+          "position_distribution": {
+            "1": 0.09712,
+            "2": 0.11004,
+            "3": 0.12726,
+            "4": 0.15682,
+            "5": 0.20116,
+            "6": 0.3076
+          }
+        },
+        "ubique": {
+          "horse_id": "ubique",
+          "name": "UBIQUE",
+          "p_win": 0.25852,
+          "p_top3": 0.68532,
+          "p_top5": 0.94546,
+          "expected_position": 2.7844,
+          "position_distribution": {
+            "1": 0.25852,
+            "2": 0.22952,
+            "3": 0.19728,
+            "4": 0.15298,
+            "5": 0.10716,
+            "6": 0.05454
+          }
+        },
+        "warm-up-the-bus": {
+          "horse_id": "warm-up-the-bus",
+          "name": "WARM UP THE BUS",
+          "p_win": 0.15204,
+          "p_top3": 0.47584,
+          "p_top5": 0.83818,
+          "expected_position": 3.5684,
+          "position_distribution": {
+            "1": 0.15204,
+            "2": 0.15928,
+            "3": 0.16452,
+            "4": 0.17842,
+            "5": 0.18392,
+            "6": 0.16182
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "ubique",
+          "miss-magical",
+          "brenna"
+        ],
+        "23": [
+          "ubique",
+          "miss-magical",
+          "brenna"
+        ],
+        "37": [
+          "ubique",
+          "miss-magical",
+          "brenna"
+        ],
+        "51": [
+          "ubique",
+          "miss-magical",
+          "brenna"
+        ],
+        "73": [
+          "ubique",
+          "miss-magical",
+          "brenna"
+        ]
+      },
+      "reference_top": [
+        "brenna",
+        "miss-magical",
+        "ubique"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "ubique": 10.0,
+        "miss-magical": 5.0,
+        "brenna": 0.0
+      },
+      "order": [
+        "ubique",
+        "miss-magical",
+        "brenna"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "ubique": 5.0,
+        "miss-magical": 4.0,
+        "brenna": 3.0,
+        "warm-up-the-bus": 2.0,
+        "bodacious-queen": 1.0,
+        "noon-time-tide": 0.0
+      },
+      "order": [
+        "ubique",
+        "miss-magical",
+        "brenna",
+        "warm-up-the-bus",
+        "bodacious-queen",
+        "noon-time-tide"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "ubique",
+        "miss-magical",
+        "brenna",
+        "warm-up-the-bus",
+        "bodacious-queen",
+        "noon-time-tide"
+      ],
+      "copeland": {
+        "ubique": 5.0,
+        "miss-magical": 3.0,
+        "brenna": 1.0,
+        "warm-up-the-bus": -1.0,
+        "bodacious-queen": -3.0,
+        "noon-time-tide": -5.0
+      },
+      "normalized": {
+        "ubique": 1.0,
+        "miss-magical": 0.8,
+        "brenna": 0.6,
+        "warm-up-the-bus": 0.4,
+        "bodacious-queen": 0.2,
+        "noon-time-tide": 0.0
+      },
+      "mean_rank": {
+        "ubique": 0.0,
+        "miss-magical": 1.0,
+        "brenna": 2.0,
+        "warm-up-the-bus": 3.0,
+        "bodacious-queen": 4.0,
+        "noon-time-tide": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "bodacious-queen",
+        "name": "BODACIOUS QUEEN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "brenna",
+        "name": "BRENNA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miss-magical",
+        "name": "MISS MAGICAL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noon-time-tide",
+        "name": "NOON TIME TIDE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ubique",
+        "name": "UBIQUE",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "warm-up-the-bus",
+        "name": "WARM UP THE BUS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "ubique"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ubique",
+          "miss-magical",
+          "brenna",
+          "warm-up-the-bus",
+          "bodacious-queen",
+          "noon-time-tide"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:57:19.203206+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "ubique",
+      "miss-magical",
+      "brenna",
+      "warm-up-the-bus",
+      "bodacious-queen"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.579,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.93,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · BODACIOUS QUEEN : odds",
+      "n°1 · BODACIOUS QUEEN : aptitude",
+      "n°2 · BRENNA : odds",
+      "n°2 · BRENNA : aptitude",
+      "n°3 · MISS MAGICAL : odds",
+      "n°3 · MISS MAGICAL : aptitude",
+      "n°4 · NOON TIME TIDE : odds",
+      "n°4 · NOON TIME TIDE : aptitude",
+      "n°5 · UBIQUE : odds",
+      "n°5 · UBIQUE : aptitude",
+      "n°6 · WARM UP THE BUS : odds",
+      "n°6 · WARM UP THE BUS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.39 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-10T20:23:00+00:00",
+    "betting_close": "2026-12-10T20:13:00+00:00",
+    "race_started": false,
+    "now": "2026-12-10T19:59:43.144966+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 13.28,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T20:23:00+00:00",
+      "start_paris": "2026-12-10T21:23:00+01:00",
+      "close_lonab": "2026-12-10T20:13:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "UBIQUE",
+      "horse_id": "ubique"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "MISS MAGICAL",
+      "horse_id": "miss-magical"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "BRENNA",
+      "horse_id": "brenna"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "WARM UP THE BUS",
+      "horse_id": "warm-up-the-bus"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "BODACIOUS QUEEN",
+      "horse_id": "bodacious-queen"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "NOON TIME TIDE",
+      "horse_id": "noon-time-tide"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "UBIQUE",
+      "score": 8.174
+    },
+    {
+      "numero": 3,
+      "cheval": "MISS MAGICAL",
+      "score": 7.788
+    },
+    {
+      "numero": 2,
+      "cheval": "BRENNA",
+      "score": 7.3551
+    },
+    {
+      "numero": 6,
+      "cheval": "WARM UP THE BUS",
+      "score": 7.0864
+    },
+    {
+      "numero": 1,
+      "cheval": "BODACIOUS QUEEN",
+      "score": 6.4598
+    },
+    {
+      "numero": 4,
+      "cheval": "NOON TIME TIDE",
+      "score": 6.238
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R6C7",
+  "stored_at": "2026-12-10T19:59:43.146377+00:00"
+}
