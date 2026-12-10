@@ -1,0 +1,1301 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-chantilly-r3c1",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T10:44:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DE LA ROUTE DU DUC D'ENGHIEN",
+    "distance_m": 1900,
+    "terrain": null,
+    "prize": 34800.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T11:26:24.065937+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "believer",
+        "name": "BELIEVER",
+        "number": 1,
+        "odds_pdf": 6.5,
+        "odds_latest": 5.6,
+        "delta": -0.13846153846153852,
+        "implied_shift": -0.02472527472527472,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "reach-the-sky",
+        "name": "REACH THE SKY",
+        "number": 2,
+        "odds_pdf": 1.8,
+        "odds_latest": 1.9,
+        "delta": 0.05555555555555548,
+        "implied_shift": 0.0292397660818714,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "principe",
+        "name": "PRINCIPE",
+        "number": 3,
+        "odds_pdf": 4.5,
+        "odds_latest": 4.2,
+        "delta": -0.06666666666666662,
+        "implied_shift": -0.015873015873015872,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sedano",
+        "name": "SEDANO",
+        "number": 4,
+        "odds_pdf": 14.0,
+        "odds_latest": 13.0,
+        "delta": -0.07142857142857142,
+        "implied_shift": -0.005494505494505503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "wanderlust",
+        "name": "WANDERLUST",
+        "number": 5,
+        "odds_pdf": 23.0,
+        "odds_latest": 20.0,
+        "delta": -0.13043478260869565,
+        "implied_shift": -0.006521739130434787,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "serie",
+        "name": "SERIE",
+        "number": 6,
+        "odds_pdf": 12.0,
+        "odds_latest": 14.0,
+        "delta": 0.16666666666666666,
+        "implied_shift": 0.011904761904761904,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "divine-chrisnat",
+        "name": "DIVINE CHRISNAT",
+        "number": 7,
+        "odds_pdf": 17.0,
+        "odds_latest": 26.0,
+        "delta": 0.5294117647058824,
+        "implied_shift": 0.02036199095022624,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "believer",
+      "reach-the-sky",
+      "principe",
+      "sedano",
+      "wanderlust",
+      "serie",
+      "divine-chrisnat"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "believer",
+        "name": "BELIEVER",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.595124987283889,
+          "forme": 7.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5649,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "reach-the-sky",
+        "name": "REACH THE SKY",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.583321435122423,
+          "forme": 7.111940298507464,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.4959,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "principe",
+        "name": "PRINCIPE",
+        "number": 3,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.552238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.043,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "serie",
+        "name": "SERIE",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.201862308710767,
+          "forme": 5.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0098,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sedano",
+        "name": "SEDANO",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.573838937450745,
+          "forme": 5.753731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.773,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "wanderlust",
+        "name": "WANDERLUST",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.292095174934034,
+          "forme": 4.059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7498,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "divine-chrisnat",
+        "name": "DIVINE CHRISNAT",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.15360783813022,
+          "forme": 1.3432835820895521,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5971,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "believer",
+      "reach-the-sky",
+      "principe",
+      "serie",
+      "sedano",
+      "wanderlust",
+      "divine-chrisnat"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "believer": {
+          "horse_id": "believer",
+          "name": "BELIEVER",
+          "p_win": 0.25484,
+          "p_top3": 0.69196,
+          "p_top5": 0.94598,
+          "expected_position": 2.7811,
+          "position_distribution": {
+            "1": 0.25484,
+            "2": 0.23572,
+            "3": 0.2014,
+            "4": 0.15404,
+            "5": 0.09998,
+            "6": 0.04354,
+            "7": 0.01048
+          }
+        },
+        "reach-the-sky": {
+          "horse_id": "reach-the-sky",
+          "name": "REACH THE SKY",
+          "p_win": 0.24844,
+          "p_top3": 0.67826,
+          "p_top5": 0.9423,
+          "expected_position": 2.8274,
+          "position_distribution": {
+            "1": 0.24844,
+            "2": 0.22858,
+            "3": 0.20124,
+            "4": 0.15904,
+            "5": 0.105,
+            "6": 0.04702,
+            "7": 0.01068
+          }
+        },
+        "principe": {
+          "horse_id": "principe",
+          "name": "PRINCIPE",
+          "p_win": 0.20128,
+          "p_top3": 0.5942,
+          "p_top5": 0.90728,
+          "expected_position": 3.1472,
+          "position_distribution": {
+            "1": 0.20128,
+            "2": 0.1985,
+            "3": 0.19442,
+            "4": 0.17646,
+            "5": 0.13662,
+            "6": 0.07232,
+            "7": 0.0204
+          }
+        },
+        "sedano": {
+          "horse_id": "sedano",
+          "name": "SEDANO",
+          "p_win": 0.1042,
+          "p_top3": 0.36386,
+          "p_top5": 0.74326,
+          "expected_position": 4.1133,
+          "position_distribution": {
+            "1": 0.1042,
+            "2": 0.1196,
+            "3": 0.14006,
+            "4": 0.1708,
+            "5": 0.2086,
+            "6": 0.17362,
+            "7": 0.08312
+          }
+        },
+        "wanderlust": {
+          "horse_id": "wanderlust",
+          "name": "WANDERLUST",
+          "p_win": 0.03672,
+          "p_top3": 0.14066,
+          "p_top5": 0.35112,
+          "expected_position": 5.5558,
+          "position_distribution": {
+            "1": 0.03672,
+            "2": 0.04482,
+            "3": 0.05912,
+            "4": 0.08268,
+            "5": 0.12778,
+            "6": 0.25966,
+            "7": 0.38922
+          }
+        },
+        "serie": {
+          "horse_id": "serie",
+          "name": "SERIE",
+          "p_win": 0.11952,
+          "p_top3": 0.39864,
+          "p_top5": 0.78124,
+          "expected_position": 3.9341,
+          "position_distribution": {
+            "1": 0.11952,
+            "2": 0.1305,
+            "3": 0.14862,
+            "4": 0.18174,
+            "5": 0.20086,
+            "6": 0.15482,
+            "7": 0.06394
+          }
+        },
+        "divine-chrisnat": {
+          "horse_id": "divine-chrisnat",
+          "name": "DIVINE CHRISNAT",
+          "p_win": 0.035,
+          "p_top3": 0.13242,
+          "p_top5": 0.32882,
+          "expected_position": 5.641,
+          "position_distribution": {
+            "1": 0.035,
+            "2": 0.04228,
+            "3": 0.05514,
+            "4": 0.07524,
+            "5": 0.12116,
+            "6": 0.24902,
+            "7": 0.42216
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "believer",
+          "reach-the-sky",
+          "principe"
+        ],
+        "23": [
+          "believer",
+          "reach-the-sky",
+          "principe"
+        ],
+        "37": [
+          "believer",
+          "reach-the-sky",
+          "principe"
+        ],
+        "51": [
+          "believer",
+          "reach-the-sky",
+          "principe"
+        ],
+        "73": [
+          "believer",
+          "reach-the-sky",
+          "principe"
+        ]
+      },
+      "reference_top": [
+        "believer",
+        "principe",
+        "reach-the-sky"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "believer": 10.0,
+        "reach-the-sky": 5.0,
+        "principe": 0.0
+      },
+      "order": [
+        "believer",
+        "reach-the-sky",
+        "principe"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "believer": 6.0,
+        "reach-the-sky": 5.0,
+        "principe": 4.0,
+        "serie": 3.0,
+        "sedano": 2.0,
+        "wanderlust": 1.0,
+        "divine-chrisnat": 0.0
+      },
+      "order": [
+        "believer",
+        "reach-the-sky",
+        "principe",
+        "serie",
+        "sedano",
+        "wanderlust",
+        "divine-chrisnat"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "believer",
+        "reach-the-sky",
+        "principe",
+        "serie",
+        "sedano",
+        "wanderlust",
+        "divine-chrisnat"
+      ],
+      "copeland": {
+        "believer": 6.0,
+        "reach-the-sky": 4.0,
+        "principe": 2.0,
+        "serie": 0.0,
+        "sedano": -2.0,
+        "wanderlust": -4.0,
+        "divine-chrisnat": -6.0
+      },
+      "normalized": {
+        "believer": 1.0,
+        "reach-the-sky": 0.8333,
+        "principe": 0.6667,
+        "serie": 0.5,
+        "sedano": 0.3333,
+        "wanderlust": 0.1667,
+        "divine-chrisnat": 0.0
+      },
+      "mean_rank": {
+        "believer": 0.0,
+        "reach-the-sky": 1.0,
+        "principe": 2.0,
+        "serie": 3.0,
+        "sedano": 4.0,
+        "wanderlust": 5.0,
+        "divine-chrisnat": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "believer",
+        "name": "BELIEVER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "reach-the-sky",
+        "name": "REACH THE SKY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "principe",
+        "name": "PRINCIPE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sedano",
+        "name": "SEDANO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "wanderlust",
+        "name": "WANDERLUST",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "serie",
+        "name": "SERIE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "divine-chrisnat",
+        "name": "DIVINE CHRISNAT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [
+          "serie"
+        ],
+        "coverage": 0.143,
+        "usable": false,
+        "note": "couverture insuffisante (14%)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "reach-the-sky",
+          "sedano",
+          "principe",
+          "believer",
+          "serie",
+          "wanderlust",
+          "divine-chrisnat"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:20.205942+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "believer": 0.151358,
+      "reach-the-sky": 0.446108,
+      "principe": 0.201811,
+      "sedano": 0.0652,
+      "wanderlust": 0.04238,
+      "serie": 0.060543,
+      "divine-chrisnat": 0.0326
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "believer",
+      "reach-the-sky",
+      "principe",
+      "serie",
+      "sedano"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.603,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.345,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · BELIEVER : aptitude",
+      "n°2 · REACH THE SKY : aptitude",
+      "n°3 · PRINCIPE : aptitude",
+      "n°4 · SEDANO : aptitude",
+      "n°5 · WANDERLUST : aptitude",
+      "n°6 · SERIE : aptitude",
+      "n°7 · DIVINE CHRISNAT : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.07 (saturé à 2.0) → 0.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-10T10:44:00+00:00",
+    "betting_close": "2026-12-10T10:34:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T11:26:24.081450+00:00",
+    "minutes_late": 52.4,
+    "minutes_to_close": -52.4,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T10:44:00+00:00",
+      "start_paris": "2026-12-10T11:44:00+01:00",
+      "close_lonab": "2026-12-10T10:34:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "reach-the-sky",
+          "number": 2,
+          "name": "REACH THE SKY",
+          "odds": 1.9,
+          "p_win": 0.47430756797057494,
+          "p_top3": 0.7915,
+          "p_top5": 0.9556,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "principe",
+          "number": 3,
+          "name": "PRINCIPE",
+          "odds": 4.2,
+          "p_win": 0.2006889118407022,
+          "p_top3": 0.5867,
+          "p_top5": 0.86785,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "reach-the-sky",
+          "number": 2,
+          "name": "REACH THE SKY",
+          "odds": 1.9,
+          "p_win": 0.47430756797057494,
+          "p_top3": 0.7915,
+          "p_top5": 0.9556,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "principe",
+          "number": 3,
+          "name": "PRINCIPE",
+          "odds": 4.2,
+          "p_win": 0.2006889118407022,
+          "p_top3": 0.5867,
+          "p_top5": 0.86785,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "reach-the-sky",
+        "number": 2,
+        "name": "REACH THE SKY",
+        "odds": 1.9,
+        "p_win": 0.47430756797057494,
+        "p_top3": 0.7915,
+        "p_top5": 0.9556,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "principe",
+        "number": 3,
+        "name": "PRINCIPE",
+        "odds": 4.2,
+        "p_win": 0.2006889118407022,
+        "p_top3": 0.5867,
+        "p_top5": 0.86785,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "believer",
+        "number": 1,
+        "name": "BELIEVER",
+        "odds": 5.6,
+        "p_win": 0.14691032045569266,
+        "p_top3": 0.51465,
+        "p_top5": 0.82725,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "sedano",
+        "number": 4,
+        "name": "SEDANO",
+        "odds": 13.0,
+        "p_win": 0.05894728496334398,
+        "p_top3": 0.3222,
+        "p_top5": 0.654,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "serie",
+        "number": 6,
+        "name": "SERIE",
+        "odds": 14.0,
+        "p_win": 0.05439587344068871,
+        "p_top3": 0.31125,
+        "p_top5": 0.63895,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "reach-the-sky",
+            "number": 2,
+            "name": "REACH THE SKY",
+            "odds": 1.9,
+            "p_win": 0.47430756797057494,
+            "p_top3": 0.7915,
+            "p_top5": 0.9556,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "principe",
+            "number": 3,
+            "name": "PRINCIPE",
+            "odds": 4.2,
+            "p_win": 0.2006889118407022,
+            "p_top3": 0.5867,
+            "p_top5": 0.86785,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "reach-the-sky",
+            "number": 2,
+            "name": "REACH THE SKY",
+            "odds": 1.9,
+            "p_win": 0.47430756797057494,
+            "p_top3": 0.7915,
+            "p_top5": 0.9556,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "principe",
+            "number": 3,
+            "name": "PRINCIPE",
+            "odds": 4.2,
+            "p_win": 0.2006889118407022,
+            "p_top3": 0.5867,
+            "p_top5": 0.86785,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "BELIEVER",
+      "horse_id": "believer"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "REACH THE SKY",
+      "horse_id": "reach-the-sky"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "PRINCIPE",
+      "horse_id": "principe"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "SERIE",
+      "horse_id": "serie"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "SEDANO",
+      "horse_id": "sedano"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "WANDERLUST",
+      "horse_id": "wanderlust"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "DIVINE CHRISNAT",
+      "horse_id": "divine-chrisnat"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "BELIEVER",
+      "score": 8.5649
+    },
+    {
+      "numero": 2,
+      "cheval": "REACH THE SKY",
+      "score": 8.4959
+    },
+    {
+      "numero": 3,
+      "cheval": "PRINCIPE",
+      "score": 8.043
+    },
+    {
+      "numero": 6,
+      "cheval": "SERIE",
+      "score": 7.0098
+    },
+    {
+      "numero": 4,
+      "cheval": "SEDANO",
+      "score": 6.773
+    },
+    {
+      "numero": 5,
+      "cheval": "WANDERLUST",
+      "score": 4.7498
+    },
+    {
+      "numero": 7,
+      "cheval": "DIVINE CHRISNAT",
+      "score": 4.5971
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.3853,
+      "entropie_norm": 0.7732,
+      "p_favori": 0.4743,
+      "ratio_1_2": 2.3634
+    },
+    "p_gagnant_dans_selection": 0.9375,
+    "nb_attendu_dans_top5": 3.944,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7857,
+      "5": 0.158
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-10T10:45:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "REACH THE SKY",
+        "cote": 1.9,
+        "p_gagne": 0.4743,
+        "p_top3": 0.7915,
+        "p_top5": 0.9556,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "PRINCIPE",
+        "cote": 4.2,
+        "p_gagne": 0.2007,
+        "p_top3": 0.5867,
+        "p_top5": 0.8679,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "BELIEVER",
+        "cote": 5.6,
+        "p_gagne": 0.1469,
+        "p_top3": 0.5147,
+        "p_top5": 0.8273,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "SEDANO",
+        "cote": 13.0,
+        "p_gagne": 0.0589,
+        "p_top3": 0.3222,
+        "p_top5": 0.654,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 6,
+        "cheval": "SERIE",
+        "cote": 14.0,
+        "p_gagne": 0.0544,
+        "p_top3": 0.3113,
+        "p_top5": 0.639,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R3C1",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T11:26:24.086291+00:00"
+}
