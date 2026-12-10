@@ -1,0 +1,1540 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-chantilly-r3c2",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T11:17:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DE SANDRICOURT",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 27400.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T11:26:54.832409+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "maid-dream",
+        "name": "MAID DREAM",
+        "number": 1,
+        "odds_pdf": 8.8,
+        "odds_latest": 9.2,
+        "delta": 0.04545454545454529,
+        "implied_shift": 0.004940711462450578,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "namaari",
+        "name": "NAMAARI",
+        "number": 2,
+        "odds_pdf": 2.8,
+        "odds_latest": 2.1,
+        "delta": -0.24999999999999992,
+        "implied_shift": -0.11904761904761901,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "pucela",
+        "name": "PUCELA",
+        "number": 3,
+        "odds_pdf": 11.0,
+        "odds_latest": 18.0,
+        "delta": 0.6363636363636364,
+        "implied_shift": 0.03535353535353536,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "daytona-love",
+        "name": "DAYTONA LOVE",
+        "number": 4,
+        "odds_pdf": 14.0,
+        "odds_latest": 12.0,
+        "delta": -0.14285714285714285,
+        "implied_shift": -0.011904761904761904,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "princess-wooded",
+        "name": "PRINCESS WOODED",
+        "number": 5,
+        "odds_pdf": 11.0,
+        "odds_latest": 13.0,
+        "delta": 0.18181818181818182,
+        "implied_shift": 0.013986013986013984,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vanavalona",
+        "name": "VANAVALONA",
+        "number": 6,
+        "odds_pdf": 19.0,
+        "odds_latest": 19.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "blue-velvet",
+        "name": "BLUE VELVET",
+        "number": 7,
+        "odds_pdf": 8.6,
+        "odds_latest": 11.0,
+        "delta": 0.2790697674418605,
+        "implied_shift": 0.025369978858350947,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "mas-que-nada",
+        "name": "MAS QUE NADA",
+        "number": 8,
+        "odds_pdf": 8.0,
+        "odds_latest": 8.5,
+        "delta": 0.0625,
+        "implied_shift": 0.00735294117647059,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "golden-zarak",
+        "name": "GOLDEN ZARAK",
+        "number": 9,
+        "odds_pdf": 6.1,
+        "odds_latest": 8.4,
+        "delta": 0.377049180327869,
+        "implied_shift": 0.04488680718188917,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "maid-dream",
+      "namaari",
+      "pucela",
+      "daytona-love",
+      "princess-wooded",
+      "vanavalona",
+      "blue-velvet",
+      "mas-que-nada",
+      "golden-zarak"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "maid-dream",
+        "name": "MAID DREAM",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "namaari",
+        "name": "NAMAARI",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pucela",
+        "name": "PUCELA",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "daytona-love",
+        "name": "DAYTONA LOVE",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "princess-wooded",
+        "name": "PRINCESS WOODED",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vanavalona",
+        "name": "VANAVALONA",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "blue-velvet",
+        "name": "BLUE VELVET",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mas-que-nada",
+        "name": "MAS QUE NADA",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "golden-zarak",
+        "name": "GOLDEN ZARAK",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "princess-wooded",
+      "namaari",
+      "vanavalona",
+      "maid-dream",
+      "blue-velvet",
+      "daytona-love",
+      "mas-que-nada",
+      "golden-zarak",
+      "pucela"
+    ],
+    "stability": 0.2,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "maid-dream": {
+          "horse_id": "maid-dream",
+          "name": "MAID DREAM",
+          "p_win": 0.11078,
+          "p_top3": 0.3332,
+          "p_top5": 0.55682,
+          "expected_position": 4.9971,
+          "position_distribution": {
+            "1": 0.11078,
+            "2": 0.11048,
+            "3": 0.11194,
+            "4": 0.11126,
+            "5": 0.11236,
+            "6": 0.11226,
+            "7": 0.10934,
+            "8": 0.1105,
+            "9": 0.11108
+          }
+        },
+        "namaari": {
+          "horse_id": "namaari",
+          "name": "NAMAARI",
+          "p_win": 0.11248,
+          "p_top3": 0.33474,
+          "p_top5": 0.555,
+          "expected_position": 4.9974,
+          "position_distribution": {
+            "1": 0.11248,
+            "2": 0.11218,
+            "3": 0.11008,
+            "4": 0.10968,
+            "5": 0.11058,
+            "6": 0.11204,
+            "7": 0.11038,
+            "8": 0.1094,
+            "9": 0.11318
+          }
+        },
+        "pucela": {
+          "horse_id": "pucela",
+          "name": "PUCELA",
+          "p_win": 0.11044,
+          "p_top3": 0.32868,
+          "p_top5": 0.55126,
+          "expected_position": 5.0234,
+          "position_distribution": {
+            "1": 0.11044,
+            "2": 0.10978,
+            "3": 0.10846,
+            "4": 0.11226,
+            "5": 0.11032,
+            "6": 0.1116,
+            "7": 0.11186,
+            "8": 0.11278,
+            "9": 0.1125
+          }
+        },
+        "daytona-love": {
+          "horse_id": "daytona-love",
+          "name": "DAYTONA LOVE",
+          "p_win": 0.1094,
+          "p_top3": 0.3318,
+          "p_top5": 0.55588,
+          "expected_position": 5.0057,
+          "position_distribution": {
+            "1": 0.1094,
+            "2": 0.10988,
+            "3": 0.11252,
+            "4": 0.11398,
+            "5": 0.1101,
+            "6": 0.10974,
+            "7": 0.11152,
+            "8": 0.1123,
+            "9": 0.11056
+          }
+        },
+        "princess-wooded": {
+          "horse_id": "princess-wooded",
+          "name": "PRINCESS WOODED",
+          "p_win": 0.10984,
+          "p_top3": 0.33484,
+          "p_top5": 0.55858,
+          "expected_position": 4.9937,
+          "position_distribution": {
+            "1": 0.10984,
+            "2": 0.1089,
+            "3": 0.1161,
+            "4": 0.11296,
+            "5": 0.11078,
+            "6": 0.11004,
+            "7": 0.11058,
+            "8": 0.10944,
+            "9": 0.11136
+          }
+        },
+        "vanavalona": {
+          "horse_id": "vanavalona",
+          "name": "VANAVALONA",
+          "p_win": 0.11274,
+          "p_top3": 0.33528,
+          "p_top5": 0.55754,
+          "expected_position": 4.9887,
+          "position_distribution": {
+            "1": 0.11274,
+            "2": 0.11182,
+            "3": 0.11072,
+            "4": 0.1086,
+            "5": 0.11366,
+            "6": 0.11066,
+            "7": 0.11092,
+            "8": 0.11084,
+            "9": 0.11004
+          }
+        },
+        "blue-velvet": {
+          "horse_id": "blue-velvet",
+          "name": "BLUE VELVET",
+          "p_win": 0.11128,
+          "p_top3": 0.33452,
+          "p_top5": 0.55476,
+          "expected_position": 4.9959,
+          "position_distribution": {
+            "1": 0.11128,
+            "2": 0.11542,
+            "3": 0.10782,
+            "4": 0.10938,
+            "5": 0.11086,
+            "6": 0.1108,
+            "7": 0.11148,
+            "8": 0.11332,
+            "9": 0.10964
+          }
+        },
+        "mas-que-nada": {
+          "horse_id": "mas-que-nada",
+          "name": "MAS QUE NADA",
+          "p_win": 0.11148,
+          "p_top3": 0.33338,
+          "p_top5": 0.55478,
+          "expected_position": 4.9994,
+          "position_distribution": {
+            "1": 0.11148,
+            "2": 0.11016,
+            "3": 0.11174,
+            "4": 0.11176,
+            "5": 0.10964,
+            "6": 0.11192,
+            "7": 0.11158,
+            "8": 0.11096,
+            "9": 0.11076
+          }
+        },
+        "golden-zarak": {
+          "horse_id": "golden-zarak",
+          "name": "GOLDEN ZARAK",
+          "p_win": 0.11156,
+          "p_top3": 0.33356,
+          "p_top5": 0.55538,
+          "expected_position": 4.9988,
+          "position_distribution": {
+            "1": 0.11156,
+            "2": 0.11138,
+            "3": 0.11062,
+            "4": 0.11012,
+            "5": 0.1117,
+            "6": 0.11094,
+            "7": 0.11234,
+            "8": 0.11046,
+            "9": 0.11088
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "maid-dream",
+          "namaari",
+          "blue-velvet"
+        ],
+        "23": [
+          "princess-wooded",
+          "namaari",
+          "pucela"
+        ],
+        "37": [
+          "vanavalona",
+          "daytona-love",
+          "golden-zarak"
+        ],
+        "51": [
+          "blue-velvet",
+          "namaari",
+          "princess-wooded"
+        ],
+        "73": [
+          "princess-wooded",
+          "golden-zarak",
+          "maid-dream"
+        ]
+      },
+      "reference_top": [
+        "blue-velvet",
+        "maid-dream",
+        "namaari"
+      ],
+      "stable_seeds": 1,
+      "stability": 0.2,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "maid-dream": 2.0,
+        "namaari": 3.0,
+        "blue-velvet": 2.0,
+        "princess-wooded": 4.0,
+        "pucela": 0.0,
+        "vanavalona": 2.0,
+        "daytona-love": 1.0,
+        "golden-zarak": 1.0
+      },
+      "order": [
+        "princess-wooded",
+        "namaari",
+        "vanavalona",
+        "blue-velvet",
+        "maid-dream",
+        "daytona-love",
+        "golden-zarak",
+        "pucela"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "maid-dream": 8.0,
+        "namaari": 7.0,
+        "pucela": 6.0,
+        "daytona-love": 5.0,
+        "princess-wooded": 4.0,
+        "vanavalona": 3.0,
+        "blue-velvet": 2.0,
+        "mas-que-nada": 1.0,
+        "golden-zarak": 0.0
+      },
+      "order": [
+        "maid-dream",
+        "namaari",
+        "pucela",
+        "daytona-love",
+        "princess-wooded",
+        "vanavalona",
+        "blue-velvet",
+        "mas-que-nada",
+        "golden-zarak"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "princess-wooded",
+        "namaari",
+        "vanavalona",
+        "maid-dream",
+        "blue-velvet",
+        "daytona-love",
+        "mas-que-nada",
+        "golden-zarak",
+        "pucela"
+      ],
+      "copeland": {
+        "vanavalona": 4.0,
+        "princess-wooded": 8.0,
+        "blue-velvet": 2.0,
+        "maid-dream": 2.0,
+        "namaari": 4.0,
+        "golden-zarak": -4.5,
+        "mas-que-nada": -3.5,
+        "daytona-love": -2.5,
+        "pucela": -6.5
+      },
+      "normalized": {
+        "vanavalona": 0.75,
+        "princess-wooded": 1.0,
+        "blue-velvet": 0.625,
+        "maid-dream": 0.625,
+        "namaari": 0.75,
+        "golden-zarak": 0.2188,
+        "mas-que-nada": 0.2812,
+        "daytona-love": 0.3438,
+        "pucela": 0.0938
+      },
+      "mean_rank": {
+        "vanavalona": 2.3333,
+        "princess-wooded": 1.6667,
+        "blue-velvet": 3.6667,
+        "maid-dream": 2.3333,
+        "namaari": 2.0,
+        "golden-zarak": 6.3333,
+        "mas-que-nada": 6.5,
+        "daytona-love": 5.0,
+        "pucela": 5.6667
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 1/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "maid-dream",
+        "name": "MAID DREAM",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "namaari",
+        "name": "NAMAARI",
+        "number": 2,
+        "signals": [
+          "cote fondue de -25% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pucela",
+        "name": "PUCELA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "daytona-love",
+        "name": "DAYTONA LOVE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "princess-wooded",
+        "name": "PRINCESS WOODED",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vanavalona",
+        "name": "VANAVALONA",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 3 vs marché 9)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "blue-velvet",
+        "name": "BLUE VELVET",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mas-que-nada",
+        "name": "MAS QUE NADA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "golden-zarak",
+        "name": "GOLDEN ZARAK",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "namaari",
+      "princess-wooded",
+      "vanavalona"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "maid-dream",
+          "golden-zarak",
+          "namaari",
+          "pucela",
+          "mas-que-nada",
+          "blue-velvet",
+          "daytona-love",
+          "vanavalona",
+          "princess-wooded"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T11:26:50.252994+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "maid-dream": 0.092042,
+      "namaari": 0.403232,
+      "pucela": 0.047044,
+      "daytona-love": 0.070566,
+      "princess-wooded": 0.065138,
+      "vanavalona": 0.044568,
+      "blue-velvet": 0.076981,
+      "mas-que-nada": 0.099622,
+      "golden-zarak": 0.100808
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "princess-wooded",
+      "namaari",
+      "vanavalona",
+      "maid-dream",
+      "blue-velvet"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 2.0,
+    "level": "très faible",
+    "components": {
+      "ecart_scores": 0.0,
+      "stabilite_seeds": 2.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · MAID DREAM : recent_places",
+      "n°1 · MAID DREAM : aptitude",
+      "n°2 · NAMAARI : recent_places",
+      "n°2 · NAMAARI : aptitude",
+      "n°3 · PUCELA : recent_places",
+      "n°3 · PUCELA : aptitude",
+      "n°4 · DAYTONA LOVE : recent_places",
+      "n°4 · DAYTONA LOVE : aptitude",
+      "n°5 · PRINCESS WOODED : recent_places",
+      "n°5 · PRINCESS WOODED : aptitude",
+      "n°6 · VANAVALONA : recent_places",
+      "n°6 · VANAVALONA : aptitude",
+      "n°7 · BLUE VELVET : recent_places",
+      "n°7 · BLUE VELVET : aptitude",
+      "n°8 · MAS QUE NADA : recent_places",
+      "n°8 · MAS QUE NADA : aptitude",
+      "n°9 · GOLDEN ZARAK : recent_places",
+      "n°9 · GOLDEN ZARAK : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 20% → 2.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (18 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 28% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-10T11:17:00+00:00",
+    "betting_close": "2026-12-10T11:07:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T11:26:54.851065+00:00",
+    "minutes_late": 19.91,
+    "minutes_to_close": -19.91,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T11:17:00+00:00",
+      "start_paris": "2026-12-10T12:17:00+01:00",
+      "close_lonab": "2026-12-10T11:07:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "namaari",
+          "number": 2,
+          "name": "NAMAARI",
+          "odds": 2.1,
+          "p_win": 0.4369987459487139,
+          "p_top3": 0.70945,
+          "p_top5": 0.8855,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "golden-zarak",
+          "number": 9,
+          "name": "GOLDEN ZARAK",
+          "odds": 8.4,
+          "p_win": 0.09720006203113571,
+          "p_top3": 0.34605,
+          "p_top5": 0.5912,
+          "system_rank": 8
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "namaari",
+          "number": 2,
+          "name": "NAMAARI",
+          "odds": 2.1,
+          "p_win": 0.4369987459487139,
+          "p_top3": 0.70945,
+          "p_top5": 0.8855,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "golden-zarak",
+          "number": 9,
+          "name": "GOLDEN ZARAK",
+          "odds": 8.4,
+          "p_win": 0.09720006203113571,
+          "p_top3": 0.34605,
+          "p_top5": 0.5912,
+          "system_rank": 8
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "namaari",
+        "number": 2,
+        "name": "NAMAARI",
+        "odds": 2.1,
+        "p_win": 0.4369987459487139,
+        "p_top3": 0.70945,
+        "p_top5": 0.8855,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "golden-zarak",
+        "number": 9,
+        "name": "GOLDEN ZARAK",
+        "odds": 8.4,
+        "p_win": 0.09720006203113571,
+        "p_top3": 0.34605,
+        "p_top5": 0.5912,
+        "system_rank": 8
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mas-que-nada",
+        "number": 8,
+        "name": "MAS QUE NADA",
+        "odds": 8.5,
+        "p_win": 0.09596074937840819,
+        "p_top3": 0.33875,
+        "p_top5": 0.58775,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "maid-dream",
+        "number": 1,
+        "name": "MAID DREAM",
+        "odds": 9.2,
+        "p_win": 0.0880698853083421,
+        "p_top3": 0.32515,
+        "p_top5": 0.5649,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "blue-velvet",
+        "number": 7,
+        "name": "BLUE VELVET",
+        "odds": 11.0,
+        "p_win": 0.07255719475378848,
+        "p_top3": 0.2962,
+        "p_top5": 0.5381,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "namaari",
+            "number": 2,
+            "name": "NAMAARI",
+            "odds": 2.1,
+            "p_win": 0.4369987459487139,
+            "p_top3": 0.70945,
+            "p_top5": 0.8855,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "golden-zarak",
+            "number": 9,
+            "name": "GOLDEN ZARAK",
+            "odds": 8.4,
+            "p_win": 0.09720006203113571,
+            "p_top3": 0.34605,
+            "p_top5": 0.5912,
+            "system_rank": 8
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "namaari",
+            "number": 2,
+            "name": "NAMAARI",
+            "odds": 2.1,
+            "p_win": 0.4369987459487139,
+            "p_top3": 0.70945,
+            "p_top5": 0.8855,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "golden-zarak",
+            "number": 9,
+            "name": "GOLDEN ZARAK",
+            "odds": 8.4,
+            "p_win": 0.09720006203113571,
+            "p_top3": 0.34605,
+            "p_top5": 0.5912,
+            "system_rank": 8
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "PRINCESS WOODED",
+      "horse_id": "princess-wooded"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "NAMAARI",
+      "horse_id": "namaari"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "VANAVALONA",
+      "horse_id": "vanavalona"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "MAID DREAM",
+      "horse_id": "maid-dream"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "BLUE VELVET",
+      "horse_id": "blue-velvet"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "DAYTONA LOVE",
+      "horse_id": "daytona-love"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "MAS QUE NADA",
+      "horse_id": "mas-que-nada"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "GOLDEN ZARAK",
+      "horse_id": "golden-zarak"
+    },
+    {
+      "rang": 9,
+      "numero": 3,
+      "cheval": "PUCELA",
+      "horse_id": "pucela"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "MAID DREAM",
+      "score": 0.0
+    },
+    {
+      "numero": 2,
+      "cheval": "NAMAARI",
+      "score": 0.0
+    },
+    {
+      "numero": 3,
+      "cheval": "PUCELA",
+      "score": 0.0
+    },
+    {
+      "numero": 4,
+      "cheval": "DAYTONA LOVE",
+      "score": 0.0
+    },
+    {
+      "numero": 5,
+      "cheval": "PRINCESS WOODED",
+      "score": 0.0
+    },
+    {
+      "numero": 6,
+      "cheval": "VANAVALONA",
+      "score": 0.0
+    },
+    {
+      "numero": 7,
+      "cheval": "BLUE VELVET",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "MAS QUE NADA",
+      "score": 0.0
+    },
+    {
+      "numero": 9,
+      "cheval": "GOLDEN ZARAK",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.2719,
+      "entropie_norm": 0.8329,
+      "p_favori": 0.437,
+      "ratio_1_2": 4.4959
+    },
+    "p_gagnant_dans_selection": 0.7921,
+    "nb_attendu_dans_top5": 3.167,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9908,
+      "3": 0.8244,
+      "4": 0.3261,
+      "5": 0.0262
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-10T11:19:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "82 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "NAMAARI",
+        "cote": 2.1,
+        "p_gagne": 0.437,
+        "p_top3": 0.7095,
+        "p_top5": 0.8855,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 9,
+        "cheval": "GOLDEN ZARAK",
+        "cote": 8.4,
+        "p_gagne": 0.0972,
+        "p_top3": 0.3461,
+        "p_top5": 0.5912,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 8,
+        "cheval": "MAS QUE NADA",
+        "cote": 8.5,
+        "p_gagne": 0.096,
+        "p_top3": 0.3387,
+        "p_top5": 0.5877,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 1,
+        "cheval": "MAID DREAM",
+        "cote": 9.2,
+        "p_gagne": 0.0881,
+        "p_top3": 0.3251,
+        "p_top5": 0.5649,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 7,
+        "cheval": "BLUE VELVET",
+        "cote": 11.0,
+        "p_gagne": 0.0726,
+        "p_top3": 0.2962,
+        "p_top5": 0.5381,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R3C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T11:26:54.856537+00:00"
+}
