@@ -1,0 +1,1418 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-moulins-r2c7",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "MOULINS",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T13:21:00+00:00",
+    "race_number": 7,
+    "name": "PRIX NINCK/PRIX M.E.D.I.A MESURES (PRIX RENE COUETIL)",
+    "distance_m": 4800,
+    "terrain": null,
+    "prize": 24000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T19:00:47.142365+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "spes-fullkam",
+        "name": "SPES FULLKAM",
+        "number": 1,
+        "odds_pdf": 5.9,
+        "odds_latest": 4.3,
+        "delta": -0.27118644067796616,
+        "implied_shift": -0.06306661411115491,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "paray",
+        "name": "PARAY",
+        "number": 2,
+        "odds_pdf": 4.2,
+        "odds_latest": 3.5,
+        "delta": -0.1666666666666667,
+        "implied_shift": -0.047619047619047616,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "etonnant",
+        "name": "ETONNANT",
+        "number": 3,
+        "odds_pdf": 1.9,
+        "odds_latest": 2.8,
+        "delta": 0.47368421052631576,
+        "implied_shift": 0.16917293233082703,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "hermine-allen",
+        "name": "HERMINE ALLEN",
+        "number": 4,
+        "odds_pdf": 17.0,
+        "odds_latest": 9.3,
+        "delta": -0.4529411764705882,
+        "implied_shift": -0.04870335230866539,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "in-capri",
+        "name": "IN CAPRI",
+        "number": 5,
+        "odds_pdf": 15.0,
+        "odds_latest": 15.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kossovo",
+        "name": "KOSSOVO",
+        "number": 6,
+        "odds_pdf": 41.0,
+        "odds_latest": 27.0,
+        "delta": -0.34146341463414637,
+        "implied_shift": -0.01264679313459801,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jongleur",
+        "name": "JONGLEUR",
+        "number": 7,
+        "odds_pdf": 18.0,
+        "odds_latest": 24.0,
+        "delta": 0.3333333333333333,
+        "implied_shift": 0.013888888888888888,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pain-benit",
+        "name": "PAIN BENIT",
+        "number": 8,
+        "odds_pdf": 20.0,
+        "odds_latest": 22.0,
+        "delta": 0.1,
+        "implied_shift": 0.004545454545454547,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "spes-fullkam",
+      "paray",
+      "etonnant",
+      "hermine-allen",
+      "in-capri",
+      "kossovo",
+      "jongleur",
+      "pain-benit"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "etonnant",
+        "name": "ETONNANT",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.93274396206256,
+          "forme": 7.2835820895522385,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.8238,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "in-capri",
+        "name": "IN CAPRI",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.308528810243542,
+          "forme": 6.6940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.0513,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "spes-fullkam",
+        "name": "SPES FULLKAM",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.745443433647972,
+          "forme": 5.850746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.9523,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "paray",
+        "name": "PARAY",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.825239369730326,
+          "forme": 8.029850746268655,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.7481,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hermine-allen",
+        "name": "HERMINE ALLEN",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.173913043478261,
+          "forme": 4.992537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2608,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jongleur",
+        "name": "JONGLEUR",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.626866543910781,
+          "forme": 6.082089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.8174,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kossovo",
+        "name": "KOSSOVO",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.339309491386245,
+          "forme": 4.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.5472,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pain-benit",
+        "name": "PAIN BENIT",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.6309449172410275,
+          "forme": 2.6865671641791042,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.3984,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "etonnant",
+      "in-capri",
+      "spes-fullkam",
+      "paray",
+      "hermine-allen",
+      "jongleur",
+      "kossovo",
+      "pain-benit"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "spes-fullkam": {
+          "horse_id": "spes-fullkam",
+          "name": "SPES FULLKAM",
+          "p_win": 0.136,
+          "p_top3": 0.44398,
+          "p_top5": 0.7524,
+          "expected_position": 3.9357,
+          "position_distribution": {
+            "1": 0.136,
+            "2": 0.15026,
+            "3": 0.15772,
+            "4": 0.15854,
+            "5": 0.14988,
+            "6": 0.12604,
+            "7": 0.08624,
+            "8": 0.03532
+          }
+        },
+        "paray": {
+          "horse_id": "paray",
+          "name": "PARAY",
+          "p_win": 0.11964,
+          "p_top3": 0.40768,
+          "p_top5": 0.7154,
+          "expected_position": 4.1296,
+          "position_distribution": {
+            "1": 0.11964,
+            "2": 0.13834,
+            "3": 0.1497,
+            "4": 0.15568,
+            "5": 0.15204,
+            "6": 0.13762,
+            "7": 0.10028,
+            "8": 0.0467
+          }
+        },
+        "etonnant": {
+          "horse_id": "etonnant",
+          "name": "ETONNANT",
+          "p_win": 0.34738,
+          "p_top3": 0.7772,
+          "p_top5": 0.95818,
+          "expected_position": 2.4379,
+          "position_distribution": {
+            "1": 0.34738,
+            "2": 0.25274,
+            "3": 0.17708,
+            "4": 0.11502,
+            "5": 0.06596,
+            "6": 0.03058,
+            "7": 0.00948,
+            "8": 0.00176
+          }
+        },
+        "hermine-allen": {
+          "horse_id": "hermine-allen",
+          "name": "HERMINE ALLEN",
+          "p_win": 0.0988,
+          "p_top3": 0.3395,
+          "p_top5": 0.6308,
+          "expected_position": 4.5305,
+          "position_distribution": {
+            "1": 0.0988,
+            "2": 0.11272,
+            "3": 0.12798,
+            "4": 0.13968,
+            "5": 0.15162,
+            "6": 0.15674,
+            "7": 0.13462,
+            "8": 0.07784
+          }
+        },
+        "in-capri": {
+          "horse_id": "in-capri",
+          "name": "IN CAPRI",
+          "p_win": 0.14144,
+          "p_top3": 0.46212,
+          "p_top5": 0.76936,
+          "expected_position": 3.843,
+          "position_distribution": {
+            "1": 0.14144,
+            "2": 0.15944,
+            "3": 0.16124,
+            "4": 0.16164,
+            "5": 0.1456,
+            "6": 0.122,
+            "7": 0.07676,
+            "8": 0.03188
+          }
+        },
+        "kossovo": {
+          "horse_id": "kossovo",
+          "name": "KOSSOVO",
+          "p_win": 0.04128,
+          "p_top3": 0.15208,
+          "p_top5": 0.32628,
+          "expected_position": 6.0318,
+          "position_distribution": {
+            "1": 0.04128,
+            "2": 0.04876,
+            "3": 0.06204,
+            "4": 0.07478,
+            "5": 0.09942,
+            "6": 0.13288,
+            "7": 0.2133,
+            "8": 0.32754
+          }
+        },
+        "jongleur": {
+          "horse_id": "jongleur",
+          "name": "JONGLEUR",
+          "p_win": 0.07582,
+          "p_top3": 0.27216,
+          "p_top5": 0.54076,
+          "expected_position": 4.9619,
+          "position_distribution": {
+            "1": 0.07582,
+            "2": 0.09064,
+            "3": 0.1057,
+            "4": 0.12372,
+            "5": 0.14488,
+            "6": 0.16722,
+            "7": 0.17108,
+            "8": 0.12094
+          }
+        },
+        "pain-benit": {
+          "horse_id": "pain-benit",
+          "name": "PAIN BENIT",
+          "p_win": 0.03964,
+          "p_top3": 0.14528,
+          "p_top5": 0.30682,
+          "expected_position": 6.1296,
+          "position_distribution": {
+            "1": 0.03964,
+            "2": 0.0471,
+            "3": 0.05854,
+            "4": 0.07094,
+            "5": 0.0906,
+            "6": 0.12692,
+            "7": 0.20824,
+            "8": 0.35802
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "etonnant",
+          "in-capri",
+          "spes-fullkam"
+        ],
+        "23": [
+          "etonnant",
+          "in-capri",
+          "spes-fullkam"
+        ],
+        "37": [
+          "etonnant",
+          "in-capri",
+          "spes-fullkam"
+        ],
+        "51": [
+          "etonnant",
+          "in-capri",
+          "spes-fullkam"
+        ],
+        "73": [
+          "etonnant",
+          "in-capri",
+          "spes-fullkam"
+        ]
+      },
+      "reference_top": [
+        "etonnant",
+        "in-capri",
+        "spes-fullkam"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "etonnant": 10.0,
+        "in-capri": 5.0,
+        "spes-fullkam": 0.0
+      },
+      "order": [
+        "etonnant",
+        "in-capri",
+        "spes-fullkam"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "etonnant": 7.0,
+        "in-capri": 6.0,
+        "spes-fullkam": 5.0,
+        "paray": 4.0,
+        "hermine-allen": 3.0,
+        "jongleur": 2.0,
+        "kossovo": 1.0,
+        "pain-benit": 0.0
+      },
+      "order": [
+        "etonnant",
+        "in-capri",
+        "spes-fullkam",
+        "paray",
+        "hermine-allen",
+        "jongleur",
+        "kossovo",
+        "pain-benit"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "etonnant",
+        "in-capri",
+        "spes-fullkam",
+        "paray",
+        "hermine-allen",
+        "jongleur",
+        "kossovo",
+        "pain-benit"
+      ],
+      "copeland": {
+        "etonnant": 7.0,
+        "in-capri": 5.0,
+        "spes-fullkam": 3.0,
+        "paray": 1.0,
+        "hermine-allen": -1.0,
+        "jongleur": -3.0,
+        "kossovo": -5.0,
+        "pain-benit": -7.0
+      },
+      "normalized": {
+        "etonnant": 1.0,
+        "in-capri": 0.8571,
+        "spes-fullkam": 0.7143,
+        "paray": 0.5714,
+        "hermine-allen": 0.4286,
+        "jongleur": 0.2857,
+        "kossovo": 0.1429,
+        "pain-benit": 0.0
+      },
+      "mean_rank": {
+        "etonnant": 0.0,
+        "in-capri": 1.0,
+        "spes-fullkam": 2.0,
+        "paray": 3.0,
+        "hermine-allen": 4.0,
+        "jongleur": 5.0,
+        "kossovo": 6.0,
+        "pain-benit": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "spes-fullkam",
+        "name": "SPES FULLKAM",
+        "number": 1,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "paray",
+        "name": "PARAY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "etonnant",
+        "name": "ETONNANT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hermine-allen",
+        "name": "HERMINE ALLEN",
+        "number": 4,
+        "signals": [
+          "cote fondue de -45% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "in-capri",
+        "name": "IN CAPRI",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kossovo",
+        "name": "KOSSOVO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jongleur",
+        "name": "JONGLEUR",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pain-benit",
+        "name": "PAIN BENIT",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "spes-fullkam",
+      "hermine-allen",
+      "in-capri"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [
+          "paray"
+        ],
+        "coverage": 0.125,
+        "usable": false,
+        "note": "couverture insuffisante (12%)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "paray",
+          "hermine-allen",
+          "etonnant",
+          "kossovo",
+          "in-capri",
+          "spes-fullkam",
+          "pain-benit",
+          "jongleur"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-10T19:00:44.325390+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "spes-fullkam": 0.19813,
+      "paray": 0.243417,
+      "etonnant": 0.304271,
+      "hermine-allen": 0.091608,
+      "in-capri": 0.056797,
+      "kossovo": 0.031554,
+      "jongleur": 0.035498,
+      "pain-benit": 0.038725
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "etonnant",
+      "in-capri",
+      "spes-fullkam",
+      "paray",
+      "hermine-allen"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 8.8625,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SPES FULLKAM : aptitude",
+      "n°2 · PARAY : aptitude",
+      "n°3 · ETONNANT : aptitude",
+      "n°4 · HERMINE ALLEN : aptitude",
+      "n°5 · IN CAPRI : aptitude",
+      "n°6 · KOSSOVO : aptitude",
+      "n°7 · JONGLEUR : aptitude",
+      "n°8 · PAIN BENIT : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.77 (saturé à 2.0) → 8.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-10T13:21:00+00:00",
+    "betting_close": "2026-12-10T13:11:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T19:00:47.173697+00:00",
+    "minutes_late": 349.79,
+    "minutes_to_close": -349.79,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T13:21:00+00:00",
+      "start_paris": "2026-12-10T14:21:00+01:00",
+      "close_lonab": "2026-12-10T13:11:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "etonnant",
+          "number": 3,
+          "name": "ETONNANT",
+          "odds": 2.8,
+          "p_win": 0.31875111638446413,
+          "p_top3": 0.6522,
+          "p_top5": 0.8814,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "paray",
+          "number": 2,
+          "name": "PARAY",
+          "odds": 3.5,
+          "p_win": 0.2502489059003345,
+          "p_top3": 0.5907,
+          "p_top5": 0.8443,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "etonnant",
+          "number": 3,
+          "name": "ETONNANT",
+          "odds": 2.8,
+          "p_win": 0.31875111638446413,
+          "p_top3": 0.6522,
+          "p_top5": 0.8814,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "paray",
+          "number": 2,
+          "name": "PARAY",
+          "odds": 3.5,
+          "p_win": 0.2502489059003345,
+          "p_top3": 0.5907,
+          "p_top5": 0.8443,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "etonnant",
+        "number": 3,
+        "name": "ETONNANT",
+        "odds": 2.8,
+        "p_win": 0.31875111638446413,
+        "p_top3": 0.6522,
+        "p_top5": 0.8814,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "paray",
+        "number": 2,
+        "name": "PARAY",
+        "odds": 3.5,
+        "p_win": 0.2502489059003345,
+        "p_top3": 0.5907,
+        "p_top5": 0.8443,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "spes-fullkam",
+        "number": 1,
+        "name": "SPES FULLKAM",
+        "odds": 4.3,
+        "p_win": 0.20018674657898622,
+        "p_top3": 0.53545,
+        "p_top5": 0.8015,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "hermine-allen",
+        "number": 4,
+        "name": "HERMINE ALLEN",
+        "odds": 9.3,
+        "p_win": 0.08673194920143477,
+        "p_top3": 0.34965,
+        "p_top5": 0.6389,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "in-capri",
+        "number": 5,
+        "name": "IN CAPRI",
+        "odds": 15.0,
+        "p_win": 0.05164989175606649,
+        "p_top3": 0.2648,
+        "p_top5": 0.53205,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "etonnant",
+            "number": 3,
+            "name": "ETONNANT",
+            "odds": 2.8,
+            "p_win": 0.31875111638446413,
+            "p_top3": 0.6522,
+            "p_top5": 0.8814,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "paray",
+            "number": 2,
+            "name": "PARAY",
+            "odds": 3.5,
+            "p_win": 0.2502489059003345,
+            "p_top3": 0.5907,
+            "p_top5": 0.8443,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "etonnant",
+            "number": 3,
+            "name": "ETONNANT",
+            "odds": 2.8,
+            "p_win": 0.31875111638446413,
+            "p_top3": 0.6522,
+            "p_top5": 0.8814,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "paray",
+            "number": 2,
+            "name": "PARAY",
+            "odds": 3.5,
+            "p_win": 0.2502489059003345,
+            "p_top3": 0.5907,
+            "p_top5": 0.8443,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "ETONNANT",
+      "horse_id": "etonnant"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "IN CAPRI",
+      "horse_id": "in-capri"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "SPES FULLKAM",
+      "horse_id": "spes-fullkam"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "PARAY",
+      "horse_id": "paray"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "HERMINE ALLEN",
+      "horse_id": "hermine-allen"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "JONGLEUR",
+      "horse_id": "jongleur"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "KOSSOVO",
+      "horse_id": "kossovo"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "PAIN BENIT",
+      "horse_id": "pain-benit"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "ETONNANT",
+      "score": 8.8238
+    },
+    {
+      "numero": 5,
+      "cheval": "IN CAPRI",
+      "score": 7.0513
+    },
+    {
+      "numero": 1,
+      "cheval": "SPES FULLKAM",
+      "score": 6.9523
+    },
+    {
+      "numero": 2,
+      "cheval": "PARAY",
+      "score": 6.7481
+    },
+    {
+      "numero": 4,
+      "cheval": "HERMINE ALLEN",
+      "score": 6.2608
+    },
+    {
+      "numero": 7,
+      "cheval": "JONGLEUR",
+      "score": 5.8174
+    },
+    {
+      "numero": 6,
+      "cheval": "KOSSOVO",
+      "score": 4.5472
+    },
+    {
+      "numero": 8,
+      "cheval": "PAIN BENIT",
+      "score": 4.3984
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.6006,
+      "entropie_norm": 0.8269,
+      "p_favori": 0.3188,
+      "ratio_1_2": 1.2737
+    },
+    "p_gagnant_dans_selection": 0.907,
+    "nb_attendu_dans_top5": 3.698,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9688,
+      "4": 0.6262,
+      "5": 0.1032
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-10T13:24:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "ETONNANT",
+        "cote": 2.8,
+        "p_gagne": 0.3188,
+        "p_top3": 0.6522,
+        "p_top5": 0.8814,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "PARAY",
+        "cote": 3.5,
+        "p_gagne": 0.2502,
+        "p_top3": 0.5907,
+        "p_top5": 0.8443,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "SPES FULLKAM",
+        "cote": 4.3,
+        "p_gagne": 0.2002,
+        "p_top3": 0.5354,
+        "p_top5": 0.8015,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "HERMINE ALLEN",
+        "cote": 9.3,
+        "p_gagne": 0.0867,
+        "p_top3": 0.3497,
+        "p_top5": 0.6389,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "IN CAPRI",
+        "cote": 15.0,
+        "p_gagne": 0.0516,
+        "p_top3": 0.2648,
+        "p_top5": 0.5321,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R2C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T19:00:47.185303+00:00"
+}
