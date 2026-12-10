@@ -1,0 +1,1551 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261210-graignes-r4c7",
+  "date": "2026-12-10",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "GRAIGNES",
+    "date": "2026-12-10",
+    "start_time": "2026-12-10T18:59:00+00:00",
+    "race_number": 7,
+    "name": "PRIX INTERMARCHE CARENTAN",
+    "distance_m": 2700,
+    "terrain": null,
+    "prize": 16500.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-10T19:41:57.419951+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ostia-du-trio",
+        "name": "OSTIA DU TRIO",
+        "number": 1,
+        "odds_pdf": 44.0,
+        "odds_latest": 38.0,
+        "delta": -0.13636363636363635,
+        "implied_shift": -0.003588516746411481,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ouvert",
+        "name": "OUVERT",
+        "number": 2,
+        "odds_pdf": 55.0,
+        "odds_latest": 52.0,
+        "delta": -0.05454545454545454,
+        "implied_shift": -0.001048951048951051,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "olady-danica",
+        "name": "OLADY DANICA",
+        "number": 3,
+        "odds_pdf": 99.0,
+        "odds_latest": 89.0,
+        "delta": -0.10101010101010101,
+        "implied_shift": -0.001134944955169673,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oriella-du-noyer",
+        "name": "ORIELLA DU NOYER",
+        "number": 4,
+        "odds_pdf": 14.0,
+        "odds_latest": 17.0,
+        "delta": 0.21428571428571427,
+        "implied_shift": 0.01260504201680672,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ondela",
+        "name": "ONDELA",
+        "number": 5,
+        "odds_pdf": 3.5,
+        "odds_latest": 2.9,
+        "delta": -0.17142857142857146,
+        "implied_shift": -0.059113300492610876,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "odyssee-du-lilas",
+        "name": "ODYSSEE DU LILAS",
+        "number": 6,
+        "odds_pdf": 11.0,
+        "odds_latest": 9.4,
+        "delta": -0.14545454545454542,
+        "implied_shift": -0.015473887814313345,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "old-style",
+        "name": "OLD STYLE",
+        "number": 7,
+        "odds_pdf": 33.0,
+        "odds_latest": 24.0,
+        "delta": -0.2727272727272727,
+        "implied_shift": -0.01136363636363636,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "othello-du-quenne",
+        "name": "OTHELLO DU QUENNE",
+        "number": 8,
+        "odds_pdf": 1.7,
+        "odds_latest": 2.3,
+        "delta": 0.35294117647058815,
+        "implied_shift": 0.15345268542199486,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "orpailleur-pece",
+        "name": "ORPAILLEUR PECE",
+        "number": 9,
+        "odds_pdf": 10.0,
+        "odds_latest": 7.7,
+        "delta": -0.22999999999999998,
+        "implied_shift": -0.029870129870129852,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "ostia-du-trio",
+      "ouvert",
+      "olady-danica",
+      "oriella-du-noyer",
+      "ondela",
+      "odyssee-du-lilas",
+      "old-style",
+      "othello-du-quenne",
+      "orpailleur-pece"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "orpailleur-pece",
+        "name": "ORPAILLEUR PECE",
+        "number": 9,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5309,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "othello-du-quenne",
+        "name": "OTHELLO DU QUENNE",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.982764182934435,
+          "forme": 7.333333333333333,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0275,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "odyssee-du-lilas",
+        "name": "ODYSSEE DU LILAS",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.813389202372145,
+          "forme": 6.222222222222221,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.4395,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "old-style",
+        "name": "OLD STYLE",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.904551335307551,
+          "forme": 5.285714285714285,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.074,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ondela",
+        "name": "ONDELA",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.63610773797064,
+          "forme": 3.555555555555556,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.1559,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oriella-du-noyer",
+        "name": "ORIELLA DU NOYER",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.5621148865951575,
+          "forme": 3.222222222222222,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.9666,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "olady-danica",
+        "name": "OLADY DANICA",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.88909959338204,
+          "forme": 1.3061224489795917,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.7411,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ostia-du-trio",
+        "name": "OSTIA DU TRIO",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ouvert",
+        "name": "OUVERT",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "orpailleur-pece",
+      "othello-du-quenne",
+      "odyssee-du-lilas",
+      "old-style",
+      "ondela",
+      "oriella-du-noyer",
+      "olady-danica",
+      "ostia-du-trio",
+      "ouvert"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ostia-du-trio": {
+          "horse_id": "ostia-du-trio",
+          "name": "OSTIA DU TRIO",
+          "p_win": 0.00868,
+          "p_top3": 0.03556,
+          "p_top5": 0.08744,
+          "expected_position": 7.8669,
+          "position_distribution": {
+            "1": 0.00868,
+            "2": 0.01152,
+            "3": 0.01536,
+            "4": 0.02102,
+            "5": 0.03086,
+            "6": 0.05192,
+            "7": 0.09978,
+            "8": 0.30696,
+            "9": 0.4539
+          }
+        },
+        "ouvert": {
+          "horse_id": "ouvert",
+          "name": "OUVERT",
+          "p_win": 0.00896,
+          "p_top3": 0.03598,
+          "p_top5": 0.09086,
+          "expected_position": 7.8561,
+          "position_distribution": {
+            "1": 0.00896,
+            "2": 0.0114,
+            "3": 0.01562,
+            "4": 0.02244,
+            "5": 0.03244,
+            "6": 0.0494,
+            "7": 0.10158,
+            "8": 0.30538,
+            "9": 0.45278
+          }
+        },
+        "olady-danica": {
+          "horse_id": "olady-danica",
+          "name": "OLADY DANICA",
+          "p_win": 0.0338,
+          "p_top3": 0.13856,
+          "p_top5": 0.31878,
+          "expected_position": 6.0486,
+          "position_distribution": {
+            "1": 0.0338,
+            "2": 0.0465,
+            "3": 0.05826,
+            "4": 0.075,
+            "5": 0.10522,
+            "6": 0.15734,
+            "7": 0.2746,
+            "8": 0.18882,
+            "9": 0.06046
+          }
+        },
+        "oriella-du-noyer": {
+          "horse_id": "oriella-du-noyer",
+          "name": "ORIELLA DU NOYER",
+          "p_win": 0.06448,
+          "p_top3": 0.24514,
+          "p_top5": 0.53266,
+          "expected_position": 5.0206,
+          "position_distribution": {
+            "1": 0.06448,
+            "2": 0.08042,
+            "3": 0.10024,
+            "4": 0.12854,
+            "5": 0.15898,
+            "6": 0.19628,
+            "7": 0.17536,
+            "8": 0.08104,
+            "9": 0.01466
+          }
+        },
+        "ondela": {
+          "horse_id": "ondela",
+          "name": "ONDELA",
+          "p_win": 0.07114,
+          "p_top3": 0.26994,
+          "p_top5": 0.57126,
+          "expected_position": 4.8572,
+          "position_distribution": {
+            "1": 0.07114,
+            "2": 0.087,
+            "3": 0.1118,
+            "4": 0.13444,
+            "5": 0.16688,
+            "6": 0.18842,
+            "7": 0.16062,
+            "8": 0.0677,
+            "9": 0.012
+          }
+        },
+        "odyssee-du-lilas": {
+          "horse_id": "odyssee-du-lilas",
+          "name": "ODYSSEE DU LILAS",
+          "p_win": 0.13498,
+          "p_top3": 0.4691,
+          "p_top5": 0.80228,
+          "expected_position": 3.7574,
+          "position_distribution": {
+            "1": 0.13498,
+            "2": 0.15852,
+            "3": 0.1756,
+            "4": 0.17586,
+            "5": 0.15732,
+            "6": 0.11636,
+            "7": 0.06248,
+            "8": 0.01694,
+            "9": 0.00194
+          }
+        },
+        "old-style": {
+          "horse_id": "old-style",
+          "name": "OLD STYLE",
+          "p_win": 0.114,
+          "p_top3": 0.40194,
+          "p_top5": 0.74068,
+          "expected_position": 4.0687,
+          "position_distribution": {
+            "1": 0.114,
+            "2": 0.13486,
+            "3": 0.15308,
+            "4": 0.17104,
+            "5": 0.1677,
+            "6": 0.14416,
+            "7": 0.08666,
+            "8": 0.02498,
+            "9": 0.00352
+          }
+        },
+        "othello-du-quenne": {
+          "horse_id": "othello-du-quenne",
+          "name": "OTHELLO DU QUENNE",
+          "p_win": 0.1797,
+          "p_top3": 0.5768,
+          "p_top5": 0.87914,
+          "expected_position": 3.2893,
+          "position_distribution": {
+            "1": 0.1797,
+            "2": 0.20018,
+            "3": 0.19692,
+            "4": 0.17014,
+            "5": 0.1322,
+            "6": 0.07798,
+            "7": 0.03462,
+            "8": 0.0076,
+            "9": 0.00066
+          }
+        },
+        "orpailleur-pece": {
+          "horse_id": "orpailleur-pece",
+          "name": "ORPAILLEUR PECE",
+          "p_win": 0.38426,
+          "p_top3": 0.82698,
+          "p_top5": 0.9769,
+          "expected_position": 2.2352,
+          "position_distribution": {
+            "1": 0.38426,
+            "2": 0.2696,
+            "3": 0.17312,
+            "4": 0.10152,
+            "5": 0.0484,
+            "6": 0.01814,
+            "7": 0.0043,
+            "8": 0.00058,
+            "9": 8e-05
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "orpailleur-pece",
+          "othello-du-quenne",
+          "odyssee-du-lilas"
+        ],
+        "23": [
+          "orpailleur-pece",
+          "othello-du-quenne",
+          "odyssee-du-lilas"
+        ],
+        "37": [
+          "orpailleur-pece",
+          "othello-du-quenne",
+          "odyssee-du-lilas"
+        ],
+        "51": [
+          "orpailleur-pece",
+          "othello-du-quenne",
+          "odyssee-du-lilas"
+        ],
+        "73": [
+          "orpailleur-pece",
+          "othello-du-quenne",
+          "odyssee-du-lilas"
+        ]
+      },
+      "reference_top": [
+        "odyssee-du-lilas",
+        "orpailleur-pece",
+        "othello-du-quenne"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "orpailleur-pece": 10.0,
+        "othello-du-quenne": 5.0,
+        "odyssee-du-lilas": 0.0
+      },
+      "order": [
+        "orpailleur-pece",
+        "othello-du-quenne",
+        "odyssee-du-lilas"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "orpailleur-pece": 8.0,
+        "othello-du-quenne": 7.0,
+        "odyssee-du-lilas": 6.0,
+        "old-style": 5.0,
+        "ondela": 4.0,
+        "oriella-du-noyer": 3.0,
+        "olady-danica": 2.0,
+        "ostia-du-trio": 1.0,
+        "ouvert": 0.0
+      },
+      "order": [
+        "orpailleur-pece",
+        "othello-du-quenne",
+        "odyssee-du-lilas",
+        "old-style",
+        "ondela",
+        "oriella-du-noyer",
+        "olady-danica",
+        "ostia-du-trio",
+        "ouvert"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "orpailleur-pece",
+        "othello-du-quenne",
+        "odyssee-du-lilas",
+        "old-style",
+        "ondela",
+        "oriella-du-noyer",
+        "olady-danica",
+        "ostia-du-trio",
+        "ouvert"
+      ],
+      "copeland": {
+        "orpailleur-pece": 8.0,
+        "othello-du-quenne": 6.0,
+        "odyssee-du-lilas": 4.0,
+        "old-style": 2.0,
+        "ondela": 0.0,
+        "oriella-du-noyer": -2.0,
+        "olady-danica": -4.0,
+        "ouvert": -6.5,
+        "ostia-du-trio": -6.5
+      },
+      "normalized": {
+        "orpailleur-pece": 1.0,
+        "othello-du-quenne": 0.875,
+        "odyssee-du-lilas": 0.75,
+        "old-style": 0.625,
+        "ondela": 0.5,
+        "oriella-du-noyer": 0.375,
+        "olady-danica": 0.25,
+        "ouvert": 0.0938,
+        "ostia-du-trio": 0.0938
+      },
+      "mean_rank": {
+        "orpailleur-pece": 0.0,
+        "othello-du-quenne": 1.0,
+        "odyssee-du-lilas": 2.0,
+        "old-style": 3.0,
+        "ondela": 4.0,
+        "oriella-du-noyer": 5.0,
+        "olady-danica": 6.0,
+        "ouvert": 7.5,
+        "ostia-du-trio": 7.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ostia-du-trio",
+        "name": "OSTIA DU TRIO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ouvert",
+        "name": "OUVERT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "olady-danica",
+        "name": "OLADY DANICA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oriella-du-noyer",
+        "name": "ORIELLA DU NOYER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ondela",
+        "name": "ONDELA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "odyssee-du-lilas",
+        "name": "ODYSSEE DU LILAS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "old-style",
+        "name": "OLD STYLE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "othello-du-quenne",
+        "name": "OTHELLO DU QUENNE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "orpailleur-pece",
+        "name": "ORPAILLEUR PECE",
+        "number": 9,
+        "signals": [
+          "cote fondue de -23% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "orpailleur-pece"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [
+          "ondela",
+          "ouvert"
+        ],
+        "coverage": 0.222,
+        "usable": false,
+        "note": "couverture insuffisante (22%)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [
+          "ouvert"
+        ],
+        "coverage": 0.111,
+        "usable": false,
+        "note": "couverture insuffisante (11%)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ouvert",
+          "othello-du-quenne",
+          "ondela",
+          "ostia-du-trio",
+          "olady-danica",
+          "odyssee-du-lilas",
+          "old-style",
+          "orpailleur-pece",
+          "oriella-du-noyer"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [
+          "ouvert"
+        ],
+        "coverage": 0.111,
+        "usable": false,
+        "note": "couverture insuffisante (11%)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-10T19:39:33.020263+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ostia-du-trio": 0.022432,
+      "ouvert": 0.016393,
+      "olady-danica": 0.009578,
+      "oriella-du-noyer": 0.050142,
+      "ondela": 0.293937,
+      "odyssee-du-lilas": 0.090683,
+      "old-style": 0.035517,
+      "othello-du-quenne": 0.370616,
+      "orpailleur-pece": 0.110703
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "orpailleur-pece",
+      "othello-du-quenne",
+      "odyssee-du-lilas",
+      "old-style",
+      "ondela"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 7.517,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.2963
+    },
+    "missing_data": [
+      "n°1 · OSTIA DU TRIO : recent_places",
+      "n°1 · OSTIA DU TRIO : aptitude",
+      "n°1 · OSTIA DU TRIO : shoeing",
+      "n°2 · OUVERT : recent_places",
+      "n°2 · OUVERT : aptitude",
+      "n°2 · OUVERT : shoeing",
+      "n°3 · OLADY DANICA : aptitude",
+      "n°3 · OLADY DANICA : shoeing",
+      "n°4 · ORIELLA DU NOYER : aptitude",
+      "n°4 · ORIELLA DU NOYER : shoeing",
+      "n°5 · ONDELA : aptitude",
+      "n°5 · ONDELA : shoeing",
+      "n°6 · ODYSSEE DU LILAS : aptitude",
+      "n°6 · ODYSSEE DU LILAS : shoeing",
+      "n°7 · OLD STYLE : aptitude",
+      "n°7 · OLD STYLE : shoeing",
+      "n°8 · OTHELLO DU QUENNE : aptitude",
+      "n°8 · OTHELLO DU QUENNE : shoeing",
+      "n°9 · ORPAILLEUR PECE : aptitude",
+      "n°9 · ORPAILLEUR PECE : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.50 (saturé à 2.0) → 7.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 63% (20 champ(s) manquant(s)) → 6.3/10",
+      "couverture du score = 41% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 41% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-10T18:59:00+00:00",
+    "betting_close": "2026-12-10T18:49:00+00:00",
+    "race_started": true,
+    "now": "2026-12-10T19:41:57.453653+00:00",
+    "minutes_late": 52.96,
+    "minutes_to_close": -52.96,
+    "schedule": {
+      "start_ouagadougou": "2026-12-10T18:59:00+00:00",
+      "start_paris": "2026-12-10T19:59:00+01:00",
+      "close_lonab": "2026-12-10T18:49:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "othello-du-quenne",
+          "number": 8,
+          "name": "OTHELLO DU QUENNE",
+          "odds": 2.3,
+          "p_win": 0.3908465782448544,
+          "p_top3": 0.71795,
+          "p_top5": 0.9117,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "ondela",
+          "number": 5,
+          "name": "ONDELA",
+          "odds": 2.9,
+          "p_win": 0.30398325262980275,
+          "p_top3": 0.65245,
+          "p_top5": 0.87945,
+          "system_rank": 5
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "othello-du-quenne",
+          "number": 8,
+          "name": "OTHELLO DU QUENNE",
+          "odds": 2.3,
+          "p_win": 0.3908465782448544,
+          "p_top3": 0.71795,
+          "p_top5": 0.9117,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "ondela",
+          "number": 5,
+          "name": "ONDELA",
+          "odds": 2.9,
+          "p_win": 0.30398325262980275,
+          "p_top3": 0.65245,
+          "p_top5": 0.87945,
+          "system_rank": 5
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "othello-du-quenne",
+        "number": 8,
+        "name": "OTHELLO DU QUENNE",
+        "odds": 2.3,
+        "p_win": 0.3908465782448544,
+        "p_top3": 0.71795,
+        "p_top5": 0.9117,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "ondela",
+        "number": 5,
+        "name": "ONDELA",
+        "odds": 2.9,
+        "p_win": 0.30398325262980275,
+        "p_top3": 0.65245,
+        "p_top5": 0.87945,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "orpailleur-pece",
+        "number": 9,
+        "name": "ORPAILLEUR PECE",
+        "odds": 7.7,
+        "p_win": 0.10544012533020793,
+        "p_top3": 0.39865,
+        "p_top5": 0.69265,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "odyssee-du-lilas",
+        "number": 6,
+        "name": "ODYSSEE DU LILAS",
+        "odds": 9.4,
+        "p_win": 0.08493081177350079,
+        "p_top3": 0.3637,
+        "p_top5": 0.6449,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "oriella-du-noyer",
+        "number": 4,
+        "name": "ORIELLA DU NOYER",
+        "odds": 17.0,
+        "p_win": 0.04467371212634156,
+        "p_top3": 0.26005,
+        "p_top5": 0.5182,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "othello-du-quenne",
+            "number": 8,
+            "name": "OTHELLO DU QUENNE",
+            "odds": 2.3,
+            "p_win": 0.3908465782448544,
+            "p_top3": 0.71795,
+            "p_top5": 0.9117,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "ondela",
+            "number": 5,
+            "name": "ONDELA",
+            "odds": 2.9,
+            "p_win": 0.30398325262980275,
+            "p_top3": 0.65245,
+            "p_top5": 0.87945,
+            "system_rank": 5
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "othello-du-quenne",
+            "number": 8,
+            "name": "OTHELLO DU QUENNE",
+            "odds": 2.3,
+            "p_win": 0.3908465782448544,
+            "p_top3": 0.71795,
+            "p_top5": 0.9117,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "ondela",
+            "number": 5,
+            "name": "ONDELA",
+            "odds": 2.9,
+            "p_win": 0.30398325262980275,
+            "p_top3": 0.65245,
+            "p_top5": 0.87945,
+            "system_rank": 5
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "ORPAILLEUR PECE",
+      "horse_id": "orpailleur-pece"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "OTHELLO DU QUENNE",
+      "horse_id": "othello-du-quenne"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "ODYSSEE DU LILAS",
+      "horse_id": "odyssee-du-lilas"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "OLD STYLE",
+      "horse_id": "old-style"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "ONDELA",
+      "horse_id": "ondela"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "ORIELLA DU NOYER",
+      "horse_id": "oriella-du-noyer"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "OLADY DANICA",
+      "horse_id": "olady-danica"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "OSTIA DU TRIO",
+      "horse_id": "ostia-du-trio"
+    },
+    {
+      "rang": 9,
+      "numero": 2,
+      "cheval": "OUVERT",
+      "horse_id": "ouvert"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "ORPAILLEUR PECE",
+      "score": 7.5309
+    },
+    {
+      "numero": 8,
+      "cheval": "OTHELLO DU QUENNE",
+      "score": 6.0275
+    },
+    {
+      "numero": 6,
+      "cheval": "ODYSSEE DU LILAS",
+      "score": 5.4395
+    },
+    {
+      "numero": 7,
+      "cheval": "OLD STYLE",
+      "score": 5.074
+    },
+    {
+      "numero": 5,
+      "cheval": "ONDELA",
+      "score": 4.1559
+    },
+    {
+      "numero": 4,
+      "cheval": "ORIELLA DU NOYER",
+      "score": 3.9666
+    },
+    {
+      "numero": 3,
+      "cheval": "OLADY DANICA",
+      "score": 2.7411
+    },
+    {
+      "numero": 1,
+      "cheval": "OSTIA DU TRIO",
+      "score": 0.0
+    },
+    {
+      "numero": 2,
+      "cheval": "OUVERT",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.7451,
+      "entropie_norm": 0.7236,
+      "p_favori": 0.3908,
+      "ratio_1_2": 1.2858
+    },
+    "p_gagnant_dans_selection": 0.9286,
+    "nb_attendu_dans_top5": 3.647,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9991,
+      "3": 0.9527,
+      "4": 0.5998,
+      "5": 0.0953
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-10T18:59:40+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "OTHELLO DU QUENNE",
+        "cote": 2.3,
+        "p_gagne": 0.3908,
+        "p_top3": 0.7179,
+        "p_top5": 0.9117,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "ONDELA",
+        "cote": 2.9,
+        "p_gagne": 0.304,
+        "p_top3": 0.6524,
+        "p_top5": 0.8794,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 9,
+        "cheval": "ORPAILLEUR PECE",
+        "cote": 7.7,
+        "p_gagne": 0.1054,
+        "p_top3": 0.3987,
+        "p_top5": 0.6926,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "ODYSSEE DU LILAS",
+        "cote": 9.4,
+        "p_gagne": 0.0849,
+        "p_top3": 0.3637,
+        "p_top5": 0.6449,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "ORIELLA DU NOYER",
+        "cote": 17.0,
+        "p_gagne": 0.0447,
+        "p_top3": 0.2601,
+        "p_top5": 0.5182,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-10:R4C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-10T19:41:57.466139+00:00"
+}
