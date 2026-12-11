@@ -1,0 +1,1053 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-palermo-r7c7",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "PALERMO",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T22:30:00+00:00",
+    "race_number": 7,
+    "name": "AMIGUITA GINA",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 15640.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T21:44:38.402573+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "gran-pajarita",
+        "name": "GRAN PAJARITA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "foto-increible",
+        "name": "FOTO INCREIBLE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "marynda",
+        "name": "MARYNDA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "la-chica-de-rojo",
+        "name": "LA CHICA DE ROJO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "amiguita-rebelde",
+        "name": "AMIGUITA REBELDE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nikita-daddy",
+        "name": "NIKITA DADDY",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rompemarcas-stripes",
+        "name": "ROMPEMARCAS STRIPES",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "GRAN PAJARITA (gran-pajarita) : aucune cote récente disponible",
+      "FOTO INCREIBLE (foto-increible) : aucune cote récente disponible",
+      "MARYNDA (marynda) : aucune cote récente disponible",
+      "LA CHICA DE ROJO (la-chica-de-rojo) : aucune cote récente disponible",
+      "AMIGUITA REBELDE (amiguita-rebelde) : aucune cote récente disponible",
+      "NIKITA DADDY (nikita-daddy) : aucune cote récente disponible",
+      "ROMPEMARCAS STRIPES (rompemarcas-stripes) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "gran-pajarita",
+      "foto-increible",
+      "marynda",
+      "la-chica-de-rojo",
+      "amiguita-rebelde",
+      "nikita-daddy",
+      "rompemarcas-stripes"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "marynda",
+        "name": "MARYNDA",
+        "number": 3,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 9.11111111111111,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.6089,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-chica-de-rojo",
+        "name": "LA CHICA DE ROJO",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.69527978906216,
+          "forme": 8.055555555555555,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.9738,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "foto-increible",
+        "name": "FOTO INCREIBLE",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.15668487325515,
+          "forme": 7.796610169491525,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5583,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nikita-daddy",
+        "name": "NIKITA DADDY",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.95002035862607,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.212,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gran-pajarita",
+        "name": "GRAN PAJARITA",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.770037200688762,
+          "forme": 5.776119402985075,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8927,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "amiguita-rebelde",
+        "name": "AMIGUITA REBELDE",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.1551530795801,
+          "forme": 4.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.629,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rompemarcas-stripes",
+        "name": "ROMPEMARCAS STRIPES",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.631193783936019,
+          "forme": 3.2985074626865667,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7248,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "marynda",
+      "la-chica-de-rojo",
+      "foto-increible",
+      "nikita-daddy",
+      "gran-pajarita",
+      "amiguita-rebelde",
+      "rompemarcas-stripes"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "gran-pajarita": {
+          "horse_id": "gran-pajarita",
+          "name": "GRAN PAJARITA",
+          "p_win": 0.07804,
+          "p_top3": 0.28264,
+          "p_top5": 0.61206,
+          "expected_position": 4.6066,
+          "position_distribution": {
+            "1": 0.07804,
+            "2": 0.09302,
+            "3": 0.11158,
+            "4": 0.14646,
+            "5": 0.18296,
+            "6": 0.2084,
+            "7": 0.17954
+          }
+        },
+        "foto-increible": {
+          "horse_id": "foto-increible",
+          "name": "FOTO INCREIBLE",
+          "p_win": 0.18154,
+          "p_top3": 0.56514,
+          "p_top5": 0.88086,
+          "expected_position": 3.2879,
+          "position_distribution": {
+            "1": 0.18154,
+            "2": 0.1915,
+            "3": 0.1921,
+            "4": 0.1786,
+            "5": 0.13712,
+            "6": 0.08694,
+            "7": 0.0322
+          }
+        },
+        "marynda": {
+          "horse_id": "marynda",
+          "name": "MARYNDA",
+          "p_win": 0.31244,
+          "p_top3": 0.75566,
+          "p_top5": 0.96048,
+          "expected_position": 2.5298,
+          "position_distribution": {
+            "1": 0.31244,
+            "2": 0.25112,
+            "3": 0.1921,
+            "4": 0.13044,
+            "5": 0.07438,
+            "6": 0.03148,
+            "7": 0.00804
+          }
+        },
+        "la-chica-de-rojo": {
+          "horse_id": "la-chica-de-rojo",
+          "name": "LA CHICA DE ROJO",
+          "p_win": 0.2237,
+          "p_top3": 0.64638,
+          "p_top5": 0.92162,
+          "expected_position": 2.9747,
+          "position_distribution": {
+            "1": 0.2237,
+            "2": 0.2205,
+            "3": 0.20218,
+            "4": 0.1629,
+            "5": 0.11234,
+            "6": 0.0585,
+            "7": 0.01988
+          }
+        },
+        "amiguita-rebelde": {
+          "horse_id": "amiguita-rebelde",
+          "name": "AMIGUITA REBELDE",
+          "p_win": 0.06778,
+          "p_top3": 0.25366,
+          "p_top5": 0.56122,
+          "expected_position": 4.7998,
+          "position_distribution": {
+            "1": 0.06778,
+            "2": 0.0818,
+            "3": 0.10408,
+            "4": 0.13268,
+            "5": 0.17488,
+            "6": 0.22036,
+            "7": 0.21842
+          }
+        },
+        "nikita-daddy": {
+          "horse_id": "nikita-daddy",
+          "name": "NIKITA DADDY",
+          "p_win": 0.09256,
+          "p_top3": 0.3304,
+          "p_top5": 0.67188,
+          "expected_position": 4.3534,
+          "position_distribution": {
+            "1": 0.09256,
+            "2": 0.10846,
+            "3": 0.12938,
+            "4": 0.15604,
+            "5": 0.18544,
+            "6": 0.19246,
+            "7": 0.13566
+          }
+        },
+        "rompemarcas-stripes": {
+          "horse_id": "rompemarcas-stripes",
+          "name": "ROMPEMARCAS STRIPES",
+          "p_win": 0.04394,
+          "p_top3": 0.16612,
+          "p_top5": 0.39188,
+          "expected_position": 5.4478,
+          "position_distribution": {
+            "1": 0.04394,
+            "2": 0.0536,
+            "3": 0.06858,
+            "4": 0.09288,
+            "5": 0.13288,
+            "6": 0.20186,
+            "7": 0.40626
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "marynda",
+          "la-chica-de-rojo",
+          "foto-increible"
+        ],
+        "23": [
+          "marynda",
+          "la-chica-de-rojo",
+          "foto-increible"
+        ],
+        "37": [
+          "marynda",
+          "la-chica-de-rojo",
+          "foto-increible"
+        ],
+        "51": [
+          "marynda",
+          "la-chica-de-rojo",
+          "foto-increible"
+        ],
+        "73": [
+          "marynda",
+          "la-chica-de-rojo",
+          "foto-increible"
+        ]
+      },
+      "reference_top": [
+        "foto-increible",
+        "la-chica-de-rojo",
+        "marynda"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "marynda": 10.0,
+        "la-chica-de-rojo": 5.0,
+        "foto-increible": 0.0
+      },
+      "order": [
+        "marynda",
+        "la-chica-de-rojo",
+        "foto-increible"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "marynda": 6.0,
+        "la-chica-de-rojo": 5.0,
+        "foto-increible": 4.0,
+        "nikita-daddy": 3.0,
+        "gran-pajarita": 2.0,
+        "amiguita-rebelde": 1.0,
+        "rompemarcas-stripes": 0.0
+      },
+      "order": [
+        "marynda",
+        "la-chica-de-rojo",
+        "foto-increible",
+        "nikita-daddy",
+        "gran-pajarita",
+        "amiguita-rebelde",
+        "rompemarcas-stripes"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "marynda",
+        "la-chica-de-rojo",
+        "foto-increible",
+        "nikita-daddy",
+        "gran-pajarita",
+        "amiguita-rebelde",
+        "rompemarcas-stripes"
+      ],
+      "copeland": {
+        "marynda": 6.0,
+        "la-chica-de-rojo": 4.0,
+        "foto-increible": 2.0,
+        "nikita-daddy": 0.0,
+        "gran-pajarita": -2.0,
+        "amiguita-rebelde": -4.0,
+        "rompemarcas-stripes": -6.0
+      },
+      "normalized": {
+        "marynda": 1.0,
+        "la-chica-de-rojo": 0.8333,
+        "foto-increible": 0.6667,
+        "nikita-daddy": 0.5,
+        "gran-pajarita": 0.3333,
+        "amiguita-rebelde": 0.1667,
+        "rompemarcas-stripes": 0.0
+      },
+      "mean_rank": {
+        "marynda": 0.0,
+        "la-chica-de-rojo": 1.0,
+        "foto-increible": 2.0,
+        "nikita-daddy": 3.0,
+        "gran-pajarita": 4.0,
+        "amiguita-rebelde": 5.0,
+        "rompemarcas-stripes": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "gran-pajarita",
+        "name": "GRAN PAJARITA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "foto-increible",
+        "name": "FOTO INCREIBLE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "marynda",
+        "name": "MARYNDA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-chica-de-rojo",
+        "name": "LA CHICA DE ROJO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "amiguita-rebelde",
+        "name": "AMIGUITA REBELDE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nikita-daddy",
+        "name": "NIKITA DADDY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rompemarcas-stripes",
+        "name": "ROMPEMARCAS STRIPES",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:42:14.793649+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "marynda",
+      "la-chica-de-rojo",
+      "foto-increible",
+      "nikita-daddy",
+      "gran-pajarita"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.953,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.1754,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · GRAN PAJARITA : odds",
+      "n°1 · GRAN PAJARITA : aptitude",
+      "n°2 · FOTO INCREIBLE : odds",
+      "n°2 · FOTO INCREIBLE : aptitude",
+      "n°3 · MARYNDA : odds",
+      "n°3 · MARYNDA : aptitude",
+      "n°4 · LA CHICA DE ROJO : odds",
+      "n°4 · LA CHICA DE ROJO : aptitude",
+      "n°5 · AMIGUITA REBELDE : odds",
+      "n°5 · AMIGUITA REBELDE : aptitude",
+      "n°6 · NIKITA DADDY : odds",
+      "n°6 · NIKITA DADDY : aptitude",
+      "n°7 · ROMPEMARCAS STRIPES : odds",
+      "n°7 · ROMPEMARCAS STRIPES : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.64 (saturé à 2.0) → 3.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-11T22:30:00+00:00",
+    "betting_close": "2026-12-11T22:20:00+00:00",
+    "race_started": false,
+    "now": "2026-12-11T21:44:38.421673+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 35.36,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T22:30:00+00:00",
+      "start_paris": "2026-12-11T23:30:00+01:00",
+      "close_lonab": "2026-12-11T22:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "MARYNDA",
+      "horse_id": "marynda"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "LA CHICA DE ROJO",
+      "horse_id": "la-chica-de-rojo"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "FOTO INCREIBLE",
+      "horse_id": "foto-increible"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "NIKITA DADDY",
+      "horse_id": "nikita-daddy"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "GRAN PAJARITA",
+      "horse_id": "gran-pajarita"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "AMIGUITA REBELDE",
+      "horse_id": "amiguita-rebelde"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "ROMPEMARCAS STRIPES",
+      "horse_id": "rompemarcas-stripes"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "MARYNDA",
+      "score": 9.6089
+    },
+    {
+      "numero": 4,
+      "cheval": "LA CHICA DE ROJO",
+      "score": 8.9738
+    },
+    {
+      "numero": 2,
+      "cheval": "FOTO INCREIBLE",
+      "score": 8.5583
+    },
+    {
+      "numero": 6,
+      "cheval": "NIKITA DADDY",
+      "score": 7.212
+    },
+    {
+      "numero": 1,
+      "cheval": "GRAN PAJARITA",
+      "score": 6.8927
+    },
+    {
+      "numero": 5,
+      "cheval": "AMIGUITA REBELDE",
+      "score": 6.629
+    },
+    {
+      "numero": 7,
+      "cheval": "ROMPEMARCAS STRIPES",
+      "score": 5.7248
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R7C7",
+  "stored_at": "2026-12-11T21:44:38.422737+00:00"
+}
