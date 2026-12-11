@@ -1,0 +1,1335 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-cagnes/mer-r2c3",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T11:36:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DU COL D'ASPIN",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T12:59:32.339109+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "etxean-egina",
+        "name": "ETXEAN EGINA",
+        "number": 1,
+        "odds_pdf": 12.0,
+        "odds_latest": 12.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "my-gemme",
+        "name": "MY GEMME",
+        "number": 2,
+        "odds_pdf": 5.1,
+        "odds_latest": 5.4,
+        "delta": 0.05882352941176485,
+        "implied_shift": 0.01089324618736387,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fanfaron",
+        "name": "FANFARON",
+        "number": 3,
+        "odds_pdf": 4.5,
+        "odds_latest": 2.8,
+        "delta": -0.3777777777777778,
+        "implied_shift": -0.13492063492063494,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "hell-storm",
+        "name": "HELL STORM",
+        "number": 4,
+        "odds_pdf": 14.0,
+        "odds_latest": 12.0,
+        "delta": -0.14285714285714285,
+        "implied_shift": -0.011904761904761904,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "woods",
+        "name": "WOODS",
+        "number": 5,
+        "odds_pdf": 2.4,
+        "odds_latest": 3.1,
+        "delta": 0.29166666666666674,
+        "implied_shift": 0.09408602150537637,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "fierte",
+        "name": "FIERTE",
+        "number": 6,
+        "odds_pdf": 7.5,
+        "odds_latest": 9.2,
+        "delta": 0.22666666666666657,
+        "implied_shift": 0.024637681159420277,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "manathan-kaboul",
+        "name": "MANATHAN KABOUL",
+        "number": 7,
+        "odds_pdf": 36.0,
+        "odds_latest": 42.0,
+        "delta": 0.16666666666666666,
+        "implied_shift": 0.003968253968253968,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "caetana",
+        "name": "CAETANA",
+        "number": 8,
+        "odds_pdf": 28.0,
+        "odds_latest": 39.0,
+        "delta": 0.39285714285714285,
+        "implied_shift": 0.010073260073260072,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "etxean-egina",
+      "my-gemme",
+      "fanfaron",
+      "hell-storm",
+      "woods",
+      "fierte",
+      "caetana"
+    ],
+    "excluded": [
+      {
+        "horse_id": "manathan-kaboul",
+        "name": "MANATHAN KABOUL",
+        "number": 7,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "woods",
+        "name": "WOODS",
+        "number": 5,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 10.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-gemme",
+        "name": "MY GEMME",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.527334332735816,
+          "forme": 8.567164179104477,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.1254,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "etxean-egina",
+        "name": "ETXEAN EGINA",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.26512545139117,
+          "forme": 8.746268656716419,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.0479,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fanfaron",
+        "name": "FANFARON",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.053618369742889,
+          "forme": 6.955223880597014,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.0124,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "caetana",
+        "name": "CAETANA",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.2724078177293,
+          "forme": 2.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.9591,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hell-storm",
+        "name": "HELL STORM",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.933492306879346,
+          "forme": 2.3134328358208953,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.9995,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fierte",
+        "name": "FIERTE",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.7288715860167736,
+          "forme": 5.387755102040815,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.4233,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "woods",
+      "my-gemme",
+      "etxean-egina",
+      "fanfaron",
+      "caetana",
+      "hell-storm",
+      "fierte"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "etxean-egina": {
+          "horse_id": "etxean-egina",
+          "name": "ETXEAN EGINA",
+          "p_win": 0.22058,
+          "p_top3": 0.70006,
+          "p_top5": 0.966,
+          "expected_position": 2.7777,
+          "position_distribution": {
+            "1": 0.22058,
+            "2": 0.24296,
+            "3": 0.23652,
+            "4": 0.17664,
+            "5": 0.0893,
+            "6": 0.0294,
+            "7": 0.0046
+          }
+        },
+        "my-gemme": {
+          "horse_id": "my-gemme",
+          "name": "MY GEMME",
+          "p_win": 0.23494,
+          "p_top3": 0.71372,
+          "p_top5": 0.97064,
+          "expected_position": 2.7211,
+          "position_distribution": {
+            "1": 0.23494,
+            "2": 0.24214,
+            "3": 0.23664,
+            "4": 0.1722,
+            "5": 0.08472,
+            "6": 0.02596,
+            "7": 0.0034
+          }
+        },
+        "fanfaron": {
+          "horse_id": "fanfaron",
+          "name": "FANFARON",
+          "p_win": 0.084,
+          "p_top3": 0.32558,
+          "p_top5": 0.78134,
+          "expected_position": 4.1356,
+          "position_distribution": {
+            "1": 0.084,
+            "2": 0.10192,
+            "3": 0.13966,
+            "4": 0.2237,
+            "5": 0.23206,
+            "6": 0.15696,
+            "7": 0.0617
+          }
+        },
+        "hell-storm": {
+          "horse_id": "hell-storm",
+          "name": "HELL STORM",
+          "p_win": 0.02854,
+          "p_top3": 0.12542,
+          "p_top5": 0.39646,
+          "expected_position": 5.4755,
+          "position_distribution": {
+            "1": 0.02854,
+            "2": 0.03918,
+            "3": 0.0577,
+            "4": 0.09782,
+            "5": 0.17322,
+            "6": 0.28664,
+            "7": 0.3169
+          }
+        },
+        "woods": {
+          "horse_id": "woods",
+          "name": "WOODS",
+          "p_win": 0.36012,
+          "p_top3": 0.84346,
+          "p_top5": 0.98954,
+          "expected_position": 2.214,
+          "position_distribution": {
+            "1": 0.36012,
+            "2": 0.28436,
+            "3": 0.19898,
+            "4": 0.10608,
+            "5": 0.04,
+            "6": 0.00934,
+            "7": 0.00112
+          }
+        },
+        "fierte": {
+          "horse_id": "fierte",
+          "name": "FIERTE",
+          "p_win": 0.02358,
+          "p_top3": 0.09472,
+          "p_top5": 0.30564,
+          "expected_position": 5.8066,
+          "position_distribution": {
+            "1": 0.02358,
+            "2": 0.0283,
+            "3": 0.04284,
+            "4": 0.07452,
+            "5": 0.1364,
+            "6": 0.24268,
+            "7": 0.45168
+          }
+        },
+        "caetana": {
+          "horse_id": "caetana",
+          "name": "CAETANA",
+          "p_win": 0.04824,
+          "p_top3": 0.19704,
+          "p_top5": 0.59038,
+          "expected_position": 4.8695,
+          "position_distribution": {
+            "1": 0.04824,
+            "2": 0.06114,
+            "3": 0.08766,
+            "4": 0.14904,
+            "5": 0.2443,
+            "6": 0.24902,
+            "7": 0.1606
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "woods",
+          "my-gemme",
+          "etxean-egina"
+        ],
+        "23": [
+          "woods",
+          "my-gemme",
+          "etxean-egina"
+        ],
+        "37": [
+          "woods",
+          "my-gemme",
+          "etxean-egina"
+        ],
+        "51": [
+          "woods",
+          "my-gemme",
+          "etxean-egina"
+        ],
+        "73": [
+          "woods",
+          "my-gemme",
+          "etxean-egina"
+        ]
+      },
+      "reference_top": [
+        "etxean-egina",
+        "my-gemme",
+        "woods"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "woods": 10.0,
+        "my-gemme": 5.0,
+        "etxean-egina": 0.0
+      },
+      "order": [
+        "woods",
+        "my-gemme",
+        "etxean-egina"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "woods": 6.0,
+        "my-gemme": 5.0,
+        "etxean-egina": 4.0,
+        "fanfaron": 3.0,
+        "caetana": 2.0,
+        "hell-storm": 1.0,
+        "fierte": 0.0
+      },
+      "order": [
+        "woods",
+        "my-gemme",
+        "etxean-egina",
+        "fanfaron",
+        "caetana",
+        "hell-storm",
+        "fierte"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "woods",
+        "my-gemme",
+        "etxean-egina",
+        "fanfaron",
+        "caetana",
+        "hell-storm",
+        "fierte"
+      ],
+      "copeland": {
+        "woods": 6.0,
+        "my-gemme": 4.0,
+        "etxean-egina": 2.0,
+        "fanfaron": 0.0,
+        "caetana": -2.0,
+        "hell-storm": -4.0,
+        "fierte": -6.0
+      },
+      "normalized": {
+        "woods": 1.0,
+        "my-gemme": 0.8333,
+        "etxean-egina": 0.6667,
+        "fanfaron": 0.5,
+        "caetana": 0.3333,
+        "hell-storm": 0.1667,
+        "fierte": 0.0
+      },
+      "mean_rank": {
+        "woods": 0.0,
+        "my-gemme": 1.0,
+        "etxean-egina": 2.0,
+        "fanfaron": 3.0,
+        "caetana": 4.0,
+        "hell-storm": 5.0,
+        "fierte": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "etxean-egina",
+        "name": "ETXEAN EGINA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-gemme",
+        "name": "MY GEMME",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fanfaron",
+        "name": "FANFARON",
+        "number": 3,
+        "signals": [
+          "cote fondue de -38% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hell-storm",
+        "name": "HELL STORM",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "woods",
+        "name": "WOODS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fierte",
+        "name": "FIERTE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "manathan-kaboul",
+        "name": "MANATHAN KABOUL",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "caetana",
+        "name": "CAETANA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "fanfaron"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "woods",
+          "my-gemme",
+          "fanfaron",
+          "etxean-egina",
+          "manathan-kaboul",
+          "caetana",
+          "hell-storm",
+          "fierte"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:29.319878+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "etxean-egina": 0.070044,
+      "my-gemme": 0.155654,
+      "fanfaron": 0.30019,
+      "hell-storm": 0.070044,
+      "woods": 0.27114,
+      "fierte": 0.091362,
+      "manathan-kaboul": 0.020013,
+      "caetana": 0.021552
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "woods",
+      "my-gemme",
+      "etxean-egina",
+      "fanfaron",
+      "caetana"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.373,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ETXEAN EGINA : aptitude",
+      "n°2 · MY GEMME : aptitude",
+      "n°3 · FANFARON : aptitude",
+      "n°4 · HELL STORM : aptitude",
+      "n°5 · WOODS : aptitude",
+      "n°6 · FIERTE : aptitude",
+      "n°7 · MANATHAN KABOUL : aptitude",
+      "n°8 · CAETANA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.87 (saturé à 2.0) → 4.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-11T11:36:00+00:00",
+    "betting_close": "2026-12-11T11:26:00+00:00",
+    "race_started": true,
+    "now": "2026-12-11T12:59:32.362833+00:00",
+    "minutes_late": 93.54,
+    "minutes_to_close": -93.54,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T11:36:00+00:00",
+      "start_paris": "2026-12-11T12:36:00+01:00",
+      "close_lonab": "2026-12-11T11:26:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "fanfaron",
+          "number": 3,
+          "name": "FANFARON",
+          "odds": 2.8,
+          "p_win": 0.3139959986074083,
+          "p_top3": 0.6534,
+          "p_top5": 0.8799,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "woods",
+          "number": 5,
+          "name": "WOODS",
+          "odds": 3.1,
+          "p_win": 0.28118625166998934,
+          "p_top3": 0.61755,
+          "p_top5": 0.86015,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "fanfaron",
+          "number": 3,
+          "name": "FANFARON",
+          "odds": 2.8,
+          "p_win": 0.3139959986074083,
+          "p_top3": 0.6534,
+          "p_top5": 0.8799,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "woods",
+          "number": 5,
+          "name": "WOODS",
+          "odds": 3.1,
+          "p_win": 0.28118625166998934,
+          "p_top3": 0.61755,
+          "p_top5": 0.86015,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "fanfaron",
+        "number": 3,
+        "name": "FANFARON",
+        "odds": 2.8,
+        "p_win": 0.3139959986074083,
+        "p_top3": 0.6534,
+        "p_top5": 0.8799,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "woods",
+        "number": 5,
+        "name": "WOODS",
+        "odds": 3.1,
+        "p_win": 0.28118625166998934,
+        "p_top3": 0.61755,
+        "p_top5": 0.86015,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "my-gemme",
+        "number": 2,
+        "name": "MY GEMME",
+        "odds": 5.4,
+        "p_win": 0.15404337078408784,
+        "p_top3": 0.4675,
+        "p_top5": 0.76045,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "fierte",
+        "number": 6,
+        "name": "FIERTE",
+        "odds": 9.2,
+        "p_win": 0.08644550702479599,
+        "p_top3": 0.347,
+        "p_top5": 0.64545,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "hell-storm",
+        "number": 4,
+        "name": "HELL STORM",
+        "odds": 12.0,
+        "p_win": 0.06480691406646809,
+        "p_top3": 0.3024,
+        "p_top5": 0.5782,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "fanfaron",
+            "number": 3,
+            "name": "FANFARON",
+            "odds": 2.8,
+            "p_win": 0.3139959986074083,
+            "p_top3": 0.6534,
+            "p_top5": 0.8799,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "woods",
+            "number": 5,
+            "name": "WOODS",
+            "odds": 3.1,
+            "p_win": 0.28118625166998934,
+            "p_top3": 0.61755,
+            "p_top5": 0.86015,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "fanfaron",
+            "number": 3,
+            "name": "FANFARON",
+            "odds": 2.8,
+            "p_win": 0.3139959986074083,
+            "p_top3": 0.6534,
+            "p_top5": 0.8799,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "woods",
+            "number": 5,
+            "name": "WOODS",
+            "odds": 3.1,
+            "p_win": 0.28118625166998934,
+            "p_top3": 0.61755,
+            "p_top5": 0.86015,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "WOODS",
+      "horse_id": "woods"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "MY GEMME",
+      "horse_id": "my-gemme"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "ETXEAN EGINA",
+      "horse_id": "etxean-egina"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "FANFARON",
+      "horse_id": "fanfaron"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "CAETANA",
+      "horse_id": "caetana"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "HELL STORM",
+      "horse_id": "hell-storm"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "FIERTE",
+      "horse_id": "fierte"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "WOODS",
+      "score": 10.0
+    },
+    {
+      "numero": 2,
+      "cheval": "MY GEMME",
+      "score": 9.1254
+    },
+    {
+      "numero": 1,
+      "cheval": "ETXEAN EGINA",
+      "score": 9.0479
+    },
+    {
+      "numero": 3,
+      "cheval": "FANFARON",
+      "score": 7.0124
+    },
+    {
+      "numero": 8,
+      "cheval": "CAETANA",
+      "score": 5.9591
+    },
+    {
+      "numero": 4,
+      "cheval": "HELL STORM",
+      "score": 4.9995
+    },
+    {
+      "numero": 6,
+      "cheval": "FIERTE",
+      "score": 4.4233
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.59,
+      "entropie_norm": 0.825,
+      "p_favori": 0.314,
+      "ratio_1_2": 1.1167
+    },
+    "p_gagnant_dans_selection": 0.8999,
+    "nb_attendu_dans_top5": 3.724,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9729,
+      "4": 0.65,
+      "5": 0.1013
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-11T11:38:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "FANFARON",
+        "cote": 2.8,
+        "p_gagne": 0.314,
+        "p_top3": 0.6534,
+        "p_top5": 0.8799,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "WOODS",
+        "cote": 3.1,
+        "p_gagne": 0.2812,
+        "p_top3": 0.6176,
+        "p_top5": 0.8601,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "MY GEMME",
+        "cote": 5.4,
+        "p_gagne": 0.154,
+        "p_top3": 0.4675,
+        "p_top5": 0.7604,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "FIERTE",
+        "cote": 9.2,
+        "p_gagne": 0.0864,
+        "p_top3": 0.347,
+        "p_top5": 0.6454,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "HELL STORM",
+        "cote": 12.0,
+        "p_gagne": 0.0648,
+        "p_top3": 0.3024,
+        "p_top5": 0.5782,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-11T12:59:32.371288+00:00"
+}
