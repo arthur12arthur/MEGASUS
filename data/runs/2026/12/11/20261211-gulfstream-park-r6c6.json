@@ -1,0 +1,1072 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-gulfstream-park-r6c6",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T19:50:00+00:00",
+    "race_number": 6,
+    "name": "CLAIMING (3 YO & UP - AWT)",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 22121.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T21:37:08.537667+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "santal",
+        "name": "SANTAL",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sofocles",
+        "name": "SOFOCLES",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "noahs-pride",
+        "name": "NOAHS PRIDE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "araucano",
+        "name": "ARAUCANO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "self-loader",
+        "name": "SELF LOADER",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "strategic-reserve",
+        "name": "STRATEGIC RESERVE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "just-comply",
+        "name": "JUST COMPLY",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "SANTAL (santal) : aucune cote récente disponible",
+      "SOFOCLES (sofocles) : aucune cote récente disponible",
+      "NOAHS PRIDE (noahs-pride) : aucune cote récente disponible",
+      "ARAUCANO (araucano) : aucune cote récente disponible",
+      "SELF LOADER (self-loader) : aucune cote récente disponible",
+      "STRATEGIC RESERVE (strategic-reserve) : aucune cote récente disponible",
+      "JUST COMPLY (just-comply) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "santal",
+      "sofocles",
+      "noahs-pride",
+      "araucano",
+      "self-loader",
+      "strategic-reserve",
+      "just-comply"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "self-loader",
+        "name": "SELF LOADER",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.513393948998575,
+          "forme": 6.491525423728812,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1838,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sofocles",
+        "name": "SOFOCLES",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.845959527875955,
+          "forme": 6.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1537,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "strategic-reserve",
+        "name": "STRATEGIC RESERVE",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.607864289780718,
+          "forme": 5.796610169491526,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.9309,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noahs-pride",
+        "name": "NOAHS PRIDE",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.1251410050809465,
+          "forme": 7.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3262,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "santal",
+        "name": "SANTAL",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.371441948433568,
+          "forme": 5.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8731,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "just-comply",
+        "name": "JUST COMPLY",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.190476190476191,
+          "forme": 5.447761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8637,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "araucano",
+        "name": "ARAUCANO",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.40076930980128,
+          "forme": 4.425373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5316,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "self-loader",
+      "sofocles",
+      "strategic-reserve",
+      "noahs-pride",
+      "just-comply",
+      "santal",
+      "araucano"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "santal": {
+          "horse_id": "santal",
+          "name": "SANTAL",
+          "p_win": 0.06974,
+          "p_top3": 0.24772,
+          "p_top5": 0.52542,
+          "expected_position": 4.8991,
+          "position_distribution": {
+            "1": 0.06974,
+            "2": 0.08058,
+            "3": 0.0974,
+            "4": 0.11754,
+            "5": 0.16016,
+            "6": 0.21706,
+            "7": 0.25752
+          }
+        },
+        "sofocles": {
+          "horse_id": "sofocles",
+          "name": "SOFOCLES",
+          "p_win": 0.22466,
+          "p_top3": 0.62036,
+          "p_top5": 0.9039,
+          "expected_position": 3.0643,
+          "position_distribution": {
+            "1": 0.22466,
+            "2": 0.20752,
+            "3": 0.18818,
+            "4": 0.1602,
+            "5": 0.12334,
+            "6": 0.07012,
+            "7": 0.02598
+          }
+        },
+        "noahs-pride": {
+          "horse_id": "noahs-pride",
+          "name": "NOAHS PRIDE",
+          "p_win": 0.14824,
+          "p_top3": 0.46854,
+          "p_top5": 0.79926,
+          "expected_position": 3.713,
+          "position_distribution": {
+            "1": 0.14824,
+            "2": 0.15752,
+            "3": 0.16278,
+            "4": 0.16836,
+            "5": 0.16236,
+            "6": 0.129,
+            "7": 0.07174
+          }
+        },
+        "araucano": {
+          "horse_id": "araucano",
+          "name": "ARAUCANO",
+          "p_win": 0.05956,
+          "p_top3": 0.21324,
+          "p_top5": 0.46252,
+          "expected_position": 5.1391,
+          "position_distribution": {
+            "1": 0.05956,
+            "2": 0.07066,
+            "3": 0.08302,
+            "4": 0.10484,
+            "5": 0.14444,
+            "6": 0.2148,
+            "7": 0.32268
+          }
+        },
+        "self-loader": {
+          "horse_id": "self-loader",
+          "name": "SELF LOADER",
+          "p_win": 0.22814,
+          "p_top3": 0.62592,
+          "p_top5": 0.9053,
+          "expected_position": 3.0402,
+          "position_distribution": {
+            "1": 0.22814,
+            "2": 0.21006,
+            "3": 0.18772,
+            "4": 0.1622,
+            "5": 0.11718,
+            "6": 0.06878,
+            "7": 0.02592
+          }
+        },
+        "strategic-reserve": {
+          "horse_id": "strategic-reserve",
+          "name": "STRATEGIC RESERVE",
+          "p_win": 0.19822,
+          "p_top3": 0.57724,
+          "p_top5": 0.8773,
+          "expected_position": 3.2494,
+          "position_distribution": {
+            "1": 0.19822,
+            "2": 0.19284,
+            "3": 0.18618,
+            "4": 0.1649,
+            "5": 0.13516,
+            "6": 0.08736,
+            "7": 0.03534
+          }
+        },
+        "just-comply": {
+          "horse_id": "just-comply",
+          "name": "JUST COMPLY",
+          "p_win": 0.07144,
+          "p_top3": 0.24698,
+          "p_top5": 0.5263,
+          "expected_position": 4.8949,
+          "position_distribution": {
+            "1": 0.07144,
+            "2": 0.08082,
+            "3": 0.09472,
+            "4": 0.12196,
+            "5": 0.15736,
+            "6": 0.21288,
+            "7": 0.26082
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "self-loader",
+          "sofocles",
+          "strategic-reserve"
+        ],
+        "23": [
+          "self-loader",
+          "sofocles",
+          "strategic-reserve"
+        ],
+        "37": [
+          "sofocles",
+          "self-loader",
+          "strategic-reserve"
+        ],
+        "51": [
+          "self-loader",
+          "sofocles",
+          "strategic-reserve"
+        ],
+        "73": [
+          "self-loader",
+          "sofocles",
+          "strategic-reserve"
+        ]
+      },
+      "reference_top": [
+        "self-loader",
+        "sofocles",
+        "strategic-reserve"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "self-loader": 9.0,
+        "sofocles": 6.0,
+        "strategic-reserve": 0.0
+      },
+      "order": [
+        "self-loader",
+        "sofocles",
+        "strategic-reserve"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "self-loader": 6.0,
+        "sofocles": 5.0,
+        "strategic-reserve": 4.0,
+        "noahs-pride": 3.0,
+        "santal": 2.0,
+        "just-comply": 1.0,
+        "araucano": 0.0
+      },
+      "order": [
+        "self-loader",
+        "sofocles",
+        "strategic-reserve",
+        "noahs-pride",
+        "santal",
+        "just-comply",
+        "araucano"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "self-loader",
+        "sofocles",
+        "strategic-reserve",
+        "noahs-pride",
+        "just-comply",
+        "santal",
+        "araucano"
+      ],
+      "copeland": {
+        "self-loader": 6.0,
+        "sofocles": 4.0,
+        "strategic-reserve": 2.0,
+        "noahs-pride": 0.0,
+        "just-comply": -2.5,
+        "santal": -2.5,
+        "araucano": -6.0
+      },
+      "normalized": {
+        "self-loader": 1.0,
+        "sofocles": 0.8333,
+        "strategic-reserve": 0.6667,
+        "noahs-pride": 0.5,
+        "just-comply": 0.2917,
+        "santal": 0.2917,
+        "araucano": 0.0
+      },
+      "mean_rank": {
+        "self-loader": 0.0,
+        "sofocles": 1.0,
+        "strategic-reserve": 2.0,
+        "noahs-pride": 3.0,
+        "just-comply": 4.5,
+        "santal": 4.5,
+        "araucano": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "santal",
+        "name": "SANTAL",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sofocles",
+        "name": "SOFOCLES",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noahs-pride",
+        "name": "NOAHS PRIDE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "araucano",
+        "name": "ARAUCANO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "self-loader",
+        "name": "SELF LOADER",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "strategic-reserve",
+        "name": "STRATEGIC RESERVE",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "just-comply",
+        "name": "JUST COMPLY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "self-loader",
+      "strategic-reserve"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "strategic-reserve",
+          "just-comply",
+          "sofocles",
+          "self-loader",
+          "noahs-pride",
+          "santal",
+          "araucano"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:34:46.065891+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "self-loader",
+      "sofocles",
+      "strategic-reserve",
+      "noahs-pride",
+      "just-comply"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.045,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.1502,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · SANTAL : odds",
+      "n°1 · SANTAL : aptitude",
+      "n°2 · SOFOCLES : odds",
+      "n°2 · SOFOCLES : aptitude",
+      "n°3 · NOAHS PRIDE : odds",
+      "n°3 · NOAHS PRIDE : aptitude",
+      "n°4 · ARAUCANO : odds",
+      "n°4 · ARAUCANO : aptitude",
+      "n°5 · SELF LOADER : odds",
+      "n°5 · SELF LOADER : aptitude",
+      "n°6 · STRATEGIC RESERVE : odds",
+      "n°6 · STRATEGIC RESERVE : aptitude",
+      "n°7 · JUST COMPLY : odds",
+      "n°7 · JUST COMPLY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.03 (saturé à 2.0) → 0.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-11T19:50:00+00:00",
+    "betting_close": "2026-12-11T19:40:00+00:00",
+    "race_started": true,
+    "now": "2026-12-11T21:37:08.557135+00:00",
+    "minutes_late": 117.14,
+    "minutes_to_close": -117.14,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T19:50:00+00:00",
+      "start_paris": "2026-12-11T20:50:00+01:00",
+      "close_lonab": "2026-12-11T19:40:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "SELF LOADER",
+      "horse_id": "self-loader"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "SOFOCLES",
+      "horse_id": "sofocles"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "STRATEGIC RESERVE",
+      "horse_id": "strategic-reserve"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "NOAHS PRIDE",
+      "horse_id": "noahs-pride"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "JUST COMPLY",
+      "horse_id": "just-comply"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "SANTAL",
+      "horse_id": "santal"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "ARAUCANO",
+      "horse_id": "araucano"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "SELF LOADER",
+      "score": 8.1838
+    },
+    {
+      "numero": 2,
+      "cheval": "SOFOCLES",
+      "score": 8.1537
+    },
+    {
+      "numero": 6,
+      "cheval": "STRATEGIC RESERVE",
+      "score": 7.9309
+    },
+    {
+      "numero": 3,
+      "cheval": "NOAHS PRIDE",
+      "score": 7.3262
+    },
+    {
+      "numero": 1,
+      "cheval": "SANTAL",
+      "score": 5.8731
+    },
+    {
+      "numero": 7,
+      "cheval": "JUST COMPLY",
+      "score": 5.8637
+    },
+    {
+      "numero": 4,
+      "cheval": "ARAUCANO",
+      "score": 5.5316
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R6C6",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-11T21:37:08.558259+00:00"
+}
