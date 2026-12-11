@@ -1,0 +1,1442 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-cagnes/mer-r2c4",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T12:09:00+00:00",
+    "race_number": 4,
+    "name": "PRIX BG ENVIRONNEMENT (PRIX DU VIEUX NICE)",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 37000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T12:59:59.342436+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "miss-sauvage",
+        "name": "MISS SAUVAGE",
+        "number": 1,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.3,
+        "delta": 0.06451612903225798,
+        "implied_shift": 0.019550342130987275,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "stupefiante",
+        "name": "STUPEFIANTE",
+        "number": 2,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.4,
+        "delta": 0.09677419354838704,
+        "implied_shift": 0.028462998102466774,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "name": "MIRAGE DES PICTONS",
+        "number": 3,
+        "odds_pdf": 23.0,
+        "odds_latest": 16.0,
+        "delta": -0.30434782608695654,
+        "implied_shift": -0.019021739130434784,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "name": "MOURIR D'ENVIE",
+        "number": 4,
+        "odds_pdf": 21.0,
+        "odds_latest": 14.0,
+        "delta": -0.3333333333333333,
+        "implied_shift": -0.023809523809523808,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "eminence-grise",
+        "name": "EMINENCE GRISE",
+        "number": 5,
+        "odds_pdf": 17.0,
+        "odds_latest": 13.0,
+        "delta": -0.23529411764705882,
+        "implied_shift": -0.018099547511312222,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "style-d-avoine",
+        "name": "STYLE D'AVOINE",
+        "number": 6,
+        "odds_pdf": 4.7,
+        "odds_latest": 3.8,
+        "delta": -0.19148936170212774,
+        "implied_shift": -0.05039193729003358,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "nightspeed",
+        "name": "NIGHTSPEED",
+        "number": 7,
+        "odds_pdf": 13.0,
+        "odds_latest": 16.0,
+        "delta": 0.23076923076923078,
+        "implied_shift": 0.014423076923076927,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "madona-des-pictons",
+        "name": "MADONA DES PICTONS",
+        "number": 8,
+        "odds_pdf": 21.0,
+        "odds_latest": 30.0,
+        "delta": 0.42857142857142855,
+        "implied_shift": 0.014285714285714284,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mirage-des-pins",
+        "name": "MIRAGE DES PINS",
+        "number": 9,
+        "odds_pdf": 22.0,
+        "odds_latest": 51.0,
+        "delta": 1.3181818181818181,
+        "implied_shift": 0.025846702317290554,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "miss-sauvage",
+      "stupefiante",
+      "mirage-des-pictons",
+      "mourir-d-envie",
+      "eminence-grise",
+      "style-d-avoine",
+      "nightspeed",
+      "madona-des-pictons"
+    ],
+    "excluded": [
+      {
+        "horse_id": "mirage-des-pins",
+        "name": "MIRAGE DES PINS",
+        "number": 9,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "stupefiante",
+        "name": "STUPEFIANTE",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.97013096501793,
+          "forme": 2.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.7962,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-sauvage",
+        "name": "MISS SAUVAGE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 6.295918367346939,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.5425,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "style-d-avoine",
+        "name": "STYLE D'AVOINE",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.9127181635779955,
+          "forme": 5.333333333333333,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.0888,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nightspeed",
+        "name": "NIGHTSPEED",
+        "number": 7,
+        "dimensions": {
+          "historique": 3.9394477518121542,
+          "forme": 2.7777777777777777,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.4532,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "name": "MOURIR D'ENVIE",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 3.7014925373134324,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 1.5495,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "eminence-grise",
+        "name": "EMINENCE GRISE",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.5223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.6373,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "name": "MIRAGE DES PICTONS",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.4444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.186,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "madona-des-pictons",
+        "name": "MADONA DES PICTONS",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "stupefiante",
+      "miss-sauvage",
+      "style-d-avoine",
+      "nightspeed",
+      "mourir-d-envie",
+      "eminence-grise",
+      "mirage-des-pictons",
+      "madona-des-pictons"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "miss-sauvage": {
+          "horse_id": "miss-sauvage",
+          "name": "MISS SAUVAGE",
+          "p_win": 0.22902,
+          "p_top3": 0.73558,
+          "p_top5": 0.97264,
+          "expected_position": 2.6792,
+          "position_distribution": {
+            "1": 0.22902,
+            "2": 0.25964,
+            "3": 0.24692,
+            "4": 0.16434,
+            "5": 0.07272,
+            "6": 0.02276,
+            "7": 0.00416,
+            "8": 0.00044
+          }
+        },
+        "stupefiante": {
+          "horse_id": "stupefiante",
+          "name": "STUPEFIANTE",
+          "p_win": 0.4276,
+          "p_top3": 0.8953,
+          "p_top5": 0.99456,
+          "expected_position": 1.9892,
+          "position_distribution": {
+            "1": 0.4276,
+            "2": 0.29498,
+            "3": 0.17272,
+            "4": 0.07608,
+            "5": 0.02318,
+            "6": 0.00482,
+            "7": 0.00062
+          }
+        },
+        "mirage-des-pictons": {
+          "horse_id": "mirage-des-pictons",
+          "name": "MIRAGE DES PICTONS",
+          "p_win": 0.01566,
+          "p_top3": 0.071,
+          "p_top5": 0.25118,
+          "expected_position": 6.3658,
+          "position_distribution": {
+            "1": 0.01566,
+            "2": 0.02242,
+            "3": 0.03292,
+            "4": 0.06216,
+            "5": 0.11802,
+            "6": 0.18476,
+            "7": 0.2532,
+            "8": 0.31086
+          }
+        },
+        "mourir-d-envie": {
+          "horse_id": "mourir-d-envie",
+          "name": "MOURIR D'ENVIE",
+          "p_win": 0.03098,
+          "p_top3": 0.14102,
+          "p_top5": 0.47368,
+          "expected_position": 5.4173,
+          "position_distribution": {
+            "1": 0.03098,
+            "2": 0.04418,
+            "3": 0.06586,
+            "4": 0.11892,
+            "5": 0.21374,
+            "6": 0.23372,
+            "7": 0.18714,
+            "8": 0.10546
+          }
+        },
+        "eminence-grise": {
+          "horse_id": "eminence-grise",
+          "name": "EMINENCE GRISE",
+          "p_win": 0.02022,
+          "p_top3": 0.08866,
+          "p_top5": 0.31086,
+          "expected_position": 6.0616,
+          "position_distribution": {
+            "1": 0.02022,
+            "2": 0.0266,
+            "3": 0.04184,
+            "4": 0.07694,
+            "5": 0.14526,
+            "6": 0.21682,
+            "7": 0.25086,
+            "8": 0.22146
+          }
+        },
+        "style-d-avoine": {
+          "horse_id": "style-d-avoine",
+          "name": "STYLE D'AVOINE",
+          "p_win": 0.18232,
+          "p_top3": 0.65872,
+          "p_top5": 0.95458,
+          "expected_position": 2.9573,
+          "position_distribution": {
+            "1": 0.18232,
+            "2": 0.22146,
+            "3": 0.25494,
+            "4": 0.19438,
+            "5": 0.10148,
+            "6": 0.03674,
+            "7": 0.00758,
+            "8": 0.0011
+          }
+        },
+        "nightspeed": {
+          "horse_id": "nightspeed",
+          "name": "NIGHTSPEED",
+          "p_win": 0.07934,
+          "p_top3": 0.34246,
+          "p_top5": 0.80878,
+          "expected_position": 4.0639,
+          "position_distribution": {
+            "1": 0.07934,
+            "2": 0.10972,
+            "3": 0.1534,
+            "4": 0.25074,
+            "5": 0.21558,
+            "6": 0.12642,
+            "7": 0.05284,
+            "8": 0.01196
+          }
+        },
+        "madona-des-pictons": {
+          "horse_id": "madona-des-pictons",
+          "name": "MADONA DES PICTONS",
+          "p_win": 0.01486,
+          "p_top3": 0.06726,
+          "p_top5": 0.23372,
+          "expected_position": 6.4656,
+          "position_distribution": {
+            "1": 0.01486,
+            "2": 0.021,
+            "3": 0.0314,
+            "4": 0.05644,
+            "5": 0.11002,
+            "6": 0.17396,
+            "7": 0.2436,
+            "8": 0.34872
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "stupefiante",
+          "miss-sauvage",
+          "style-d-avoine"
+        ],
+        "23": [
+          "stupefiante",
+          "miss-sauvage",
+          "style-d-avoine"
+        ],
+        "37": [
+          "stupefiante",
+          "miss-sauvage",
+          "style-d-avoine"
+        ],
+        "51": [
+          "stupefiante",
+          "miss-sauvage",
+          "style-d-avoine"
+        ],
+        "73": [
+          "stupefiante",
+          "miss-sauvage",
+          "style-d-avoine"
+        ]
+      },
+      "reference_top": [
+        "miss-sauvage",
+        "stupefiante",
+        "style-d-avoine"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "stupefiante": 10.0,
+        "miss-sauvage": 5.0,
+        "style-d-avoine": 0.0
+      },
+      "order": [
+        "stupefiante",
+        "miss-sauvage",
+        "style-d-avoine"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "stupefiante": 7.0,
+        "miss-sauvage": 6.0,
+        "style-d-avoine": 5.0,
+        "nightspeed": 4.0,
+        "mourir-d-envie": 3.0,
+        "eminence-grise": 2.0,
+        "mirage-des-pictons": 1.0,
+        "madona-des-pictons": 0.0
+      },
+      "order": [
+        "stupefiante",
+        "miss-sauvage",
+        "style-d-avoine",
+        "nightspeed",
+        "mourir-d-envie",
+        "eminence-grise",
+        "mirage-des-pictons",
+        "madona-des-pictons"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "stupefiante",
+        "miss-sauvage",
+        "style-d-avoine",
+        "nightspeed",
+        "mourir-d-envie",
+        "eminence-grise",
+        "mirage-des-pictons",
+        "madona-des-pictons"
+      ],
+      "copeland": {
+        "stupefiante": 7.0,
+        "miss-sauvage": 5.0,
+        "style-d-avoine": 3.0,
+        "nightspeed": 1.0,
+        "mourir-d-envie": -1.0,
+        "eminence-grise": -3.0,
+        "mirage-des-pictons": -5.0,
+        "madona-des-pictons": -7.0
+      },
+      "normalized": {
+        "stupefiante": 1.0,
+        "miss-sauvage": 0.8571,
+        "style-d-avoine": 0.7143,
+        "nightspeed": 0.5714,
+        "mourir-d-envie": 0.4286,
+        "eminence-grise": 0.2857,
+        "mirage-des-pictons": 0.1429,
+        "madona-des-pictons": 0.0
+      },
+      "mean_rank": {
+        "stupefiante": 0.0,
+        "miss-sauvage": 1.0,
+        "style-d-avoine": 2.0,
+        "nightspeed": 3.0,
+        "mourir-d-envie": 4.0,
+        "eminence-grise": 5.0,
+        "mirage-des-pictons": 6.0,
+        "madona-des-pictons": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "miss-sauvage",
+        "name": "MISS SAUVAGE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "stupefiante",
+        "name": "STUPEFIANTE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "name": "MIRAGE DES PICTONS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "name": "MOURIR D'ENVIE",
+        "number": 4,
+        "signals": [
+          "cote fondue de -33% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "eminence-grise",
+        "name": "EMINENCE GRISE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "style-d-avoine",
+        "name": "STYLE D'AVOINE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nightspeed",
+        "name": "NIGHTSPEED",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "madona-des-pictons",
+        "name": "MADONA DES PICTONS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mirage-des-pins",
+        "name": "MIRAGE DES PINS",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "mourir-d-envie",
+      "nightspeed"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "miss-sauvage",
+          "style-d-avoine",
+          "stupefiante",
+          "mirage-des-pictons",
+          "mirage-des-pins",
+          "madona-des-pictons",
+          "eminence-grise",
+          "nightspeed",
+          "mourir-d-envie"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T12:59:55.670553+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "miss-sauvage": 0.255377,
+      "stupefiante": 0.247866,
+      "mirage-des-pictons": 0.052672,
+      "mourir-d-envie": 0.060196,
+      "eminence-grise": 0.064827,
+      "style-d-avoine": 0.221775,
+      "nightspeed": 0.052672,
+      "madona-des-pictons": 0.028091,
+      "mirage-des-pins": 0.016524
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "stupefiante",
+      "miss-sauvage",
+      "style-d-avoine",
+      "nightspeed",
+      "mourir-d-envie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 6.2688,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.7778
+    },
+    "missing_data": [
+      "n°1 · MISS SAUVAGE : aptitude",
+      "n°2 · STUPEFIANTE : aptitude",
+      "n°3 · MIRAGE DES PICTONS : aptitude",
+      "n°4 · MOURIR D'ENVIE : aptitude",
+      "n°5 · EMINENCE GRISE : aptitude",
+      "n°6 · STYLE D'AVOINE : aptitude",
+      "n°7 · NIGHTSPEED : aptitude",
+      "n°8 · MADONA DES PICTONS : recent_places",
+      "n°8 · MADONA DES PICTONS : aptitude",
+      "n°9 · MIRAGE DES PINS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.25 (saturé à 2.0) → 6.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 78% (10 champ(s) manquant(s)) → 7.8/10",
+      "couverture du score = 41% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 41% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-11T12:09:00+00:00",
+    "betting_close": "2026-12-11T11:59:00+00:00",
+    "race_started": true,
+    "now": "2026-12-11T12:59:59.368298+00:00",
+    "minutes_late": 60.99,
+    "minutes_to_close": -60.99,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T12:09:00+00:00",
+      "start_paris": "2026-12-11T13:09:00+01:00",
+      "close_lonab": "2026-12-11T11:59:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "miss-sauvage",
+          "number": 1,
+          "name": "MISS SAUVAGE",
+          "odds": 3.3,
+          "p_win": 0.26561033994809924,
+          "p_top3": 0.57785,
+          "p_top5": 0.8174,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "stupefiante",
+          "number": 2,
+          "name": "STUPEFIANTE",
+          "odds": 3.4,
+          "p_win": 0.25715031043368936,
+          "p_top3": 0.5702,
+          "p_top5": 0.8109,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "miss-sauvage",
+          "number": 1,
+          "name": "MISS SAUVAGE",
+          "odds": 3.3,
+          "p_win": 0.26561033994809924,
+          "p_top3": 0.57785,
+          "p_top5": 0.8174,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "stupefiante",
+          "number": 2,
+          "name": "STUPEFIANTE",
+          "odds": 3.4,
+          "p_win": 0.25715031043368936,
+          "p_top3": 0.5702,
+          "p_top5": 0.8109,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "miss-sauvage",
+        "number": 1,
+        "name": "MISS SAUVAGE",
+        "odds": 3.3,
+        "p_win": 0.26561033994809924,
+        "p_top3": 0.57785,
+        "p_top5": 0.8174,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "stupefiante",
+        "number": 2,
+        "name": "STUPEFIANTE",
+        "odds": 3.4,
+        "p_win": 0.25715031043368936,
+        "p_top3": 0.5702,
+        "p_top5": 0.8109,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "style-d-avoine",
+        "number": 6,
+        "name": "STYLE D'AVOINE",
+        "odds": 3.8,
+        "p_win": 0.2279346176824056,
+        "p_top3": 0.5472,
+        "p_top5": 0.78765,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "eminence-grise",
+        "number": 5,
+        "name": "EMINENCE GRISE",
+        "odds": 13.0,
+        "p_win": 0.060064914855986695,
+        "p_top3": 0.2697,
+        "p_top5": 0.50755,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "number": 4,
+        "name": "MOURIR D'ENVIE",
+        "odds": 14.0,
+        "p_win": 0.05542720939164096,
+        "p_top3": 0.2648,
+        "p_top5": 0.50205,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "miss-sauvage",
+            "number": 1,
+            "name": "MISS SAUVAGE",
+            "odds": 3.3,
+            "p_win": 0.26561033994809924,
+            "p_top3": 0.57785,
+            "p_top5": 0.8174,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "stupefiante",
+            "number": 2,
+            "name": "STUPEFIANTE",
+            "odds": 3.4,
+            "p_win": 0.25715031043368936,
+            "p_top3": 0.5702,
+            "p_top5": 0.8109,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "miss-sauvage",
+            "number": 1,
+            "name": "MISS SAUVAGE",
+            "odds": 3.3,
+            "p_win": 0.26561033994809924,
+            "p_top3": 0.57785,
+            "p_top5": 0.8174,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "stupefiante",
+            "number": 2,
+            "name": "STUPEFIANTE",
+            "odds": 3.4,
+            "p_win": 0.25715031043368936,
+            "p_top3": 0.5702,
+            "p_top5": 0.8109,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "STUPEFIANTE",
+      "horse_id": "stupefiante"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "MISS SAUVAGE",
+      "horse_id": "miss-sauvage"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "STYLE D'AVOINE",
+      "horse_id": "style-d-avoine"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "NIGHTSPEED",
+      "horse_id": "nightspeed"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "MOURIR D'ENVIE",
+      "horse_id": "mourir-d-envie"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "EMINENCE GRISE",
+      "horse_id": "eminence-grise"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "MIRAGE DES PICTONS",
+      "horse_id": "mirage-des-pictons"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "MADONA DES PICTONS",
+      "horse_id": "madona-des-pictons"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "STUPEFIANTE",
+      "score": 6.7962
+    },
+    {
+      "numero": 1,
+      "cheval": "MISS SAUVAGE",
+      "score": 5.5425
+    },
+    {
+      "numero": 6,
+      "cheval": "STYLE D'AVOINE",
+      "score": 5.0888
+    },
+    {
+      "numero": 7,
+      "cheval": "NIGHTSPEED",
+      "score": 3.4532
+    },
+    {
+      "numero": 4,
+      "cheval": "MOURIR D'ENVIE",
+      "score": 1.5495
+    },
+    {
+      "numero": 5,
+      "cheval": "EMINENCE GRISE",
+      "score": 0.6373
+    },
+    {
+      "numero": 3,
+      "cheval": "MIRAGE DES PICTONS",
+      "score": 0.186
+    },
+    {
+      "numero": 8,
+      "cheval": "MADONA DES PICTONS",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 4.983,
+      "entropie_norm": 0.8228,
+      "p_favori": 0.2656,
+      "ratio_1_2": 1.0329
+    },
+    "p_gagnant_dans_selection": 0.8636,
+    "nb_attendu_dans_top5": 3.426,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9969,
+      "3": 0.9062,
+      "4": 0.4696,
+      "5": 0.0529
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-11T12:11:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "91 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "MISS SAUVAGE",
+        "cote": 3.3,
+        "p_gagne": 0.2656,
+        "p_top3": 0.5778,
+        "p_top5": 0.8174,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "STUPEFIANTE",
+        "cote": 3.4,
+        "p_gagne": 0.2572,
+        "p_top3": 0.5702,
+        "p_top5": 0.8109,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "STYLE D'AVOINE",
+        "cote": 3.8,
+        "p_gagne": 0.2279,
+        "p_top3": 0.5472,
+        "p_top5": 0.7876,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "EMINENCE GRISE",
+        "cote": 13.0,
+        "p_gagne": 0.0601,
+        "p_top3": 0.2697,
+        "p_top5": 0.5075,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 4,
+        "cheval": "MOURIR D'ENVIE",
+        "cote": 14.0,
+        "p_gagne": 0.0554,
+        "p_top3": 0.2648,
+        "p_top5": 0.502,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R2C4",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-11T12:59:59.377513+00:00"
+}
