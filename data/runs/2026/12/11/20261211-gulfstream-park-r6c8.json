@@ -1,0 +1,980 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-gulfstream-park-r6c8",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T20:50:00+00:00",
+    "race_number": 8,
+    "name": "CLAIMING (3 & UP - DIRT)",
+    "distance_m": 1300,
+    "terrain": null,
+    "prize": 26930.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T21:47:16.575268+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sponge-time",
+        "name": "SPONGE TIME",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "first-class-wink",
+        "name": "FIRST CLASS WINK",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lethal-speed",
+        "name": "LETHAL SPEED",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "western-shaft",
+        "name": "WESTERN SHAFT",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "high-greatness",
+        "name": "HIGH GREATNESS",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ruleroftheuniverse",
+        "name": "RULEROFTHEUNIVERSE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "henry-s-buddy",
+        "name": "HENRY'S BUDDY",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "western-shaft"
+    ],
+    "warnings": [
+      "SPONGE TIME (sponge-time) : aucune cote récente disponible",
+      "FIRST CLASS WINK (first-class-wink) : aucune cote récente disponible",
+      "LETHAL SPEED (lethal-speed) : aucune cote récente disponible",
+      "WESTERN SHAFT (western-shaft) : aucune cote récente disponible",
+      "HIGH GREATNESS (high-greatness) : aucune cote récente disponible",
+      "RULEROFTHEUNIVERSE (ruleroftheuniverse) : aucune cote récente disponible",
+      "HENRY'S BUDDY (henry-s-buddy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "sponge-time",
+      "first-class-wink",
+      "lethal-speed",
+      "high-greatness",
+      "ruleroftheuniverse",
+      "henry-s-buddy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "first-class-wink",
+        "name": "FIRST CLASS WINK",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.374650690522211,
+          "forme": 6.20408163265306,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.9796,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "high-greatness",
+        "name": "HIGH GREATNESS",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.506515220511174,
+          "forme": 5.918367346938775,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.9277,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "henry-s-buddy",
+        "name": "HENRY'S BUDDY",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.350970334555138,
+          "forme": 8.597014925373132,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3392,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ruleroftheuniverse",
+        "name": "RULEROFTHEUNIVERSE",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.851851851851851,
+          "forme": 6.11864406779661,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.5292,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sponge-time",
+        "name": "SPONGE TIME",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.172952502493199,
+          "forme": 5.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.67,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lethal-speed",
+        "name": "LETHAL SPEED",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.34214284330106,
+          "forme": 4.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.397,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "first-class-wink",
+      "high-greatness",
+      "henry-s-buddy",
+      "ruleroftheuniverse",
+      "sponge-time",
+      "lethal-speed"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sponge-time": {
+          "horse_id": "sponge-time",
+          "name": "SPONGE TIME",
+          "p_win": 0.0845,
+          "p_top3": 0.30178,
+          "p_top5": 0.68934,
+          "expected_position": 4.2848,
+          "position_distribution": {
+            "1": 0.0845,
+            "2": 0.09614,
+            "3": 0.12114,
+            "4": 0.15718,
+            "5": 0.23038,
+            "6": 0.31066
+          }
+        },
+        "first-class-wink": {
+          "horse_id": "first-class-wink",
+          "name": "FIRST CLASS WINK",
+          "p_win": 0.26518,
+          "p_top3": 0.71028,
+          "p_top5": 0.96174,
+          "expected_position": 2.6923,
+          "position_distribution": {
+            "1": 0.26518,
+            "2": 0.2415,
+            "3": 0.2036,
+            "4": 0.15352,
+            "5": 0.09794,
+            "6": 0.03826
+          }
+        },
+        "lethal-speed": {
+          "horse_id": "lethal-speed",
+          "name": "LETHAL SPEED",
+          "p_win": 0.07268,
+          "p_top3": 0.26436,
+          "p_top5": 0.62692,
+          "expected_position": 4.4708,
+          "position_distribution": {
+            "1": 0.07268,
+            "2": 0.08482,
+            "3": 0.10686,
+            "4": 0.14334,
+            "5": 0.21922,
+            "6": 0.37308
+          }
+        },
+        "high-greatness": {
+          "horse_id": "high-greatness",
+          "name": "HIGH GREATNESS",
+          "p_win": 0.25642,
+          "p_top3": 0.69788,
+          "p_top5": 0.96014,
+          "expected_position": 2.7326,
+          "position_distribution": {
+            "1": 0.25642,
+            "2": 0.23736,
+            "3": 0.2041,
+            "4": 0.16128,
+            "5": 0.10098,
+            "6": 0.03986
+          }
+        },
+        "ruleroftheuniverse": {
+          "horse_id": "ruleroftheuniverse",
+          "name": "RULEROFTHEUNIVERSE",
+          "p_win": 0.12748,
+          "p_top3": 0.43712,
+          "p_top5": 0.8387,
+          "expected_position": 3.6924,
+          "position_distribution": {
+            "1": 0.12748,
+            "2": 0.14352,
+            "3": 0.16612,
+            "4": 0.19616,
+            "5": 0.20542,
+            "6": 0.1613
+          }
+        },
+        "henry-s-buddy": {
+          "horse_id": "henry-s-buddy",
+          "name": "HENRY'S BUDDY",
+          "p_win": 0.19374,
+          "p_top3": 0.58858,
+          "p_top5": 0.92316,
+          "expected_position": 3.127,
+          "position_distribution": {
+            "1": 0.19374,
+            "2": 0.19666,
+            "3": 0.19818,
+            "4": 0.18852,
+            "5": 0.14606,
+            "6": 0.07684
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "first-class-wink",
+          "high-greatness",
+          "henry-s-buddy"
+        ],
+        "23": [
+          "first-class-wink",
+          "high-greatness",
+          "henry-s-buddy"
+        ],
+        "37": [
+          "first-class-wink",
+          "high-greatness",
+          "henry-s-buddy"
+        ],
+        "51": [
+          "first-class-wink",
+          "high-greatness",
+          "henry-s-buddy"
+        ],
+        "73": [
+          "first-class-wink",
+          "high-greatness",
+          "henry-s-buddy"
+        ]
+      },
+      "reference_top": [
+        "first-class-wink",
+        "henry-s-buddy",
+        "high-greatness"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "first-class-wink": 10.0,
+        "high-greatness": 5.0,
+        "henry-s-buddy": 0.0
+      },
+      "order": [
+        "first-class-wink",
+        "high-greatness",
+        "henry-s-buddy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "first-class-wink": 5.0,
+        "high-greatness": 4.0,
+        "henry-s-buddy": 3.0,
+        "ruleroftheuniverse": 2.0,
+        "sponge-time": 1.0,
+        "lethal-speed": 0.0
+      },
+      "order": [
+        "first-class-wink",
+        "high-greatness",
+        "henry-s-buddy",
+        "ruleroftheuniverse",
+        "sponge-time",
+        "lethal-speed"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "first-class-wink",
+        "high-greatness",
+        "henry-s-buddy",
+        "ruleroftheuniverse",
+        "sponge-time",
+        "lethal-speed"
+      ],
+      "copeland": {
+        "first-class-wink": 5.0,
+        "high-greatness": 3.0,
+        "henry-s-buddy": 1.0,
+        "ruleroftheuniverse": -1.0,
+        "sponge-time": -3.0,
+        "lethal-speed": -5.0
+      },
+      "normalized": {
+        "first-class-wink": 1.0,
+        "high-greatness": 0.8,
+        "henry-s-buddy": 0.6,
+        "ruleroftheuniverse": 0.4,
+        "sponge-time": 0.2,
+        "lethal-speed": 0.0
+      },
+      "mean_rank": {
+        "first-class-wink": 0.0,
+        "high-greatness": 1.0,
+        "henry-s-buddy": 2.0,
+        "ruleroftheuniverse": 3.0,
+        "sponge-time": 4.0,
+        "lethal-speed": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sponge-time",
+        "name": "SPONGE TIME",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "first-class-wink",
+        "name": "FIRST CLASS WINK",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lethal-speed",
+        "name": "LETHAL SPEED",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "high-greatness",
+        "name": "HIGH GREATNESS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ruleroftheuniverse",
+        "name": "RULEROFTHEUNIVERSE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "henry-s-buddy",
+        "name": "HENRY'S BUDDY",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "henry-s-buddy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ruleroftheuniverse",
+          "lethal-speed",
+          "first-class-wink",
+          "high-greatness",
+          "sponge-time",
+          "henry-s-buddy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:44:44.798670+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "first-class-wink",
+      "high-greatness",
+      "henry-s-buddy",
+      "ruleroftheuniverse",
+      "sponge-time"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.078,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.2594,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · SPONGE TIME : odds",
+      "n°1 · SPONGE TIME : aptitude",
+      "n°2 · FIRST CLASS WINK : odds",
+      "n°2 · FIRST CLASS WINK : aptitude",
+      "n°3 · LETHAL SPEED : odds",
+      "n°3 · LETHAL SPEED : aptitude",
+      "n°5 · HIGH GREATNESS : odds",
+      "n°5 · HIGH GREATNESS : aptitude",
+      "n°6 · RULEROFTHEUNIVERSE : odds",
+      "n°6 · RULEROFTHEUNIVERSE : aptitude",
+      "n°7 · HENRY'S BUDDY : odds",
+      "n°7 · HENRY'S BUDDY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.05 (saturé à 2.0) → 0.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-11T20:50:00+00:00",
+    "betting_close": "2026-12-11T20:40:00+00:00",
+    "race_started": true,
+    "now": "2026-12-11T21:47:16.592962+00:00",
+    "minutes_late": 67.28,
+    "minutes_to_close": -67.28,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T20:50:00+00:00",
+      "start_paris": "2026-12-11T21:50:00+01:00",
+      "close_lonab": "2026-12-11T20:40:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "FIRST CLASS WINK",
+      "horse_id": "first-class-wink"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "HIGH GREATNESS",
+      "horse_id": "high-greatness"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "HENRY'S BUDDY",
+      "horse_id": "henry-s-buddy"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "RULEROFTHEUNIVERSE",
+      "horse_id": "ruleroftheuniverse"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "SPONGE TIME",
+      "horse_id": "sponge-time"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "LETHAL SPEED",
+      "horse_id": "lethal-speed"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "FIRST CLASS WINK",
+      "score": 7.9796
+    },
+    {
+      "numero": 5,
+      "cheval": "HIGH GREATNESS",
+      "score": 7.9277
+    },
+    {
+      "numero": 7,
+      "cheval": "HENRY'S BUDDY",
+      "score": 7.3392
+    },
+    {
+      "numero": 6,
+      "cheval": "RULEROFTHEUNIVERSE",
+      "score": 6.5292
+    },
+    {
+      "numero": 1,
+      "cheval": "SPONGE TIME",
+      "score": 5.67
+    },
+    {
+      "numero": 3,
+      "cheval": "LETHAL SPEED",
+      "score": 5.397
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R6C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-11T21:47:16.594031+00:00"
+}
