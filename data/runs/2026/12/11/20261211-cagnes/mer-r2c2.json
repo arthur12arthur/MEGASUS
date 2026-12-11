@@ -1,0 +1,1297 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-cagnes/mer-r2c2",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T11:04:00+00:00",
+    "race_number": 2,
+    "name": "PRIX  DU COL DU PUYMORENS",
+    "distance_m": 4200,
+    "terrain": null,
+    "prize": 19000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T09:41:48.849935+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "another-world",
+        "name": "ANOTHER WORLD",
+        "number": 1,
+        "odds_pdf": 32.0,
+        "odds_latest": 21.0,
+        "delta": -0.34375,
+        "implied_shift": -0.016369047619047616,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "royal-paloma",
+        "name": "ROYAL PALOMA",
+        "number": 2,
+        "odds_pdf": 7.2,
+        "odds_latest": 6.0,
+        "delta": -0.16666666666666669,
+        "implied_shift": -0.027777777777777762,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "polo-dancer",
+        "name": "POLO DANCER",
+        "number": 3,
+        "odds_pdf": 4.4,
+        "odds_latest": 4.6,
+        "delta": 0.04545454545454529,
+        "implied_shift": 0.009881422924901156,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jeanne-de-guye",
+        "name": "JEANNE DE GUYE",
+        "number": 4,
+        "odds_pdf": 4.2,
+        "odds_latest": 5.3,
+        "delta": 0.2619047619047618,
+        "implied_shift": 0.0494159928122192,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jungle-sea",
+        "name": "JUNGLE SEA",
+        "number": 5,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.4,
+        "delta": 0.12820512820512833,
+        "implied_shift": 0.029137529137529178,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "joli-cour",
+        "name": "JOLI COUR",
+        "number": 6,
+        "odds_pdf": 10.0,
+        "odds_latest": 9.0,
+        "delta": -0.1,
+        "implied_shift": -0.0111111111111111,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "suroit",
+        "name": "SUROIT",
+        "number": 7,
+        "odds_pdf": 8.2,
+        "odds_latest": 6.0,
+        "delta": -0.26829268292682923,
+        "implied_shift": -0.044715447154471524,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "lady-in-the-lake",
+        "name": "LADY IN THE LAKE",
+        "number": 8,
+        "odds_pdf": 15.0,
+        "odds_latest": 19.0,
+        "delta": 0.26666666666666666,
+        "implied_shift": 0.014035087719298248,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "another-world",
+      "royal-paloma",
+      "polo-dancer",
+      "jeanne-de-guye",
+      "jungle-sea",
+      "joli-cour",
+      "suroit",
+      "lady-in-the-lake"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "joli-cour",
+        "name": "JOLI COUR",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.094895095984356,
+          "forme": 6.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.5054,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "suroit",
+        "name": "SUROIT",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.703703703703704,
+          "forme": 3.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.616,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jeanne-de-guye",
+        "name": "JEANNE DE GUYE",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.035574268974788,
+          "forme": 3.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8711,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "royal-paloma",
+        "name": "ROYAL PALOMA",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.6357115976032315,
+          "forme": 2.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7639,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jungle-sea",
+        "name": "JUNGLE SEA",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.934527612710513,
+          "forme": 4.395522388059701,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7089,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lady-in-the-lake",
+        "name": "LADY IN THE LAKE",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.072346778608477,
+          "forme": 3.432835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.386,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "polo-dancer",
+        "name": "POLO DANCER",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.147563380150641,
+          "forme": 4.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.2107,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "another-world",
+        "name": "ANOTHER WORLD",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.530809308685384,
+          "forme": 1.9701492537313432,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0403,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "joli-cour",
+      "suroit",
+      "jeanne-de-guye",
+      "royal-paloma",
+      "jungle-sea",
+      "lady-in-the-lake",
+      "polo-dancer",
+      "another-world"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "another-world": {
+          "horse_id": "another-world",
+          "name": "ANOTHER WORLD",
+          "p_win": 0.05882,
+          "p_top3": 0.21552,
+          "p_top5": 0.44314,
+          "expected_position": 5.4788,
+          "position_distribution": {
+            "1": 0.05882,
+            "2": 0.07146,
+            "3": 0.08524,
+            "4": 0.10424,
+            "5": 0.12338,
+            "6": 0.14534,
+            "7": 0.17668,
+            "8": 0.23484
+          }
+        },
+        "royal-paloma": {
+          "horse_id": "royal-paloma",
+          "name": "ROYAL PALOMA",
+          "p_win": 0.08324,
+          "p_top3": 0.29706,
+          "p_top5": 0.57746,
+          "expected_position": 4.8345,
+          "position_distribution": {
+            "1": 0.08324,
+            "2": 0.09694,
+            "3": 0.11688,
+            "4": 0.1327,
+            "5": 0.1477,
+            "6": 0.1477,
+            "7": 0.14746,
+            "8": 0.12738
+          }
+        },
+        "polo-dancer": {
+          "horse_id": "polo-dancer",
+          "name": "POLO DANCER",
+          "p_win": 0.06382,
+          "p_top3": 0.23368,
+          "p_top5": 0.47254,
+          "expected_position": 5.3282,
+          "position_distribution": {
+            "1": 0.06382,
+            "2": 0.07586,
+            "3": 0.094,
+            "4": 0.10944,
+            "5": 0.12942,
+            "6": 0.15086,
+            "7": 0.17212,
+            "8": 0.20448
+          }
+        },
+        "jeanne-de-guye": {
+          "horse_id": "jeanne-de-guye",
+          "name": "JEANNE DE GUYE",
+          "p_win": 0.0911,
+          "p_top3": 0.31718,
+          "p_top5": 0.60178,
+          "expected_position": 4.6999,
+          "position_distribution": {
+            "1": 0.0911,
+            "2": 0.1048,
+            "3": 0.12128,
+            "4": 0.1377,
+            "5": 0.1469,
+            "6": 0.14864,
+            "7": 0.1384,
+            "8": 0.11118
+          }
+        },
+        "jungle-sea": {
+          "horse_id": "jungle-sea",
+          "name": "JUNGLE SEA",
+          "p_win": 0.08114,
+          "p_top3": 0.2936,
+          "p_top5": 0.5658,
+          "expected_position": 4.8679,
+          "position_distribution": {
+            "1": 0.08114,
+            "2": 0.09614,
+            "3": 0.11632,
+            "4": 0.13122,
+            "5": 0.14098,
+            "6": 0.15388,
+            "7": 0.15006,
+            "8": 0.13026
+          }
+        },
+        "joli-cour": {
+          "horse_id": "joli-cour",
+          "name": "JOLI COUR",
+          "p_win": 0.33736,
+          "p_top3": 0.7688,
+          "p_top5": 0.95208,
+          "expected_position": 2.4836,
+          "position_distribution": {
+            "1": 0.33736,
+            "2": 0.25392,
+            "3": 0.17752,
+            "4": 0.11578,
+            "5": 0.0675,
+            "6": 0.0327,
+            "7": 0.0127,
+            "8": 0.00252
+          }
+        },
+        "suroit": {
+          "horse_id": "suroit",
+          "name": "SUROIT",
+          "p_win": 0.2125,
+          "p_top3": 0.61772,
+          "p_top5": 0.87962,
+          "expected_position": 3.1568,
+          "position_distribution": {
+            "1": 0.2125,
+            "2": 0.21644,
+            "3": 0.18878,
+            "4": 0.15008,
+            "5": 0.11182,
+            "6": 0.07074,
+            "7": 0.03592,
+            "8": 0.01372
+          }
+        },
+        "lady-in-the-lake": {
+          "horse_id": "lady-in-the-lake",
+          "name": "LADY IN THE LAKE",
+          "p_win": 0.07202,
+          "p_top3": 0.25644,
+          "p_top5": 0.50758,
+          "expected_position": 5.1501,
+          "position_distribution": {
+            "1": 0.07202,
+            "2": 0.08444,
+            "3": 0.09998,
+            "4": 0.11884,
+            "5": 0.1323,
+            "6": 0.15014,
+            "7": 0.16666,
+            "8": 0.17562
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "joli-cour",
+          "suroit",
+          "jeanne-de-guye"
+        ],
+        "23": [
+          "joli-cour",
+          "suroit",
+          "jeanne-de-guye"
+        ],
+        "37": [
+          "joli-cour",
+          "suroit",
+          "jeanne-de-guye"
+        ],
+        "51": [
+          "joli-cour",
+          "suroit",
+          "jeanne-de-guye"
+        ],
+        "73": [
+          "joli-cour",
+          "suroit",
+          "jeanne-de-guye"
+        ]
+      },
+      "reference_top": [
+        "jeanne-de-guye",
+        "joli-cour",
+        "suroit"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "joli-cour": 10.0,
+        "suroit": 5.0,
+        "jeanne-de-guye": 0.0
+      },
+      "order": [
+        "joli-cour",
+        "suroit",
+        "jeanne-de-guye"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "joli-cour": 7.0,
+        "suroit": 6.0,
+        "jeanne-de-guye": 5.0,
+        "royal-paloma": 4.0,
+        "jungle-sea": 3.0,
+        "lady-in-the-lake": 2.0,
+        "polo-dancer": 1.0,
+        "another-world": 0.0
+      },
+      "order": [
+        "joli-cour",
+        "suroit",
+        "jeanne-de-guye",
+        "royal-paloma",
+        "jungle-sea",
+        "lady-in-the-lake",
+        "polo-dancer",
+        "another-world"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "joli-cour",
+        "suroit",
+        "jeanne-de-guye",
+        "royal-paloma",
+        "jungle-sea",
+        "lady-in-the-lake",
+        "polo-dancer",
+        "another-world"
+      ],
+      "copeland": {
+        "joli-cour": 7.0,
+        "suroit": 5.0,
+        "jeanne-de-guye": 3.0,
+        "royal-paloma": 1.0,
+        "jungle-sea": -1.0,
+        "lady-in-the-lake": -3.0,
+        "polo-dancer": -5.0,
+        "another-world": -7.0
+      },
+      "normalized": {
+        "joli-cour": 1.0,
+        "suroit": 0.8571,
+        "jeanne-de-guye": 0.7143,
+        "royal-paloma": 0.5714,
+        "jungle-sea": 0.4286,
+        "lady-in-the-lake": 0.2857,
+        "polo-dancer": 0.1429,
+        "another-world": 0.0
+      },
+      "mean_rank": {
+        "joli-cour": 0.0,
+        "suroit": 1.0,
+        "jeanne-de-guye": 2.0,
+        "royal-paloma": 3.0,
+        "jungle-sea": 4.0,
+        "lady-in-the-lake": 5.0,
+        "polo-dancer": 6.0,
+        "another-world": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "another-world",
+        "name": "ANOTHER WORLD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "royal-paloma",
+        "name": "ROYAL PALOMA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "polo-dancer",
+        "name": "POLO DANCER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jeanne-de-guye",
+        "name": "JEANNE DE GUYE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jungle-sea",
+        "name": "JUNGLE SEA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "joli-cour",
+        "name": "JOLI COUR",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "suroit",
+        "name": "SUROIT",
+        "number": 7,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal",
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "forte"
+      },
+      {
+        "horse_id": "lady-in-the-lake",
+        "name": "LADY IN THE LAKE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "joli-cour",
+      "suroit"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "suroit",
+          "royal-paloma",
+          "jungle-sea",
+          "polo-dancer",
+          "jeanne-de-guye",
+          "another-world",
+          "joli-cour",
+          "lady-in-the-lake"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectionError)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T09:41:26.258850+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "another-world": 0.040422,
+      "royal-paloma": 0.141478,
+      "polo-dancer": 0.184537,
+      "jeanne-de-guye": 0.160164,
+      "jungle-sea": 0.192925,
+      "joli-cour": 0.094319,
+      "suroit": 0.141478,
+      "lady-in-the-lake": 0.044677
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "joli-cour",
+      "suroit",
+      "jeanne-de-guye",
+      "royal-paloma",
+      "jungle-sea"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.4468,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ANOTHER WORLD : aptitude",
+      "n°2 · ROYAL PALOMA : aptitude",
+      "n°3 · POLO DANCER : aptitude",
+      "n°4 · JEANNE DE GUYE : aptitude",
+      "n°5 · JUNGLE SEA : aptitude",
+      "n°6 · JOLI COUR : aptitude",
+      "n°7 · SUROIT : aptitude",
+      "n°8 · LADY IN THE LAKE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.89 (saturé à 2.0) → 4.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-11T11:04:00+00:00",
+    "betting_close": "2026-12-11T10:54:00+00:00",
+    "race_started": false,
+    "now": "2026-12-11T09:41:48.870260+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 72.19,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T11:04:00+00:00",
+      "start_paris": "2026-12-11T12:04:00+01:00",
+      "close_lonab": "2026-12-11T10:54:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "jungle-sea",
+        "number": 5,
+        "name": "JUNGLE SEA",
+        "odds": 4.4,
+        "p_win": 0.19811138951437268,
+        "p_top3": 0.495,
+        "p_top5": 0.74905,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "polo-dancer",
+        "number": 3,
+        "name": "POLO DANCER",
+        "odds": 4.6,
+        "p_win": 0.18878907747083887,
+        "p_top3": 0.4847,
+        "p_top5": 0.74835,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "jeanne-de-guye",
+        "number": 4,
+        "name": "JEANNE DE GUYE",
+        "odds": 5.3,
+        "p_win": 0.16190969540042097,
+        "p_top3": 0.4421,
+        "p_top5": 0.70895,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "royal-paloma",
+        "number": 2,
+        "name": "ROYAL PALOMA",
+        "odds": 6.0,
+        "p_win": 0.14153237040799593,
+        "p_top3": 0.4145,
+        "p_top5": 0.6802,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "suroit",
+        "number": 7,
+        "name": "SUROIT",
+        "odds": 6.0,
+        "p_win": 0.14153237040799593,
+        "p_top3": 0.41955,
+        "p_top5": 0.6838,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "JOLI COUR",
+      "horse_id": "joli-cour"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "SUROIT",
+      "horse_id": "suroit"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "JEANNE DE GUYE",
+      "horse_id": "jeanne-de-guye"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "ROYAL PALOMA",
+      "horse_id": "royal-paloma"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "JUNGLE SEA",
+      "horse_id": "jungle-sea"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "LADY IN THE LAKE",
+      "horse_id": "lady-in-the-lake"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "POLO DANCER",
+      "horse_id": "polo-dancer"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "ANOTHER WORLD",
+      "horse_id": "another-world"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "JOLI COUR",
+      "score": 7.5054
+    },
+    {
+      "numero": 7,
+      "cheval": "SUROIT",
+      "score": 6.616
+    },
+    {
+      "numero": 4,
+      "cheval": "JEANNE DE GUYE",
+      "score": 4.8711
+    },
+    {
+      "numero": 2,
+      "cheval": "ROYAL PALOMA",
+      "score": 4.7639
+    },
+    {
+      "numero": 5,
+      "cheval": "JUNGLE SEA",
+      "score": 4.7089
+    },
+    {
+      "numero": 8,
+      "cheval": "LADY IN THE LAKE",
+      "score": 4.386
+    },
+    {
+      "numero": 3,
+      "cheval": "POLO DANCER",
+      "score": 4.2107
+    },
+    {
+      "numero": 1,
+      "cheval": "ANOTHER WORLD",
+      "score": 4.0403
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.5595,
+      "entropie_norm": 0.939,
+      "p_favori": 0.1981,
+      "ratio_1_2": 1.0494
+    },
+    "p_gagnant_dans_selection": 0.8316,
+    "nb_attendu_dans_top5": 3.57,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9481,
+      "4": 0.5481,
+      "5": 0.0741
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-11T09:30:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "JUNGLE SEA",
+        "cote": 4.4,
+        "p_gagne": 0.1981,
+        "p_top3": 0.495,
+        "p_top5": 0.749,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "POLO DANCER",
+        "cote": 4.6,
+        "p_gagne": 0.1888,
+        "p_top3": 0.4847,
+        "p_top5": 0.7483,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "JEANNE DE GUYE",
+        "cote": 5.3,
+        "p_gagne": 0.1619,
+        "p_top3": 0.4421,
+        "p_top5": 0.7089,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 2,
+        "cheval": "ROYAL PALOMA",
+        "cote": 6.0,
+        "p_gagne": 0.1415,
+        "p_top3": 0.4145,
+        "p_top5": 0.6802,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 7,
+        "cheval": "SUROIT",
+        "cote": 6.0,
+        "p_gagne": 0.1415,
+        "p_top3": 0.4195,
+        "p_top5": 0.6838,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R2C2",
+  "stored_at": "2026-12-11T09:41:48.877916+00:00"
+}
