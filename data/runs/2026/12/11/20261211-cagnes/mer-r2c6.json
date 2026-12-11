@@ -1,0 +1,1528 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-cagnes/mer-r2c6",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T13:18:00+00:00",
+    "race_number": 6,
+    "name": "PRIX DU COL DU SOMPORT",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 19000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T13:01:02.947167+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 1,
+        "odds_pdf": 8.5,
+        "odds_latest": 11.0,
+        "delta": 0.29411764705882354,
+        "implied_shift": 0.0267379679144385,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "aneto",
+        "name": "ANETO",
+        "number": 2,
+        "odds_pdf": 36.0,
+        "odds_latest": 29.0,
+        "delta": -0.19444444444444445,
+        "implied_shift": -0.0067049808429118785,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "nessblue",
+        "name": "NESSBLUE",
+        "number": 3,
+        "odds_pdf": 11.0,
+        "odds_latest": 12.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tajmaly",
+        "name": "TAJMALY",
+        "number": 4,
+        "odds_pdf": 3.6,
+        "odds_latest": 3.0,
+        "delta": -0.16666666666666669,
+        "implied_shift": -0.055555555555555525,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "ratounet",
+        "name": "RATOUNET",
+        "number": 5,
+        "odds_pdf": 3.7,
+        "odds_latest": 3.9,
+        "delta": 0.05405405405405398,
+        "implied_shift": 0.013860013860013787,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lastarano",
+        "name": "LASTARANO",
+        "number": 6,
+        "odds_pdf": 18.0,
+        "odds_latest": 24.0,
+        "delta": 0.3333333333333333,
+        "implied_shift": 0.013888888888888888,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "name": "BORN TO DEFEAT",
+        "number": 7,
+        "odds_pdf": 8.6,
+        "odds_latest": 9.7,
+        "delta": 0.12790697674418602,
+        "implied_shift": 0.013186286262287211,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "noe-du-seuil",
+        "name": "NOE DU SEUIL",
+        "number": 8,
+        "odds_pdf": 8.4,
+        "odds_latest": 6.1,
+        "delta": -0.2738095238095239,
+        "implied_shift": -0.04488680718188917,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "queens-son",
+        "name": "QUEENS SON",
+        "number": 9,
+        "odds_pdf": 10.0,
+        "odds_latest": 12.0,
+        "delta": 0.2,
+        "implied_shift": 0.016666666666666677,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "ardagan",
+      "aneto",
+      "nessblue",
+      "tajmaly",
+      "ratounet",
+      "lastarano",
+      "born-to-defeat",
+      "noe-du-seuil",
+      "queens-son"
+    ],
+    "excluded": [
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 1,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": [
+      "ARDAGAN réintégré : favori aux cotes les plus basses (maintien forcé)"
+    ]
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "ratounet",
+        "name": "RATOUNET",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.060927000189974,
+          "forme": 7.02542372881356,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2089,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nessblue",
+        "name": "NESSBLUE",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.64664347191988,
+          "forme": 5.820895522388058,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.0452,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "queens-son",
+        "name": "QUEENS SON",
+        "number": 9,
+        "dimensions": {
+          "historique": 7.589669673666366,
+          "forme": 5.955223880597014,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.9055,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tajmaly",
+        "name": "TAJMALY",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8313,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noe-du-seuil",
+        "name": "NOE DU SEUIL",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.0561835168601865,
+          "forme": 3.3220338983050848,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.7489,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "aneto",
+        "name": "ANETO",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.091212081112009,
+          "forme": 1.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.1221,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lastarano",
+        "name": "LASTARANO",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.613859523677951,
+          "forme": 2.122448979591837,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.9895,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.4186,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "name": "BORN TO DEFEAT",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.5970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.2499,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "ratounet",
+      "nessblue",
+      "queens-son",
+      "tajmaly",
+      "noe-du-seuil",
+      "aneto",
+      "lastarano",
+      "ardagan",
+      "born-to-defeat"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ardagan": {
+          "horse_id": "ardagan",
+          "name": "ARDAGAN",
+          "p_win": 0.0068,
+          "p_top3": 0.03092,
+          "p_top5": 0.10356,
+          "expected_position": 7.7228,
+          "position_distribution": {
+            "1": 0.0068,
+            "2": 0.00874,
+            "3": 0.01538,
+            "4": 0.02694,
+            "5": 0.0457,
+            "6": 0.07268,
+            "7": 0.12138,
+            "8": 0.29108,
+            "9": 0.4113
+          }
+        },
+        "aneto": {
+          "horse_id": "aneto",
+          "name": "ANETO",
+          "p_win": 0.02638,
+          "p_top3": 0.11896,
+          "p_top5": 0.36932,
+          "expected_position": 5.8773,
+          "position_distribution": {
+            "1": 0.02638,
+            "2": 0.03712,
+            "3": 0.05546,
+            "4": 0.09844,
+            "5": 0.15192,
+            "6": 0.20478,
+            "7": 0.22798,
+            "8": 0.14886,
+            "9": 0.04906
+          }
+        },
+        "nessblue": {
+          "horse_id": "nessblue",
+          "name": "NESSBLUE",
+          "p_win": 0.31234,
+          "p_top3": 0.8179,
+          "p_top5": 0.98376,
+          "expected_position": 2.3549,
+          "position_distribution": {
+            "1": 0.31234,
+            "2": 0.28598,
+            "3": 0.21958,
+            "4": 0.11802,
+            "5": 0.04784,
+            "6": 0.01344,
+            "7": 0.00244,
+            "8": 0.00036
+          }
+        },
+        "tajmaly": {
+          "horse_id": "tajmaly",
+          "name": "TAJMALY",
+          "p_win": 0.06178,
+          "p_top3": 0.26292,
+          "p_top5": 0.6865,
+          "expected_position": 4.5629,
+          "position_distribution": {
+            "1": 0.06178,
+            "2": 0.08198,
+            "3": 0.11916,
+            "4": 0.20458,
+            "5": 0.219,
+            "6": 0.17388,
+            "7": 0.09932,
+            "8": 0.03484,
+            "9": 0.00546
+          }
+        },
+        "ratounet": {
+          "horse_id": "ratounet",
+          "name": "RATOUNET",
+          "p_win": 0.34446,
+          "p_top3": 0.8395,
+          "p_top5": 0.98842,
+          "expected_position": 2.2453,
+          "position_distribution": {
+            "1": 0.34446,
+            "2": 0.29166,
+            "3": 0.20338,
+            "4": 0.10894,
+            "5": 0.03998,
+            "6": 0.00956,
+            "7": 0.00184,
+            "8": 0.00016,
+            "9": 2e-05
+          }
+        },
+        "lastarano": {
+          "horse_id": "lastarano",
+          "name": "LASTARANO",
+          "p_win": 0.02578,
+          "p_top3": 0.11142,
+          "p_top5": 0.3504,
+          "expected_position": 5.971,
+          "position_distribution": {
+            "1": 0.02578,
+            "2": 0.03418,
+            "3": 0.05146,
+            "4": 0.09278,
+            "5": 0.1462,
+            "6": 0.19828,
+            "7": 0.2351,
+            "8": 0.16102,
+            "9": 0.0552
+          }
+        },
+        "born-to-defeat": {
+          "horse_id": "born-to-defeat",
+          "name": "BORN TO DEFEAT",
+          "p_win": 0.00598,
+          "p_top3": 0.02838,
+          "p_top5": 0.09724,
+          "expected_position": 7.8112,
+          "position_distribution": {
+            "1": 0.00598,
+            "2": 0.00882,
+            "3": 0.01358,
+            "4": 0.0256,
+            "5": 0.04326,
+            "6": 0.06774,
+            "7": 0.11298,
+            "8": 0.26752,
+            "9": 0.45452
+          }
+        },
+        "noe-du-seuil": {
+          "horse_id": "noe-du-seuil",
+          "name": "NOE DU SEUIL",
+          "p_win": 0.03622,
+          "p_top3": 0.15838,
+          "p_top5": 0.47998,
+          "expected_position": 5.401,
+          "position_distribution": {
+            "1": 0.03622,
+            "2": 0.0484,
+            "3": 0.07376,
+            "4": 0.12926,
+            "5": 0.19234,
+            "6": 0.2153,
+            "7": 0.18596,
+            "8": 0.0944,
+            "9": 0.02436
+          }
+        },
+        "queens-son": {
+          "horse_id": "queens-son",
+          "name": "QUEENS SON",
+          "p_win": 0.18026,
+          "p_top3": 0.63162,
+          "p_top5": 0.94082,
+          "expected_position": 3.0536,
+          "position_distribution": {
+            "1": 0.18026,
+            "2": 0.20312,
+            "3": 0.24824,
+            "4": 0.19544,
+            "5": 0.11376,
+            "6": 0.04434,
+            "7": 0.013,
+            "8": 0.00176,
+            "9": 8e-05
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "ratounet",
+          "nessblue",
+          "queens-son"
+        ],
+        "23": [
+          "ratounet",
+          "nessblue",
+          "queens-son"
+        ],
+        "37": [
+          "ratounet",
+          "nessblue",
+          "queens-son"
+        ],
+        "51": [
+          "ratounet",
+          "nessblue",
+          "queens-son"
+        ],
+        "73": [
+          "ratounet",
+          "nessblue",
+          "queens-son"
+        ]
+      },
+      "reference_top": [
+        "nessblue",
+        "queens-son",
+        "ratounet"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "ratounet": 10.0,
+        "nessblue": 5.0,
+        "queens-son": 0.0
+      },
+      "order": [
+        "ratounet",
+        "nessblue",
+        "queens-son"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "ratounet": 8.0,
+        "nessblue": 7.0,
+        "queens-son": 6.0,
+        "tajmaly": 5.0,
+        "noe-du-seuil": 4.0,
+        "aneto": 3.0,
+        "lastarano": 2.0,
+        "ardagan": 1.0,
+        "born-to-defeat": 0.0
+      },
+      "order": [
+        "ratounet",
+        "nessblue",
+        "queens-son",
+        "tajmaly",
+        "noe-du-seuil",
+        "aneto",
+        "lastarano",
+        "ardagan",
+        "born-to-defeat"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "ratounet",
+        "nessblue",
+        "queens-son",
+        "tajmaly",
+        "noe-du-seuil",
+        "aneto",
+        "lastarano",
+        "ardagan",
+        "born-to-defeat"
+      ],
+      "copeland": {
+        "ratounet": 8.0,
+        "nessblue": 6.0,
+        "queens-son": 4.0,
+        "tajmaly": 2.0,
+        "noe-du-seuil": 0.0,
+        "aneto": -2.0,
+        "lastarano": -4.0,
+        "ardagan": -6.0,
+        "born-to-defeat": -8.0
+      },
+      "normalized": {
+        "ratounet": 1.0,
+        "nessblue": 0.875,
+        "queens-son": 0.75,
+        "tajmaly": 0.625,
+        "noe-du-seuil": 0.5,
+        "aneto": 0.375,
+        "lastarano": 0.25,
+        "ardagan": 0.125,
+        "born-to-defeat": 0.0
+      },
+      "mean_rank": {
+        "ratounet": 0.0,
+        "nessblue": 1.0,
+        "queens-son": 2.0,
+        "tajmaly": 3.0,
+        "noe-du-seuil": 4.0,
+        "aneto": 5.0,
+        "lastarano": 6.0,
+        "ardagan": 7.0,
+        "born-to-defeat": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "aneto",
+        "name": "ANETO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nessblue",
+        "name": "NESSBLUE",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tajmaly",
+        "name": "TAJMALY",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ratounet",
+        "name": "RATOUNET",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lastarano",
+        "name": "LASTARANO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "name": "BORN TO DEFEAT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noe-du-seuil",
+        "name": "NOE DU SEUIL",
+        "number": 8,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "queens-son",
+        "name": "QUEENS SON",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nessblue",
+      "noe-du-seuil",
+      "queens-son"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ratounet",
+          "tajmaly",
+          "nessblue",
+          "ardagan",
+          "noe-du-seuil",
+          "aneto",
+          "lastarano",
+          "born-to-defeat",
+          "queens-son"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T13:00:57.185369+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ardagan": 0.076362,
+      "aneto": 0.028965,
+      "nessblue": 0.069999,
+      "tajmaly": 0.279995,
+      "ratounet": 0.215381,
+      "lastarano": 0.034999,
+      "born-to-defeat": 0.086596,
+      "noe-du-seuil": 0.137703,
+      "queens-son": 0.069999
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "ratounet",
+      "nessblue",
+      "queens-son",
+      "tajmaly",
+      "noe-du-seuil"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.746,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8184,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ARDAGAN : aptitude",
+      "n°2 · ANETO : aptitude",
+      "n°3 · NESSBLUE : aptitude",
+      "n°4 · TAJMALY : aptitude",
+      "n°5 · RATOUNET : aptitude",
+      "n°6 · LASTARANO : aptitude",
+      "n°7 · BORN TO DEFEAT : aptitude",
+      "n°8 · NOE DU SEUIL : aptitude",
+      "n°9 · QUEENS SON : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.16 (saturé à 2.0) → 0.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-11T13:18:00+00:00",
+    "betting_close": "2026-12-11T13:08:00+00:00",
+    "race_started": false,
+    "now": "2026-12-11T13:01:02.975490+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 6.95,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T13:18:00+00:00",
+      "start_paris": "2026-12-11T14:18:00+01:00",
+      "close_lonab": "2026-12-11T13:08:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "tajmaly",
+          "number": 4,
+          "name": "TAJMALY",
+          "odds": 3.0,
+          "p_win": 0.29625919824097446,
+          "p_top3": 0.59725,
+          "p_top5": 0.8087,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "ratounet",
+          "number": 5,
+          "name": "RATOUNET",
+          "odds": 3.9,
+          "p_win": 0.22290667116874022,
+          "p_top3": 0.5169,
+          "p_top5": 0.7562,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "tajmaly",
+          "number": 4,
+          "name": "TAJMALY",
+          "odds": 3.0,
+          "p_win": 0.29625919824097446,
+          "p_top3": 0.59725,
+          "p_top5": 0.8087,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "ratounet",
+          "number": 5,
+          "name": "RATOUNET",
+          "odds": 3.9,
+          "p_win": 0.22290667116874022,
+          "p_top3": 0.5169,
+          "p_top5": 0.7562,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "tajmaly",
+        "number": 4,
+        "name": "TAJMALY",
+        "odds": 3.0,
+        "p_win": 0.29625919824097446,
+        "p_top3": 0.59725,
+        "p_top5": 0.8087,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "ratounet",
+        "number": 5,
+        "name": "RATOUNET",
+        "odds": 3.9,
+        "p_win": 0.22290667116874022,
+        "p_top3": 0.5169,
+        "p_top5": 0.7562,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "noe-du-seuil",
+        "number": 8,
+        "name": "NOE DU SEUIL",
+        "odds": 6.1,
+        "p_win": 0.13724018018318948,
+        "p_top3": 0.4002,
+        "p_top5": 0.65645,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "number": 7,
+        "name": "BORN TO DEFEAT",
+        "odds": 9.7,
+        "p_win": 0.0829961273128798,
+        "p_top3": 0.31125,
+        "p_top5": 0.55335,
+        "system_rank": 9
+      },
+      {
+        "horse_id": "ardagan",
+        "number": 1,
+        "name": "ARDAGAN",
+        "odds": 11.0,
+        "p_win": 0.07241563297770141,
+        "p_top3": 0.28485,
+        "p_top5": 0.51975,
+        "system_rank": 8
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "tajmaly",
+            "number": 4,
+            "name": "TAJMALY",
+            "odds": 3.0,
+            "p_win": 0.29625919824097446,
+            "p_top3": 0.59725,
+            "p_top5": 0.8087,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "ratounet",
+            "number": 5,
+            "name": "RATOUNET",
+            "odds": 3.9,
+            "p_win": 0.22290667116874022,
+            "p_top3": 0.5169,
+            "p_top5": 0.7562,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "tajmaly",
+            "number": 4,
+            "name": "TAJMALY",
+            "odds": 3.0,
+            "p_win": 0.29625919824097446,
+            "p_top3": 0.59725,
+            "p_top5": 0.8087,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "ratounet",
+            "number": 5,
+            "name": "RATOUNET",
+            "odds": 3.9,
+            "p_win": 0.22290667116874022,
+            "p_top3": 0.5169,
+            "p_top5": 0.7562,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "RATOUNET",
+      "horse_id": "ratounet"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "NESSBLUE",
+      "horse_id": "nessblue"
+    },
+    {
+      "rang": 3,
+      "numero": 9,
+      "cheval": "QUEENS SON",
+      "horse_id": "queens-son"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "TAJMALY",
+      "horse_id": "tajmaly"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "NOE DU SEUIL",
+      "horse_id": "noe-du-seuil"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "ANETO",
+      "horse_id": "aneto"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "LASTARANO",
+      "horse_id": "lastarano"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "ARDAGAN",
+      "horse_id": "ardagan"
+    },
+    {
+      "rang": 9,
+      "numero": 7,
+      "cheval": "BORN TO DEFEAT",
+      "horse_id": "born-to-defeat"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "RATOUNET",
+      "score": 8.2089
+    },
+    {
+      "numero": 3,
+      "cheval": "NESSBLUE",
+      "score": 8.0452
+    },
+    {
+      "numero": 9,
+      "cheval": "QUEENS SON",
+      "score": 6.9055
+    },
+    {
+      "numero": 4,
+      "cheval": "TAJMALY",
+      "score": 4.8313
+    },
+    {
+      "numero": 8,
+      "cheval": "NOE DU SEUIL",
+      "score": 3.7489
+    },
+    {
+      "numero": 2,
+      "cheval": "ANETO",
+      "score": 3.1221
+    },
+    {
+      "numero": 6,
+      "cheval": "LASTARANO",
+      "score": 2.9895
+    },
+    {
+      "numero": 1,
+      "cheval": "ARDAGAN",
+      "score": 0.4186
+    },
+    {
+      "numero": 7,
+      "cheval": "BORN TO DEFEAT",
+      "score": 0.2499
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.5955,
+      "entropie_norm": 0.8755,
+      "p_favori": 0.2963,
+      "ratio_1_2": 1.3291
+    },
+    "p_gagnant_dans_selection": 0.8112,
+    "nb_attendu_dans_top5": 3.294,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9951,
+      "3": 0.8695,
+      "4": 0.3907,
+      "5": 0.0391
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-11T13:00:49+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "87 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "TAJMALY",
+        "cote": 3.0,
+        "p_gagne": 0.2963,
+        "p_top3": 0.5972,
+        "p_top5": 0.8087,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "RATOUNET",
+        "cote": 3.9,
+        "p_gagne": 0.2229,
+        "p_top3": 0.5169,
+        "p_top5": 0.7562,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "NOE DU SEUIL",
+        "cote": 6.1,
+        "p_gagne": 0.1372,
+        "p_top3": 0.4002,
+        "p_top5": 0.6564,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 7,
+        "cheval": "BORN TO DEFEAT",
+        "cote": 9.7,
+        "p_gagne": 0.083,
+        "p_top3": 0.3113,
+        "p_top5": 0.5534,
+        "rang_systeme": 9
+      },
+      {
+        "numero": 1,
+        "cheval": "ARDAGAN",
+        "cote": 11.0,
+        "p_gagne": 0.0724,
+        "p_top3": 0.2848,
+        "p_top5": 0.5198,
+        "rang_systeme": 8
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R2C6",
+  "stored_at": "2026-12-11T13:01:02.984537+00:00"
+}
