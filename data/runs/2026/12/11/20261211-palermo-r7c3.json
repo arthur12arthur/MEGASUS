@@ -1,0 +1,1076 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-palermo-r7c3",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "PALERMO",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T20:36:00+00:00",
+    "race_number": 3,
+    "name": "VISION OF MOON (2DO. TURNO)",
+    "distance_m": 800,
+    "terrain": null,
+    "prize": 13294.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T21:26:21.592188+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mister-chispa",
+        "name": "MISTER CHISPA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lago-nuevo",
+        "name": "LAGO NUEVO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "semiamargo",
+        "name": "SEMIAMARGO",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "orgullo-criollo",
+        "name": "ORGULLO CRIOLLO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "el-forajido",
+        "name": "EL FORAJIDO",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "top-drawer",
+        "name": "TOP DRAWER",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "unhappy-boy",
+        "name": "UNHAPPY BOY",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "MISTER CHISPA (mister-chispa) : aucune cote récente disponible",
+      "LAGO NUEVO (lago-nuevo) : aucune cote récente disponible",
+      "SEMIAMARGO (semiamargo) : aucune cote récente disponible",
+      "ORGULLO CRIOLLO (orgullo-criollo) : aucune cote récente disponible",
+      "EL FORAJIDO (el-forajido) : aucune cote récente disponible",
+      "TOP DRAWER (top-drawer) : aucune cote récente disponible",
+      "UNHAPPY BOY (unhappy-boy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "mister-chispa",
+      "lago-nuevo",
+      "semiamargo",
+      "orgullo-criollo",
+      "el-forajido",
+      "top-drawer",
+      "unhappy-boy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "semiamargo",
+        "name": "SEMIAMARGO",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "unhappy-boy",
+        "name": "UNHAPPY BOY",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.552786251043283,
+          "forme": 3.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.8696,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "top-drawer",
+        "name": "TOP DRAWER",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.214136765755583,
+          "forme": 3.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6799,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mister-chispa",
+        "name": "MISTER CHISPA",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lago-nuevo",
+        "name": "LAGO NUEVO",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "orgullo-criollo",
+        "name": "ORGULLO CRIOLLO",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "el-forajido",
+        "name": "EL FORAJIDO",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "semiamargo",
+      "unhappy-boy",
+      "top-drawer",
+      "lago-nuevo",
+      "mister-chispa",
+      "orgullo-criollo",
+      "el-forajido"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mister-chispa": {
+          "horse_id": "mister-chispa",
+          "name": "MISTER CHISPA",
+          "p_win": 0.03432,
+          "p_top3": 0.1542,
+          "p_top5": 0.5134,
+          "expected_position": 5.1616,
+          "position_distribution": {
+            "1": 0.03432,
+            "2": 0.04712,
+            "3": 0.07276,
+            "4": 0.1497,
+            "5": 0.2095,
+            "6": 0.23776,
+            "7": 0.24884
+          }
+        },
+        "lago-nuevo": {
+          "horse_id": "lago-nuevo",
+          "name": "LAGO NUEVO",
+          "p_win": 0.03378,
+          "p_top3": 0.15528,
+          "p_top5": 0.51384,
+          "expected_position": 5.1559,
+          "position_distribution": {
+            "1": 0.03378,
+            "2": 0.04774,
+            "3": 0.07376,
+            "4": 0.151,
+            "5": 0.20756,
+            "6": 0.2396,
+            "7": 0.24656
+          }
+        },
+        "semiamargo": {
+          "horse_id": "semiamargo",
+          "name": "SEMIAMARGO",
+          "p_win": 0.4194,
+          "p_top3": 0.8983,
+          "p_top5": 0.99496,
+          "expected_position": 1.9971,
+          "position_distribution": {
+            "1": 0.4194,
+            "2": 0.29858,
+            "3": 0.18032,
+            "4": 0.07444,
+            "5": 0.02222,
+            "6": 0.00454,
+            "7": 0.0005
+          }
+        },
+        "orgullo-criollo": {
+          "horse_id": "orgullo-criollo",
+          "name": "ORGULLO CRIOLLO",
+          "p_win": 0.03358,
+          "p_top3": 0.15448,
+          "p_top5": 0.513,
+          "expected_position": 5.1582,
+          "position_distribution": {
+            "1": 0.03358,
+            "2": 0.04774,
+            "3": 0.07316,
+            "4": 0.1498,
+            "5": 0.20872,
+            "6": 0.2421,
+            "7": 0.2449
+          }
+        },
+        "el-forajido": {
+          "horse_id": "el-forajido",
+          "name": "EL FORAJIDO",
+          "p_win": 0.0325,
+          "p_top3": 0.15194,
+          "p_top5": 0.51352,
+          "expected_position": 5.1703,
+          "position_distribution": {
+            "1": 0.0325,
+            "2": 0.04624,
+            "3": 0.0732,
+            "4": 0.15292,
+            "5": 0.20866,
+            "6": 0.23462,
+            "7": 0.25186
+          }
+        },
+        "top-drawer": {
+          "horse_id": "top-drawer",
+          "name": "TOP DRAWER",
+          "p_win": 0.21118,
+          "p_top3": 0.72772,
+          "p_top5": 0.97278,
+          "expected_position": 2.737,
+          "position_distribution": {
+            "1": 0.21118,
+            "2": 0.24858,
+            "3": 0.26796,
+            "4": 0.1677,
+            "5": 0.07736,
+            "6": 0.02332,
+            "7": 0.0039
+          }
+        },
+        "unhappy-boy": {
+          "horse_id": "unhappy-boy",
+          "name": "UNHAPPY BOY",
+          "p_win": 0.23524,
+          "p_top3": 0.75808,
+          "p_top5": 0.9785,
+          "expected_position": 2.6199,
+          "position_distribution": {
+            "1": 0.23524,
+            "2": 0.264,
+            "3": 0.25884,
+            "4": 0.15444,
+            "5": 0.06598,
+            "6": 0.01806,
+            "7": 0.00344
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "semiamargo",
+          "unhappy-boy",
+          "top-drawer"
+        ],
+        "23": [
+          "semiamargo",
+          "unhappy-boy",
+          "top-drawer"
+        ],
+        "37": [
+          "semiamargo",
+          "unhappy-boy",
+          "top-drawer"
+        ],
+        "51": [
+          "semiamargo",
+          "unhappy-boy",
+          "top-drawer"
+        ],
+        "73": [
+          "semiamargo",
+          "unhappy-boy",
+          "top-drawer"
+        ]
+      },
+      "reference_top": [
+        "semiamargo",
+        "top-drawer",
+        "unhappy-boy"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "semiamargo": 10.0,
+        "unhappy-boy": 5.0,
+        "top-drawer": 0.0
+      },
+      "order": [
+        "semiamargo",
+        "unhappy-boy",
+        "top-drawer"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "semiamargo": 6.0,
+        "unhappy-boy": 5.0,
+        "top-drawer": 4.0,
+        "mister-chispa": 3.0,
+        "lago-nuevo": 2.0,
+        "orgullo-criollo": 1.0,
+        "el-forajido": 0.0
+      },
+      "order": [
+        "semiamargo",
+        "unhappy-boy",
+        "top-drawer",
+        "mister-chispa",
+        "lago-nuevo",
+        "orgullo-criollo",
+        "el-forajido"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "semiamargo",
+        "unhappy-boy",
+        "top-drawer",
+        "lago-nuevo",
+        "mister-chispa",
+        "orgullo-criollo",
+        "el-forajido"
+      ],
+      "copeland": {
+        "semiamargo": 6.0,
+        "unhappy-boy": 4.0,
+        "top-drawer": 2.0,
+        "lago-nuevo": -0.5,
+        "orgullo-criollo": -2.5,
+        "mister-chispa": -1.0,
+        "el-forajido": -6.0
+      },
+      "normalized": {
+        "semiamargo": 1.0,
+        "unhappy-boy": 0.8333,
+        "top-drawer": 0.6667,
+        "lago-nuevo": 0.4583,
+        "orgullo-criollo": 0.2917,
+        "mister-chispa": 0.4167,
+        "el-forajido": 0.0
+      },
+      "mean_rank": {
+        "semiamargo": 0.0,
+        "unhappy-boy": 1.0,
+        "top-drawer": 2.0,
+        "lago-nuevo": 3.5,
+        "orgullo-criollo": 4.5,
+        "mister-chispa": 4.0,
+        "el-forajido": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mister-chispa",
+        "name": "MISTER CHISPA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lago-nuevo",
+        "name": "LAGO NUEVO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "semiamargo",
+        "name": "SEMIAMARGO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "orgullo-criollo",
+        "name": "ORGULLO CRIOLLO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "el-forajido",
+        "name": "EL FORAJIDO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "top-drawer",
+        "name": "TOP DRAWER",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "unhappy-boy",
+        "name": "UNHAPPY BOY",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "top-drawer",
+      "unhappy-boy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lago-nuevo",
+          "semiamargo",
+          "orgullo-criollo",
+          "el-forajido",
+          "mister-chispa"
+        ],
+        "coverage": 0.714,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-11T21:26:16.184210+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "semiamargo",
+      "unhappy-boy",
+      "top-drawer",
+      "lago-nuevo",
+      "mister-chispa"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 5.6522,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 4.8571
+    },
+    "missing_data": [
+      "n°1 · MISTER CHISPA : odds",
+      "n°1 · MISTER CHISPA : recent_places",
+      "n°1 · MISTER CHISPA : aptitude",
+      "n°2 · LAGO NUEVO : odds",
+      "n°2 · LAGO NUEVO : recent_places",
+      "n°2 · LAGO NUEVO : aptitude",
+      "n°3 · SEMIAMARGO : odds",
+      "n°3 · SEMIAMARGO : aptitude",
+      "n°4 · ORGULLO CRIOLLO : odds",
+      "n°4 · ORGULLO CRIOLLO : recent_places",
+      "n°4 · ORGULLO CRIOLLO : aptitude",
+      "n°5 · EL FORAJIDO : odds",
+      "n°5 · EL FORAJIDO : recent_places",
+      "n°5 · EL FORAJIDO : aptitude",
+      "n°6 · TOP DRAWER : odds",
+      "n°6 · TOP DRAWER : aptitude",
+      "n°7 · UNHAPPY BOY : odds",
+      "n°7 · UNHAPPY BOY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.13 (saturé à 2.0) → 5.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 49% (18 champ(s) manquant(s)) → 4.9/10",
+      "couverture du score = 37% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 37% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-11T20:36:00+00:00",
+    "betting_close": "2026-12-11T20:26:00+00:00",
+    "race_started": true,
+    "now": "2026-12-11T21:26:21.610740+00:00",
+    "minutes_late": 60.36,
+    "minutes_to_close": -60.36,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T20:36:00+00:00",
+      "start_paris": "2026-12-11T21:36:00+01:00",
+      "close_lonab": "2026-12-11T20:26:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "SEMIAMARGO",
+      "horse_id": "semiamargo"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "UNHAPPY BOY",
+      "horse_id": "unhappy-boy"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "TOP DRAWER",
+      "horse_id": "top-drawer"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "LAGO NUEVO",
+      "horse_id": "lago-nuevo"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "MISTER CHISPA",
+      "horse_id": "mister-chispa"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "ORGULLO CRIOLLO",
+      "horse_id": "orgullo-criollo"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "EL FORAJIDO",
+      "horse_id": "el-forajido"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "SEMIAMARGO",
+      "score": 5.0
+    },
+    {
+      "numero": 7,
+      "cheval": "UNHAPPY BOY",
+      "score": 3.8696
+    },
+    {
+      "numero": 6,
+      "cheval": "TOP DRAWER",
+      "score": 3.6799
+    },
+    {
+      "numero": 1,
+      "cheval": "MISTER CHISPA",
+      "score": 0.0
+    },
+    {
+      "numero": 2,
+      "cheval": "LAGO NUEVO",
+      "score": 0.0
+    },
+    {
+      "numero": 4,
+      "cheval": "ORGULLO CRIOLLO",
+      "score": 0.0
+    },
+    {
+      "numero": 5,
+      "cheval": "EL FORAJIDO",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R7C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-11T21:26:21.611775+00:00"
+}
