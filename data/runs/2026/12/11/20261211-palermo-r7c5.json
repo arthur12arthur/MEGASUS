@@ -1,0 +1,1166 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-palermo-r7c5",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "PALERMO",
+    "date": "2026-12-11",
+    "start_time": "2026-12-11T21:35:00+00:00",
+    "race_number": 5,
+    "name": "TIT RULER",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 12121.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T21:34:40.062076+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "miriam-stripes",
+        "name": "MIRIAM STRIPES",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fiesta-pop",
+        "name": "FIESTA POP",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pura-fuerza",
+        "name": "PURA FUERZA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nyborg",
+        "name": "NYBORG",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "burguesa-frank",
+        "name": "BURGUESA FRANK",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pura-victoria",
+        "name": "PURA VICTORIA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sabatini",
+        "name": "SABATINI",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "carina-cat",
+        "name": "CARINA CAT",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "MIRIAM STRIPES (miriam-stripes) : aucune cote récente disponible",
+      "FIESTA POP (fiesta-pop) : aucune cote récente disponible",
+      "PURA FUERZA (pura-fuerza) : aucune cote récente disponible",
+      "NYBORG (nyborg) : aucune cote récente disponible",
+      "BURGUESA FRANK (burguesa-frank) : aucune cote récente disponible",
+      "PURA VICTORIA (pura-victoria) : aucune cote récente disponible",
+      "SABATINI (sabatini) : aucune cote récente disponible",
+      "CARINA CAT (carina-cat) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "miriam-stripes",
+      "fiesta-pop",
+      "pura-fuerza",
+      "nyborg",
+      "burguesa-frank",
+      "pura-victoria",
+      "sabatini",
+      "carina-cat"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "miriam-stripes",
+        "name": "MIRIAM STRIPES",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.652411016943983,
+          "forme": 8.074626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.9582,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "burguesa-frank",
+        "name": "BURGUESA FRANK",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.85820914720529,
+          "forme": 7.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.7057,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pura-victoria",
+        "name": "PURA VICTORIA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.721353410911913,
+          "forme": 6.169491525423728,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1585,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pura-fuerza",
+        "name": "PURA FUERZA",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.420993213158656,
+          "forme": 6.149253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.9814,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fiesta-pop",
+        "name": "FIESTA POP",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.166666666666668,
+          "forme": 5.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5369,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "carina-cat",
+        "name": "CARINA CAT",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.893184342298351,
+          "forme": 4.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.167,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nyborg",
+        "name": "NYBORG",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.3635807808926215,
+          "forme": 5.671641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6191,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sabatini",
+        "name": "SABATINI",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.173944014693852,
+          "forme": 5.611940298507463,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4867,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "miriam-stripes",
+      "burguesa-frank",
+      "pura-victoria",
+      "pura-fuerza",
+      "fiesta-pop",
+      "carina-cat",
+      "nyborg",
+      "sabatini"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "miriam-stripes": {
+          "horse_id": "miriam-stripes",
+          "name": "MIRIAM STRIPES",
+          "p_win": 0.21332,
+          "p_top3": 0.57596,
+          "p_top5": 0.84004,
+          "expected_position": 3.3387,
+          "position_distribution": {
+            "1": 0.21332,
+            "2": 0.19322,
+            "3": 0.16942,
+            "4": 0.14682,
+            "5": 0.11726,
+            "6": 0.085,
+            "7": 0.05262,
+            "8": 0.02234
+          }
+        },
+        "fiesta-pop": {
+          "horse_id": "fiesta-pop",
+          "name": "FIESTA POP",
+          "p_win": 0.10428,
+          "p_top3": 0.3333,
+          "p_top5": 0.59616,
+          "expected_position": 4.674,
+          "position_distribution": {
+            "1": 0.10428,
+            "2": 0.10958,
+            "3": 0.11944,
+            "4": 0.12646,
+            "5": 0.1364,
+            "6": 0.1408,
+            "7": 0.14472,
+            "8": 0.11832
+          }
+        },
+        "pura-fuerza": {
+          "horse_id": "pura-fuerza",
+          "name": "PURA FUERZA",
+          "p_win": 0.13254,
+          "p_top3": 0.4025,
+          "p_top5": 0.67678,
+          "expected_position": 4.2446,
+          "position_distribution": {
+            "1": 0.13254,
+            "2": 0.13356,
+            "3": 0.1364,
+            "4": 0.13756,
+            "5": 0.13672,
+            "6": 0.13452,
+            "7": 0.1148,
+            "8": 0.0739
+          }
+        },
+        "nyborg": {
+          "horse_id": "nyborg",
+          "name": "NYBORG",
+          "p_win": 0.06698,
+          "p_top3": 0.22452,
+          "p_top5": 0.43134,
+          "expected_position": 5.4962,
+          "position_distribution": {
+            "1": 0.06698,
+            "2": 0.07454,
+            "3": 0.083,
+            "4": 0.097,
+            "5": 0.10982,
+            "6": 0.13772,
+            "7": 0.17976,
+            "8": 0.25118
+          }
+        },
+        "burguesa-frank": {
+          "horse_id": "burguesa-frank",
+          "name": "BURGUESA FRANK",
+          "p_win": 0.1891,
+          "p_top3": 0.53376,
+          "p_top5": 0.8062,
+          "expected_position": 3.5505,
+          "position_distribution": {
+            "1": 0.1891,
+            "2": 0.17758,
+            "3": 0.16708,
+            "4": 0.14628,
+            "5": 0.12616,
+            "6": 0.09908,
+            "7": 0.06314,
+            "8": 0.03158
+          }
+        },
+        "pura-victoria": {
+          "horse_id": "pura-victoria",
+          "name": "PURA VICTORIA",
+          "p_win": 0.14292,
+          "p_top3": 0.43582,
+          "p_top5": 0.71504,
+          "expected_position": 4.0589,
+          "position_distribution": {
+            "1": 0.14292,
+            "2": 0.14808,
+            "3": 0.14482,
+            "4": 0.1419,
+            "5": 0.13732,
+            "6": 0.12318,
+            "7": 0.10214,
+            "8": 0.05964
+          }
+        },
+        "sabatini": {
+          "horse_id": "sabatini",
+          "name": "SABATINI",
+          "p_win": 0.0608,
+          "p_top3": 0.207,
+          "p_top5": 0.40554,
+          "expected_position": 5.6418,
+          "position_distribution": {
+            "1": 0.0608,
+            "2": 0.068,
+            "3": 0.0782,
+            "4": 0.09162,
+            "5": 0.10692,
+            "6": 0.13226,
+            "7": 0.18188,
+            "8": 0.28032
+          }
+        },
+        "carina-cat": {
+          "horse_id": "carina-cat",
+          "name": "CARINA CAT",
+          "p_win": 0.09006,
+          "p_top3": 0.28714,
+          "p_top5": 0.5289,
+          "expected_position": 4.9953,
+          "position_distribution": {
+            "1": 0.09006,
+            "2": 0.09544,
+            "3": 0.10164,
+            "4": 0.11236,
+            "5": 0.1294,
+            "6": 0.14744,
+            "7": 0.16094,
+            "8": 0.16272
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "miriam-stripes",
+          "burguesa-frank",
+          "pura-victoria"
+        ],
+        "23": [
+          "miriam-stripes",
+          "burguesa-frank",
+          "pura-victoria"
+        ],
+        "37": [
+          "miriam-stripes",
+          "burguesa-frank",
+          "pura-victoria"
+        ],
+        "51": [
+          "miriam-stripes",
+          "burguesa-frank",
+          "pura-victoria"
+        ],
+        "73": [
+          "miriam-stripes",
+          "burguesa-frank",
+          "pura-victoria"
+        ]
+      },
+      "reference_top": [
+        "burguesa-frank",
+        "miriam-stripes",
+        "pura-victoria"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "miriam-stripes": 10.0,
+        "burguesa-frank": 5.0,
+        "pura-victoria": 0.0
+      },
+      "order": [
+        "miriam-stripes",
+        "burguesa-frank",
+        "pura-victoria"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "miriam-stripes": 7.0,
+        "burguesa-frank": 6.0,
+        "pura-victoria": 5.0,
+        "pura-fuerza": 4.0,
+        "fiesta-pop": 3.0,
+        "carina-cat": 2.0,
+        "nyborg": 1.0,
+        "sabatini": 0.0
+      },
+      "order": [
+        "miriam-stripes",
+        "burguesa-frank",
+        "pura-victoria",
+        "pura-fuerza",
+        "fiesta-pop",
+        "carina-cat",
+        "nyborg",
+        "sabatini"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "miriam-stripes",
+        "burguesa-frank",
+        "pura-victoria",
+        "pura-fuerza",
+        "fiesta-pop",
+        "carina-cat",
+        "nyborg",
+        "sabatini"
+      ],
+      "copeland": {
+        "miriam-stripes": 7.0,
+        "burguesa-frank": 5.0,
+        "pura-victoria": 3.0,
+        "pura-fuerza": 1.0,
+        "fiesta-pop": -1.0,
+        "carina-cat": -3.0,
+        "nyborg": -5.0,
+        "sabatini": -7.0
+      },
+      "normalized": {
+        "miriam-stripes": 1.0,
+        "burguesa-frank": 0.8571,
+        "pura-victoria": 0.7143,
+        "pura-fuerza": 0.5714,
+        "fiesta-pop": 0.4286,
+        "carina-cat": 0.2857,
+        "nyborg": 0.1429,
+        "sabatini": 0.0
+      },
+      "mean_rank": {
+        "miriam-stripes": 0.0,
+        "burguesa-frank": 1.0,
+        "pura-victoria": 2.0,
+        "pura-fuerza": 3.0,
+        "fiesta-pop": 4.0,
+        "carina-cat": 5.0,
+        "nyborg": 6.0,
+        "sabatini": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "miriam-stripes",
+        "name": "MIRIAM STRIPES",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fiesta-pop",
+        "name": "FIESTA POP",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pura-fuerza",
+        "name": "PURA FUERZA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nyborg",
+        "name": "NYBORG",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "burguesa-frank",
+        "name": "BURGUESA FRANK",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pura-victoria",
+        "name": "PURA VICTORIA",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sabatini",
+        "name": "SABATINI",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "carina-cat",
+        "name": "CARINA CAT",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "burguesa-frank",
+      "pura-victoria"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-11T21:32:17.663640+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "miriam-stripes",
+      "burguesa-frank",
+      "pura-victoria",
+      "pura-fuerza",
+      "fiesta-pop"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.379,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.2626,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · MIRIAM STRIPES : odds",
+      "n°1 · MIRIAM STRIPES : aptitude",
+      "n°2 · FIESTA POP : odds",
+      "n°2 · FIESTA POP : aptitude",
+      "n°3 · PURA FUERZA : odds",
+      "n°3 · PURA FUERZA : aptitude",
+      "n°4 · NYBORG : odds",
+      "n°4 · NYBORG : aptitude",
+      "n°5 · BURGUESA FRANK : odds",
+      "n°5 · BURGUESA FRANK : aptitude",
+      "n°6 · PURA VICTORIA : odds",
+      "n°6 · PURA VICTORIA : aptitude",
+      "n°7 · SABATINI : odds",
+      "n°7 · SABATINI : aptitude",
+      "n°8 · CARINA CAT : odds",
+      "n°8 · CARINA CAT : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.25 (saturé à 2.0) → 1.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-11T21:35:00+00:00",
+    "betting_close": "2026-12-11T21:25:00+00:00",
+    "race_started": false,
+    "now": "2026-12-11T21:34:40.082605+00:00",
+    "minutes_late": 9.67,
+    "minutes_to_close": -9.67,
+    "schedule": {
+      "start_ouagadougou": "2026-12-11T21:35:00+00:00",
+      "start_paris": "2026-12-11T22:35:00+01:00",
+      "close_lonab": "2026-12-11T21:25:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "MIRIAM STRIPES",
+      "horse_id": "miriam-stripes"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "BURGUESA FRANK",
+      "horse_id": "burguesa-frank"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "PURA VICTORIA",
+      "horse_id": "pura-victoria"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "PURA FUERZA",
+      "horse_id": "pura-fuerza"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "FIESTA POP",
+      "horse_id": "fiesta-pop"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "CARINA CAT",
+      "horse_id": "carina-cat"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "NYBORG",
+      "horse_id": "nyborg"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "SABATINI",
+      "horse_id": "sabatini"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "MIRIAM STRIPES",
+      "score": 8.9582
+    },
+    {
+      "numero": 5,
+      "cheval": "BURGUESA FRANK",
+      "score": 8.7057
+    },
+    {
+      "numero": 6,
+      "cheval": "PURA VICTORIA",
+      "score": 8.1585
+    },
+    {
+      "numero": 3,
+      "cheval": "PURA FUERZA",
+      "score": 7.9814
+    },
+    {
+      "numero": 2,
+      "cheval": "FIESTA POP",
+      "score": 7.5369
+    },
+    {
+      "numero": 8,
+      "cheval": "CARINA CAT",
+      "score": 7.167
+    },
+    {
+      "numero": 4,
+      "cheval": "NYBORG",
+      "score": 6.6191
+    },
+    {
+      "numero": 7,
+      "cheval": "SABATINI",
+      "score": 6.4867
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R7C5",
+  "stored_at": "2026-12-11T21:34:40.083681+00:00"
+}
