@@ -1,0 +1,995 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261211-gulfstream-park-r6c1",
+  "date": "2026-12-11",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-11",
+    "start_time": "2026-12-12T17:23:00+00:00",
+    "race_number": 1,
+    "name": "MAIDEN CLAIMING (2 YO - DIRT)",
+    "distance_m": 1100,
+    "terrain": null,
+    "prize": 24045.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-11T21:25:19.583368+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "cephas",
+        "name": "CEPHAS",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "stoney-daddy",
+        "name": "STONEY DADDY",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "caritas",
+        "name": "CARITAS",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dharmak",
+        "name": "DHARMAK",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sweet-trip-to-eden",
+        "name": "SWEET TRIP TO EDEN",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "super-secret",
+        "name": "SUPER SECRET",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "subtle-sir",
+        "name": "SUBTLE SIR",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "confidencefrom-mom",
+        "name": "CONFIDENCEFROM MOM",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "cephas",
+      "confidencefrom-mom"
+    ],
+    "warnings": [
+      "CEPHAS (cephas) : aucune cote récente disponible",
+      "STONEY DADDY (stoney-daddy) : aucune cote récente disponible",
+      "CARITAS (caritas) : aucune cote récente disponible",
+      "DHARMAK (dharmak) : aucune cote récente disponible",
+      "SWEET TRIP TO EDEN (sweet-trip-to-eden) : aucune cote récente disponible",
+      "SUPER SECRET (super-secret) : aucune cote récente disponible",
+      "SUBTLE SIR (subtle-sir) : aucune cote récente disponible",
+      "CONFIDENCEFROM MOM (confidencefrom-mom) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "stoney-daddy",
+      "caritas",
+      "dharmak",
+      "sweet-trip-to-eden",
+      "super-secret",
+      "subtle-sir"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "subtle-sir",
+        "name": "SUBTLE SIR",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.224489795918367,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0988,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "caritas",
+        "name": "CARITAS",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.6861267481892375,
+          "forme": 4.46938775510204,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5908,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "stoney-daddy",
+        "name": "STONEY DADDY",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.097036140552475,
+          "forme": 3.918367346938775,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.0184,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dharmak",
+        "name": "DHARMAK",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.380731912128424,
+          "forme": 1.7346938775510203,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.2165,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sweet-trip-to-eden",
+        "name": "SWEET TRIP TO EDEN",
+        "number": 5,
+        "dimensions": {
+          "historique": 2.9712134641654697,
+          "forme": 2.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.5439,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "super-secret",
+        "name": "SUPER SECRET",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "subtle-sir",
+      "caritas",
+      "stoney-daddy",
+      "dharmak",
+      "sweet-trip-to-eden",
+      "super-secret"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "stoney-daddy": {
+          "horse_id": "stoney-daddy",
+          "name": "STONEY DADDY",
+          "p_win": 0.1862,
+          "p_top3": 0.60622,
+          "p_top5": 0.95988,
+          "expected_position": 3.0439,
+          "position_distribution": {
+            "1": 0.1862,
+            "2": 0.20454,
+            "3": 0.21548,
+            "4": 0.20686,
+            "5": 0.1468,
+            "6": 0.04012
+          }
+        },
+        "caritas": {
+          "horse_id": "caritas",
+          "name": "CARITAS",
+          "p_win": 0.25104,
+          "p_top3": 0.7141,
+          "p_top5": 0.97972,
+          "expected_position": 2.6757,
+          "position_distribution": {
+            "1": 0.25104,
+            "2": 0.24522,
+            "3": 0.21784,
+            "4": 0.16906,
+            "5": 0.09656,
+            "6": 0.02028
+          }
+        },
+        "dharmak": {
+          "horse_id": "dharmak",
+          "name": "DHARMAK",
+          "p_win": 0.1258,
+          "p_top3": 0.44648,
+          "p_top5": 0.91344,
+          "expected_position": 3.5711,
+          "position_distribution": {
+            "1": 0.1258,
+            "2": 0.14402,
+            "3": 0.17666,
+            "4": 0.22688,
+            "5": 0.24008,
+            "6": 0.08656
+          }
+        },
+        "sweet-trip-to-eden": {
+          "horse_id": "sweet-trip-to-eden",
+          "name": "SWEET TRIP TO EDEN",
+          "p_win": 0.08888,
+          "p_top3": 0.33612,
+          "p_top5": 0.84656,
+          "expected_position": 4.0008,
+          "position_distribution": {
+            "1": 0.08888,
+            "2": 0.10786,
+            "3": 0.13938,
+            "4": 0.19478,
+            "5": 0.31566,
+            "6": 0.15344
+          }
+        },
+        "super-secret": {
+          "horse_id": "super-secret",
+          "name": "SUPER SECRET",
+          "p_win": 0.02494,
+          "p_top3": 0.10094,
+          "p_top5": 0.31182,
+          "expected_position": 5.3356,
+          "position_distribution": {
+            "1": 0.02494,
+            "2": 0.03108,
+            "3": 0.04492,
+            "4": 0.06974,
+            "5": 0.14114,
+            "6": 0.68818
+          }
+        },
+        "subtle-sir": {
+          "horse_id": "subtle-sir",
+          "name": "SUBTLE SIR",
+          "p_win": 0.32314,
+          "p_top3": 0.79614,
+          "p_top5": 0.98858,
+          "expected_position": 2.3729,
+          "position_distribution": {
+            "1": 0.32314,
+            "2": 0.26728,
+            "3": 0.20572,
+            "4": 0.13268,
+            "5": 0.05976,
+            "6": 0.01142
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "subtle-sir",
+          "caritas",
+          "stoney-daddy"
+        ],
+        "23": [
+          "subtle-sir",
+          "caritas",
+          "stoney-daddy"
+        ],
+        "37": [
+          "subtle-sir",
+          "caritas",
+          "stoney-daddy"
+        ],
+        "51": [
+          "subtle-sir",
+          "caritas",
+          "stoney-daddy"
+        ],
+        "73": [
+          "subtle-sir",
+          "caritas",
+          "stoney-daddy"
+        ]
+      },
+      "reference_top": [
+        "caritas",
+        "stoney-daddy",
+        "subtle-sir"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "subtle-sir": 10.0,
+        "caritas": 5.0,
+        "stoney-daddy": 0.0
+      },
+      "order": [
+        "subtle-sir",
+        "caritas",
+        "stoney-daddy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "subtle-sir": 5.0,
+        "caritas": 4.0,
+        "stoney-daddy": 3.0,
+        "dharmak": 2.0,
+        "sweet-trip-to-eden": 1.0,
+        "super-secret": 0.0
+      },
+      "order": [
+        "subtle-sir",
+        "caritas",
+        "stoney-daddy",
+        "dharmak",
+        "sweet-trip-to-eden",
+        "super-secret"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "subtle-sir",
+        "caritas",
+        "stoney-daddy",
+        "dharmak",
+        "sweet-trip-to-eden",
+        "super-secret"
+      ],
+      "copeland": {
+        "subtle-sir": 5.0,
+        "caritas": 3.0,
+        "stoney-daddy": 1.0,
+        "dharmak": -1.0,
+        "sweet-trip-to-eden": -3.0,
+        "super-secret": -5.0
+      },
+      "normalized": {
+        "subtle-sir": 1.0,
+        "caritas": 0.8,
+        "stoney-daddy": 0.6,
+        "dharmak": 0.4,
+        "sweet-trip-to-eden": 0.2,
+        "super-secret": 0.0
+      },
+      "mean_rank": {
+        "subtle-sir": 0.0,
+        "caritas": 1.0,
+        "stoney-daddy": 2.0,
+        "dharmak": 3.0,
+        "sweet-trip-to-eden": 4.0,
+        "super-secret": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "stoney-daddy",
+        "name": "STONEY DADDY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "caritas",
+        "name": "CARITAS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dharmak",
+        "name": "DHARMAK",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sweet-trip-to-eden",
+        "name": "SWEET TRIP TO EDEN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "super-secret",
+        "name": "SUPER SECRET",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "subtle-sir",
+        "name": "SUBTLE SIR",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "subtle-sir"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "subtle-sir",
+          "super-secret",
+          "caritas",
+          "sweet-trip-to-eden",
+          "dharmak",
+          "stoney-daddy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-11T21:25:15.999494+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "subtle-sir",
+      "caritas",
+      "stoney-daddy",
+      "dharmak",
+      "sweet-trip-to-eden"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.679,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.5401,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.6667
+    },
+    "missing_data": [
+      "n°2 · STONEY DADDY : odds",
+      "n°2 · STONEY DADDY : aptitude",
+      "n°3 · CARITAS : odds",
+      "n°3 · CARITAS : aptitude",
+      "n°4 · DHARMAK : odds",
+      "n°4 · DHARMAK : aptitude",
+      "n°5 · SWEET TRIP TO EDEN : odds",
+      "n°5 · SWEET TRIP TO EDEN : aptitude",
+      "n°6 · SUPER SECRET : odds",
+      "n°6 · SUPER SECRET : recent_places",
+      "n°6 · SUPER SECRET : aptitude",
+      "n°7 · SUBTLE SIR : odds",
+      "n°7 · SUBTLE SIR : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.51 (saturé à 2.0) → 2.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 57% (13 champ(s) manquant(s)) → 5.7/10",
+      "couverture du score = 46% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-12T17:23:00+00:00",
+    "betting_close": "2026-12-12T17:13:00+00:00",
+    "race_started": false,
+    "now": "2026-12-11T21:25:19.600740+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 1187.67,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T17:23:00+00:00",
+      "start_paris": "2026-12-12T18:23:00+01:00",
+      "close_lonab": "2026-12-12T17:13:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "SUBTLE SIR",
+      "horse_id": "subtle-sir"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "CARITAS",
+      "horse_id": "caritas"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "STONEY DADDY",
+      "horse_id": "stoney-daddy"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "DHARMAK",
+      "horse_id": "dharmak"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "SWEET TRIP TO EDEN",
+      "horse_id": "sweet-trip-to-eden"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "SUPER SECRET",
+      "horse_id": "super-secret"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "SUBTLE SIR",
+      "score": 5.0988
+    },
+    {
+      "numero": 3,
+      "cheval": "CARITAS",
+      "score": 4.5908
+    },
+    {
+      "numero": 2,
+      "cheval": "STONEY DADDY",
+      "score": 4.0184
+    },
+    {
+      "numero": 4,
+      "cheval": "DHARMAK",
+      "score": 3.2165
+    },
+    {
+      "numero": 5,
+      "cheval": "SWEET TRIP TO EDEN",
+      "score": 2.5439
+    },
+    {
+      "numero": 6,
+      "cheval": "SUPER SECRET",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-11:R6C1",
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-11T21:25:19.601856+00:00"
+}
