@@ -1,0 +1,1082 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-wolvega-r2c6",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T12:17:00+00:00",
+    "race_number": 6,
+    "name": "PRIX TEAM ZNN                           PAYS BAS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 2200.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T11:24:39.391918+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "patrick-j",
+        "name": "PATRICK J",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "profiles-by-finish",
+        "name": "PROFILES BY FINISH",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oakley-wood",
+        "name": "OAKLEY WOOD",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pushin-p-yb",
+        "name": "PUSHIN P YB",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mystical-spell-s",
+        "name": "MYSTICAL SPELL S",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kristal",
+        "name": "KRISTAL",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "radinka-vrijthout",
+        "name": "RADINKA VRIJTHOUT",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "PATRICK J (patrick-j) : aucune cote récente disponible",
+      "PROFILES BY FINISH (profiles-by-finish) : aucune cote récente disponible",
+      "OAKLEY WOOD (oakley-wood) : aucune cote récente disponible",
+      "PUSHIN P YB (pushin-p-yb) : aucune cote récente disponible",
+      "MYSTICAL SPELL S (mystical-spell-s) : aucune cote récente disponible",
+      "KRISTAL (kristal) : aucune cote récente disponible",
+      "RADINKA VRIJTHOUT (radinka-vrijthout) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "patrick-j",
+      "profiles-by-finish",
+      "oakley-wood",
+      "pushin-p-yb",
+      "mystical-spell-s",
+      "kristal",
+      "radinka-vrijthout"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "oakley-wood",
+        "name": "OAKLEY WOOD",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.523607878607228,
+          "forme": 7.313432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.5413,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pushin-p-yb",
+        "name": "PUSHIN P YB",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.652102735986182,
+          "forme": 6.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.2943,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "profiles-by-finish",
+        "name": "PROFILES BY FINISH",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.468088094972947,
+          "forme": 5.619402985074626,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7576,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mystical-spell-s",
+        "name": "MYSTICAL SPELL S",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.737221404620701,
+          "forme": 5.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.6583,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kristal",
+        "name": "KRISTAL",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.770978960040805,
+          "forme": 4.373134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.3719,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "patrick-j",
+        "name": "PATRICK J",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.926175104878583,
+          "forme": 3.4626865671641793,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.498,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "radinka-vrijthout",
+        "name": "RADINKA VRIJTHOUT",
+        "number": 7,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 0.9701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.9867,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "oakley-wood",
+      "pushin-p-yb",
+      "profiles-by-finish",
+      "mystical-spell-s",
+      "kristal",
+      "patrick-j",
+      "radinka-vrijthout"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "patrick-j": {
+          "horse_id": "patrick-j",
+          "name": "PATRICK J",
+          "p_win": 0.08052,
+          "p_top3": 0.27208,
+          "p_top5": 0.54474,
+          "expected_position": 4.7941,
+          "position_distribution": {
+            "1": 0.08052,
+            "2": 0.09004,
+            "3": 0.10152,
+            "4": 0.12252,
+            "5": 0.15014,
+            "6": 0.1987,
+            "7": 0.25656
+          }
+        },
+        "profiles-by-finish": {
+          "horse_id": "profiles-by-finish",
+          "name": "PROFILES BY FINISH",
+          "p_win": 0.1536,
+          "p_top3": 0.46868,
+          "p_top5": 0.78218,
+          "expected_position": 3.74,
+          "position_distribution": {
+            "1": 0.1536,
+            "2": 0.15728,
+            "3": 0.1578,
+            "4": 0.15928,
+            "5": 0.15422,
+            "6": 0.13456,
+            "7": 0.08326
+          }
+        },
+        "oakley-wood": {
+          "horse_id": "oakley-wood",
+          "name": "OAKLEY WOOD",
+          "p_win": 0.2311,
+          "p_top3": 0.61776,
+          "p_top5": 0.88808,
+          "expected_position": 3.0896,
+          "position_distribution": {
+            "1": 0.2311,
+            "2": 0.20748,
+            "3": 0.17918,
+            "4": 0.15086,
+            "5": 0.11946,
+            "6": 0.07818,
+            "7": 0.03374
+          }
+        },
+        "pushin-p-yb": {
+          "horse_id": "pushin-p-yb",
+          "name": "PUSHIN P YB",
+          "p_win": 0.19916,
+          "p_top3": 0.57092,
+          "p_top5": 0.8599,
+          "expected_position": 3.2974,
+          "position_distribution": {
+            "1": 0.19916,
+            "2": 0.1915,
+            "3": 0.18026,
+            "4": 0.1581,
+            "5": 0.13088,
+            "6": 0.09304,
+            "7": 0.04706
+          }
+        },
+        "mystical-spell-s": {
+          "horse_id": "mystical-spell-s",
+          "name": "MYSTICAL SPELL S",
+          "p_win": 0.14522,
+          "p_top3": 0.4507,
+          "p_top5": 0.76494,
+          "expected_position": 3.8272,
+          "position_distribution": {
+            "1": 0.14522,
+            "2": 0.1514,
+            "3": 0.15408,
+            "4": 0.15796,
+            "5": 0.15628,
+            "6": 0.14172,
+            "7": 0.09334
+          }
+        },
+        "kristal": {
+          "horse_id": "kristal",
+          "name": "KRISTAL",
+          "p_win": 0.12726,
+          "p_top3": 0.4019,
+          "p_top5": 0.71202,
+          "expected_position": 4.073,
+          "position_distribution": {
+            "1": 0.12726,
+            "2": 0.13096,
+            "3": 0.14368,
+            "4": 0.14944,
+            "5": 0.16068,
+            "6": 0.16428,
+            "7": 0.1237
+          }
+        },
+        "radinka-vrijthout": {
+          "horse_id": "radinka-vrijthout",
+          "name": "RADINKA VRIJTHOUT",
+          "p_win": 0.06314,
+          "p_top3": 0.21796,
+          "p_top5": 0.44814,
+          "expected_position": 5.1788,
+          "position_distribution": {
+            "1": 0.06314,
+            "2": 0.07134,
+            "3": 0.08348,
+            "4": 0.10184,
+            "5": 0.12834,
+            "6": 0.18952,
+            "7": 0.36234
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "oakley-wood",
+          "pushin-p-yb",
+          "profiles-by-finish"
+        ],
+        "23": [
+          "oakley-wood",
+          "pushin-p-yb",
+          "profiles-by-finish"
+        ],
+        "37": [
+          "oakley-wood",
+          "pushin-p-yb",
+          "profiles-by-finish"
+        ],
+        "51": [
+          "oakley-wood",
+          "pushin-p-yb",
+          "profiles-by-finish"
+        ],
+        "73": [
+          "oakley-wood",
+          "pushin-p-yb",
+          "profiles-by-finish"
+        ]
+      },
+      "reference_top": [
+        "oakley-wood",
+        "profiles-by-finish",
+        "pushin-p-yb"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "oakley-wood": 10.0,
+        "pushin-p-yb": 5.0,
+        "profiles-by-finish": 0.0
+      },
+      "order": [
+        "oakley-wood",
+        "pushin-p-yb",
+        "profiles-by-finish"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "oakley-wood": 6.0,
+        "pushin-p-yb": 5.0,
+        "profiles-by-finish": 4.0,
+        "mystical-spell-s": 3.0,
+        "kristal": 2.0,
+        "patrick-j": 1.0,
+        "radinka-vrijthout": 0.0
+      },
+      "order": [
+        "oakley-wood",
+        "pushin-p-yb",
+        "profiles-by-finish",
+        "mystical-spell-s",
+        "kristal",
+        "patrick-j",
+        "radinka-vrijthout"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "oakley-wood",
+        "pushin-p-yb",
+        "profiles-by-finish",
+        "mystical-spell-s",
+        "kristal",
+        "patrick-j",
+        "radinka-vrijthout"
+      ],
+      "copeland": {
+        "oakley-wood": 6.0,
+        "pushin-p-yb": 4.0,
+        "profiles-by-finish": 2.0,
+        "mystical-spell-s": 0.0,
+        "kristal": -2.0,
+        "patrick-j": -4.0,
+        "radinka-vrijthout": -6.0
+      },
+      "normalized": {
+        "oakley-wood": 1.0,
+        "pushin-p-yb": 0.8333,
+        "profiles-by-finish": 0.6667,
+        "mystical-spell-s": 0.5,
+        "kristal": 0.3333,
+        "patrick-j": 0.1667,
+        "radinka-vrijthout": 0.0
+      },
+      "mean_rank": {
+        "oakley-wood": 0.0,
+        "pushin-p-yb": 1.0,
+        "profiles-by-finish": 2.0,
+        "mystical-spell-s": 3.0,
+        "kristal": 4.0,
+        "patrick-j": 5.0,
+        "radinka-vrijthout": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "patrick-j",
+        "name": "PATRICK J",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "profiles-by-finish",
+        "name": "PROFILES BY FINISH",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oakley-wood",
+        "name": "OAKLEY WOOD",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pushin-p-yb",
+        "name": "PUSHIN P YB",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mystical-spell-s",
+        "name": "MYSTICAL SPELL S",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kristal",
+        "name": "KRISTAL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "radinka-vrijthout",
+        "name": "RADINKA VRIJTHOUT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "profiles-by-finish",
+          "kristal",
+          "oakley-wood",
+          "pushin-p-yb",
+          "patrick-j",
+          "mystical-spell-s",
+          "radinka-vrijthout"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectionError)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:23:33.227849+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "oakley-wood",
+      "pushin-p-yb",
+      "profiles-by-finish",
+      "mystical-spell-s",
+      "kristal"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.121,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.2351,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · PATRICK J : odds",
+      "n°1 · PATRICK J : aptitude",
+      "n°1 · PATRICK J : shoeing",
+      "n°2 · PROFILES BY FINISH : odds",
+      "n°2 · PROFILES BY FINISH : aptitude",
+      "n°2 · PROFILES BY FINISH : shoeing",
+      "n°3 · OAKLEY WOOD : odds",
+      "n°3 · OAKLEY WOOD : aptitude",
+      "n°3 · OAKLEY WOOD : shoeing",
+      "n°4 · PUSHIN P YB : odds",
+      "n°4 · PUSHIN P YB : aptitude",
+      "n°4 · PUSHIN P YB : shoeing",
+      "n°5 · MYSTICAL SPELL S : odds",
+      "n°5 · MYSTICAL SPELL S : aptitude",
+      "n°5 · MYSTICAL SPELL S : shoeing",
+      "n°6 · KRISTAL : odds",
+      "n°6 · KRISTAL : aptitude",
+      "n°6 · KRISTAL : shoeing",
+      "n°7 · RADINKA VRIJTHOUT : odds",
+      "n°7 · RADINKA VRIJTHOUT : aptitude",
+      "n°7 · RADINKA VRIJTHOUT : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.25 (saturé à 2.0) → 1.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (21 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-12T12:17:00+00:00",
+    "betting_close": "2026-12-12T12:07:00+00:00",
+    "race_started": false,
+    "now": "2026-12-12T11:24:39.420521+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 42.34,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T12:17:00+00:00",
+      "start_paris": "2026-12-12T13:17:00+01:00",
+      "close_lonab": "2026-12-12T12:07:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "OAKLEY WOOD",
+      "horse_id": "oakley-wood"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "PUSHIN P YB",
+      "horse_id": "pushin-p-yb"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "PROFILES BY FINISH",
+      "horse_id": "profiles-by-finish"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "MYSTICAL SPELL S",
+      "horse_id": "mystical-spell-s"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "KRISTAL",
+      "horse_id": "kristal"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "PATRICK J",
+      "horse_id": "patrick-j"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "RADINKA VRIJTHOUT",
+      "horse_id": "radinka-vrijthout"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "OAKLEY WOOD",
+      "score": 8.5413
+    },
+    {
+      "numero": 4,
+      "cheval": "PUSHIN P YB",
+      "score": 8.2943
+    },
+    {
+      "numero": 2,
+      "cheval": "PROFILES BY FINISH",
+      "score": 7.7576
+    },
+    {
+      "numero": 5,
+      "cheval": "MYSTICAL SPELL S",
+      "score": 7.6583
+    },
+    {
+      "numero": 6,
+      "cheval": "KRISTAL",
+      "score": 7.3719
+    },
+    {
+      "numero": 1,
+      "cheval": "PATRICK J",
+      "score": 6.498
+    },
+    {
+      "numero": 7,
+      "cheval": "RADINKA VRIJTHOUT",
+      "score": 5.9867
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R2C6",
+  "stored_at": "2026-12-12T11:24:39.422027+00:00"
+}
