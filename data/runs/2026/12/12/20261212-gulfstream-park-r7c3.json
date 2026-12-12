@@ -1,0 +1,1069 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-gulfstream-park-r7c3",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T18:21:00+00:00",
+    "race_number": 3,
+    "name": "MAIDEN CLAIMING 1700",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 24045.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T18:36:11.226903+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "noble-pride",
+        "name": "NOBLE PRIDE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tom-b-the-goat",
+        "name": "TOM B THE GOAT",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "case-law",
+        "name": "CASE LAW",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "girvin-s-gambit",
+        "name": "GIRVIN'S GAMBIT",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "king-prince",
+        "name": "KING PRINCE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "charcoal-blue",
+        "name": "CHARCOAL BLUE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dr-daniel",
+        "name": "DR DANIEL",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "NOBLE PRIDE (noble-pride) : aucune cote récente disponible",
+      "TOM B THE GOAT (tom-b-the-goat) : aucune cote récente disponible",
+      "CASE LAW (case-law) : aucune cote récente disponible",
+      "GIRVIN'S GAMBIT (girvin-s-gambit) : aucune cote récente disponible",
+      "KING PRINCE (king-prince) : aucune cote récente disponible",
+      "CHARCOAL BLUE (charcoal-blue) : aucune cote récente disponible",
+      "DR DANIEL (dr-daniel) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "noble-pride",
+      "tom-b-the-goat",
+      "case-law",
+      "girvin-s-gambit",
+      "king-prince",
+      "charcoal-blue",
+      "dr-daniel"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "noble-pride",
+        "name": "NOBLE PRIDE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.228813559322034,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1007,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "girvin-s-gambit",
+        "name": "GIRVIN'S GAMBIT",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.949503386416466,
+          "forme": 5.26865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0899,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "case-law",
+        "name": "CASE LAW",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.55224833205514,
+          "forme": 4.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.3093,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tom-b-the-goat",
+        "name": "TOM B THE GOAT",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.790294326019458,
+          "forme": 3.6865671641791047,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.3047,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dr-daniel",
+        "name": "DR DANIEL",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.198805024192222,
+          "forme": 2.7313432835820897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.5531,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "king-prince",
+        "name": "KING PRINCE",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.24416645153162,
+          "forme": 2.6610169491525424,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.5476,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "charcoal-blue",
+        "name": "CHARCOAL BLUE",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.030770864889445,
+          "forme": 2.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.5772,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "girvin-s-gambit",
+      "noble-pride",
+      "case-law",
+      "tom-b-the-goat",
+      "dr-daniel",
+      "king-prince",
+      "charcoal-blue"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "noble-pride": {
+          "horse_id": "noble-pride",
+          "name": "NOBLE PRIDE",
+          "p_win": 0.21712,
+          "p_top3": 0.60262,
+          "p_top5": 0.879,
+          "expected_position": 3.1604,
+          "position_distribution": {
+            "1": 0.21712,
+            "2": 0.2039,
+            "3": 0.1816,
+            "4": 0.1533,
+            "5": 0.12308,
+            "6": 0.0849,
+            "7": 0.0361
+          }
+        },
+        "tom-b-the-goat": {
+          "horse_id": "tom-b-the-goat",
+          "name": "TOM B THE GOAT",
+          "p_win": 0.1485,
+          "p_top3": 0.4538,
+          "p_top5": 0.77132,
+          "expected_position": 3.8031,
+          "position_distribution": {
+            "1": 0.1485,
+            "2": 0.15084,
+            "3": 0.15446,
+            "4": 0.1605,
+            "5": 0.15702,
+            "6": 0.13834,
+            "7": 0.09034
+          }
+        },
+        "case-law": {
+          "horse_id": "case-law",
+          "name": "CASE LAW",
+          "p_win": 0.15174,
+          "p_top3": 0.4603,
+          "p_top5": 0.77218,
+          "expected_position": 3.7868,
+          "position_distribution": {
+            "1": 0.15174,
+            "2": 0.1508,
+            "3": 0.15776,
+            "4": 0.15628,
+            "5": 0.1556,
+            "6": 0.13772,
+            "7": 0.0901
+          }
+        },
+        "girvin-s-gambit": {
+          "horse_id": "girvin-s-gambit",
+          "name": "GIRVIN'S GAMBIT",
+          "p_win": 0.2181,
+          "p_top3": 0.60232,
+          "p_top5": 0.87938,
+          "expected_position": 3.1575,
+          "position_distribution": {
+            "1": 0.2181,
+            "2": 0.20352,
+            "3": 0.1807,
+            "4": 0.15604,
+            "5": 0.12102,
+            "6": 0.08338,
+            "7": 0.03724
+          }
+        },
+        "king-prince": {
+          "horse_id": "king-prince",
+          "name": "KING PRINCE",
+          "p_win": 0.09792,
+          "p_top3": 0.33216,
+          "p_top5": 0.62748,
+          "expected_position": 4.4479,
+          "position_distribution": {
+            "1": 0.09792,
+            "2": 0.11242,
+            "3": 0.12182,
+            "4": 0.13834,
+            "5": 0.15698,
+            "6": 0.18618,
+            "7": 0.18634
+          }
+        },
+        "charcoal-blue": {
+          "horse_id": "charcoal-blue",
+          "name": "CHARCOAL BLUE",
+          "p_win": 0.06314,
+          "p_top3": 0.21548,
+          "p_top5": 0.44072,
+          "expected_position": 5.2089,
+          "position_distribution": {
+            "1": 0.06314,
+            "2": 0.07056,
+            "3": 0.08178,
+            "4": 0.0993,
+            "5": 0.12594,
+            "6": 0.18254,
+            "7": 0.37674
+          }
+        },
+        "dr-daniel": {
+          "horse_id": "dr-daniel",
+          "name": "DR DANIEL",
+          "p_win": 0.10348,
+          "p_top3": 0.33332,
+          "p_top5": 0.62992,
+          "expected_position": 4.4354,
+          "position_distribution": {
+            "1": 0.10348,
+            "2": 0.10796,
+            "3": 0.12188,
+            "4": 0.13624,
+            "5": 0.16036,
+            "6": 0.18694,
+            "7": 0.18314
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "girvin-s-gambit",
+          "noble-pride",
+          "case-law"
+        ],
+        "23": [
+          "girvin-s-gambit",
+          "noble-pride",
+          "case-law"
+        ],
+        "37": [
+          "noble-pride",
+          "girvin-s-gambit",
+          "tom-b-the-goat"
+        ],
+        "51": [
+          "noble-pride",
+          "girvin-s-gambit",
+          "case-law"
+        ],
+        "73": [
+          "girvin-s-gambit",
+          "noble-pride",
+          "case-law"
+        ]
+      },
+      "reference_top": [
+        "case-law",
+        "girvin-s-gambit",
+        "noble-pride"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "girvin-s-gambit": 8.0,
+        "noble-pride": 7.0,
+        "case-law": 0.0,
+        "tom-b-the-goat": 0.0
+      },
+      "order": [
+        "girvin-s-gambit",
+        "noble-pride",
+        "case-law",
+        "tom-b-the-goat"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "noble-pride": 6.0,
+        "girvin-s-gambit": 5.0,
+        "case-law": 4.0,
+        "tom-b-the-goat": 3.0,
+        "dr-daniel": 2.0,
+        "king-prince": 1.0,
+        "charcoal-blue": 0.0
+      },
+      "order": [
+        "noble-pride",
+        "girvin-s-gambit",
+        "case-law",
+        "tom-b-the-goat",
+        "dr-daniel",
+        "king-prince",
+        "charcoal-blue"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "girvin-s-gambit",
+        "noble-pride",
+        "case-law",
+        "tom-b-the-goat",
+        "dr-daniel",
+        "king-prince",
+        "charcoal-blue"
+      ],
+      "copeland": {
+        "girvin-s-gambit": 6.0,
+        "noble-pride": 4.0,
+        "case-law": 2.0,
+        "tom-b-the-goat": 0.0,
+        "dr-daniel": -2.0,
+        "king-prince": -4.0,
+        "charcoal-blue": -6.0
+      },
+      "normalized": {
+        "girvin-s-gambit": 1.0,
+        "noble-pride": 0.8333,
+        "case-law": 0.6667,
+        "tom-b-the-goat": 0.5,
+        "dr-daniel": 0.3333,
+        "king-prince": 0.1667,
+        "charcoal-blue": 0.0
+      },
+      "mean_rank": {
+        "girvin-s-gambit": 0.3333,
+        "noble-pride": 0.6667,
+        "case-law": 2.0,
+        "tom-b-the-goat": 3.0,
+        "dr-daniel": 4.0,
+        "king-prince": 5.0,
+        "charcoal-blue": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "noble-pride",
+        "name": "NOBLE PRIDE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tom-b-the-goat",
+        "name": "TOM B THE GOAT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "case-law",
+        "name": "CASE LAW",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "girvin-s-gambit",
+        "name": "GIRVIN'S GAMBIT",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "king-prince",
+        "name": "KING PRINCE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "charcoal-blue",
+        "name": "CHARCOAL BLUE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dr-daniel",
+        "name": "DR DANIEL",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "girvin-s-gambit"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "case-law",
+          "king-prince",
+          "noble-pride",
+          "dr-daniel",
+          "girvin-s-gambit",
+          "tom-b-the-goat",
+          "charcoal-blue"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:33:45.781230+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "girvin-s-gambit",
+      "noble-pride",
+      "case-law",
+      "tom-b-the-goat",
+      "dr-daniel"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 3.516,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.0537,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · NOBLE PRIDE : odds",
+      "n°1 · NOBLE PRIDE : aptitude",
+      "n°2 · TOM B THE GOAT : odds",
+      "n°2 · TOM B THE GOAT : aptitude",
+      "n°3 · CASE LAW : odds",
+      "n°3 · CASE LAW : aptitude",
+      "n°4 · GIRVIN'S GAMBIT : odds",
+      "n°4 · GIRVIN'S GAMBIT : aptitude",
+      "n°5 · KING PRINCE : odds",
+      "n°5 · KING PRINCE : aptitude",
+      "n°6 · CHARCOAL BLUE : odds",
+      "n°6 · CHARCOAL BLUE : aptitude",
+      "n°7 · DR DANIEL : odds",
+      "n°7 · DR DANIEL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.01 (saturé à 2.0) → 0.1/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-12T18:21:00+00:00",
+    "betting_close": "2026-12-12T18:11:00+00:00",
+    "race_started": true,
+    "now": "2026-12-12T18:36:11.255237+00:00",
+    "minutes_late": 25.19,
+    "minutes_to_close": -25.19,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T18:21:00+00:00",
+      "start_paris": "2026-12-12T19:21:00+01:00",
+      "close_lonab": "2026-12-12T18:11:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "GIRVIN'S GAMBIT",
+      "horse_id": "girvin-s-gambit"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "NOBLE PRIDE",
+      "horse_id": "noble-pride"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "CASE LAW",
+      "horse_id": "case-law"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "TOM B THE GOAT",
+      "horse_id": "tom-b-the-goat"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "DR DANIEL",
+      "horse_id": "dr-daniel"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "KING PRINCE",
+      "horse_id": "king-prince"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "CHARCOAL BLUE",
+      "horse_id": "charcoal-blue"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "NOBLE PRIDE",
+      "score": 5.1007
+    },
+    {
+      "numero": 4,
+      "cheval": "GIRVIN'S GAMBIT",
+      "score": 5.0899
+    },
+    {
+      "numero": 3,
+      "cheval": "CASE LAW",
+      "score": 4.3093
+    },
+    {
+      "numero": 2,
+      "cheval": "TOM B THE GOAT",
+      "score": 4.3047
+    },
+    {
+      "numero": 7,
+      "cheval": "DR DANIEL",
+      "score": 3.5531
+    },
+    {
+      "numero": 5,
+      "cheval": "KING PRINCE",
+      "score": 3.5476
+    },
+    {
+      "numero": 6,
+      "cheval": "CHARCOAL BLUE",
+      "score": 2.5772
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R7C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-12T18:36:11.256776+00:00"
+}
