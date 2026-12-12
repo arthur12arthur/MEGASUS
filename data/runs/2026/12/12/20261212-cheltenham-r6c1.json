@@ -1,0 +1,774 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-cheltenham-r6c1",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "CHELTENHAM",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T12:05:00+00:00",
+    "race_number": 1,
+    "name": "JCB TRIUMPH TRIAL JUVENILE HURDLE (CLASS 2)",
+    "distance_m": 3300,
+    "terrain": null,
+    "prize": 30120.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T11:23:25.209104+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "don-dandy",
+        "name": "DON DANDY",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pantile-s-gift",
+        "name": "PANTILE'S GIFT",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "royal-bones",
+        "name": "ROYAL BONES",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "television",
+        "name": "TELEVISION",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "tokyo-tower",
+        "name": "TOKYO TOWER",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "television"
+    ],
+    "warnings": [
+      "DON DANDY (don-dandy) : aucune cote récente disponible",
+      "PANTILE'S GIFT (pantile-s-gift) : aucune cote récente disponible",
+      "ROYAL BONES (royal-bones) : aucune cote récente disponible",
+      "TELEVISION (television) : aucune cote récente disponible",
+      "TOKYO TOWER (tokyo-tower) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "don-dandy",
+      "pantile-s-gift",
+      "royal-bones",
+      "tokyo-tower"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "don-dandy",
+        "name": "DON DANDY",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.333333333333334,
+          "forme": 7.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.0189,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pantile-s-gift",
+        "name": "PANTILE'S GIFT",
+        "number": 2,
+        "dimensions": {
+          "historique": 3.7069715574677304,
+          "forme": 5.776119402985075,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.5731,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "royal-bones",
+        "name": "ROYAL BONES",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.201492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.1774,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tokyo-tower",
+        "name": "TOKYO TOWER",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 4.877551020408163,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.0418,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "don-dandy",
+      "pantile-s-gift",
+      "royal-bones",
+      "tokyo-tower"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "don-dandy": {
+          "horse_id": "don-dandy",
+          "name": "DON DANDY",
+          "p_win": 0.78198,
+          "p_top3": 0.99816,
+          "p_top5": 1.0,
+          "expected_position": 1.248,
+          "position_distribution": {
+            "1": 0.78198,
+            "2": 0.18984,
+            "3": 0.02634,
+            "4": 0.00184
+          }
+        },
+        "pantile-s-gift": {
+          "horse_id": "pantile-s-gift",
+          "name": "PANTILE'S GIFT",
+          "p_win": 0.13904,
+          "p_top3": 0.91764,
+          "p_top5": 1.0,
+          "expected_position": 2.3008,
+          "position_distribution": {
+            "1": 0.13904,
+            "2": 0.50344,
+            "3": 0.27516,
+            "4": 0.08236
+          }
+        },
+        "royal-bones": {
+          "horse_id": "royal-bones",
+          "name": "ROYAL BONES",
+          "p_win": 0.04036,
+          "p_top3": 0.55534,
+          "p_top5": 1.0,
+          "expected_position": 3.2058,
+          "position_distribution": {
+            "1": 0.04036,
+            "2": 0.15816,
+            "3": 0.35682,
+            "4": 0.44466
+          }
+        },
+        "tokyo-tower": {
+          "horse_id": "tokyo-tower",
+          "name": "TOKYO TOWER",
+          "p_win": 0.03862,
+          "p_top3": 0.52886,
+          "p_top5": 1.0,
+          "expected_position": 3.2453,
+          "position_distribution": {
+            "1": 0.03862,
+            "2": 0.14856,
+            "3": 0.34168,
+            "4": 0.47114
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "don-dandy",
+          "pantile-s-gift",
+          "royal-bones"
+        ],
+        "23": [
+          "don-dandy",
+          "pantile-s-gift",
+          "royal-bones"
+        ],
+        "37": [
+          "don-dandy",
+          "pantile-s-gift",
+          "royal-bones"
+        ],
+        "51": [
+          "don-dandy",
+          "pantile-s-gift",
+          "royal-bones"
+        ],
+        "73": [
+          "don-dandy",
+          "pantile-s-gift",
+          "royal-bones"
+        ]
+      },
+      "reference_top": [
+        "don-dandy",
+        "pantile-s-gift",
+        "royal-bones"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "don-dandy": 10.0,
+        "pantile-s-gift": 5.0,
+        "royal-bones": 0.0
+      },
+      "order": [
+        "don-dandy",
+        "pantile-s-gift",
+        "royal-bones"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "don-dandy": 3.0,
+        "pantile-s-gift": 2.0,
+        "royal-bones": 1.0,
+        "tokyo-tower": 0.0
+      },
+      "order": [
+        "don-dandy",
+        "pantile-s-gift",
+        "royal-bones",
+        "tokyo-tower"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "don-dandy",
+        "pantile-s-gift",
+        "royal-bones",
+        "tokyo-tower"
+      ],
+      "copeland": {
+        "don-dandy": 3.0,
+        "pantile-s-gift": 1.0,
+        "royal-bones": -1.0,
+        "tokyo-tower": -3.0
+      },
+      "normalized": {
+        "don-dandy": 1.0,
+        "pantile-s-gift": 0.6667,
+        "royal-bones": 0.3333,
+        "tokyo-tower": 0.0
+      },
+      "mean_rank": {
+        "don-dandy": 0.0,
+        "pantile-s-gift": 1.0,
+        "royal-bones": 2.0,
+        "tokyo-tower": 3.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "don-dandy",
+        "name": "DON DANDY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pantile-s-gift",
+        "name": "PANTILE'S GIFT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "royal-bones",
+        "name": "ROYAL BONES",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tokyo-tower",
+        "name": "TOKYO TOWER",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "don-dandy",
+          "royal-bones",
+          "tokyo-tower",
+          "pantile-s-gift"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-12T11:23:16.226179+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "don-dandy",
+      "pantile-s-gift",
+      "royal-bones",
+      "tokyo-tower"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · DON DANDY : odds",
+      "n°1 · DON DANDY : aptitude",
+      "n°2 · PANTILE'S GIFT : odds",
+      "n°2 · PANTILE'S GIFT : aptitude",
+      "n°3 · ROYAL BONES : odds",
+      "n°3 · ROYAL BONES : aptitude",
+      "n°5 · TOKYO TOWER : odds",
+      "n°5 · TOKYO TOWER : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 3.45 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (8 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-12T12:05:00+00:00",
+    "betting_close": "2026-12-12T11:55:00+00:00",
+    "race_started": false,
+    "now": "2026-12-12T11:23:25.229942+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 31.58,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T12:05:00+00:00",
+      "start_paris": "2026-12-12T13:05:00+01:00",
+      "close_lonab": "2026-12-12T11:55:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "DON DANDY",
+      "horse_id": "don-dandy"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "PANTILE'S GIFT",
+      "horse_id": "pantile-s-gift"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "ROYAL BONES",
+      "horse_id": "royal-bones"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "TOKYO TOWER",
+      "horse_id": "tokyo-tower"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "DON DANDY",
+      "score": 8.0189
+    },
+    {
+      "numero": 2,
+      "cheval": "PANTILE'S GIFT",
+      "score": 4.5731
+    },
+    {
+      "numero": 3,
+      "cheval": "ROYAL BONES",
+      "score": 2.1774
+    },
+    {
+      "numero": 5,
+      "cheval": "TOKYO TOWER",
+      "score": 2.0418
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R6C1",
+  "stored_at": "2026-12-12T11:23:25.231433+00:00"
+}
