@@ -1,0 +1,1545 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-wolvega-r2c3",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T10:43:00+00:00",
+    "race_number": 3,
+    "name": "PRIX KATCHI QUICK                       PAYS BAS",
+    "distance_m": 2600,
+    "terrain": null,
+    "prize": 5000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T11:21:47.909923+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "kumbi-de-phyt-s",
+        "name": "KUMBI DE PHYT'S",
+        "number": 1,
+        "odds_pdf": 63.0,
+        "odds_latest": 81.0,
+        "delta": 0.2857142857142857,
+        "implied_shift": 0.003527336860670194,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kaiser-des-champs",
+        "name": "KAISER DES CHAMPS",
+        "number": 2,
+        "odds_pdf": 18.0,
+        "odds_latest": 15.0,
+        "delta": -0.16666666666666666,
+        "implied_shift": -0.011111111111111113,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "libre-penseur-meek",
+        "name": "LIBRE PENSEUR MEEK",
+        "number": 3,
+        "odds_pdf": 54.0,
+        "odds_latest": 72.0,
+        "delta": 0.3333333333333333,
+        "implied_shift": 0.004629629629629629,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gabin-griff",
+        "name": "GABIN GRIFF",
+        "number": 4,
+        "odds_pdf": 21.0,
+        "odds_latest": 9.8,
+        "delta": -0.5333333333333333,
+        "implied_shift": -0.054421768707482984,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jaggers",
+        "name": "JAGGERS",
+        "number": 5,
+        "odds_pdf": 7.6,
+        "odds_latest": 6.5,
+        "delta": -0.1447368421052631,
+        "implied_shift": -0.02226720647773281,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jetlag-hope",
+        "name": "JETLAG HOPE",
+        "number": 6,
+        "odds_pdf": 3.6,
+        "odds_latest": 2.7,
+        "delta": -0.24999999999999997,
+        "implied_shift": -0.09259259259259256,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "grande-malice",
+        "name": "GRANDE MALICE",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 12.0,
+        "delta": 0.2,
+        "implied_shift": 0.016666666666666677,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kassidy-kid",
+        "name": "KASSIDY KID",
+        "number": 8,
+        "odds_pdf": 34.0,
+        "odds_latest": 55.0,
+        "delta": 0.6176470588235294,
+        "implied_shift": 0.011229946524064172,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "imaker",
+        "name": "IMAKER",
+        "number": 9,
+        "odds_pdf": 1.9,
+        "odds_latest": 2.8,
+        "delta": 0.47368421052631576,
+        "implied_shift": 0.16917293233082703,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "kumbi-de-phyt-s",
+      "kaiser-des-champs",
+      "libre-penseur-meek",
+      "gabin-griff",
+      "jaggers",
+      "jetlag-hope",
+      "grande-malice",
+      "kassidy-kid",
+      "imaker"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "imaker",
+        "name": "IMAKER",
+        "number": 9,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 1.9253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.4113,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jaggers",
+        "name": "JAGGERS",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.438943862534778,
+          "forme": 4.985074626865672,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.7928,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jetlag-hope",
+        "name": "JETLAG HOPE",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.789463690083151,
+          "forme": 1.5522388059701493,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.5729,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "grande-malice",
+        "name": "GRANDE MALICE",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.346649579174732,
+          "forme": 5.149253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2589,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gabin-griff",
+        "name": "GABIN GRIFF",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.074102392034733,
+          "forme": 2.9850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2568,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kaiser-des-champs",
+        "name": "KAISER DES CHAMPS",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.718203641085857,
+          "forme": 4.246268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.5085,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kumbi-de-phyt-s",
+        "name": "KUMBI DE PHYT'S",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.227876974087355,
+          "forme": 1.9402985074626866,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.7667,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kassidy-kid",
+        "name": "KASSIDY KID",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.7180103001785625,
+          "forme": 0.5970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.442,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "libre-penseur-meek",
+        "name": "LIBRE PENSEUR MEEK",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.926347972685966,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.7369,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "imaker",
+      "jaggers",
+      "jetlag-hope",
+      "grande-malice",
+      "gabin-griff",
+      "kaiser-des-champs",
+      "kumbi-de-phyt-s",
+      "kassidy-kid",
+      "libre-penseur-meek"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "kumbi-de-phyt-s": {
+          "horse_id": "kumbi-de-phyt-s",
+          "name": "KUMBI DE PHYT'S",
+          "p_win": 0.05856,
+          "p_top3": 0.19244,
+          "p_top5": 0.37616,
+          "expected_position": 6.0178,
+          "position_distribution": {
+            "1": 0.05856,
+            "2": 0.06362,
+            "3": 0.07026,
+            "4": 0.08456,
+            "5": 0.09916,
+            "6": 0.11568,
+            "7": 0.1479,
+            "8": 0.18452,
+            "9": 0.17574
+          }
+        },
+        "kaiser-des-champs": {
+          "horse_id": "kaiser-des-champs",
+          "name": "KAISER DES CHAMPS",
+          "p_win": 0.08574,
+          "p_top3": 0.27686,
+          "p_top5": 0.50128,
+          "expected_position": 5.2556,
+          "position_distribution": {
+            "1": 0.08574,
+            "2": 0.09026,
+            "3": 0.10086,
+            "4": 0.10482,
+            "5": 0.1196,
+            "6": 0.13414,
+            "7": 0.1418,
+            "8": 0.13302,
+            "9": 0.08976
+          }
+        },
+        "libre-penseur-meek": {
+          "horse_id": "libre-penseur-meek",
+          "name": "LIBRE PENSEUR MEEK",
+          "p_win": 0.0337,
+          "p_top3": 0.11886,
+          "p_top5": 0.2366,
+          "expected_position": 6.9883,
+          "position_distribution": {
+            "1": 0.0337,
+            "2": 0.03934,
+            "3": 0.04582,
+            "4": 0.0543,
+            "5": 0.06344,
+            "6": 0.08332,
+            "7": 0.11592,
+            "8": 0.1847,
+            "9": 0.37946
+          }
+        },
+        "gabin-griff": {
+          "horse_id": "gabin-griff",
+          "name": "GABIN GRIFF",
+          "p_win": 0.12192,
+          "p_top3": 0.37854,
+          "p_top5": 0.6425,
+          "expected_position": 4.4836,
+          "position_distribution": {
+            "1": 0.12192,
+            "2": 0.12802,
+            "3": 0.1286,
+            "4": 0.13264,
+            "5": 0.13132,
+            "6": 0.12606,
+            "7": 0.11234,
+            "8": 0.08192,
+            "9": 0.03718
+          }
+        },
+        "jaggers": {
+          "horse_id": "jaggers",
+          "name": "JAGGERS",
+          "p_win": 0.16118,
+          "p_top3": 0.47244,
+          "p_top5": 0.74164,
+          "expected_position": 3.9344,
+          "position_distribution": {
+            "1": 0.16118,
+            "2": 0.15678,
+            "3": 0.15448,
+            "4": 0.14172,
+            "5": 0.12748,
+            "6": 0.10564,
+            "7": 0.0828,
+            "8": 0.05076,
+            "9": 0.01916
+          }
+        },
+        "jetlag-hope": {
+          "horse_id": "jetlag-hope",
+          "name": "JETLAG HOPE",
+          "p_win": 0.14462,
+          "p_top3": 0.43254,
+          "p_top5": 0.70042,
+          "expected_position": 4.1542,
+          "position_distribution": {
+            "1": 0.14462,
+            "2": 0.1446,
+            "3": 0.14332,
+            "4": 0.13834,
+            "5": 0.12954,
+            "6": 0.1166,
+            "7": 0.09818,
+            "8": 0.0607,
+            "9": 0.0241
+          }
+        },
+        "grande-malice": {
+          "horse_id": "grande-malice",
+          "name": "GRANDE MALICE",
+          "p_win": 0.12436,
+          "p_top3": 0.37958,
+          "p_top5": 0.63978,
+          "expected_position": 4.4826,
+          "position_distribution": {
+            "1": 0.12436,
+            "2": 0.12836,
+            "3": 0.12686,
+            "4": 0.1281,
+            "5": 0.1321,
+            "6": 0.1297,
+            "7": 0.11148,
+            "8": 0.0819,
+            "9": 0.03714
+          }
+        },
+        "kassidy-kid": {
+          "horse_id": "kassidy-kid",
+          "name": "KASSIDY KID",
+          "p_win": 0.04964,
+          "p_top3": 0.16616,
+          "p_top5": 0.32686,
+          "expected_position": 6.3357,
+          "position_distribution": {
+            "1": 0.04964,
+            "2": 0.05422,
+            "3": 0.0623,
+            "4": 0.0737,
+            "5": 0.087,
+            "6": 0.10744,
+            "7": 0.13934,
+            "8": 0.19636,
+            "9": 0.23
+          }
+        },
+        "imaker": {
+          "horse_id": "imaker",
+          "name": "IMAKER",
+          "p_win": 0.22028,
+          "p_top3": 0.58258,
+          "p_top5": 0.83476,
+          "expected_position": 3.3478,
+          "position_distribution": {
+            "1": 0.22028,
+            "2": 0.1948,
+            "3": 0.1675,
+            "4": 0.14182,
+            "5": 0.11036,
+            "6": 0.08142,
+            "7": 0.05024,
+            "8": 0.02612,
+            "9": 0.00746
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "imaker",
+          "jaggers",
+          "jetlag-hope"
+        ],
+        "23": [
+          "imaker",
+          "jaggers",
+          "jetlag-hope"
+        ],
+        "37": [
+          "imaker",
+          "jaggers",
+          "jetlag-hope"
+        ],
+        "51": [
+          "imaker",
+          "jaggers",
+          "jetlag-hope"
+        ],
+        "73": [
+          "imaker",
+          "jaggers",
+          "jetlag-hope"
+        ]
+      },
+      "reference_top": [
+        "imaker",
+        "jaggers",
+        "jetlag-hope"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "imaker": 10.0,
+        "jaggers": 5.0,
+        "jetlag-hope": 0.0
+      },
+      "order": [
+        "imaker",
+        "jaggers",
+        "jetlag-hope"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "imaker": 8.0,
+        "jaggers": 7.0,
+        "jetlag-hope": 6.0,
+        "grande-malice": 5.0,
+        "gabin-griff": 4.0,
+        "kaiser-des-champs": 3.0,
+        "kumbi-de-phyt-s": 2.0,
+        "kassidy-kid": 1.0,
+        "libre-penseur-meek": 0.0
+      },
+      "order": [
+        "imaker",
+        "jaggers",
+        "jetlag-hope",
+        "grande-malice",
+        "gabin-griff",
+        "kaiser-des-champs",
+        "kumbi-de-phyt-s",
+        "kassidy-kid",
+        "libre-penseur-meek"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "imaker",
+        "jaggers",
+        "jetlag-hope",
+        "grande-malice",
+        "gabin-griff",
+        "kaiser-des-champs",
+        "kumbi-de-phyt-s",
+        "kassidy-kid",
+        "libre-penseur-meek"
+      ],
+      "copeland": {
+        "imaker": 8.0,
+        "jaggers": 6.0,
+        "jetlag-hope": 4.0,
+        "grande-malice": 2.0,
+        "gabin-griff": 0.0,
+        "kaiser-des-champs": -2.0,
+        "kumbi-de-phyt-s": -4.0,
+        "kassidy-kid": -6.0,
+        "libre-penseur-meek": -8.0
+      },
+      "normalized": {
+        "imaker": 1.0,
+        "jaggers": 0.875,
+        "jetlag-hope": 0.75,
+        "grande-malice": 0.625,
+        "gabin-griff": 0.5,
+        "kaiser-des-champs": 0.375,
+        "kumbi-de-phyt-s": 0.25,
+        "kassidy-kid": 0.125,
+        "libre-penseur-meek": 0.0
+      },
+      "mean_rank": {
+        "imaker": 0.0,
+        "jaggers": 1.0,
+        "jetlag-hope": 2.0,
+        "grande-malice": 3.0,
+        "gabin-griff": 4.0,
+        "kaiser-des-champs": 5.0,
+        "kumbi-de-phyt-s": 6.0,
+        "kassidy-kid": 7.0,
+        "libre-penseur-meek": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "kumbi-de-phyt-s",
+        "name": "KUMBI DE PHYT'S",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kaiser-des-champs",
+        "name": "KAISER DES CHAMPS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "libre-penseur-meek",
+        "name": "LIBRE PENSEUR MEEK",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gabin-griff",
+        "name": "GABIN GRIFF",
+        "number": 4,
+        "signals": [
+          "cote fondue de -53% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jaggers",
+        "name": "JAGGERS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jetlag-hope",
+        "name": "JETLAG HOPE",
+        "number": 6,
+        "signals": [
+          "cote fondue de -25% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "grande-malice",
+        "name": "GRANDE MALICE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kassidy-kid",
+        "name": "KASSIDY KID",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "imaker",
+        "name": "IMAKER",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "gabin-griff",
+      "jetlag-hope"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "jetlag-hope",
+          "imaker",
+          "jaggers",
+          "grande-malice",
+          "kassidy-kid",
+          "gabin-griff",
+          "libre-penseur-meek",
+          "kaiser-des-champs",
+          "kumbi-de-phyt-s"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:44.039646+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "kumbi-de-phyt-s": 0.010482,
+      "kaiser-des-champs": 0.056602,
+      "libre-penseur-meek": 0.011792,
+      "gabin-griff": 0.086636,
+      "jaggers": 0.13062,
+      "jetlag-hope": 0.314455,
+      "grande-malice": 0.070752,
+      "kassidy-kid": 0.015437,
+      "imaker": 0.303225
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "imaker",
+      "jaggers",
+      "jetlag-hope",
+      "grande-malice",
+      "gabin-griff"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.0925,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · KUMBI DE PHYT'S : aptitude",
+      "n°1 · KUMBI DE PHYT'S : shoeing",
+      "n°2 · KAISER DES CHAMPS : aptitude",
+      "n°2 · KAISER DES CHAMPS : shoeing",
+      "n°3 · LIBRE PENSEUR MEEK : aptitude",
+      "n°3 · LIBRE PENSEUR MEEK : shoeing",
+      "n°4 · GABIN GRIFF : aptitude",
+      "n°4 · GABIN GRIFF : shoeing",
+      "n°5 · JAGGERS : aptitude",
+      "n°5 · JAGGERS : shoeing",
+      "n°6 · JETLAG HOPE : aptitude",
+      "n°6 · JETLAG HOPE : shoeing",
+      "n°7 · GRANDE MALICE : aptitude",
+      "n°7 · GRANDE MALICE : shoeing",
+      "n°8 · KASSIDY KID : aptitude",
+      "n°8 · KASSIDY KID : shoeing",
+      "n°9 · IMAKER : aptitude",
+      "n°9 · IMAKER : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.62 (saturé à 2.0) → 3.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-12T10:43:00+00:00",
+    "betting_close": "2026-12-12T10:33:00+00:00",
+    "race_started": true,
+    "now": "2026-12-12T11:21:47.944021+00:00",
+    "minutes_late": 48.8,
+    "minutes_to_close": -48.8,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T10:43:00+00:00",
+      "start_paris": "2026-12-12T11:43:00+01:00",
+      "close_lonab": "2026-12-12T10:33:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "jetlag-hope",
+          "number": 6,
+          "name": "JETLAG HOPE",
+          "odds": 2.7,
+          "p_win": 0.32895551630935854,
+          "p_top3": 0.6633,
+          "p_top5": 0.8796,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "imaker",
+          "number": 9,
+          "name": "IMAKER",
+          "odds": 2.8,
+          "p_win": 0.31623610308538874,
+          "p_top3": 0.65365,
+          "p_top5": 0.87375,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "jetlag-hope",
+          "number": 6,
+          "name": "JETLAG HOPE",
+          "odds": 2.7,
+          "p_win": 0.32895551630935854,
+          "p_top3": 0.6633,
+          "p_top5": 0.8796,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "imaker",
+          "number": 9,
+          "name": "IMAKER",
+          "odds": 2.8,
+          "p_win": 0.31623610308538874,
+          "p_top3": 0.65365,
+          "p_top5": 0.87375,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "jetlag-hope",
+        "number": 6,
+        "name": "JETLAG HOPE",
+        "odds": 2.7,
+        "p_win": 0.32895551630935854,
+        "p_top3": 0.6633,
+        "p_top5": 0.8796,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "imaker",
+        "number": 9,
+        "name": "IMAKER",
+        "odds": 2.8,
+        "p_win": 0.31623610308538874,
+        "p_top3": 0.65365,
+        "p_top5": 0.87375,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "jaggers",
+        "number": 5,
+        "name": "JAGGERS",
+        "odds": 6.5,
+        "p_win": 0.12688870071516814,
+        "p_top3": 0.42425,
+        "p_top5": 0.7166,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "gabin-griff",
+        "number": 4,
+        "name": "GABIN GRIFF",
+        "odds": 9.8,
+        "p_win": 0.08129773931988632,
+        "p_top3": 0.3441,
+        "p_top5": 0.62805,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "grande-malice",
+        "number": 7,
+        "name": "GRANDE MALICE",
+        "odds": 12.0,
+        "p_win": 0.06526925836081657,
+        "p_top3": 0.3074,
+        "p_top5": 0.5892,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "jetlag-hope",
+            "number": 6,
+            "name": "JETLAG HOPE",
+            "odds": 2.7,
+            "p_win": 0.32895551630935854,
+            "p_top3": 0.6633,
+            "p_top5": 0.8796,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "imaker",
+            "number": 9,
+            "name": "IMAKER",
+            "odds": 2.8,
+            "p_win": 0.31623610308538874,
+            "p_top3": 0.65365,
+            "p_top5": 0.87375,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "jetlag-hope",
+            "number": 6,
+            "name": "JETLAG HOPE",
+            "odds": 2.7,
+            "p_win": 0.32895551630935854,
+            "p_top3": 0.6633,
+            "p_top5": 0.8796,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "imaker",
+            "number": 9,
+            "name": "IMAKER",
+            "odds": 2.8,
+            "p_win": 0.31623610308538874,
+            "p_top3": 0.65365,
+            "p_top5": 0.87375,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "IMAKER",
+      "horse_id": "imaker"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "JAGGERS",
+      "horse_id": "jaggers"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "JETLAG HOPE",
+      "horse_id": "jetlag-hope"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "GRANDE MALICE",
+      "horse_id": "grande-malice"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "GABIN GRIFF",
+      "horse_id": "gabin-griff"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "KAISER DES CHAMPS",
+      "horse_id": "kaiser-des-champs"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "KUMBI DE PHYT'S",
+      "horse_id": "kumbi-de-phyt-s"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "KASSIDY KID",
+      "horse_id": "kassidy-kid"
+    },
+    {
+      "rang": 9,
+      "numero": 3,
+      "cheval": "LIBRE PENSEUR MEEK",
+      "horse_id": "libre-penseur-meek"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "IMAKER",
+      "score": 6.4113
+    },
+    {
+      "numero": 5,
+      "cheval": "JAGGERS",
+      "score": 5.7928
+    },
+    {
+      "numero": 6,
+      "cheval": "JETLAG HOPE",
+      "score": 5.5729
+    },
+    {
+      "numero": 7,
+      "cheval": "GRANDE MALICE",
+      "score": 5.2589
+    },
+    {
+      "numero": 4,
+      "cheval": "GABIN GRIFF",
+      "score": 5.2568
+    },
+    {
+      "numero": 2,
+      "cheval": "KAISER DES CHAMPS",
+      "score": 4.5085
+    },
+    {
+      "numero": 1,
+      "cheval": "KUMBI DE PHYT'S",
+      "score": 3.7667
+    },
+    {
+      "numero": 8,
+      "cheval": "KASSIDY KID",
+      "score": 3.442
+    },
+    {
+      "numero": 3,
+      "cheval": "LIBRE PENSEUR MEEK",
+      "score": 2.7369
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.1995,
+      "entropie_norm": 0.7574,
+      "p_favori": 0.329,
+      "ratio_1_2": 1.0402
+    },
+    "p_gagnant_dans_selection": 0.9164,
+    "nb_attendu_dans_top5": 3.687,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9994,
+      "3": 0.9605,
+      "4": 0.6247,
+      "5": 0.1026
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-12T10:44:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "JETLAG HOPE",
+        "cote": 2.7,
+        "p_gagne": 0.329,
+        "p_top3": 0.6633,
+        "p_top5": 0.8796,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 9,
+        "cheval": "IMAKER",
+        "cote": 2.8,
+        "p_gagne": 0.3162,
+        "p_top3": 0.6536,
+        "p_top5": 0.8738,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "JAGGERS",
+        "cote": 6.5,
+        "p_gagne": 0.1269,
+        "p_top3": 0.4243,
+        "p_top5": 0.7166,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "GABIN GRIFF",
+        "cote": 9.8,
+        "p_gagne": 0.0813,
+        "p_top3": 0.3441,
+        "p_top5": 0.628,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 7,
+        "cheval": "GRANDE MALICE",
+        "cote": 12.0,
+        "p_gagne": 0.0653,
+        "p_top3": 0.3074,
+        "p_top5": 0.5892,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-12T11:21:47.956688+00:00"
+}
