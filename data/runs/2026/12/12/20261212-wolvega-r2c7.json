@@ -1,0 +1,892 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-wolvega-r2c7",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T12:47:00+00:00",
+    "race_number": 7,
+    "name": "PRIX ABANO AS                           PAYS BAS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 3300.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T11:34:53.836545+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "pebbles-newport",
+        "name": "PEBBLES NEWPORT",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "elmaharajah-can",
+        "name": "ELMAHARAJAH CAN",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "moni-making-pace",
+        "name": "MONI MAKING PACE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jaguar-v-assum",
+        "name": "JAGUAR V ASSUM",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "feudale-degli-dei",
+        "name": "FEUDALE DEGLI DEI",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "fragolino-rosso",
+        "name": "FRAGOLINO ROSSO",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "feudale-degli-dei"
+    ],
+    "warnings": [
+      "PEBBLES NEWPORT (pebbles-newport) : aucune cote récente disponible",
+      "ELMAHARAJAH CAN (elmaharajah-can) : aucune cote récente disponible",
+      "MONI MAKING PACE (moni-making-pace) : aucune cote récente disponible",
+      "JAGUAR V ASSUM (jaguar-v-assum) : aucune cote récente disponible",
+      "FEUDALE DEGLI DEI (feudale-degli-dei) : aucune cote récente disponible",
+      "FRAGOLINO ROSSO (fragolino-rosso) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "pebbles-newport",
+      "elmaharajah-can",
+      "moni-making-pace",
+      "jaguar-v-assum",
+      "fragolino-rosso"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "elmaharajah-can",
+        "name": "ELMAHARAJAH CAN",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.052761131617082,
+          "forme": 9.522388059701491,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.7059,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fragolino-rosso",
+        "name": "FRAGOLINO ROSSO",
+        "number": 6,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 7.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.6733,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jaguar-v-assum",
+        "name": "JAGUAR V ASSUM",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.678835549661455,
+          "forme": 5.947761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.465,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "moni-making-pace",
+        "name": "MONI MAKING PACE",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.07149421122174,
+          "forme": 2.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.8308,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pebbles-newport",
+        "name": "PEBBLES NEWPORT",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.025627456300914,
+          "forme": 4.985074626865671,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.452,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "elmaharajah-can",
+      "fragolino-rosso",
+      "jaguar-v-assum",
+      "moni-making-pace",
+      "pebbles-newport"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "pebbles-newport": {
+          "horse_id": "pebbles-newport",
+          "name": "PEBBLES NEWPORT",
+          "p_win": 0.04258,
+          "p_top3": 0.20434,
+          "p_top5": 1.0,
+          "expected_position": 4.1526,
+          "position_distribution": {
+            "1": 0.04258,
+            "2": 0.0599,
+            "3": 0.10186,
+            "4": 0.29364,
+            "5": 0.50202
+          }
+        },
+        "elmaharajah-can": {
+          "horse_id": "elmaharajah-can",
+          "name": "ELMAHARAJAH CAN",
+          "p_win": 0.35812,
+          "p_top3": 0.90078,
+          "p_top5": 1.0,
+          "expected_position": 2.0804,
+          "position_distribution": {
+            "1": 0.35812,
+            "2": 0.31728,
+            "3": 0.22538,
+            "4": 0.08454,
+            "5": 0.01468
+          }
+        },
+        "moni-making-pace": {
+          "horse_id": "moni-making-pace",
+          "name": "MONI MAKING PACE",
+          "p_win": 0.05072,
+          "p_top3": 0.24552,
+          "p_top5": 1.0,
+          "expected_position": 3.9917,
+          "position_distribution": {
+            "1": 0.05072,
+            "2": 0.07256,
+            "3": 0.12224,
+            "4": 0.34328,
+            "5": 0.4112
+          }
+        },
+        "jaguar-v-assum": {
+          "horse_id": "jaguar-v-assum",
+          "name": "JAGUAR V ASSUM",
+          "p_win": 0.19312,
+          "p_top3": 0.75052,
+          "p_top5": 1.0,
+          "expected_position": 2.6885,
+          "position_distribution": {
+            "1": 0.19312,
+            "2": 0.2316,
+            "3": 0.3258,
+            "4": 0.19262,
+            "5": 0.05686
+          }
+        },
+        "fragolino-rosso": {
+          "horse_id": "fragolino-rosso",
+          "name": "FRAGOLINO ROSSO",
+          "p_win": 0.35546,
+          "p_top3": 0.89884,
+          "p_top5": 1.0,
+          "expected_position": 2.0868,
+          "position_distribution": {
+            "1": 0.35546,
+            "2": 0.31866,
+            "3": 0.22472,
+            "4": 0.08592,
+            "5": 0.01524
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "fragolino-rosso",
+          "elmaharajah-can",
+          "jaguar-v-assum"
+        ],
+        "23": [
+          "fragolino-rosso",
+          "elmaharajah-can",
+          "jaguar-v-assum"
+        ],
+        "37": [
+          "elmaharajah-can",
+          "fragolino-rosso",
+          "jaguar-v-assum"
+        ],
+        "51": [
+          "elmaharajah-can",
+          "fragolino-rosso",
+          "jaguar-v-assum"
+        ],
+        "73": [
+          "elmaharajah-can",
+          "fragolino-rosso",
+          "jaguar-v-assum"
+        ]
+      },
+      "reference_top": [
+        "elmaharajah-can",
+        "fragolino-rosso",
+        "jaguar-v-assum"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "fragolino-rosso": 7.0,
+        "elmaharajah-can": 8.0,
+        "jaguar-v-assum": 0.0
+      },
+      "order": [
+        "elmaharajah-can",
+        "fragolino-rosso",
+        "jaguar-v-assum"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "elmaharajah-can": 4.0,
+        "fragolino-rosso": 3.0,
+        "jaguar-v-assum": 2.0,
+        "moni-making-pace": 1.0,
+        "pebbles-newport": 0.0
+      },
+      "order": [
+        "elmaharajah-can",
+        "fragolino-rosso",
+        "jaguar-v-assum",
+        "moni-making-pace",
+        "pebbles-newport"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "elmaharajah-can",
+        "fragolino-rosso",
+        "jaguar-v-assum",
+        "moni-making-pace",
+        "pebbles-newport"
+      ],
+      "copeland": {
+        "elmaharajah-can": 4.0,
+        "fragolino-rosso": 2.0,
+        "jaguar-v-assum": 0.0,
+        "moni-making-pace": -2.0,
+        "pebbles-newport": -4.0
+      },
+      "normalized": {
+        "elmaharajah-can": 1.0,
+        "fragolino-rosso": 0.75,
+        "jaguar-v-assum": 0.5,
+        "moni-making-pace": 0.25,
+        "pebbles-newport": 0.0
+      },
+      "mean_rank": {
+        "elmaharajah-can": 0.0,
+        "fragolino-rosso": 1.0,
+        "jaguar-v-assum": 2.0,
+        "moni-making-pace": 3.0,
+        "pebbles-newport": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "pebbles-newport",
+        "name": "PEBBLES NEWPORT",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "elmaharajah-can",
+        "name": "ELMAHARAJAH CAN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "moni-making-pace",
+        "name": "MONI MAKING PACE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jaguar-v-assum",
+        "name": "JAGUAR V ASSUM",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fragolino-rosso",
+        "name": "FRAGOLINO ROSSO",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "fragolino-rosso"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "fragolino-rosso",
+          "elmaharajah-can",
+          "jaguar-v-assum",
+          "pebbles-newport",
+          "moni-making-pace"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T11:32:28.677733+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "elmaharajah-can",
+      "fragolino-rosso",
+      "jaguar-v-assum",
+      "moni-making-pace",
+      "pebbles-newport"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 3.799,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.1631,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · PEBBLES NEWPORT : odds",
+      "n°1 · PEBBLES NEWPORT : aptitude",
+      "n°1 · PEBBLES NEWPORT : shoeing",
+      "n°2 · ELMAHARAJAH CAN : odds",
+      "n°2 · ELMAHARAJAH CAN : aptitude",
+      "n°2 · ELMAHARAJAH CAN : shoeing",
+      "n°3 · MONI MAKING PACE : odds",
+      "n°3 · MONI MAKING PACE : aptitude",
+      "n°3 · MONI MAKING PACE : shoeing",
+      "n°4 · JAGUAR V ASSUM : odds",
+      "n°4 · JAGUAR V ASSUM : aptitude",
+      "n°4 · JAGUAR V ASSUM : shoeing",
+      "n°6 · FRAGOLINO ROSSO : odds",
+      "n°6 · FRAGOLINO ROSSO : aptitude",
+      "n°6 · FRAGOLINO ROSSO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.03 (saturé à 2.0) → 0.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (15 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-12T12:47:00+00:00",
+    "betting_close": "2026-12-12T12:37:00+00:00",
+    "race_started": false,
+    "now": "2026-12-12T11:34:53.860640+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 62.1,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T12:47:00+00:00",
+      "start_paris": "2026-12-12T13:47:00+01:00",
+      "close_lonab": "2026-12-12T12:37:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "ELMAHARAJAH CAN",
+      "horse_id": "elmaharajah-can"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "FRAGOLINO ROSSO",
+      "horse_id": "fragolino-rosso"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "JAGUAR V ASSUM",
+      "horse_id": "jaguar-v-assum"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "MONI MAKING PACE",
+      "horse_id": "moni-making-pace"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "PEBBLES NEWPORT",
+      "horse_id": "pebbles-newport"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "ELMAHARAJAH CAN",
+      "score": 8.7059
+    },
+    {
+      "numero": 6,
+      "cheval": "FRAGOLINO ROSSO",
+      "score": 8.6733
+    },
+    {
+      "numero": 4,
+      "cheval": "JAGUAR V ASSUM",
+      "score": 7.465
+    },
+    {
+      "numero": 3,
+      "cheval": "MONI MAKING PACE",
+      "score": 4.8308
+    },
+    {
+      "numero": 1,
+      "cheval": "PEBBLES NEWPORT",
+      "score": 4.452
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R2C7",
+  "stored_at": "2026-12-12T11:34:53.862182+00:00"
+}
