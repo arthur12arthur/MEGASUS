@@ -1,0 +1,1095 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-wolvega-r2c8",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T13:17:00+00:00",
+    "race_number": 8,
+    "name": "PRIX IT FRYSKE GREIDHYNDER              PAYS BAS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 2200.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T17:44:50.147182+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "pakmemar",
+        "name": "PAKMEMAR",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "robin-hood-bravo",
+        "name": "ROBIN HOOD BRAVO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rasputin-deval",
+        "name": "RASPUTIN DEVAL",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "imalaya-as",
+        "name": "IMALAYA AS",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "orenda-petnic",
+        "name": "ORENDA PETNIC",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "railway-fortuna",
+        "name": "RAILWAY FORTUNA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rockapolly-flevo",
+        "name": "ROCKAPOLLY FLEVO",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "PAKMEMAR (pakmemar) : aucune cote récente disponible",
+      "ROBIN HOOD BRAVO (robin-hood-bravo) : aucune cote récente disponible",
+      "RASPUTIN DEVAL (rasputin-deval) : aucune cote récente disponible",
+      "IMALAYA AS (imalaya-as) : aucune cote récente disponible",
+      "ORENDA PETNIC (orenda-petnic) : aucune cote récente disponible",
+      "RAILWAY FORTUNA (railway-fortuna) : aucune cote récente disponible",
+      "ROCKAPOLLY FLEVO (rockapolly-flevo) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "pakmemar",
+      "robin-hood-bravo",
+      "rasputin-deval",
+      "imalaya-as",
+      "orenda-petnic",
+      "railway-fortuna",
+      "rockapolly-flevo"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "rockapolly-flevo",
+        "name": "ROCKAPOLLY FLEVO",
+        "number": 7,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.044776119402984,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7977,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "railway-fortuna",
+        "name": "RAILWAY FORTUNA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.94983919726008,
+          "forme": 3.265306122448979,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.9789,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "imalaya-as",
+        "name": "IMALAYA AS",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.621334934909934,
+          "forme": 4.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6271,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "orenda-petnic",
+        "name": "ORENDA PETNIC",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.311893112490763,
+          "forme": 0.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.5182,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pakmemar",
+        "name": "PAKMEMAR",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.62663563783398,
+          "forme": 2.7777777777777777,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.4716,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rasputin-deval",
+        "name": "RASPUTIN DEVAL",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.370128022874986,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.539,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "robin-hood-bravo",
+        "name": "ROBIN HOOD BRAVO",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "rockapolly-flevo",
+      "railway-fortuna",
+      "imalaya-as",
+      "orenda-petnic",
+      "pakmemar",
+      "rasputin-deval",
+      "robin-hood-bravo"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "pakmemar": {
+          "horse_id": "pakmemar",
+          "name": "PAKMEMAR",
+          "p_win": 0.1041,
+          "p_top3": 0.37692,
+          "p_top5": 0.81088,
+          "expected_position": 3.9305,
+          "position_distribution": {
+            "1": 0.1041,
+            "2": 0.12196,
+            "3": 0.15086,
+            "4": 0.1964,
+            "5": 0.23756,
+            "6": 0.1673,
+            "7": 0.02182
+          }
+        },
+        "robin-hood-bravo": {
+          "horse_id": "robin-hood-bravo",
+          "name": "ROBIN HOOD BRAVO",
+          "p_win": 0.00644,
+          "p_top3": 0.02746,
+          "p_top5": 0.07932,
+          "expected_position": 6.6523,
+          "position_distribution": {
+            "1": 0.00644,
+            "2": 0.00866,
+            "3": 0.01236,
+            "4": 0.01784,
+            "5": 0.03402,
+            "6": 0.0948,
+            "7": 0.82588
+          }
+        },
+        "rasputin-deval": {
+          "horse_id": "rasputin-deval",
+          "name": "RASPUTIN DEVAL",
+          "p_win": 0.0404,
+          "p_top3": 0.1587,
+          "p_top5": 0.41914,
+          "expected_position": 5.1562,
+          "position_distribution": {
+            "1": 0.0404,
+            "2": 0.05088,
+            "3": 0.06742,
+            "4": 0.09758,
+            "5": 0.16286,
+            "6": 0.4589,
+            "7": 0.12196
+          }
+        },
+        "imalaya-as": {
+          "horse_id": "imalaya-as",
+          "name": "IMALAYA AS",
+          "p_win": 0.18676,
+          "p_top3": 0.59618,
+          "p_top5": 0.93428,
+          "expected_position": 3.1154,
+          "position_distribution": {
+            "1": 0.18676,
+            "2": 0.19856,
+            "3": 0.21086,
+            "4": 0.19152,
+            "5": 0.14658,
+            "6": 0.06006,
+            "7": 0.00566
+          }
+        },
+        "orenda-petnic": {
+          "horse_id": "orenda-petnic",
+          "name": "ORENDA PETNIC",
+          "p_win": 0.10448,
+          "p_top3": 0.38582,
+          "p_top5": 0.81848,
+          "expected_position": 3.901,
+          "position_distribution": {
+            "1": 0.10448,
+            "2": 0.1256,
+            "3": 0.15574,
+            "4": 0.19462,
+            "5": 0.23804,
+            "6": 0.16118,
+            "7": 0.02034
+          }
+        },
+        "railway-fortuna": {
+          "horse_id": "railway-fortuna",
+          "name": "RAILWAY FORTUNA",
+          "p_win": 0.22196,
+          "p_top3": 0.65866,
+          "p_top5": 0.95454,
+          "expected_position": 2.8826,
+          "position_distribution": {
+            "1": 0.22196,
+            "2": 0.22782,
+            "3": 0.20888,
+            "4": 0.17712,
+            "5": 0.11876,
+            "6": 0.04216,
+            "7": 0.0033
+          }
+        },
+        "rockapolly-flevo": {
+          "horse_id": "rockapolly-flevo",
+          "name": "ROCKAPOLLY FLEVO",
+          "p_win": 0.33586,
+          "p_top3": 0.79626,
+          "p_top5": 0.98336,
+          "expected_position": 2.362,
+          "position_distribution": {
+            "1": 0.33586,
+            "2": 0.26652,
+            "3": 0.19388,
+            "4": 0.12492,
+            "5": 0.06218,
+            "6": 0.0156,
+            "7": 0.00104
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "rockapolly-flevo",
+          "railway-fortuna",
+          "imalaya-as"
+        ],
+        "23": [
+          "rockapolly-flevo",
+          "railway-fortuna",
+          "imalaya-as"
+        ],
+        "37": [
+          "rockapolly-flevo",
+          "railway-fortuna",
+          "imalaya-as"
+        ],
+        "51": [
+          "rockapolly-flevo",
+          "railway-fortuna",
+          "imalaya-as"
+        ],
+        "73": [
+          "rockapolly-flevo",
+          "railway-fortuna",
+          "imalaya-as"
+        ]
+      },
+      "reference_top": [
+        "imalaya-as",
+        "railway-fortuna",
+        "rockapolly-flevo"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "rockapolly-flevo": 10.0,
+        "railway-fortuna": 5.0,
+        "imalaya-as": 0.0
+      },
+      "order": [
+        "rockapolly-flevo",
+        "railway-fortuna",
+        "imalaya-as"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "rockapolly-flevo": 6.0,
+        "railway-fortuna": 5.0,
+        "imalaya-as": 4.0,
+        "orenda-petnic": 3.0,
+        "pakmemar": 2.0,
+        "rasputin-deval": 1.0,
+        "robin-hood-bravo": 0.0
+      },
+      "order": [
+        "rockapolly-flevo",
+        "railway-fortuna",
+        "imalaya-as",
+        "orenda-petnic",
+        "pakmemar",
+        "rasputin-deval",
+        "robin-hood-bravo"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "rockapolly-flevo",
+        "railway-fortuna",
+        "imalaya-as",
+        "orenda-petnic",
+        "pakmemar",
+        "rasputin-deval",
+        "robin-hood-bravo"
+      ],
+      "copeland": {
+        "rockapolly-flevo": 6.0,
+        "railway-fortuna": 4.0,
+        "imalaya-as": 2.0,
+        "orenda-petnic": 0.0,
+        "pakmemar": -2.0,
+        "rasputin-deval": -4.0,
+        "robin-hood-bravo": -6.0
+      },
+      "normalized": {
+        "rockapolly-flevo": 1.0,
+        "railway-fortuna": 0.8333,
+        "imalaya-as": 0.6667,
+        "orenda-petnic": 0.5,
+        "pakmemar": 0.3333,
+        "rasputin-deval": 0.1667,
+        "robin-hood-bravo": 0.0
+      },
+      "mean_rank": {
+        "rockapolly-flevo": 0.0,
+        "railway-fortuna": 1.0,
+        "imalaya-as": 2.0,
+        "orenda-petnic": 3.0,
+        "pakmemar": 4.0,
+        "rasputin-deval": 5.0,
+        "robin-hood-bravo": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "pakmemar",
+        "name": "PAKMEMAR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "robin-hood-bravo",
+        "name": "ROBIN HOOD BRAVO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rasputin-deval",
+        "name": "RASPUTIN DEVAL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "imalaya-as",
+        "name": "IMALAYA AS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "orenda-petnic",
+        "name": "ORENDA PETNIC",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "railway-fortuna",
+        "name": "RAILWAY FORTUNA",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rockapolly-flevo",
+        "name": "ROCKAPOLLY FLEVO",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "railway-fortuna",
+      "rockapolly-flevo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "railway-fortuna",
+          "imalaya-as",
+          "pakmemar",
+          "rockapolly-flevo",
+          "robin-hood-bravo",
+          "orenda-petnic",
+          "rasputin-deval"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T17:44:44.455222+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "rockapolly-flevo",
+      "railway-fortuna",
+      "imalaya-as",
+      "orenda-petnic",
+      "pakmemar"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.0937,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · PAKMEMAR : odds",
+      "n°1 · PAKMEMAR : aptitude",
+      "n°1 · PAKMEMAR : shoeing",
+      "n°2 · ROBIN HOOD BRAVO : odds",
+      "n°2 · ROBIN HOOD BRAVO : aptitude",
+      "n°2 · ROBIN HOOD BRAVO : shoeing",
+      "n°3 · RASPUTIN DEVAL : odds",
+      "n°3 · RASPUTIN DEVAL : aptitude",
+      "n°3 · RASPUTIN DEVAL : shoeing",
+      "n°4 · IMALAYA AS : odds",
+      "n°4 · IMALAYA AS : aptitude",
+      "n°4 · IMALAYA AS : shoeing",
+      "n°5 · ORENDA PETNIC : odds",
+      "n°5 · ORENDA PETNIC : aptitude",
+      "n°5 · ORENDA PETNIC : shoeing",
+      "n°6 · RAILWAY FORTUNA : odds",
+      "n°6 · RAILWAY FORTUNA : aptitude",
+      "n°6 · RAILWAY FORTUNA : shoeing",
+      "n°7 · ROCKAPOLLY FLEVO : odds",
+      "n°7 · ROCKAPOLLY FLEVO : aptitude",
+      "n°7 · ROCKAPOLLY FLEVO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.82 (saturé à 2.0) → 4.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (21 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-12T13:17:00+00:00",
+    "betting_close": "2026-12-12T13:07:00+00:00",
+    "race_started": true,
+    "now": "2026-12-12T17:44:50.174643+00:00",
+    "minutes_late": 277.84,
+    "minutes_to_close": -277.84,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T13:17:00+00:00",
+      "start_paris": "2026-12-12T14:17:00+01:00",
+      "close_lonab": "2026-12-12T13:07:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "ROCKAPOLLY FLEVO",
+      "horse_id": "rockapolly-flevo"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "RAILWAY FORTUNA",
+      "horse_id": "railway-fortuna"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "IMALAYA AS",
+      "horse_id": "imalaya-as"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "ORENDA PETNIC",
+      "horse_id": "orenda-petnic"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "PAKMEMAR",
+      "horse_id": "pakmemar"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "RASPUTIN DEVAL",
+      "horse_id": "rasputin-deval"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "ROBIN HOOD BRAVO",
+      "horse_id": "robin-hood-bravo"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "ROCKAPOLLY FLEVO",
+      "score": 7.7977
+    },
+    {
+      "numero": 6,
+      "cheval": "RAILWAY FORTUNA",
+      "score": 6.9789
+    },
+    {
+      "numero": 4,
+      "cheval": "IMALAYA AS",
+      "score": 6.6271
+    },
+    {
+      "numero": 5,
+      "cheval": "ORENDA PETNIC",
+      "score": 5.5182
+    },
+    {
+      "numero": 1,
+      "cheval": "PAKMEMAR",
+      "score": 5.4716
+    },
+    {
+      "numero": 3,
+      "cheval": "RASPUTIN DEVAL",
+      "score": 3.539
+    },
+    {
+      "numero": 2,
+      "cheval": "ROBIN HOOD BRAVO",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R2C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-12T17:44:50.176214+00:00"
+}
