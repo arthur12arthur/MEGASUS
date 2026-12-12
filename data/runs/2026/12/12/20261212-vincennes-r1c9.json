@@ -1,0 +1,1393 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-vincennes-r1c9",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T17:10:00+00:00",
+    "race_number": 9,
+    "name": "PRIX DE MARANS",
+    "distance_m": 2700,
+    "terrain": null,
+    "prize": 35000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T18:14:54.898486+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nina-des-vallees",
+        "name": "NINA DES VALLEES",
+        "number": 1,
+        "odds_pdf": 47.0,
+        "odds_latest": 76.0,
+        "delta": 0.6170212765957447,
+        "implied_shift": 0.008118701007838746,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nanielle-d-avel",
+        "name": "NANIELLE D'AVEL",
+        "number": 2,
+        "odds_pdf": 13.0,
+        "odds_latest": 15.0,
+        "delta": 0.15384615384615385,
+        "implied_shift": 0.010256410256410262,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "naya-d-agice",
+        "name": "NAYA D'AGICE",
+        "number": 3,
+        "odds_pdf": 21.0,
+        "odds_latest": 52.0,
+        "delta": 1.4761904761904763,
+        "implied_shift": 0.028388278388278385,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "nicotiana-berry",
+        "name": "NICOTIANA BERRY",
+        "number": 4,
+        "odds_pdf": 22.0,
+        "odds_latest": 37.0,
+        "delta": 0.6818181818181818,
+        "implied_shift": 0.018427518427518427,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "name": "NAPOLI DU CEBE",
+        "number": 5,
+        "odds_pdf": 6.4,
+        "odds_latest": 5.9,
+        "delta": -0.078125,
+        "implied_shift": -0.013241525423728806,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nina",
+        "name": "NINA",
+        "number": 6,
+        "odds_pdf": 3.5,
+        "odds_latest": 2.5,
+        "delta": -0.2857142857142857,
+        "implied_shift": -0.11428571428571432,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "noisette-mika",
+        "name": "NOISETTE MIKA",
+        "number": 7,
+        "odds_pdf": 18.0,
+        "odds_latest": 7.8,
+        "delta": -0.5666666666666667,
+        "implied_shift": -0.07264957264957267,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "netiquette",
+        "name": "NETIQUETTE",
+        "number": 8,
+        "odds_pdf": 8.1,
+        "odds_latest": 9.8,
+        "delta": 0.20987654320987667,
+        "implied_shift": 0.021415973796926197,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "nonalisa",
+        "name": "NONALISA",
+        "number": 9,
+        "odds_pdf": 2.6,
+        "odds_latest": 4.0,
+        "delta": 0.5384615384615384,
+        "implied_shift": 0.13461538461538458,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "nanielle-d-avel",
+      "nicotiana-berry",
+      "napoli-du-cebe",
+      "nina",
+      "noisette-mika",
+      "netiquette",
+      "nonalisa"
+    ],
+    "excluded": [
+      {
+        "horse_id": "nina-des-vallees",
+        "name": "NINA DES VALLEES",
+        "number": 1,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      },
+      {
+        "horse_id": "naya-d-agice",
+        "name": "NAYA D'AGICE",
+        "number": 3,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nina",
+        "name": "NINA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.919266018185871,
+          "forme": 6.938775510204081,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.5946,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nonalisa",
+        "name": "NONALISA",
+        "number": 9,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.7142857142857135,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.0952,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "netiquette",
+        "name": "NETIQUETTE",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.831406597595173,
+          "forme": 4.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.8649,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nicotiana-berry",
+        "name": "NICOTIANA BERRY",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.774638611590243,
+          "forme": 4.544776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.7836,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nanielle-d-avel",
+        "name": "NANIELLE D'AVEL",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.10165107755719,
+          "forme": 6.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.1676,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "name": "NAPOLI DU CEBE",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.802002149600834,
+          "forme": 4.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.6431,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noisette-mika",
+        "name": "NOISETTE MIKA",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.921924543232209,
+          "forme": 3.373134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.2336,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nina",
+      "nonalisa",
+      "netiquette",
+      "nicotiana-berry",
+      "nanielle-d-avel",
+      "napoli-du-cebe",
+      "noisette-mika"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nanielle-d-avel": {
+          "horse_id": "nanielle-d-avel",
+          "name": "NANIELLE D'AVEL",
+          "p_win": 0.0652,
+          "p_top3": 0.27124,
+          "p_top5": 0.61692,
+          "expected_position": 4.6493,
+          "position_distribution": {
+            "1": 0.0652,
+            "2": 0.08468,
+            "3": 0.12136,
+            "4": 0.1555,
+            "5": 0.19018,
+            "6": 0.20376,
+            "7": 0.17932
+          }
+        },
+        "nicotiana-berry": {
+          "horse_id": "nicotiana-berry",
+          "name": "NICOTIANA BERRY",
+          "p_win": 0.09078,
+          "p_top3": 0.35866,
+          "p_top5": 0.73192,
+          "expected_position": 4.1724,
+          "position_distribution": {
+            "1": 0.09078,
+            "2": 0.11388,
+            "3": 0.154,
+            "4": 0.18388,
+            "5": 0.18938,
+            "6": 0.1671,
+            "7": 0.10098
+          }
+        },
+        "napoli-du-cebe": {
+          "horse_id": "napoli-du-cebe",
+          "name": "NAPOLI DU CEBE",
+          "p_win": 0.05168,
+          "p_top3": 0.21362,
+          "p_top5": 0.51628,
+          "expected_position": 5.0207,
+          "position_distribution": {
+            "1": 0.05168,
+            "2": 0.06726,
+            "3": 0.09468,
+            "4": 0.13096,
+            "5": 0.1717,
+            "6": 0.21788,
+            "7": 0.26584
+          }
+        },
+        "nina": {
+          "horse_id": "nina",
+          "name": "NINA",
+          "p_win": 0.36788,
+          "p_top3": 0.8426,
+          "p_top5": 0.98382,
+          "expected_position": 2.205,
+          "position_distribution": {
+            "1": 0.36788,
+            "2": 0.29402,
+            "3": 0.1807,
+            "4": 0.09872,
+            "5": 0.0425,
+            "6": 0.01364,
+            "7": 0.00254
+          }
+        },
+        "noisette-mika": {
+          "horse_id": "noisette-mika",
+          "name": "NOISETTE MIKA",
+          "p_win": 0.03944,
+          "p_top3": 0.17298,
+          "p_top5": 0.43794,
+          "expected_position": 5.3233,
+          "position_distribution": {
+            "1": 0.03944,
+            "2": 0.052,
+            "3": 0.08154,
+            "4": 0.11194,
+            "5": 0.15302,
+            "6": 0.21208,
+            "7": 0.34998
+          }
+        },
+        "netiquette": {
+          "horse_id": "netiquette",
+          "name": "NETIQUETTE",
+          "p_win": 0.0948,
+          "p_top3": 0.37082,
+          "p_top5": 0.74502,
+          "expected_position": 4.1132,
+          "position_distribution": {
+            "1": 0.0948,
+            "2": 0.1172,
+            "3": 0.15882,
+            "4": 0.18828,
+            "5": 0.18592,
+            "6": 0.16006,
+            "7": 0.09492
+          }
+        },
+        "nonalisa": {
+          "horse_id": "nonalisa",
+          "name": "NONALISA",
+          "p_win": 0.29022,
+          "p_top3": 0.77008,
+          "p_top5": 0.9681,
+          "expected_position": 2.516,
+          "position_distribution": {
+            "1": 0.29022,
+            "2": 0.27096,
+            "3": 0.2089,
+            "4": 0.13072,
+            "5": 0.0673,
+            "6": 0.02548,
+            "7": 0.00642
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nina",
+          "nonalisa",
+          "netiquette"
+        ],
+        "23": [
+          "nina",
+          "nonalisa",
+          "netiquette"
+        ],
+        "37": [
+          "nina",
+          "nonalisa",
+          "netiquette"
+        ],
+        "51": [
+          "nina",
+          "nonalisa",
+          "netiquette"
+        ],
+        "73": [
+          "nina",
+          "nonalisa",
+          "netiquette"
+        ]
+      },
+      "reference_top": [
+        "netiquette",
+        "nina",
+        "nonalisa"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nina": 10.0,
+        "nonalisa": 5.0,
+        "netiquette": 0.0
+      },
+      "order": [
+        "nina",
+        "nonalisa",
+        "netiquette"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nina": 6.0,
+        "nonalisa": 5.0,
+        "netiquette": 4.0,
+        "nicotiana-berry": 3.0,
+        "nanielle-d-avel": 2.0,
+        "napoli-du-cebe": 1.0,
+        "noisette-mika": 0.0
+      },
+      "order": [
+        "nina",
+        "nonalisa",
+        "netiquette",
+        "nicotiana-berry",
+        "nanielle-d-avel",
+        "napoli-du-cebe",
+        "noisette-mika"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nina",
+        "nonalisa",
+        "netiquette",
+        "nicotiana-berry",
+        "nanielle-d-avel",
+        "napoli-du-cebe",
+        "noisette-mika"
+      ],
+      "copeland": {
+        "nina": 6.0,
+        "nonalisa": 4.0,
+        "netiquette": 2.0,
+        "nicotiana-berry": 0.0,
+        "nanielle-d-avel": -2.0,
+        "napoli-du-cebe": -4.0,
+        "noisette-mika": -6.0
+      },
+      "normalized": {
+        "nina": 1.0,
+        "nonalisa": 0.8333,
+        "netiquette": 0.6667,
+        "nicotiana-berry": 0.5,
+        "nanielle-d-avel": 0.3333,
+        "napoli-du-cebe": 0.1667,
+        "noisette-mika": 0.0
+      },
+      "mean_rank": {
+        "nina": 0.0,
+        "nonalisa": 1.0,
+        "netiquette": 2.0,
+        "nicotiana-berry": 3.0,
+        "nanielle-d-avel": 4.0,
+        "napoli-du-cebe": 5.0,
+        "noisette-mika": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nina-des-vallees",
+        "name": "NINA DES VALLEES",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nanielle-d-avel",
+        "name": "NANIELLE D'AVEL",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "naya-d-agice",
+        "name": "NAYA D'AGICE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nicotiana-berry",
+        "name": "NICOTIANA BERRY",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "name": "NAPOLI DU CEBE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nina",
+        "name": "NINA",
+        "number": 6,
+        "signals": [
+          "cote fondue de -29% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noisette-mika",
+        "name": "NOISETTE MIKA",
+        "number": 7,
+        "signals": [
+          "cote fondue de -57% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "netiquette",
+        "name": "NETIQUETTE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nonalisa",
+        "name": "NONALISA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nicotiana-berry",
+      "nina",
+      "noisette-mika"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nina",
+          "netiquette",
+          "nonalisa",
+          "nicotiana-berry",
+          "naya-d-agice",
+          "noisette-mika",
+          "napoli-du-cebe",
+          "nanielle-d-avel",
+          "nina-des-vallees"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T18:12:28.434388+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "nina-des-vallees": 0.01119,
+      "nanielle-d-avel": 0.056698,
+      "naya-d-agice": 0.016355,
+      "nicotiana-berry": 0.022986,
+      "napoli-du-cebe": 0.144148,
+      "nina": 0.340188,
+      "noisette-mika": 0.109035,
+      "netiquette": 0.086783,
+      "nonalisa": 0.212618
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nina",
+      "nonalisa",
+      "netiquette",
+      "nicotiana-berry",
+      "nanielle-d-avel"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.4968,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · NINA DES VALLEES : aptitude",
+      "n°1 · NINA DES VALLEES : shoeing",
+      "n°2 · NANIELLE D'AVEL : aptitude",
+      "n°2 · NANIELLE D'AVEL : shoeing",
+      "n°3 · NAYA D'AGICE : aptitude",
+      "n°3 · NAYA D'AGICE : shoeing",
+      "n°4 · NICOTIANA BERRY : aptitude",
+      "n°4 · NICOTIANA BERRY : shoeing",
+      "n°5 · NAPOLI DU CEBE : aptitude",
+      "n°5 · NAPOLI DU CEBE : shoeing",
+      "n°6 · NINA : aptitude",
+      "n°6 · NINA : shoeing",
+      "n°7 · NOISETTE MIKA : aptitude",
+      "n°7 · NOISETTE MIKA : shoeing",
+      "n°8 · NETIQUETTE : aptitude",
+      "n°8 · NETIQUETTE : shoeing",
+      "n°9 · NONALISA : aptitude",
+      "n°9 · NONALISA : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.50 (saturé à 2.0) → 2.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-12T17:10:00+00:00",
+    "betting_close": "2026-12-12T17:00:00+00:00",
+    "race_started": true,
+    "now": "2026-12-12T18:14:54.926864+00:00",
+    "minutes_late": 74.92,
+    "minutes_to_close": -74.92,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T17:10:00+00:00",
+      "start_paris": "2026-12-12T18:10:00+01:00",
+      "close_lonab": "2026-12-12T17:00:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nina",
+          "number": 6,
+          "name": "NINA",
+          "odds": 2.5,
+          "p_win": 0.36069278275282596,
+          "p_top3": 0.6703,
+          "p_top5": 0.87965,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "nonalisa",
+          "number": 9,
+          "name": "NONALISA",
+          "odds": 4.0,
+          "p_win": 0.21667567353427195,
+          "p_top3": 0.539,
+          "p_top5": 0.79865,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nina",
+          "number": 6,
+          "name": "NINA",
+          "odds": 2.5,
+          "p_win": 0.36069278275282596,
+          "p_top3": 0.6703,
+          "p_top5": 0.87965,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "nonalisa",
+          "number": 9,
+          "name": "NONALISA",
+          "odds": 4.0,
+          "p_win": 0.21667567353427195,
+          "p_top3": 0.539,
+          "p_top5": 0.79865,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nina",
+        "number": 6,
+        "name": "NINA",
+        "odds": 2.5,
+        "p_win": 0.36069278275282596,
+        "p_top3": 0.6703,
+        "p_top5": 0.87965,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "nonalisa",
+        "number": 9,
+        "name": "NONALISA",
+        "odds": 4.0,
+        "p_win": 0.21667567353427195,
+        "p_top3": 0.539,
+        "p_top5": 0.79865,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "napoli-du-cebe",
+        "number": 5,
+        "name": "NAPOLI DU CEBE",
+        "odds": 5.9,
+        "p_win": 0.14216378169652455,
+        "p_top3": 0.43705,
+        "p_top5": 0.716,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "noisette-mika",
+        "number": 7,
+        "name": "NOISETTE MIKA",
+        "odds": 7.8,
+        "p_win": 0.10503296516450404,
+        "p_top3": 0.37955,
+        "p_top5": 0.65975,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "netiquette",
+        "number": 8,
+        "name": "NETIQUETTE",
+        "odds": 9.8,
+        "p_win": 0.08200444052065602,
+        "p_top3": 0.3277,
+        "p_top5": 0.60305,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nina",
+            "number": 6,
+            "name": "NINA",
+            "odds": 2.5,
+            "p_win": 0.36069278275282596,
+            "p_top3": 0.6703,
+            "p_top5": 0.87965,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "nonalisa",
+            "number": 9,
+            "name": "NONALISA",
+            "odds": 4.0,
+            "p_win": 0.21667567353427195,
+            "p_top3": 0.539,
+            "p_top5": 0.79865,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nina",
+            "number": 6,
+            "name": "NINA",
+            "odds": 2.5,
+            "p_win": 0.36069278275282596,
+            "p_top3": 0.6703,
+            "p_top5": 0.87965,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "nonalisa",
+            "number": 9,
+            "name": "NONALISA",
+            "odds": 4.0,
+            "p_win": 0.21667567353427195,
+            "p_top3": 0.539,
+            "p_top5": 0.79865,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "NINA",
+      "horse_id": "nina"
+    },
+    {
+      "rang": 2,
+      "numero": 9,
+      "cheval": "NONALISA",
+      "horse_id": "nonalisa"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "NETIQUETTE",
+      "horse_id": "netiquette"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "NICOTIANA BERRY",
+      "horse_id": "nicotiana-berry"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "NANIELLE D'AVEL",
+      "horse_id": "nanielle-d-avel"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "NAPOLI DU CEBE",
+      "horse_id": "napoli-du-cebe"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "NOISETTE MIKA",
+      "horse_id": "noisette-mika"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "NINA",
+      "score": 8.5946
+    },
+    {
+      "numero": 9,
+      "cheval": "NONALISA",
+      "score": 8.0952
+    },
+    {
+      "numero": 8,
+      "cheval": "NETIQUETTE",
+      "score": 5.8649
+    },
+    {
+      "numero": 4,
+      "cheval": "NICOTIANA BERRY",
+      "score": 5.7836
+    },
+    {
+      "numero": 2,
+      "cheval": "NANIELLE D'AVEL",
+      "score": 5.1676
+    },
+    {
+      "numero": 5,
+      "cheval": "NAPOLI DU CEBE",
+      "score": 4.6431
+    },
+    {
+      "numero": 7,
+      "cheval": "NOISETTE MIKA",
+      "score": 4.2336
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.5804,
+      "entropie_norm": 0.7955,
+      "p_favori": 0.3607,
+      "ratio_1_2": 1.6647
+    },
+    "p_gagnant_dans_selection": 0.9054,
+    "nb_attendu_dans_top5": 3.657,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9996,
+      "3": 0.9508,
+      "4": 0.6075,
+      "5": 0.0992
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-12T17:11:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "NINA",
+        "cote": 2.5,
+        "p_gagne": 0.3607,
+        "p_top3": 0.6703,
+        "p_top5": 0.8797,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 9,
+        "cheval": "NONALISA",
+        "cote": 4.0,
+        "p_gagne": 0.2167,
+        "p_top3": 0.539,
+        "p_top5": 0.7986,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "NAPOLI DU CEBE",
+        "cote": 5.9,
+        "p_gagne": 0.1422,
+        "p_top3": 0.437,
+        "p_top5": 0.716,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 7,
+        "cheval": "NOISETTE MIKA",
+        "cote": 7.8,
+        "p_gagne": 0.105,
+        "p_top3": 0.3795,
+        "p_top5": 0.6597,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 8,
+        "cheval": "NETIQUETTE",
+        "cote": 9.8,
+        "p_gagne": 0.082,
+        "p_top3": 0.3277,
+        "p_top5": 0.603,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R1C9",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-12T18:14:54.939238+00:00"
+}
