@@ -1,0 +1,1085 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-gulfstream-park-r7c7",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T20:21:00+00:00",
+    "race_number": 7,
+    "name": "TROPICAL PARK DERBY",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 120224.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T19:05:05.954364+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "no-pressure",
+        "name": "NO PRESSURE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "behold-the-king",
+        "name": "BEHOLD THE KING",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "epic-horsepower",
+        "name": "EPIC HORSEPOWER",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "redland-rebels",
+        "name": "REDLAND REBELS",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "trelawny",
+        "name": "TRELAWNY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "turf-star",
+        "name": "TURF STAR",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "conducted",
+        "name": "CONDUCTED",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bourbon-dream",
+        "name": "BOURBON DREAM",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "redland-rebels"
+    ],
+    "warnings": [
+      "NO PRESSURE (no-pressure) : aucune cote récente disponible",
+      "BEHOLD THE KING (behold-the-king) : aucune cote récente disponible",
+      "EPIC HORSEPOWER (epic-horsepower) : aucune cote récente disponible",
+      "REDLAND REBELS (redland-rebels) : aucune cote récente disponible",
+      "TRELAWNY (trelawny) : aucune cote récente disponible",
+      "TURF STAR (turf-star) : aucune cote récente disponible",
+      "CONDUCTED (conducted) : aucune cote récente disponible",
+      "BOURBON DREAM (bourbon-dream) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "no-pressure",
+      "behold-the-king",
+      "epic-horsepower",
+      "trelawny",
+      "turf-star",
+      "conducted",
+      "bourbon-dream"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "no-pressure",
+        "name": "NO PRESSURE",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.342127604375928,
+          "forme": 9.46938775510204,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.3981,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bourbon-dream",
+        "name": "BOURBON DREAM",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.51196000075134,
+          "forme": 8.223880597014926,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.9452,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "trelawny",
+        "name": "TRELAWNY",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.674804861148731,
+          "forme": 7.3731343283582085,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.6621,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "conducted",
+        "name": "CONDUCTED",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.761904761904761,
+          "forme": 7.237288135593221,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.6511,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "epic-horsepower",
+        "name": "EPIC HORSEPOWER",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.398778804576866,
+          "forme": 6.406779661016948,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.0823,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "turf-star",
+        "name": "TURF STAR",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.822995263855688,
+          "forme": 4.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3116,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "behold-the-king",
+        "name": "BEHOLD THE KING",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.833650432022601,
+          "forme": 3.457627118644068,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9082,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "no-pressure",
+      "bourbon-dream",
+      "trelawny",
+      "conducted",
+      "epic-horsepower",
+      "turf-star",
+      "behold-the-king"
+    ],
+    "stability": 0.6,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "no-pressure": {
+          "horse_id": "no-pressure",
+          "name": "NO PRESSURE",
+          "p_win": 0.24308,
+          "p_top3": 0.65398,
+          "p_top5": 0.92058,
+          "expected_position": 2.9284,
+          "position_distribution": {
+            "1": 0.24308,
+            "2": 0.21986,
+            "3": 0.19104,
+            "4": 0.15488,
+            "5": 0.11172,
+            "6": 0.06154,
+            "7": 0.01788
+          }
+        },
+        "behold-the-king": {
+          "horse_id": "behold-the-king",
+          "name": "BEHOLD THE KING",
+          "p_win": 0.04206,
+          "p_top3": 0.15412,
+          "p_top5": 0.34586,
+          "expected_position": 5.5686,
+          "position_distribution": {
+            "1": 0.04206,
+            "2": 0.0507,
+            "3": 0.06136,
+            "4": 0.07858,
+            "5": 0.11316,
+            "6": 0.218,
+            "7": 0.43614
+          }
+        },
+        "epic-horsepower": {
+          "horse_id": "epic-horsepower",
+          "name": "EPIC HORSEPOWER",
+          "p_win": 0.12886,
+          "p_top3": 0.41256,
+          "p_top5": 0.75768,
+          "expected_position": 3.9394,
+          "position_distribution": {
+            "1": 0.12886,
+            "2": 0.13776,
+            "3": 0.14594,
+            "4": 0.16374,
+            "5": 0.18138,
+            "6": 0.16088,
+            "7": 0.08144
+          }
+        },
+        "trelawny": {
+          "horse_id": "trelawny",
+          "name": "TRELAWNY",
+          "p_win": 0.16818,
+          "p_top3": 0.51568,
+          "p_top5": 0.84528,
+          "expected_position": 3.4887,
+          "position_distribution": {
+            "1": 0.16818,
+            "2": 0.17292,
+            "3": 0.17458,
+            "4": 0.16952,
+            "5": 0.16008,
+            "6": 0.11062,
+            "7": 0.0441
+          }
+        },
+        "turf-star": {
+          "horse_id": "turf-star",
+          "name": "TURF STAR",
+          "p_win": 0.0507,
+          "p_top3": 0.184,
+          "p_top5": 0.41146,
+          "expected_position": 5.3081,
+          "position_distribution": {
+            "1": 0.0507,
+            "2": 0.0594,
+            "3": 0.0739,
+            "4": 0.09502,
+            "5": 0.13244,
+            "6": 0.24514,
+            "7": 0.3434
+          }
+        },
+        "conducted": {
+          "horse_id": "conducted",
+          "name": "CONDUCTED",
+          "p_win": 0.16844,
+          "p_top3": 0.5123,
+          "p_top5": 0.84208,
+          "expected_position": 3.5001,
+          "position_distribution": {
+            "1": 0.16844,
+            "2": 0.1708,
+            "3": 0.17306,
+            "4": 0.16958,
+            "5": 0.1602,
+            "6": 0.11388,
+            "7": 0.04404
+          }
+        },
+        "bourbon-dream": {
+          "horse_id": "bourbon-dream",
+          "name": "BOURBON DREAM",
+          "p_win": 0.19868,
+          "p_top3": 0.56736,
+          "p_top5": 0.87706,
+          "expected_position": 3.2666,
+          "position_distribution": {
+            "1": 0.19868,
+            "2": 0.18856,
+            "3": 0.18012,
+            "4": 0.16868,
+            "5": 0.14102,
+            "6": 0.08994,
+            "7": 0.033
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "no-pressure",
+          "bourbon-dream",
+          "trelawny"
+        ],
+        "23": [
+          "no-pressure",
+          "bourbon-dream",
+          "trelawny"
+        ],
+        "37": [
+          "no-pressure",
+          "bourbon-dream",
+          "conducted"
+        ],
+        "51": [
+          "no-pressure",
+          "bourbon-dream",
+          "conducted"
+        ],
+        "73": [
+          "no-pressure",
+          "bourbon-dream",
+          "trelawny"
+        ]
+      },
+      "reference_top": [
+        "bourbon-dream",
+        "no-pressure",
+        "trelawny"
+      ],
+      "stable_seeds": 3,
+      "stability": 0.6,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "no-pressure": 10.0,
+        "bourbon-dream": 5.0,
+        "trelawny": 0.0,
+        "conducted": 0.0
+      },
+      "order": [
+        "no-pressure",
+        "bourbon-dream",
+        "conducted",
+        "trelawny"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "no-pressure": 6.0,
+        "bourbon-dream": 5.0,
+        "trelawny": 4.0,
+        "conducted": 3.0,
+        "epic-horsepower": 2.0,
+        "turf-star": 1.0,
+        "behold-the-king": 0.0
+      },
+      "order": [
+        "no-pressure",
+        "bourbon-dream",
+        "trelawny",
+        "conducted",
+        "epic-horsepower",
+        "turf-star",
+        "behold-the-king"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "no-pressure",
+        "bourbon-dream",
+        "trelawny",
+        "conducted",
+        "epic-horsepower",
+        "turf-star",
+        "behold-the-king"
+      ],
+      "copeland": {
+        "no-pressure": 6.0,
+        "bourbon-dream": 4.0,
+        "trelawny": 2.0,
+        "conducted": 0.0,
+        "epic-horsepower": -2.0,
+        "turf-star": -4.0,
+        "behold-the-king": -6.0
+      },
+      "normalized": {
+        "no-pressure": 1.0,
+        "bourbon-dream": 0.8333,
+        "trelawny": 0.6667,
+        "conducted": 0.5,
+        "epic-horsepower": 0.3333,
+        "turf-star": 0.1667,
+        "behold-the-king": 0.0
+      },
+      "mean_rank": {
+        "no-pressure": 0.0,
+        "bourbon-dream": 1.0,
+        "trelawny": 2.3333,
+        "conducted": 2.6667,
+        "epic-horsepower": 4.0,
+        "turf-star": 5.0,
+        "behold-the-king": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 3/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "no-pressure",
+        "name": "NO PRESSURE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "behold-the-king",
+        "name": "BEHOLD THE KING",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "epic-horsepower",
+        "name": "EPIC HORSEPOWER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "trelawny",
+        "name": "TRELAWNY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "turf-star",
+        "name": "TURF STAR",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "conducted",
+        "name": "CONDUCTED",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bourbon-dream",
+        "name": "BOURBON DREAM",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "bourbon-dream"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "conducted",
+          "no-pressure",
+          "turf-star",
+          "behold-the-king",
+          "epic-horsepower",
+          "trelawny",
+          "bourbon-dream"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-12T19:02:40.640719+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "no-pressure",
+      "bourbon-dream",
+      "trelawny",
+      "conducted",
+      "epic-horsepower"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 3.679,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.2646,
+      "stabilite_seeds": 6.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · NO PRESSURE : odds",
+      "n°1 · NO PRESSURE : aptitude",
+      "n°2 · BEHOLD THE KING : odds",
+      "n°2 · BEHOLD THE KING : aptitude",
+      "n°3 · EPIC HORSEPOWER : odds",
+      "n°3 · EPIC HORSEPOWER : aptitude",
+      "n°5 · TRELAWNY : odds",
+      "n°5 · TRELAWNY : aptitude",
+      "n°6 · TURF STAR : odds",
+      "n°6 · TURF STAR : aptitude",
+      "n°7 · CONDUCTED : odds",
+      "n°7 · CONDUCTED : aptitude",
+      "n°8 · BOURBON DREAM : odds",
+      "n°8 · BOURBON DREAM : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.45 (saturé à 2.0) → 2.3/10",
+      "stabilité inter-seeds = 60% → 6.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-12T20:21:00+00:00",
+    "betting_close": "2026-12-12T20:11:00+00:00",
+    "race_started": false,
+    "now": "2026-12-12T19:05:05.982673+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 65.9,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T20:21:00+00:00",
+      "start_paris": "2026-12-12T21:21:00+01:00",
+      "close_lonab": "2026-12-12T20:11:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "NO PRESSURE",
+      "horse_id": "no-pressure"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "BOURBON DREAM",
+      "horse_id": "bourbon-dream"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "TRELAWNY",
+      "horse_id": "trelawny"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "CONDUCTED",
+      "horse_id": "conducted"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "EPIC HORSEPOWER",
+      "horse_id": "epic-horsepower"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "TURF STAR",
+      "horse_id": "turf-star"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "BEHOLD THE KING",
+      "horse_id": "behold-the-king"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "NO PRESSURE",
+      "score": 9.3981
+    },
+    {
+      "numero": 8,
+      "cheval": "BOURBON DREAM",
+      "score": 8.9452
+    },
+    {
+      "numero": 5,
+      "cheval": "TRELAWNY",
+      "score": 8.6621
+    },
+    {
+      "numero": 7,
+      "cheval": "CONDUCTED",
+      "score": 8.6511
+    },
+    {
+      "numero": 3,
+      "cheval": "EPIC HORSEPOWER",
+      "score": 8.0823
+    },
+    {
+      "numero": 6,
+      "cheval": "TURF STAR",
+      "score": 6.3116
+    },
+    {
+      "numero": 2,
+      "cheval": "BEHOLD THE KING",
+      "score": 5.9082
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R7C7",
+  "stored_at": "2026-12-12T19:05:05.984247+00:00"
+}
