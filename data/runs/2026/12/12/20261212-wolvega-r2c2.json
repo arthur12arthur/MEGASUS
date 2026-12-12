@@ -1,0 +1,1198 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261212-wolvega-r2c2",
+  "date": "2026-12-12",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-12",
+    "start_time": "2026-12-12T10:11:00+00:00",
+    "race_number": 2,
+    "name": "VICTORIA PARK TCT GOLD CUP              PAYS BAS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 15400.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/12122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-12T11:21:20.991768+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sem-boko",
+        "name": "SEM BOKO",
+        "number": 1,
+        "odds_pdf": 16.0,
+        "odds_latest": 47.0,
+        "delta": 1.9375,
+        "implied_shift": 0.041223404255319146,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "special-schermer",
+        "name": "SPECIAL SCHERMER",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "shiva-jabi",
+        "name": "SHIVA JABI",
+        "number": 3,
+        "odds_pdf": 11.0,
+        "odds_latest": 23.0,
+        "delta": 1.0909090909090908,
+        "implied_shift": 0.047430830039525695,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "ni-dieu-ni-maitre",
+        "name": "NI DIEU NI MAITRE",
+        "number": 4,
+        "odds_pdf": 1.6,
+        "odds_latest": 1.5,
+        "delta": -0.06250000000000006,
+        "implied_shift": -0.04166666666666663,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "scottie-scott",
+        "name": "SCOTTIE SCOTT",
+        "number": 5,
+        "odds_pdf": 19.0,
+        "odds_latest": 53.0,
+        "delta": 1.7894736842105263,
+        "implied_shift": 0.033763654419066536,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "sonic-newport",
+        "name": "SONIC NEWPORT",
+        "number": 6,
+        "odds_pdf": 15.0,
+        "odds_latest": 10.0,
+        "delta": -0.3333333333333333,
+        "implied_shift": -0.03333333333333334,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "sven-di-quattro",
+        "name": "SVEN DI QUATTRO",
+        "number": 7,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.6,
+        "delta": -0.05084745762711876,
+        "implied_shift": -0.00907990314769977,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "deejay-garde",
+        "name": "DEEJAY GARDE",
+        "number": 8,
+        "odds_pdf": 8.0,
+        "odds_latest": 5.6,
+        "delta": -0.30000000000000004,
+        "implied_shift": -0.053571428571428575,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [
+      "special-schermer"
+    ],
+    "warnings": [
+      "SPECIAL SCHERMER (special-schermer) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "shiva-jabi",
+      "ni-dieu-ni-maitre",
+      "sonic-newport",
+      "sven-di-quattro",
+      "deejay-garde"
+    ],
+    "excluded": [
+      {
+        "horse_id": "sem-boko",
+        "name": "SEM BOKO",
+        "number": 1,
+        "reason": "score de risque 4 ≥ seuil 3",
+        "risk_points": 4
+      },
+      {
+        "horse_id": "scottie-scott",
+        "name": "SCOTTIE SCOTT",
+        "number": 5,
+        "reason": "score de risque 4 ≥ seuil 3",
+        "risk_points": 4
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "ni-dieu-ni-maitre",
+        "name": "NI DIEU NI MAITRE",
+        "number": 4,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.8059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.5804,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "deejay-garde",
+        "name": "DEEJAY GARDE",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.745203753059837,
+          "forme": 4.447761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2797,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sven-di-quattro",
+        "name": "SVEN DI QUATTRO",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.731957293832927,
+          "forme": 3.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2441,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "shiva-jabi",
+        "name": "SHIVA JABI",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.468820087046421,
+          "forme": 2.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.1112,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sonic-newport",
+        "name": "SONIC NEWPORT",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.100170814835746,
+          "forme": 1.7627118644067796,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.728,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "ni-dieu-ni-maitre",
+      "deejay-garde",
+      "sven-di-quattro",
+      "shiva-jabi",
+      "sonic-newport"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "shiva-jabi": {
+          "horse_id": "shiva-jabi",
+          "name": "SHIVA JABI",
+          "p_win": 0.0902,
+          "p_top3": 0.4176,
+          "p_top5": 1.0,
+          "expected_position": 3.5846,
+          "position_distribution": {
+            "1": 0.0902,
+            "2": 0.13382,
+            "3": 0.19358,
+            "4": 0.26594,
+            "5": 0.31646
+          }
+        },
+        "ni-dieu-ni-maitre": {
+          "horse_id": "ni-dieu-ni-maitre",
+          "name": "NI DIEU NI MAITRE",
+          "p_win": 0.51346,
+          "p_top3": 0.93994,
+          "p_top5": 1.0,
+          "expected_position": 1.7553,
+          "position_distribution": {
+            "1": 0.51346,
+            "2": 0.28782,
+            "3": 0.13866,
+            "4": 0.05004,
+            "5": 0.01002
+          }
+        },
+        "sonic-newport": {
+          "horse_id": "sonic-newport",
+          "name": "SONIC NEWPORT",
+          "p_win": 0.07374,
+          "p_top3": 0.35102,
+          "p_top5": 1.0,
+          "expected_position": 3.7888,
+          "position_distribution": {
+            "1": 0.07374,
+            "2": 0.11736,
+            "3": 0.15992,
+            "4": 0.24436,
+            "5": 0.40462
+          }
+        },
+        "sven-di-quattro": {
+          "horse_id": "sven-di-quattro",
+          "name": "SVEN DI QUATTRO",
+          "p_win": 0.1599,
+          "p_top3": 0.6415,
+          "p_top5": 1.0,
+          "expected_position": 2.9468,
+          "position_distribution": {
+            "1": 0.1599,
+            "2": 0.22818,
+            "3": 0.25342,
+            "4": 0.22224,
+            "5": 0.13626
+          }
+        },
+        "deejay-garde": {
+          "horse_id": "deejay-garde",
+          "name": "DEEJAY GARDE",
+          "p_win": 0.1627,
+          "p_top3": 0.64994,
+          "p_top5": 1.0,
+          "expected_position": 2.9245,
+          "position_distribution": {
+            "1": 0.1627,
+            "2": 0.23282,
+            "3": 0.25442,
+            "4": 0.21742,
+            "5": 0.13264
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "ni-dieu-ni-maitre",
+          "deejay-garde",
+          "sven-di-quattro"
+        ],
+        "23": [
+          "ni-dieu-ni-maitre",
+          "deejay-garde",
+          "sven-di-quattro"
+        ],
+        "37": [
+          "ni-dieu-ni-maitre",
+          "deejay-garde",
+          "sven-di-quattro"
+        ],
+        "51": [
+          "ni-dieu-ni-maitre",
+          "deejay-garde",
+          "sven-di-quattro"
+        ],
+        "73": [
+          "ni-dieu-ni-maitre",
+          "deejay-garde",
+          "sven-di-quattro"
+        ]
+      },
+      "reference_top": [
+        "deejay-garde",
+        "ni-dieu-ni-maitre",
+        "sven-di-quattro"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "ni-dieu-ni-maitre": 10.0,
+        "deejay-garde": 5.0,
+        "sven-di-quattro": 0.0
+      },
+      "order": [
+        "ni-dieu-ni-maitre",
+        "deejay-garde",
+        "sven-di-quattro"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "ni-dieu-ni-maitre": 4.0,
+        "deejay-garde": 3.0,
+        "sven-di-quattro": 2.0,
+        "shiva-jabi": 1.0,
+        "sonic-newport": 0.0
+      },
+      "order": [
+        "ni-dieu-ni-maitre",
+        "deejay-garde",
+        "sven-di-quattro",
+        "shiva-jabi",
+        "sonic-newport"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "ni-dieu-ni-maitre",
+        "deejay-garde",
+        "sven-di-quattro",
+        "shiva-jabi",
+        "sonic-newport"
+      ],
+      "copeland": {
+        "ni-dieu-ni-maitre": 4.0,
+        "deejay-garde": 2.0,
+        "sven-di-quattro": 0.0,
+        "shiva-jabi": -2.0,
+        "sonic-newport": -4.0
+      },
+      "normalized": {
+        "ni-dieu-ni-maitre": 1.0,
+        "deejay-garde": 0.75,
+        "sven-di-quattro": 0.5,
+        "shiva-jabi": 0.25,
+        "sonic-newport": 0.0
+      },
+      "mean_rank": {
+        "ni-dieu-ni-maitre": 0.0,
+        "deejay-garde": 1.0,
+        "sven-di-quattro": 2.0,
+        "shiva-jabi": 3.0,
+        "sonic-newport": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sem-boko",
+        "name": "SEM BOKO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "shiva-jabi",
+        "name": "SHIVA JABI",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ni-dieu-ni-maitre",
+        "name": "NI DIEU NI MAITRE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "scottie-scott",
+        "name": "SCOTTIE SCOTT",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sonic-newport",
+        "name": "SONIC NEWPORT",
+        "number": 6,
+        "signals": [
+          "cote fondue de -33% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sven-di-quattro",
+        "name": "SVEN DI QUATTRO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "deejay-garde",
+        "name": "DEEJAY GARDE",
+        "number": 8,
+        "signals": [
+          "cote fondue de -30% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "sonic-newport",
+      "deejay-garde"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ni-dieu-ni-maitre",
+          "deejay-garde",
+          "sonic-newport",
+          "scottie-scott",
+          "sem-boko",
+          "sven-di-quattro",
+          "shiva-jabi"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-12T11:21:15.752451+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "sem-boko": 0.017621,
+      "shiva-jabi": 0.036009,
+      "ni-dieu-ni-maitre": 0.552136,
+      "scottie-scott": 0.015626,
+      "sonic-newport": 0.08282,
+      "sven-di-quattro": 0.147894,
+      "deejay-garde": 0.147894
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "ni-dieu-ni-maitre",
+      "deejay-garde",
+      "sven-di-quattro",
+      "shiva-jabi",
+      "sonic-newport"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · SEM BOKO : aptitude",
+      "n°1 · SEM BOKO : shoeing",
+      "n°3 · SHIVA JABI : aptitude",
+      "n°3 · SHIVA JABI : shoeing",
+      "n°4 · NI DIEU NI MAITRE : aptitude",
+      "n°4 · NI DIEU NI MAITRE : shoeing",
+      "n°5 · SCOTTIE SCOTT : aptitude",
+      "n°5 · SCOTTIE SCOTT : shoeing",
+      "n°6 · SONIC NEWPORT : aptitude",
+      "n°6 · SONIC NEWPORT : shoeing",
+      "n°7 · SVEN DI QUATTRO : aptitude",
+      "n°7 · SVEN DI QUATTRO : shoeing",
+      "n°8 · DEEJAY GARDE : aptitude",
+      "n°8 · DEEJAY GARDE : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.30 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (14 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-12T10:11:00+00:00",
+    "betting_close": "2026-12-12T10:01:00+00:00",
+    "race_started": true,
+    "now": "2026-12-12T11:21:21.015536+00:00",
+    "minutes_late": 80.35,
+    "minutes_to_close": -80.35,
+    "schedule": {
+      "start_ouagadougou": "2026-12-12T10:11:00+00:00",
+      "start_paris": "2026-12-12T11:11:00+01:00",
+      "close_lonab": "2026-12-12T10:01:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "ni-dieu-ni-maitre",
+          "number": 4,
+          "name": "NI DIEU NI MAITRE",
+          "odds": 1.5,
+          "p_win": 0.586897015606796,
+          "p_top3": 0.8769,
+          "p_top5": 0.984,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "sven-di-quattro",
+          "number": 7,
+          "name": "SVEN DI QUATTRO",
+          "odds": 5.6,
+          "p_win": 0.14068162482471858,
+          "p_top3": 0.5446,
+          "p_top5": 0.87685,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "ni-dieu-ni-maitre",
+          "number": 4,
+          "name": "NI DIEU NI MAITRE",
+          "odds": 1.5,
+          "p_win": 0.586897015606796,
+          "p_top3": 0.8769,
+          "p_top5": 0.984,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "sven-di-quattro",
+          "number": 7,
+          "name": "SVEN DI QUATTRO",
+          "odds": 5.6,
+          "p_win": 0.14068162482471858,
+          "p_top3": 0.5446,
+          "p_top5": 0.87685,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "ni-dieu-ni-maitre",
+        "number": 4,
+        "name": "NI DIEU NI MAITRE",
+        "odds": 1.5,
+        "p_win": 0.586897015606796,
+        "p_top3": 0.8769,
+        "p_top5": 0.984,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "sven-di-quattro",
+        "number": 7,
+        "name": "SVEN DI QUATTRO",
+        "odds": 5.6,
+        "p_win": 0.14068162482471858,
+        "p_top3": 0.5446,
+        "p_top5": 0.87685,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "deejay-garde",
+        "number": 8,
+        "name": "DEEJAY GARDE",
+        "odds": 5.6,
+        "p_win": 0.14068162482471858,
+        "p_top3": 0.54985,
+        "p_top5": 0.87535,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "sonic-newport",
+        "number": 6,
+        "name": "SONIC NEWPORT",
+        "odds": 10.0,
+        "p_win": 0.0750235574032904,
+        "p_top3": 0.41245,
+        "p_top5": 0.7787,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "shiva-jabi",
+        "number": 3,
+        "name": "SHIVA JABI",
+        "odds": 23.0,
+        "p_win": 0.030407181100558716,
+        "p_top3": 0.2692,
+        "p_top5": 0.6005,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "ni-dieu-ni-maitre",
+            "number": 4,
+            "name": "NI DIEU NI MAITRE",
+            "odds": 1.5,
+            "p_win": 0.586897015606796,
+            "p_top3": 0.8769,
+            "p_top5": 0.984,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "sven-di-quattro",
+            "number": 7,
+            "name": "SVEN DI QUATTRO",
+            "odds": 5.6,
+            "p_win": 0.14068162482471858,
+            "p_top3": 0.5446,
+            "p_top5": 0.87685,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "ni-dieu-ni-maitre",
+            "number": 4,
+            "name": "NI DIEU NI MAITRE",
+            "odds": 1.5,
+            "p_win": 0.586897015606796,
+            "p_top3": 0.8769,
+            "p_top5": 0.984,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "sven-di-quattro",
+            "number": 7,
+            "name": "SVEN DI QUATTRO",
+            "odds": 5.6,
+            "p_win": 0.14068162482471858,
+            "p_top3": 0.5446,
+            "p_top5": 0.87685,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "NI DIEU NI MAITRE",
+      "horse_id": "ni-dieu-ni-maitre"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "DEEJAY GARDE",
+      "horse_id": "deejay-garde"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "SVEN DI QUATTRO",
+      "horse_id": "sven-di-quattro"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "SHIVA JABI",
+      "horse_id": "shiva-jabi"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "SONIC NEWPORT",
+      "horse_id": "sonic-newport"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "NI DIEU NI MAITRE",
+      "score": 8.5804
+    },
+    {
+      "numero": 8,
+      "cheval": "DEEJAY GARDE",
+      "score": 6.2797
+    },
+    {
+      "numero": 7,
+      "cheval": "SVEN DI QUATTRO",
+      "score": 6.2441
+    },
+    {
+      "numero": 3,
+      "cheval": "SHIVA JABI",
+      "score": 5.1112
+    },
+    {
+      "numero": 6,
+      "cheval": "SONIC NEWPORT",
+      "score": 4.728
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.558,
+      "entropie_norm": 0.6573,
+      "p_favori": 0.5869,
+      "ratio_1_2": 4.1718
+    },
+    "p_gagnant_dans_selection": 0.9747,
+    "nb_attendu_dans_top5": 4.115,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.8677,
+      "5": 0.2477
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-12T10:12:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "NI DIEU NI MAITRE",
+        "cote": 1.5,
+        "p_gagne": 0.5869,
+        "p_top3": 0.8769,
+        "p_top5": 0.984,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "SVEN DI QUATTRO",
+        "cote": 5.6,
+        "p_gagne": 0.1407,
+        "p_top3": 0.5446,
+        "p_top5": 0.8769,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 8,
+        "cheval": "DEEJAY GARDE",
+        "cote": 5.6,
+        "p_gagne": 0.1407,
+        "p_top3": 0.5498,
+        "p_top5": 0.8753,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "SONIC NEWPORT",
+        "cote": 10.0,
+        "p_gagne": 0.075,
+        "p_top3": 0.4124,
+        "p_top5": 0.7787,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "SHIVA JABI",
+        "cote": 23.0,
+        "p_gagne": 0.0304,
+        "p_top3": 0.2692,
+        "p_top5": 0.6005,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-12:R2C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-12T11:21:21.027564+00:00"
+}
