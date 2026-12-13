@@ -1,0 +1,1371 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-maronas-r8c3",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "MARONAS",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T17:44:00+00:00",
+    "race_number": 3,
+    "name": "AH TOLOLO",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 7774.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T18:33:08.932553+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ur-sweet-men",
+        "name": "UR SWEET MEN",
+        "number": 1,
+        "odds_pdf": 12.0,
+        "odds_latest": 38.0,
+        "delta": 2.1666666666666665,
+        "implied_shift": 0.05701754385964912,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "ironico-vip",
+        "name": "IRONICO VIP",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "me-dijiste",
+        "name": "ME DIJISTE",
+        "number": 3,
+        "odds_pdf": 8.5,
+        "odds_latest": 5.5,
+        "delta": -0.35294117647058826,
+        "implied_shift": -0.06417112299465241,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "el-vale",
+        "name": "EL VALE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "iron-king",
+        "name": "IRON KING",
+        "number": 5,
+        "odds_pdf": 6.5,
+        "odds_latest": 8.1,
+        "delta": 0.2461538461538461,
+        "implied_shift": 0.030389363722697058,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "i-ask",
+        "name": "I ASK",
+        "number": 6,
+        "odds_pdf": 5.4,
+        "odds_latest": 4.3,
+        "delta": -0.20370370370370378,
+        "implied_shift": -0.04737295434969854,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "park-city",
+        "name": "PARK CITY",
+        "number": 7,
+        "odds_pdf": 8.3,
+        "odds_latest": 24.0,
+        "delta": 1.8915662650602407,
+        "implied_shift": 0.07881526104417669,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "roland-garros",
+        "name": "ROLAND GARROS",
+        "number": 8,
+        "odds_pdf": 9.9,
+        "odds_latest": 10.0,
+        "delta": 0.010101010101010065,
+        "implied_shift": 0.0010101010101010027,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bandido-ave",
+        "name": "BANDIDO AVE",
+        "number": 9,
+        "odds_pdf": 9.5,
+        "odds_latest": 14.0,
+        "delta": 0.47368421052631576,
+        "implied_shift": 0.03383458646616541,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "thor-do-iguassu",
+        "name": "THOR DO IGUASSU",
+        "number": 10,
+        "odds_pdf": 3.2,
+        "odds_latest": 2.5,
+        "delta": -0.21875000000000006,
+        "implied_shift": -0.08750000000000002,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [
+      "ironico-vip",
+      "el-vale"
+    ],
+    "warnings": [
+      "IRONICO VIP (ironico-vip) : aucune cote récente disponible",
+      "EL VALE (el-vale) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "me-dijiste",
+      "iron-king",
+      "i-ask",
+      "park-city",
+      "roland-garros",
+      "bandido-ave",
+      "thor-do-iguassu"
+    ],
+    "excluded": [
+      {
+        "horse_id": "ur-sweet-men",
+        "name": "UR SWEET MEN",
+        "number": 1,
+        "reason": "score de risque 4 ≥ seuil 3",
+        "risk_points": 4
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "iron-king",
+        "name": "IRON KING",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.666666666666668,
+          "forme": 5.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2945,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bandido-ave",
+        "name": "BANDIDO AVE",
+        "number": 9,
+        "dimensions": {
+          "historique": 7.481185803725662,
+          "forme": 4.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0611,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "thor-do-iguassu",
+        "name": "THOR DO IGUASSU",
+        "number": 10,
+        "dimensions": {
+          "historique": 4.654441830863862,
+          "forme": 6.305084745762712,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3807,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "i-ask",
+        "name": "I ASK",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.4617523685145235,
+          "forme": 6.222222222222221,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2364,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "roland-garros",
+        "name": "ROLAND GARROS",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.452677811547913,
+          "forme": 3.2238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.912,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "park-city",
+        "name": "PARK CITY",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.313723283050746,
+          "forme": 2.7627118644067794,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6313,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "me-dijiste",
+        "name": "ME DIJISTE",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.2908782329071595,
+          "forme": 2.6716417910447756,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.5784,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "iron-king",
+      "bandido-ave",
+      "thor-do-iguassu",
+      "i-ask",
+      "roland-garros",
+      "park-city",
+      "me-dijiste"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "me-dijiste": {
+          "horse_id": "me-dijiste",
+          "name": "ME DIJISTE",
+          "p_win": 0.06512,
+          "p_top3": 0.22866,
+          "p_top5": 0.49186,
+          "expected_position": 5.034,
+          "position_distribution": {
+            "1": 0.06512,
+            "2": 0.07468,
+            "3": 0.08886,
+            "4": 0.11182,
+            "5": 0.15138,
+            "6": 0.2082,
+            "7": 0.29994
+          }
+        },
+        "iron-king": {
+          "horse_id": "iron-king",
+          "name": "IRON KING",
+          "p_win": 0.25618,
+          "p_top3": 0.66958,
+          "p_top5": 0.92488,
+          "expected_position": 2.8691,
+          "position_distribution": {
+            "1": 0.25618,
+            "2": 0.22288,
+            "3": 0.19052,
+            "4": 0.15072,
+            "5": 0.10458,
+            "6": 0.05602,
+            "7": 0.0191
+          }
+        },
+        "i-ask": {
+          "horse_id": "i-ask",
+          "name": "I ASK",
+          "p_win": 0.14896,
+          "p_top3": 0.47542,
+          "p_top5": 0.8002,
+          "expected_position": 3.6931,
+          "position_distribution": {
+            "1": 0.14896,
+            "2": 0.1615,
+            "3": 0.16496,
+            "4": 0.16742,
+            "5": 0.15736,
+            "6": 0.12882,
+            "7": 0.07098
+          }
+        },
+        "park-city": {
+          "horse_id": "park-city",
+          "name": "PARK CITY",
+          "p_win": 0.06738,
+          "p_top3": 0.23628,
+          "p_top5": 0.50324,
+          "expected_position": 4.9823,
+          "position_distribution": {
+            "1": 0.06738,
+            "2": 0.07774,
+            "3": 0.09116,
+            "4": 0.11424,
+            "5": 0.15272,
+            "6": 0.21188,
+            "7": 0.28488
+          }
+        },
+        "roland-garros": {
+          "horse_id": "roland-garros",
+          "name": "ROLAND GARROS",
+          "p_win": 0.07484,
+          "p_top3": 0.26698,
+          "p_top5": 0.55542,
+          "expected_position": 4.7805,
+          "position_distribution": {
+            "1": 0.07484,
+            "2": 0.08722,
+            "3": 0.10492,
+            "4": 0.12952,
+            "5": 0.15892,
+            "6": 0.20826,
+            "7": 0.23632
+          }
+        },
+        "bandido-ave": {
+          "horse_id": "bandido-ave",
+          "name": "BANDIDO AVE",
+          "p_win": 0.22528,
+          "p_top3": 0.62578,
+          "p_top5": 0.90232,
+          "expected_position": 3.0537,
+          "position_distribution": {
+            "1": 0.22528,
+            "2": 0.21122,
+            "3": 0.18928,
+            "4": 0.15714,
+            "5": 0.1194,
+            "6": 0.0712,
+            "7": 0.02648
+          }
+        },
+        "thor-do-iguassu": {
+          "horse_id": "thor-do-iguassu",
+          "name": "THOR DO IGUASSU",
+          "p_win": 0.16224,
+          "p_top3": 0.4973,
+          "p_top5": 0.82208,
+          "expected_position": 3.5872,
+          "position_distribution": {
+            "1": 0.16224,
+            "2": 0.16476,
+            "3": 0.1703,
+            "4": 0.16914,
+            "5": 0.15564,
+            "6": 0.11562,
+            "7": 0.0623
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "iron-king",
+          "bandido-ave",
+          "thor-do-iguassu"
+        ],
+        "23": [
+          "iron-king",
+          "bandido-ave",
+          "thor-do-iguassu"
+        ],
+        "37": [
+          "iron-king",
+          "bandido-ave",
+          "thor-do-iguassu"
+        ],
+        "51": [
+          "iron-king",
+          "bandido-ave",
+          "thor-do-iguassu"
+        ],
+        "73": [
+          "iron-king",
+          "bandido-ave",
+          "thor-do-iguassu"
+        ]
+      },
+      "reference_top": [
+        "bandido-ave",
+        "iron-king",
+        "thor-do-iguassu"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "iron-king": 10.0,
+        "bandido-ave": 5.0,
+        "thor-do-iguassu": 0.0
+      },
+      "order": [
+        "iron-king",
+        "bandido-ave",
+        "thor-do-iguassu"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "iron-king": 6.0,
+        "bandido-ave": 5.0,
+        "thor-do-iguassu": 4.0,
+        "i-ask": 3.0,
+        "roland-garros": 2.0,
+        "park-city": 1.0,
+        "me-dijiste": 0.0
+      },
+      "order": [
+        "iron-king",
+        "bandido-ave",
+        "thor-do-iguassu",
+        "i-ask",
+        "roland-garros",
+        "park-city",
+        "me-dijiste"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "iron-king",
+        "bandido-ave",
+        "thor-do-iguassu",
+        "i-ask",
+        "roland-garros",
+        "park-city",
+        "me-dijiste"
+      ],
+      "copeland": {
+        "iron-king": 6.0,
+        "bandido-ave": 4.0,
+        "thor-do-iguassu": 2.0,
+        "i-ask": 0.0,
+        "roland-garros": -2.0,
+        "park-city": -4.0,
+        "me-dijiste": -6.0
+      },
+      "normalized": {
+        "iron-king": 1.0,
+        "bandido-ave": 0.8333,
+        "thor-do-iguassu": 0.6667,
+        "i-ask": 0.5,
+        "roland-garros": 0.3333,
+        "park-city": 0.1667,
+        "me-dijiste": 0.0
+      },
+      "mean_rank": {
+        "iron-king": 0.0,
+        "bandido-ave": 1.0,
+        "thor-do-iguassu": 2.0,
+        "i-ask": 3.0,
+        "roland-garros": 4.0,
+        "park-city": 5.0,
+        "me-dijiste": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ur-sweet-men",
+        "name": "UR SWEET MEN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "me-dijiste",
+        "name": "ME DIJISTE",
+        "number": 3,
+        "signals": [
+          "cote fondue de -35% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iron-king",
+        "name": "IRON KING",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "i-ask",
+        "name": "I ASK",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "park-city",
+        "name": "PARK CITY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "roland-garros",
+        "name": "ROLAND GARROS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bandido-ave",
+        "name": "BANDIDO AVE",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "thor-do-iguassu",
+        "name": "THOR DO IGUASSU",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "me-dijiste",
+      "iron-king",
+      "bandido-ave"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "2 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "thor-do-iguassu",
+          "me-dijiste",
+          "iron-king",
+          "bandido-ave",
+          "park-city",
+          "roland-garros",
+          "i-ask",
+          "ur-sweet-men"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:30:44.107588+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ur-sweet-men": 0.022354,
+      "me-dijiste": 0.154444,
+      "iron-king": 0.104869,
+      "i-ask": 0.197545,
+      "park-city": 0.035393,
+      "roland-garros": 0.084944,
+      "bandido-ave": 0.060674,
+      "thor-do-iguassu": 0.339777
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "iron-king",
+      "bandido-ave",
+      "thor-do-iguassu",
+      "i-ask",
+      "roland-garros"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.85,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.1671,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · UR SWEET MEN : aptitude",
+      "n°3 · ME DIJISTE : aptitude",
+      "n°5 · IRON KING : aptitude",
+      "n°6 · I ASK : aptitude",
+      "n°7 · PARK CITY : aptitude",
+      "n°8 · ROLAND GARROS : aptitude",
+      "n°9 · BANDIDO AVE : aptitude",
+      "n°10 · THOR DO IGUASSU : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.23 (saturé à 2.0) → 1.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-13T17:44:00+00:00",
+    "betting_close": "2026-12-13T17:34:00+00:00",
+    "race_started": true,
+    "now": "2026-12-13T18:33:08.960627+00:00",
+    "minutes_late": 59.15,
+    "minutes_to_close": -59.15,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T17:44:00+00:00",
+      "start_paris": "2026-12-13T18:44:00+01:00",
+      "close_lonab": "2026-12-13T17:34:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "thor-do-iguassu",
+          "number": 10,
+          "name": "THOR DO IGUASSU",
+          "odds": 2.5,
+          "p_win": 0.36029576716267314,
+          "p_top3": 0.68145,
+          "p_top5": 0.88975,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "i-ask",
+          "number": 6,
+          "name": "I ASK",
+          "odds": 4.3,
+          "p_win": 0.20011316690553377,
+          "p_top3": 0.522,
+          "p_top5": 0.7939,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "thor-do-iguassu",
+          "number": 10,
+          "name": "THOR DO IGUASSU",
+          "odds": 2.5,
+          "p_win": 0.36029576716267314,
+          "p_top3": 0.68145,
+          "p_top5": 0.88975,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "i-ask",
+          "number": 6,
+          "name": "I ASK",
+          "odds": 4.3,
+          "p_win": 0.20011316690553377,
+          "p_top3": 0.522,
+          "p_top5": 0.7939,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "thor-do-iguassu",
+        "number": 10,
+        "name": "THOR DO IGUASSU",
+        "odds": 2.5,
+        "p_win": 0.36029576716267314,
+        "p_top3": 0.68145,
+        "p_top5": 0.88975,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "i-ask",
+        "number": 6,
+        "name": "I ASK",
+        "odds": 4.3,
+        "p_win": 0.20011316690553377,
+        "p_top3": 0.522,
+        "p_top5": 0.7939,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "me-dijiste",
+        "number": 3,
+        "name": "ME DIJISTE",
+        "odds": 5.5,
+        "p_win": 0.15323933094308928,
+        "p_top3": 0.46085,
+        "p_top5": 0.74505,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "iron-king",
+        "number": 5,
+        "name": "IRON KING",
+        "odds": 8.1,
+        "p_win": 0.10071060511048717,
+        "p_top3": 0.37315,
+        "p_top5": 0.6636,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "roland-garros",
+        "number": 8,
+        "name": "ROLAND GARROS",
+        "odds": 10.0,
+        "p_win": 0.0801392938593867,
+        "p_top3": 0.33145,
+        "p_top5": 0.611,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "thor-do-iguassu",
+            "number": 10,
+            "name": "THOR DO IGUASSU",
+            "odds": 2.5,
+            "p_win": 0.36029576716267314,
+            "p_top3": 0.68145,
+            "p_top5": 0.88975,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "i-ask",
+            "number": 6,
+            "name": "I ASK",
+            "odds": 4.3,
+            "p_win": 0.20011316690553377,
+            "p_top3": 0.522,
+            "p_top5": 0.7939,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "thor-do-iguassu",
+            "number": 10,
+            "name": "THOR DO IGUASSU",
+            "odds": 2.5,
+            "p_win": 0.36029576716267314,
+            "p_top3": 0.68145,
+            "p_top5": 0.88975,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "i-ask",
+            "number": 6,
+            "name": "I ASK",
+            "odds": 4.3,
+            "p_win": 0.20011316690553377,
+            "p_top3": 0.522,
+            "p_top5": 0.7939,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "IRON KING",
+      "horse_id": "iron-king"
+    },
+    {
+      "rang": 2,
+      "numero": 9,
+      "cheval": "BANDIDO AVE",
+      "horse_id": "bandido-ave"
+    },
+    {
+      "rang": 3,
+      "numero": 10,
+      "cheval": "THOR DO IGUASSU",
+      "horse_id": "thor-do-iguassu"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "I ASK",
+      "horse_id": "i-ask"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "ROLAND GARROS",
+      "horse_id": "roland-garros"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "PARK CITY",
+      "horse_id": "park-city"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "ME DIJISTE",
+      "horse_id": "me-dijiste"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "IRON KING",
+      "score": 6.2945
+    },
+    {
+      "numero": 9,
+      "cheval": "BANDIDO AVE",
+      "score": 6.0611
+    },
+    {
+      "numero": 10,
+      "cheval": "THOR DO IGUASSU",
+      "score": 5.3807
+    },
+    {
+      "numero": 6,
+      "cheval": "I ASK",
+      "score": 5.2364
+    },
+    {
+      "numero": 8,
+      "cheval": "ROLAND GARROS",
+      "score": 3.912
+    },
+    {
+      "numero": 7,
+      "cheval": "PARK CITY",
+      "score": 3.6313
+    },
+    {
+      "numero": 3,
+      "cheval": "ME DIJISTE",
+      "score": 3.5784
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.666,
+      "entropie_norm": 0.8435,
+      "p_favori": 0.3603,
+      "ratio_1_2": 1.8005
+    },
+    "p_gagnant_dans_selection": 0.8972,
+    "nb_attendu_dans_top5": 3.703,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.969,
+      "4": 0.6322,
+      "5": 0.1021
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T17:48:00+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 10,
+        "cheval": "THOR DO IGUASSU",
+        "cote": 2.5,
+        "p_gagne": 0.3603,
+        "p_top3": 0.6815,
+        "p_top5": 0.8898,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "I ASK",
+        "cote": 4.3,
+        "p_gagne": 0.2001,
+        "p_top3": 0.522,
+        "p_top5": 0.7939,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "ME DIJISTE",
+        "cote": 5.5,
+        "p_gagne": 0.1532,
+        "p_top3": 0.4608,
+        "p_top5": 0.745,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 5,
+        "cheval": "IRON KING",
+        "cote": 8.1,
+        "p_gagne": 0.1007,
+        "p_top3": 0.3731,
+        "p_top5": 0.6636,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "ROLAND GARROS",
+        "cote": 10.0,
+        "p_gagne": 0.0801,
+        "p_top3": 0.3315,
+        "p_top5": 0.611,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R8C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-13T18:33:08.971055+00:00"
+}
