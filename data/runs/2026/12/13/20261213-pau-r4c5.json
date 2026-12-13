@@ -1,0 +1,1298 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-pau-r4c5",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PAU",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T12:40:00+00:00",
+    "race_number": 5,
+    "name": "PRIX COMTE DE SAINT-CRICQ",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 60000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T11:33:46.957867+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "gallipoli",
+        "name": "GALLIPOLI",
+        "number": 1,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vision-du-rheu",
+        "name": "VISION DU RHEU",
+        "number": 2,
+        "odds_pdf": 3.6,
+        "odds_latest": 3.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ital-conti",
+        "name": "ITAL CONTI",
+        "number": 3,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "libeccio",
+        "name": "LIBECCIO",
+        "number": 4,
+        "odds_pdf": 6.1,
+        "odds_latest": 6.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lord-raffles",
+        "name": "LORD RAFFLES",
+        "number": 5,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "never-risk",
+        "name": "NEVER RISK",
+        "number": 6,
+        "odds_pdf": 7.0,
+        "odds_latest": 7.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kermillis",
+        "name": "KERMILLIS",
+        "number": 7,
+        "odds_pdf": 16.0,
+        "odds_latest": 16.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lyre-d-oudairies",
+        "name": "LYRE D'OUDAIRIES",
+        "number": 8,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "gallipoli",
+      "vision-du-rheu",
+      "ital-conti",
+      "libeccio",
+      "lord-raffles",
+      "never-risk",
+      "kermillis",
+      "lyre-d-oudairies"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "vision-du-rheu",
+        "name": "VISION DU RHEU",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.06306275814158,
+          "forme": 6.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8621,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ital-conti",
+        "name": "ITAL CONTI",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.660946821828468,
+          "forme": 4.552238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.5224,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lyre-d-oudairies",
+        "name": "LYRE D'OUDAIRIES",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.333815887586194,
+          "forme": 6.26865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4693,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lord-raffles",
+        "name": "LORD RAFFLES",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.04272826066379,
+          "forme": 5.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4067,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kermillis",
+        "name": "KERMILLIS",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.005011387812154,
+          "forme": 5.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.0407,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "libeccio",
+        "name": "LIBECCIO",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.5998244686075624,
+          "forme": 5.9179104477611935,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.3144,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gallipoli",
+        "name": "GALLIPOLI",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.702702702702703,
+          "forme": 4.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.1715,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "never-risk",
+        "name": "NEVER RISK",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.460794436959824,
+          "forme": 2.1492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.656,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "vision-du-rheu",
+      "ital-conti",
+      "lyre-d-oudairies",
+      "lord-raffles",
+      "kermillis",
+      "libeccio",
+      "gallipoli",
+      "never-risk"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "gallipoli": {
+          "horse_id": "gallipoli",
+          "name": "GALLIPOLI",
+          "p_win": 0.0827,
+          "p_top3": 0.26756,
+          "p_top5": 0.49824,
+          "expected_position": 5.12,
+          "position_distribution": {
+            "1": 0.0827,
+            "2": 0.08818,
+            "3": 0.09668,
+            "4": 0.10622,
+            "5": 0.12446,
+            "6": 0.1506,
+            "7": 0.18912,
+            "8": 0.16204
+          }
+        },
+        "vision-du-rheu": {
+          "horse_id": "vision-du-rheu",
+          "name": "VISION DU RHEU",
+          "p_win": 0.1893,
+          "p_top3": 0.53436,
+          "p_top5": 0.80526,
+          "expected_position": 3.5469,
+          "position_distribution": {
+            "1": 0.1893,
+            "2": 0.17844,
+            "3": 0.16662,
+            "4": 0.14542,
+            "5": 0.12548,
+            "6": 0.09856,
+            "7": 0.06902,
+            "8": 0.02716
+          }
+        },
+        "ital-conti": {
+          "horse_id": "ital-conti",
+          "name": "ITAL CONTI",
+          "p_win": 0.16208,
+          "p_top3": 0.47066,
+          "p_top5": 0.75096,
+          "expected_position": 3.852,
+          "position_distribution": {
+            "1": 0.16208,
+            "2": 0.1571,
+            "3": 0.15148,
+            "4": 0.14584,
+            "5": 0.13446,
+            "6": 0.11822,
+            "7": 0.09026,
+            "8": 0.04056
+          }
+        },
+        "libeccio": {
+          "horse_id": "libeccio",
+          "name": "LIBECCIO",
+          "p_win": 0.0892,
+          "p_top3": 0.28914,
+          "p_top5": 0.53236,
+          "expected_position": 4.9611,
+          "position_distribution": {
+            "1": 0.0892,
+            "2": 0.09636,
+            "3": 0.10358,
+            "4": 0.11376,
+            "5": 0.12946,
+            "6": 0.1491,
+            "7": 0.17684,
+            "8": 0.1417
+          }
+        },
+        "lord-raffles": {
+          "horse_id": "lord-raffles",
+          "name": "LORD RAFFLES",
+          "p_win": 0.1512,
+          "p_top3": 0.45324,
+          "p_top5": 0.7335,
+          "expected_position": 3.9494,
+          "position_distribution": {
+            "1": 0.1512,
+            "2": 0.15278,
+            "3": 0.14926,
+            "4": 0.14342,
+            "5": 0.13684,
+            "6": 0.12426,
+            "7": 0.09652,
+            "8": 0.04572
+          }
+        },
+        "never-risk": {
+          "horse_id": "never-risk",
+          "name": "NEVER RISK",
+          "p_win": 0.03874,
+          "p_top3": 0.1307,
+          "p_top5": 0.26758,
+          "expected_position": 6.3908,
+          "position_distribution": {
+            "1": 0.03874,
+            "2": 0.0421,
+            "3": 0.04986,
+            "4": 0.0613,
+            "5": 0.07558,
+            "6": 0.09978,
+            "7": 0.16464,
+            "8": 0.468
+          }
+        },
+        "kermillis": {
+          "horse_id": "kermillis",
+          "name": "KERMILLIS",
+          "p_win": 0.12532,
+          "p_top3": 0.38852,
+          "p_top5": 0.6671,
+          "expected_position": 4.3002,
+          "position_distribution": {
+            "1": 0.12532,
+            "2": 0.12986,
+            "3": 0.13334,
+            "4": 0.1394,
+            "5": 0.13918,
+            "6": 0.13924,
+            "7": 0.12312,
+            "8": 0.07054
+          }
+        },
+        "lyre-d-oudairies": {
+          "horse_id": "lyre-d-oudairies",
+          "name": "LYRE D'OUDAIRIES",
+          "p_win": 0.16146,
+          "p_top3": 0.46582,
+          "p_top5": 0.745,
+          "expected_position": 3.8797,
+          "position_distribution": {
+            "1": 0.16146,
+            "2": 0.15518,
+            "3": 0.14918,
+            "4": 0.14464,
+            "5": 0.13454,
+            "6": 0.12024,
+            "7": 0.09048,
+            "8": 0.04428
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "vision-du-rheu",
+          "ital-conti",
+          "lyre-d-oudairies"
+        ],
+        "23": [
+          "vision-du-rheu",
+          "ital-conti",
+          "lyre-d-oudairies"
+        ],
+        "37": [
+          "vision-du-rheu",
+          "ital-conti",
+          "lyre-d-oudairies"
+        ],
+        "51": [
+          "vision-du-rheu",
+          "ital-conti",
+          "lyre-d-oudairies"
+        ],
+        "73": [
+          "vision-du-rheu",
+          "ital-conti",
+          "lyre-d-oudairies"
+        ]
+      },
+      "reference_top": [
+        "ital-conti",
+        "lyre-d-oudairies",
+        "vision-du-rheu"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "vision-du-rheu": 10.0,
+        "ital-conti": 5.0,
+        "lyre-d-oudairies": 0.0
+      },
+      "order": [
+        "vision-du-rheu",
+        "ital-conti",
+        "lyre-d-oudairies"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "vision-du-rheu": 7.0,
+        "ital-conti": 6.0,
+        "lyre-d-oudairies": 5.0,
+        "lord-raffles": 4.0,
+        "kermillis": 3.0,
+        "libeccio": 2.0,
+        "gallipoli": 1.0,
+        "never-risk": 0.0
+      },
+      "order": [
+        "vision-du-rheu",
+        "ital-conti",
+        "lyre-d-oudairies",
+        "lord-raffles",
+        "kermillis",
+        "libeccio",
+        "gallipoli",
+        "never-risk"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "vision-du-rheu",
+        "ital-conti",
+        "lyre-d-oudairies",
+        "lord-raffles",
+        "kermillis",
+        "libeccio",
+        "gallipoli",
+        "never-risk"
+      ],
+      "copeland": {
+        "vision-du-rheu": 7.0,
+        "ital-conti": 5.0,
+        "lyre-d-oudairies": 3.0,
+        "lord-raffles": 1.0,
+        "kermillis": -1.0,
+        "libeccio": -3.0,
+        "gallipoli": -5.0,
+        "never-risk": -7.0
+      },
+      "normalized": {
+        "vision-du-rheu": 1.0,
+        "ital-conti": 0.8571,
+        "lyre-d-oudairies": 0.7143,
+        "lord-raffles": 0.5714,
+        "kermillis": 0.4286,
+        "libeccio": 0.2857,
+        "gallipoli": 0.1429,
+        "never-risk": 0.0
+      },
+      "mean_rank": {
+        "vision-du-rheu": 0.0,
+        "ital-conti": 1.0,
+        "lyre-d-oudairies": 2.0,
+        "lord-raffles": 3.0,
+        "kermillis": 4.0,
+        "libeccio": 5.0,
+        "gallipoli": 6.0,
+        "never-risk": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "gallipoli",
+        "name": "GALLIPOLI",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vision-du-rheu",
+        "name": "VISION DU RHEU",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ital-conti",
+        "name": "ITAL CONTI",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "libeccio",
+        "name": "LIBECCIO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lord-raffles",
+        "name": "LORD RAFFLES",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "never-risk",
+        "name": "NEVER RISK",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kermillis",
+        "name": "KERMILLIS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lyre-d-oudairies",
+        "name": "LYRE D'OUDAIRIES",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "ital-conti",
+      "lyre-d-oudairies"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [
+          "libeccio"
+        ],
+        "coverage": 0.125,
+        "usable": false,
+        "note": "couverture insuffisante (12%)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lord-raffles",
+          "ital-conti",
+          "vision-du-rheu",
+          "gallipoli",
+          "libeccio",
+          "never-risk",
+          "kermillis",
+          "lyre-d-oudairies"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:31:21.595352+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "gallipoli": 0.144008,
+      "vision-du-rheu": 0.236013,
+      "ital-conti": 0.084965,
+      "libeccio": 0.139286,
+      "lord-raffles": 0.144008,
+      "never-risk": 0.121378,
+      "kermillis": 0.053103,
+      "lyre-d-oudairies": 0.07724
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "vision-du-rheu",
+      "ital-conti",
+      "lyre-d-oudairies",
+      "lord-raffles",
+      "kermillis"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.6983,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · GALLIPOLI : aptitude",
+      "n°2 · VISION DU RHEU : aptitude",
+      "n°3 · ITAL CONTI : aptitude",
+      "n°4 · LIBECCIO : aptitude",
+      "n°5 · LORD RAFFLES : aptitude",
+      "n°6 · NEVER RISK : aptitude",
+      "n°7 · KERMILLIS : aptitude",
+      "n°8 · LYRE D'OUDAIRIES : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.34 (saturé à 2.0) → 1.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-13T12:40:00+00:00",
+    "betting_close": "2026-12-13T12:30:00+00:00",
+    "race_started": false,
+    "now": "2026-12-13T11:33:46.985955+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 56.22,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T12:40:00+00:00",
+      "start_paris": "2026-12-13T13:40:00+01:00",
+      "close_lonab": "2026-12-13T12:30:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "vision-du-rheu",
+        "number": 2,
+        "name": "VISION DU RHEU",
+        "odds": 3.6,
+        "p_win": 0.2470427988089882,
+        "p_top3": 0.5437,
+        "p_top5": 0.7902,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "gallipoli",
+        "number": 1,
+        "name": "GALLIPOLI",
+        "odds": 5.9,
+        "p_win": 0.14458930302712147,
+        "p_top3": 0.41965,
+        "p_top5": 0.68165,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "lord-raffles",
+        "number": 5,
+        "name": "LORD RAFFLES",
+        "odds": 5.9,
+        "p_win": 0.14458930302712147,
+        "p_top3": 0.4168,
+        "p_top5": 0.674,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "libeccio",
+        "number": 4,
+        "name": "LIBECCIO",
+        "odds": 6.1,
+        "p_win": 0.13945621070014075,
+        "p_top3": 0.4086,
+        "p_top5": 0.6708,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "never-risk",
+        "number": 6,
+        "name": "NEVER RISK",
+        "odds": 7.0,
+        "p_win": 0.12012439011147273,
+        "p_top3": 0.376,
+        "p_top5": 0.63925,
+        "system_rank": 8
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "VISION DU RHEU",
+      "horse_id": "vision-du-rheu"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "ITAL CONTI",
+      "horse_id": "ital-conti"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "LYRE D'OUDAIRIES",
+      "horse_id": "lyre-d-oudairies"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "LORD RAFFLES",
+      "horse_id": "lord-raffles"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "KERMILLIS",
+      "horse_id": "kermillis"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "LIBECCIO",
+      "horse_id": "libeccio"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "GALLIPOLI",
+      "horse_id": "gallipoli"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "NEVER RISK",
+      "horse_id": "never-risk"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "VISION DU RHEU",
+      "score": 7.8621
+    },
+    {
+      "numero": 3,
+      "cheval": "ITAL CONTI",
+      "score": 7.5224
+    },
+    {
+      "numero": 8,
+      "cheval": "LYRE D'OUDAIRIES",
+      "score": 7.4693
+    },
+    {
+      "numero": 5,
+      "cheval": "LORD RAFFLES",
+      "score": 7.4067
+    },
+    {
+      "numero": 7,
+      "cheval": "KERMILLIS",
+      "score": 7.0407
+    },
+    {
+      "numero": 4,
+      "cheval": "LIBECCIO",
+      "score": 6.3144
+    },
+    {
+      "numero": 1,
+      "cheval": "GALLIPOLI",
+      "score": 6.1715
+    },
+    {
+      "numero": 6,
+      "cheval": "NEVER RISK",
+      "score": 4.656
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.614,
+      "entropie_norm": 0.9513,
+      "p_favori": 0.247,
+      "ratio_1_2": 1.7086
+    },
+    "p_gagnant_dans_selection": 0.7964,
+    "nb_attendu_dans_top5": 3.456,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9238,
+      "4": 0.4788,
+      "5": 0.0533
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T11:30:03+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "92 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "VISION DU RHEU",
+        "cote": 3.6,
+        "p_gagne": 0.247,
+        "p_top3": 0.5437,
+        "p_top5": 0.7902,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "GALLIPOLI",
+        "cote": 5.9,
+        "p_gagne": 0.1446,
+        "p_top3": 0.4197,
+        "p_top5": 0.6816,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 5,
+        "cheval": "LORD RAFFLES",
+        "cote": 5.9,
+        "p_gagne": 0.1446,
+        "p_top3": 0.4168,
+        "p_top5": 0.674,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "LIBECCIO",
+        "cote": 6.1,
+        "p_gagne": 0.1395,
+        "p_top3": 0.4086,
+        "p_top5": 0.6708,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 6,
+        "cheval": "NEVER RISK",
+        "cote": 7.0,
+        "p_gagne": 0.1201,
+        "p_top3": 0.376,
+        "p_top5": 0.6392,
+        "rang_systeme": 8
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R4C5",
+  "stored_at": "2026-12-13T11:33:46.993008+00:00"
+}
