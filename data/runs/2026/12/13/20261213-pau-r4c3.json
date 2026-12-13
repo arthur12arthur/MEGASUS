@@ -1,0 +1,1426 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-pau-r4c3",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PAU",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T11:31:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE LASTOURS",
+    "distance_m": 3900,
+    "terrain": null,
+    "prize": 45000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T11:01:01.319875+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "gemma-dodville",
+        "name": "GEMMA DODVILLE",
+        "number": 1,
+        "odds_pdf": 2.8,
+        "odds_latest": 2.7,
+        "delta": -0.03571428571428559,
+        "implied_shift": -0.013227513227513199,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mec-de-la-barriere",
+        "name": "MEC DE LA BARRIERE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "dimorphos",
+        "name": "DIMORPHOS",
+        "number": 3,
+        "odds_pdf": 9.6,
+        "odds_latest": 8.2,
+        "delta": -0.14583333333333337,
+        "implied_shift": -0.017784552845528462,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "magnifica",
+        "name": "MAGNIFICA",
+        "number": 4,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mentalo-de-grez",
+        "name": "MENTALO DE GREZ",
+        "number": 5,
+        "odds_pdf": 8.2,
+        "odds_latest": 7.9,
+        "delta": -0.03658536585365841,
+        "implied_shift": -0.004631058968817506,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maverick-sivola",
+        "name": "MAVERICK SIVOLA",
+        "number": 6,
+        "odds_pdf": 5.2,
+        "odds_latest": 5.9,
+        "delta": 0.13461538461538464,
+        "implied_shift": 0.022816166883963485,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "musistar",
+        "name": "MUSISTAR",
+        "number": 7,
+        "odds_pdf": 5.5,
+        "odds_latest": 5.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "major-du-large",
+        "name": "MAJOR DU LARGE",
+        "number": 8,
+        "odds_pdf": 17.0,
+        "odds_latest": 16.0,
+        "delta": -0.058823529411764705,
+        "implied_shift": -0.003676470588235295,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "scilla",
+        "name": "SCILLA",
+        "number": 9,
+        "odds_pdf": 14.0,
+        "odds_latest": 18.0,
+        "delta": 0.2857142857142857,
+        "implied_shift": 0.015873015873015872,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "mec-de-la-barriere"
+    ],
+    "warnings": [
+      "MEC DE LA BARRIERE (mec-de-la-barriere) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "gemma-dodville",
+      "dimorphos",
+      "magnifica",
+      "mentalo-de-grez",
+      "maverick-sivola",
+      "musistar",
+      "major-du-large",
+      "scilla"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "mentalo-de-grez",
+        "name": "MENTALO DE GREZ",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.76179840420029,
+          "forme": 8.54237288135593,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.6699,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gemma-dodville",
+        "name": "GEMMA DODVILLE",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.333333333333334,
+          "forme": 7.656716417910447,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.0501,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "musistar",
+        "name": "MUSISTAR",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.8019931972206,
+          "forme": 6.6940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.3382,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "major-du-large",
+        "name": "MAJOR DU LARGE",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.345032825827657,
+          "forme": 3.8805970149253732,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.4762,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maverick-sivola",
+        "name": "MAVERICK SIVOLA",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.056950419842394,
+          "forme": 3.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.7086,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "scilla",
+        "name": "SCILLA",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.926898249512998,
+          "forme": 3.5970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.533,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "magnifica",
+        "name": "MAGNIFICA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.567849769102281,
+          "forme": 3.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.318,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dimorphos",
+        "name": "DIMORPHOS",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.4717353308517644,
+          "forme": 6.408163265306122,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2823,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "mentalo-de-grez",
+      "gemma-dodville",
+      "musistar",
+      "major-du-large",
+      "maverick-sivola",
+      "scilla",
+      "magnifica",
+      "dimorphos"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "gemma-dodville": {
+          "horse_id": "gemma-dodville",
+          "name": "GEMMA DODVILLE",
+          "p_win": 0.21604,
+          "p_top3": 0.609,
+          "p_top5": 0.87942,
+          "expected_position": 3.1675,
+          "position_distribution": {
+            "1": 0.21604,
+            "2": 0.20694,
+            "3": 0.18602,
+            "4": 0.15464,
+            "5": 0.11578,
+            "6": 0.07308,
+            "7": 0.03638,
+            "8": 0.01112
+          }
+        },
+        "dimorphos": {
+          "horse_id": "dimorphos",
+          "name": "DIMORPHOS",
+          "p_win": 0.05236,
+          "p_top3": 0.19152,
+          "p_top5": 0.40834,
+          "expected_position": 5.6346,
+          "position_distribution": {
+            "1": 0.05236,
+            "2": 0.06456,
+            "3": 0.0746,
+            "4": 0.0949,
+            "5": 0.12192,
+            "6": 0.1522,
+            "7": 0.18872,
+            "8": 0.25074
+          }
+        },
+        "magnifica": {
+          "horse_id": "magnifica",
+          "name": "MAGNIFICA",
+          "p_win": 0.05454,
+          "p_top3": 0.19816,
+          "p_top5": 0.41532,
+          "expected_position": 5.5929,
+          "position_distribution": {
+            "1": 0.05454,
+            "2": 0.06476,
+            "3": 0.07886,
+            "4": 0.09672,
+            "5": 0.12044,
+            "6": 0.15168,
+            "7": 0.19092,
+            "8": 0.24208
+          }
+        },
+        "mentalo-de-grez": {
+          "horse_id": "mentalo-de-grez",
+          "name": "MENTALO DE GREZ",
+          "p_win": 0.30052,
+          "p_top3": 0.72558,
+          "p_top5": 0.9359,
+          "expected_position": 2.6659,
+          "position_distribution": {
+            "1": 0.30052,
+            "2": 0.24072,
+            "3": 0.18434,
+            "4": 0.13036,
+            "5": 0.07996,
+            "6": 0.04284,
+            "7": 0.01742,
+            "8": 0.00384
+          }
+        },
+        "maverick-sivola": {
+          "horse_id": "maverick-sivola",
+          "name": "MAVERICK SIVOLA",
+          "p_win": 0.06618,
+          "p_top3": 0.23642,
+          "p_top5": 0.48586,
+          "expected_position": 5.2478,
+          "position_distribution": {
+            "1": 0.06618,
+            "2": 0.07636,
+            "3": 0.09388,
+            "4": 0.11348,
+            "5": 0.13596,
+            "6": 0.1615,
+            "7": 0.17656,
+            "8": 0.17608
+          }
+        },
+        "musistar": {
+          "horse_id": "musistar",
+          "name": "MUSISTAR",
+          "p_win": 0.15012,
+          "p_top3": 0.48018,
+          "p_top5": 0.78524,
+          "expected_position": 3.7629,
+          "position_distribution": {
+            "1": 0.15012,
+            "2": 0.1632,
+            "3": 0.16686,
+            "4": 0.16206,
+            "5": 0.143,
+            "6": 0.11202,
+            "7": 0.07152,
+            "8": 0.03122
+          }
+        },
+        "major-du-large": {
+          "horse_id": "major-du-large",
+          "name": "MAJOR DU LARGE",
+          "p_win": 0.09762,
+          "p_top3": 0.33592,
+          "p_top5": 0.63334,
+          "expected_position": 4.544,
+          "position_distribution": {
+            "1": 0.09762,
+            "2": 0.11006,
+            "3": 0.12824,
+            "4": 0.14444,
+            "5": 0.15298,
+            "6": 0.1521,
+            "7": 0.13018,
+            "8": 0.08438
+          }
+        },
+        "scilla": {
+          "horse_id": "scilla",
+          "name": "SCILLA",
+          "p_win": 0.06262,
+          "p_top3": 0.22322,
+          "p_top5": 0.45658,
+          "expected_position": 5.3843,
+          "position_distribution": {
+            "1": 0.06262,
+            "2": 0.0734,
+            "3": 0.0872,
+            "4": 0.1034,
+            "5": 0.12996,
+            "6": 0.15458,
+            "7": 0.1883,
+            "8": 0.20054
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "mentalo-de-grez",
+          "gemma-dodville",
+          "musistar"
+        ],
+        "23": [
+          "mentalo-de-grez",
+          "gemma-dodville",
+          "musistar"
+        ],
+        "37": [
+          "mentalo-de-grez",
+          "gemma-dodville",
+          "musistar"
+        ],
+        "51": [
+          "mentalo-de-grez",
+          "gemma-dodville",
+          "musistar"
+        ],
+        "73": [
+          "mentalo-de-grez",
+          "gemma-dodville",
+          "musistar"
+        ]
+      },
+      "reference_top": [
+        "gemma-dodville",
+        "mentalo-de-grez",
+        "musistar"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "mentalo-de-grez": 10.0,
+        "gemma-dodville": 5.0,
+        "musistar": 0.0
+      },
+      "order": [
+        "mentalo-de-grez",
+        "gemma-dodville",
+        "musistar"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "mentalo-de-grez": 7.0,
+        "gemma-dodville": 6.0,
+        "musistar": 5.0,
+        "major-du-large": 4.0,
+        "maverick-sivola": 3.0,
+        "scilla": 2.0,
+        "magnifica": 1.0,
+        "dimorphos": 0.0
+      },
+      "order": [
+        "mentalo-de-grez",
+        "gemma-dodville",
+        "musistar",
+        "major-du-large",
+        "maverick-sivola",
+        "scilla",
+        "magnifica",
+        "dimorphos"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "mentalo-de-grez",
+        "gemma-dodville",
+        "musistar",
+        "major-du-large",
+        "maverick-sivola",
+        "scilla",
+        "magnifica",
+        "dimorphos"
+      ],
+      "copeland": {
+        "mentalo-de-grez": 7.0,
+        "gemma-dodville": 5.0,
+        "musistar": 3.0,
+        "major-du-large": 1.0,
+        "maverick-sivola": -1.0,
+        "scilla": -3.0,
+        "magnifica": -5.0,
+        "dimorphos": -7.0
+      },
+      "normalized": {
+        "mentalo-de-grez": 1.0,
+        "gemma-dodville": 0.8571,
+        "musistar": 0.7143,
+        "major-du-large": 0.5714,
+        "maverick-sivola": 0.4286,
+        "scilla": 0.2857,
+        "magnifica": 0.1429,
+        "dimorphos": 0.0
+      },
+      "mean_rank": {
+        "mentalo-de-grez": 0.0,
+        "gemma-dodville": 1.0,
+        "musistar": 2.0,
+        "major-du-large": 3.0,
+        "maverick-sivola": 4.0,
+        "scilla": 5.0,
+        "magnifica": 6.0,
+        "dimorphos": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "gemma-dodville",
+        "name": "GEMMA DODVILLE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dimorphos",
+        "name": "DIMORPHOS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "magnifica",
+        "name": "MAGNIFICA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mentalo-de-grez",
+        "name": "MENTALO DE GREZ",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maverick-sivola",
+        "name": "MAVERICK SIVOLA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "musistar",
+        "name": "MUSISTAR",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "major-du-large",
+        "name": "MAJOR DU LARGE",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "scilla",
+        "name": "SCILLA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "mentalo-de-grez",
+      "major-du-large"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "gemma-dodville",
+          "mentalo-de-grez",
+          "musistar",
+          "maverick-sivola",
+          "magnifica",
+          "dimorphos",
+          "major-du-large",
+          "scilla"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:53.860001+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "gemma-dodville": 0.314092,
+      "dimorphos": 0.103421,
+      "magnifica": 0.077095,
+      "mentalo-de-grez": 0.107348,
+      "maverick-sivola": 0.143737,
+      "musistar": 0.154191,
+      "major-du-large": 0.053003,
+      "scilla": 0.047114
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "mentalo-de-grez",
+      "gemma-dodville",
+      "musistar",
+      "major-du-large",
+      "maverick-sivola"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.0992,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · GEMMA DODVILLE : aptitude",
+      "n°3 · DIMORPHOS : aptitude",
+      "n°4 · MAGNIFICA : aptitude",
+      "n°5 · MENTALO DE GREZ : aptitude",
+      "n°6 · MAVERICK SIVOLA : aptitude",
+      "n°7 · MUSISTAR : aptitude",
+      "n°8 · MAJOR DU LARGE : aptitude",
+      "n°9 · SCILLA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.62 (saturé à 2.0) → 3.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-13T11:31:00+00:00",
+    "betting_close": "2026-12-13T11:21:00+00:00",
+    "race_started": false,
+    "now": "2026-12-13T11:01:01.346379+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 19.98,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T11:31:00+00:00",
+      "start_paris": "2026-12-13T12:31:00+01:00",
+      "close_lonab": "2026-12-13T11:21:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "gemma-dodville",
+          "number": 1,
+          "name": "GEMMA DODVILLE",
+          "odds": 2.7,
+          "p_win": 0.3340097041107951,
+          "p_top3": 0.6389,
+          "p_top5": 0.85675,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "musistar",
+          "number": 7,
+          "name": "MUSISTAR",
+          "odds": 5.5,
+          "p_win": 0.1544228452083536,
+          "p_top3": 0.4428,
+          "p_top5": 0.716,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "gemma-dodville",
+          "number": 1,
+          "name": "GEMMA DODVILLE",
+          "odds": 2.7,
+          "p_win": 0.3340097041107951,
+          "p_top3": 0.6389,
+          "p_top5": 0.85675,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "musistar",
+          "number": 7,
+          "name": "MUSISTAR",
+          "odds": 5.5,
+          "p_win": 0.1544228452083536,
+          "p_top3": 0.4428,
+          "p_top5": 0.716,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "gemma-dodville",
+        "number": 1,
+        "name": "GEMMA DODVILLE",
+        "odds": 2.7,
+        "p_win": 0.3340097041107951,
+        "p_top3": 0.6389,
+        "p_top5": 0.85675,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "musistar",
+        "number": 7,
+        "name": "MUSISTAR",
+        "odds": 5.5,
+        "p_win": 0.1544228452083536,
+        "p_top3": 0.4428,
+        "p_top5": 0.716,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "maverick-sivola",
+        "number": 6,
+        "name": "MAVERICK SIVOLA",
+        "odds": 5.9,
+        "p_win": 0.1431040674746352,
+        "p_top3": 0.42915,
+        "p_top5": 0.69485,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "mentalo-de-grez",
+        "number": 5,
+        "name": "MENTALO DE GREZ",
+        "odds": 7.9,
+        "p_win": 0.10427729554284024,
+        "p_top3": 0.3644,
+        "p_top5": 0.62985,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "dimorphos",
+        "number": 3,
+        "name": "DIMORPHOS",
+        "odds": 8.2,
+        "p_win": 0.10014711759094092,
+        "p_top3": 0.352,
+        "p_top5": 0.62255,
+        "system_rank": 8
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "gemma-dodville",
+            "number": 1,
+            "name": "GEMMA DODVILLE",
+            "odds": 2.7,
+            "p_win": 0.3340097041107951,
+            "p_top3": 0.6389,
+            "p_top5": 0.85675,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "musistar",
+            "number": 7,
+            "name": "MUSISTAR",
+            "odds": 5.5,
+            "p_win": 0.1544228452083536,
+            "p_top3": 0.4428,
+            "p_top5": 0.716,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "gemma-dodville",
+            "number": 1,
+            "name": "GEMMA DODVILLE",
+            "odds": 2.7,
+            "p_win": 0.3340097041107951,
+            "p_top3": 0.6389,
+            "p_top5": 0.85675,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "musistar",
+            "number": 7,
+            "name": "MUSISTAR",
+            "odds": 5.5,
+            "p_win": 0.1544228452083536,
+            "p_top3": 0.4428,
+            "p_top5": 0.716,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "MENTALO DE GREZ",
+      "horse_id": "mentalo-de-grez"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "GEMMA DODVILLE",
+      "horse_id": "gemma-dodville"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "MUSISTAR",
+      "horse_id": "musistar"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "MAJOR DU LARGE",
+      "horse_id": "major-du-large"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "MAVERICK SIVOLA",
+      "horse_id": "maverick-sivola"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "SCILLA",
+      "horse_id": "scilla"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "MAGNIFICA",
+      "horse_id": "magnifica"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "DIMORPHOS",
+      "horse_id": "dimorphos"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "MENTALO DE GREZ",
+      "score": 8.6699
+    },
+    {
+      "numero": 1,
+      "cheval": "GEMMA DODVILLE",
+      "score": 8.0501
+    },
+    {
+      "numero": 7,
+      "cheval": "MUSISTAR",
+      "score": 7.3382
+    },
+    {
+      "numero": 8,
+      "cheval": "MAJOR DU LARGE",
+      "score": 6.4762
+    },
+    {
+      "numero": 6,
+      "cheval": "MAVERICK SIVOLA",
+      "score": 5.7086
+    },
+    {
+      "numero": 9,
+      "cheval": "SCILLA",
+      "score": 5.533
+    },
+    {
+      "numero": 4,
+      "cheval": "MAGNIFICA",
+      "score": 5.318
+    },
+    {
+      "numero": 3,
+      "cheval": "DIMORPHOS",
+      "score": 5.2823
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.3685,
+      "entropie_norm": 0.8999,
+      "p_favori": 0.334,
+      "ratio_1_2": 2.163
+    },
+    "p_gagnant_dans_selection": 0.8342,
+    "nb_attendu_dans_top5": 3.52,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9355,
+      "4": 0.5205,
+      "5": 0.064
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T11:00:19+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "GEMMA DODVILLE",
+        "cote": 2.7,
+        "p_gagne": 0.334,
+        "p_top3": 0.6389,
+        "p_top5": 0.8568,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "MUSISTAR",
+        "cote": 5.5,
+        "p_gagne": 0.1544,
+        "p_top3": 0.4428,
+        "p_top5": 0.716,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "MAVERICK SIVOLA",
+        "cote": 5.9,
+        "p_gagne": 0.1431,
+        "p_top3": 0.4291,
+        "p_top5": 0.6948,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "MENTALO DE GREZ",
+        "cote": 7.9,
+        "p_gagne": 0.1043,
+        "p_top3": 0.3644,
+        "p_top5": 0.6299,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "DIMORPHOS",
+        "cote": 8.2,
+        "p_gagne": 0.1001,
+        "p_top3": 0.352,
+        "p_top5": 0.6226,
+        "rang_systeme": 8
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R4C3",
+  "stored_at": "2026-12-13T11:01:01.353342+00:00"
+}
