@@ -1,0 +1,1422 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-pau-r4c6",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PAU",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T13:15:00+00:00",
+    "race_number": 6,
+    "name": "PRIX ELIE DE MALET",
+    "distance_m": 3300,
+    "terrain": null,
+    "prize": 37000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T11:49:21.649638+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "neo-de-la-brunie-aa",
+        "name": "NEO DE LA BRUNIE AA",
+        "number": 1,
+        "odds_pdf": 5.6,
+        "odds_latest": 6.1,
+        "delta": 0.08928571428571429,
+        "implied_shift": 0.014637002341920363,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nektar-de-lagarde-aa",
+        "name": "NEKTAR DE LAGARDE AA",
+        "number": 2,
+        "odds_pdf": 16.0,
+        "odds_latest": 18.0,
+        "delta": 0.125,
+        "implied_shift": 0.0069444444444444475,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dionysos-jac-aa",
+        "name": "DIONYSOS'JAC AA",
+        "number": 3,
+        "odds_pdf": 13.0,
+        "odds_latest": 15.0,
+        "delta": 0.15384615384615385,
+        "implied_shift": 0.010256410256410262,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "deep-purple-aa",
+        "name": "DEEP PURPLE AA",
+        "number": 4,
+        "odds_pdf": 2.1,
+        "odds_latest": 1.9,
+        "delta": -0.09523809523809532,
+        "implied_shift": -0.05012531328320802,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nelson-de-la-brunie-aa",
+        "name": "NELSON DE LA BRUNIE AA",
+        "number": 5,
+        "odds_pdf": 3.7,
+        "odds_latest": 3.6,
+        "delta": -0.02702702702702705,
+        "implied_shift": -0.00750750750750756,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dadouron-raynal-aa",
+        "name": "DADOURON RAYNAL AA",
+        "number": 6,
+        "odds_pdf": 49.0,
+        "odds_latest": 54.0,
+        "delta": 0.10204081632653061,
+        "implied_shift": 0.0018896447467876033,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "libertine-d-alalia-aa",
+        "name": "LIBERTINE D ALALIA AA",
+        "number": 7,
+        "odds_pdf": 26.0,
+        "odds_latest": 29.0,
+        "delta": 0.11538461538461539,
+        "implied_shift": 0.003978779840848809,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sun-breizh-aa",
+        "name": "SUN BREIZH AA",
+        "number": 8,
+        "odds_pdf": 53.0,
+        "odds_latest": 57.0,
+        "delta": 0.07547169811320754,
+        "implied_shift": 0.00132406487917908,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "diego-de-lenzac-aa",
+        "name": "DIEGO DE LENZAC AA",
+        "number": 9,
+        "odds_pdf": 29.0,
+        "odds_latest": 32.0,
+        "delta": 0.10344827586206896,
+        "implied_shift": 0.0032327586206896547,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "neo-de-la-brunie-aa",
+      "nektar-de-lagarde-aa",
+      "dionysos-jac-aa",
+      "deep-purple-aa",
+      "nelson-de-la-brunie-aa",
+      "libertine-d-alalia-aa",
+      "sun-breizh-aa",
+      "diego-de-lenzac-aa"
+    ],
+    "excluded": [
+      {
+        "horse_id": "dadouron-raynal-aa",
+        "name": "DADOURON RAYNAL AA",
+        "number": 6,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nelson-de-la-brunie-aa",
+        "name": "NELSON DE LA BRUNIE AA",
+        "number": 5,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 7.791044776119402,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.0753,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "deep-purple-aa",
+        "name": "DEEP PURPLE AA",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.271851506951284,
+          "forme": 8.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.8325,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dionysos-jac-aa",
+        "name": "DIONYSOS'JAC AA",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.3026196677523645,
+          "forme": 6.499999999999999,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2225,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "neo-de-la-brunie-aa",
+        "name": "NEO DE LA BRUNIE AA",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 7.947761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.327,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sun-breizh-aa",
+        "name": "SUN BREIZH AA",
+        "number": 8,
+        "dimensions": {
+          "historique": 3.2802434687091626,
+          "forme": 3.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.1629,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nektar-de-lagarde-aa",
+        "name": "NEKTAR DE LAGARDE AA",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.285714285714285,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.2126,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "libertine-d-alalia-aa",
+        "name": "LIBERTINE D ALALIA AA",
+        "number": 7,
+        "dimensions": {
+          "historique": 2.943208421128504,
+          "forme": 1.1111111111111112,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.1763,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "diego-de-lenzac-aa",
+        "name": "DIEGO DE LENZAC AA",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 4.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 1.6807,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nelson-de-la-brunie-aa",
+      "deep-purple-aa",
+      "dionysos-jac-aa",
+      "neo-de-la-brunie-aa",
+      "sun-breizh-aa",
+      "nektar-de-lagarde-aa",
+      "libertine-d-alalia-aa",
+      "diego-de-lenzac-aa"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "neo-de-la-brunie-aa": {
+          "horse_id": "neo-de-la-brunie-aa",
+          "name": "NEO DE LA BRUNIE AA",
+          "p_win": 0.03806,
+          "p_top3": 0.23428,
+          "p_top5": 0.58156,
+          "expected_position": 4.9575,
+          "position_distribution": {
+            "1": 0.03806,
+            "2": 0.07854,
+            "3": 0.11768,
+            "4": 0.16196,
+            "5": 0.18532,
+            "6": 0.18094,
+            "7": 0.15072,
+            "8": 0.08678
+          }
+        },
+        "nektar-de-lagarde-aa": {
+          "horse_id": "nektar-de-lagarde-aa",
+          "name": "NEKTAR DE LAGARDE AA",
+          "p_win": 0.02094,
+          "p_top3": 0.13526,
+          "p_top5": 0.37494,
+          "expected_position": 5.8491,
+          "position_distribution": {
+            "1": 0.02094,
+            "2": 0.04378,
+            "3": 0.07054,
+            "4": 0.10168,
+            "5": 0.138,
+            "6": 0.17728,
+            "7": 0.21364,
+            "8": 0.23414
+          }
+        },
+        "dionysos-jac-aa": {
+          "horse_id": "dionysos-jac-aa",
+          "name": "DIONYSOS'JAC AA",
+          "p_win": 0.09242,
+          "p_top3": 0.53886,
+          "p_top5": 0.88236,
+          "expected_position": 3.4928,
+          "position_distribution": {
+            "1": 0.09242,
+            "2": 0.20326,
+            "3": 0.24318,
+            "4": 0.20394,
+            "5": 0.13956,
+            "6": 0.07976,
+            "7": 0.03084,
+            "8": 0.00704
+          }
+        },
+        "deep-purple-aa": {
+          "horse_id": "deep-purple-aa",
+          "name": "DEEP PURPLE AA",
+          "p_win": 0.12898,
+          "p_top3": 0.65404,
+          "p_top5": 0.9341,
+          "expected_position": 3.0713,
+          "position_distribution": {
+            "1": 0.12898,
+            "2": 0.2725,
+            "3": 0.25256,
+            "4": 0.17796,
+            "5": 0.1021,
+            "6": 0.04686,
+            "7": 0.0162,
+            "8": 0.00284
+          }
+        },
+        "nelson-de-la-brunie-aa": {
+          "horse_id": "nelson-de-la-brunie-aa",
+          "name": "NELSON DE LA BRUNIE AA",
+          "p_win": 0.64844,
+          "p_top3": 0.9771,
+          "p_top5": 0.9995,
+          "expected_position": 1.4814,
+          "position_distribution": {
+            "1": 0.64844,
+            "2": 0.24916,
+            "3": 0.0795,
+            "4": 0.01886,
+            "5": 0.00354,
+            "6": 0.00046,
+            "7": 4e-05
+          }
+        },
+        "libertine-d-alalia-aa": {
+          "horse_id": "libertine-d-alalia-aa",
+          "name": "LIBERTINE D ALALIA AA",
+          "p_win": 0.02128,
+          "p_top3": 0.13574,
+          "p_top5": 0.37394,
+          "expected_position": 5.8514,
+          "position_distribution": {
+            "1": 0.02128,
+            "2": 0.04338,
+            "3": 0.07108,
+            "4": 0.10192,
+            "5": 0.13628,
+            "6": 0.1769,
+            "7": 0.21366,
+            "8": 0.2355
+          }
+        },
+        "sun-breizh-aa": {
+          "horse_id": "sun-breizh-aa",
+          "name": "SUN BREIZH AA",
+          "p_win": 0.03358,
+          "p_top3": 0.21594,
+          "p_top5": 0.55238,
+          "expected_position": 5.089,
+          "position_distribution": {
+            "1": 0.03358,
+            "2": 0.07214,
+            "3": 0.11022,
+            "4": 0.15156,
+            "5": 0.18488,
+            "6": 0.18538,
+            "7": 0.1604,
+            "8": 0.10184
+          }
+        },
+        "diego-de-lenzac-aa": {
+          "horse_id": "diego-de-lenzac-aa",
+          "name": "DIEGO DE LENZAC AA",
+          "p_win": 0.0163,
+          "p_top3": 0.10878,
+          "p_top5": 0.30122,
+          "expected_position": 6.2075,
+          "position_distribution": {
+            "1": 0.0163,
+            "2": 0.03724,
+            "3": 0.05524,
+            "4": 0.08212,
+            "5": 0.11032,
+            "6": 0.15242,
+            "7": 0.2145,
+            "8": 0.33186
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nelson-de-la-brunie-aa",
+          "deep-purple-aa",
+          "dionysos-jac-aa"
+        ],
+        "23": [
+          "nelson-de-la-brunie-aa",
+          "deep-purple-aa",
+          "dionysos-jac-aa"
+        ],
+        "37": [
+          "nelson-de-la-brunie-aa",
+          "deep-purple-aa",
+          "dionysos-jac-aa"
+        ],
+        "51": [
+          "nelson-de-la-brunie-aa",
+          "deep-purple-aa",
+          "dionysos-jac-aa"
+        ],
+        "73": [
+          "nelson-de-la-brunie-aa",
+          "deep-purple-aa",
+          "dionysos-jac-aa"
+        ]
+      },
+      "reference_top": [
+        "deep-purple-aa",
+        "dionysos-jac-aa",
+        "nelson-de-la-brunie-aa"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nelson-de-la-brunie-aa": 10.0,
+        "deep-purple-aa": 5.0,
+        "dionysos-jac-aa": 0.0
+      },
+      "order": [
+        "nelson-de-la-brunie-aa",
+        "deep-purple-aa",
+        "dionysos-jac-aa"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nelson-de-la-brunie-aa": 7.0,
+        "deep-purple-aa": 6.0,
+        "dionysos-jac-aa": 5.0,
+        "neo-de-la-brunie-aa": 4.0,
+        "sun-breizh-aa": 3.0,
+        "nektar-de-lagarde-aa": 2.0,
+        "libertine-d-alalia-aa": 1.0,
+        "diego-de-lenzac-aa": 0.0
+      },
+      "order": [
+        "nelson-de-la-brunie-aa",
+        "deep-purple-aa",
+        "dionysos-jac-aa",
+        "neo-de-la-brunie-aa",
+        "sun-breizh-aa",
+        "nektar-de-lagarde-aa",
+        "libertine-d-alalia-aa",
+        "diego-de-lenzac-aa"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nelson-de-la-brunie-aa",
+        "deep-purple-aa",
+        "dionysos-jac-aa",
+        "neo-de-la-brunie-aa",
+        "sun-breizh-aa",
+        "nektar-de-lagarde-aa",
+        "libertine-d-alalia-aa",
+        "diego-de-lenzac-aa"
+      ],
+      "copeland": {
+        "nelson-de-la-brunie-aa": 7.0,
+        "deep-purple-aa": 5.0,
+        "dionysos-jac-aa": 3.0,
+        "neo-de-la-brunie-aa": 1.0,
+        "sun-breizh-aa": -1.0,
+        "nektar-de-lagarde-aa": -3.0,
+        "libertine-d-alalia-aa": -5.0,
+        "diego-de-lenzac-aa": -7.0
+      },
+      "normalized": {
+        "nelson-de-la-brunie-aa": 1.0,
+        "deep-purple-aa": 0.8571,
+        "dionysos-jac-aa": 0.7143,
+        "neo-de-la-brunie-aa": 0.5714,
+        "sun-breizh-aa": 0.4286,
+        "nektar-de-lagarde-aa": 0.2857,
+        "libertine-d-alalia-aa": 0.1429,
+        "diego-de-lenzac-aa": 0.0
+      },
+      "mean_rank": {
+        "nelson-de-la-brunie-aa": 0.0,
+        "deep-purple-aa": 1.0,
+        "dionysos-jac-aa": 2.0,
+        "neo-de-la-brunie-aa": 3.0,
+        "sun-breizh-aa": 4.0,
+        "nektar-de-lagarde-aa": 5.0,
+        "libertine-d-alalia-aa": 6.0,
+        "diego-de-lenzac-aa": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "neo-de-la-brunie-aa",
+        "name": "NEO DE LA BRUNIE AA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nektar-de-lagarde-aa",
+        "name": "NEKTAR DE LAGARDE AA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dionysos-jac-aa",
+        "name": "DIONYSOS'JAC AA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "deep-purple-aa",
+        "name": "DEEP PURPLE AA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nelson-de-la-brunie-aa",
+        "name": "NELSON DE LA BRUNIE AA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dadouron-raynal-aa",
+        "name": "DADOURON RAYNAL AA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "libertine-d-alalia-aa",
+        "name": "LIBERTINE D ALALIA AA",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sun-breizh-aa",
+        "name": "SUN BREIZH AA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "diego-de-lenzac-aa",
+        "name": "DIEGO DE LENZAC AA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T11:46:56.870701+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "neo-de-la-brunie-aa": 0.137524,
+      "nektar-de-lagarde-aa": 0.046605,
+      "dionysos-jac-aa": 0.055926,
+      "deep-purple-aa": 0.441523,
+      "nelson-de-la-brunie-aa": 0.233026,
+      "dadouron-raynal-aa": 0.015535,
+      "libertine-d-alalia-aa": 0.028927,
+      "sun-breizh-aa": 0.014717,
+      "diego-de-lenzac-aa": 0.026215
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nelson-de-la-brunie-aa",
+      "deep-purple-aa",
+      "dionysos-jac-aa",
+      "neo-de-la-brunie-aa",
+      "sun-breizh-aa"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · NEO DE LA BRUNIE AA : aptitude",
+      "n°2 · NEKTAR DE LAGARDE AA : aptitude",
+      "n°3 · DIONYSOS'JAC AA : aptitude",
+      "n°4 · DEEP PURPLE AA : aptitude",
+      "n°5 · NELSON DE LA BRUNIE AA : aptitude",
+      "n°6 · DADOURON RAYNAL AA : aptitude",
+      "n°7 · LIBERTINE D ALALIA AA : aptitude",
+      "n°8 · SUN BREIZH AA : aptitude",
+      "n°9 · DIEGO DE LENZAC AA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 3.24 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-13T13:15:00+00:00",
+    "betting_close": "2026-12-13T13:05:00+00:00",
+    "race_started": false,
+    "now": "2026-12-13T11:49:21.675350+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 75.64,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T13:15:00+00:00",
+      "start_paris": "2026-12-13T14:15:00+01:00",
+      "close_lonab": "2026-12-13T13:05:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "deep-purple-aa",
+          "number": 4,
+          "name": "DEEP PURPLE AA",
+          "odds": 1.9,
+          "p_win": 0.4702398833017195,
+          "p_top3": 0.7722,
+          "p_top5": 0.9323,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "nelson-de-la-brunie-aa",
+          "number": 5,
+          "name": "NELSON DE LA BRUNIE AA",
+          "odds": 3.6,
+          "p_win": 0.2351652726076287,
+          "p_top3": 0.59355,
+          "p_top5": 0.8438,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "deep-purple-aa",
+          "number": 4,
+          "name": "DEEP PURPLE AA",
+          "odds": 1.9,
+          "p_win": 0.4702398833017195,
+          "p_top3": 0.7722,
+          "p_top5": 0.9323,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "nelson-de-la-brunie-aa",
+          "number": 5,
+          "name": "NELSON DE LA BRUNIE AA",
+          "odds": 3.6,
+          "p_win": 0.2351652726076287,
+          "p_top3": 0.59355,
+          "p_top5": 0.8438,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "deep-purple-aa",
+        "number": 4,
+        "name": "DEEP PURPLE AA",
+        "odds": 1.9,
+        "p_win": 0.4702398833017195,
+        "p_top3": 0.7722,
+        "p_top5": 0.9323,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "nelson-de-la-brunie-aa",
+        "number": 5,
+        "name": "NELSON DE LA BRUNIE AA",
+        "odds": 3.6,
+        "p_win": 0.2351652726076287,
+        "p_top3": 0.59355,
+        "p_top5": 0.8438,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "neo-de-la-brunie-aa",
+        "number": 1,
+        "name": "NEO DE LA BRUNIE AA",
+        "odds": 6.1,
+        "p_win": 0.13275132067898313,
+        "p_top3": 0.45825,
+        "p_top5": 0.74665,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "dionysos-jac-aa",
+        "number": 3,
+        "name": "DIONYSOS'JAC AA",
+        "odds": 15.0,
+        "p_win": 0.05004218202305671,
+        "p_top3": 0.27715,
+        "p_top5": 0.54555,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "nektar-de-lagarde-aa",
+        "number": 2,
+        "name": "NEKTAR DE LAGARDE AA",
+        "odds": 18.0,
+        "p_win": 0.041065774041514715,
+        "p_top3": 0.2529,
+        "p_top5": 0.51065,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "deep-purple-aa",
+            "number": 4,
+            "name": "DEEP PURPLE AA",
+            "odds": 1.9,
+            "p_win": 0.4702398833017195,
+            "p_top3": 0.7722,
+            "p_top5": 0.9323,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "nelson-de-la-brunie-aa",
+            "number": 5,
+            "name": "NELSON DE LA BRUNIE AA",
+            "odds": 3.6,
+            "p_win": 0.2351652726076287,
+            "p_top3": 0.59355,
+            "p_top5": 0.8438,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "deep-purple-aa",
+            "number": 4,
+            "name": "DEEP PURPLE AA",
+            "odds": 1.9,
+            "p_win": 0.4702398833017195,
+            "p_top3": 0.7722,
+            "p_top5": 0.9323,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "nelson-de-la-brunie-aa",
+            "number": 5,
+            "name": "NELSON DE LA BRUNIE AA",
+            "odds": 3.6,
+            "p_win": 0.2351652726076287,
+            "p_top3": 0.59355,
+            "p_top5": 0.8438,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "NELSON DE LA BRUNIE AA",
+      "horse_id": "nelson-de-la-brunie-aa"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "DEEP PURPLE AA",
+      "horse_id": "deep-purple-aa"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "DIONYSOS'JAC AA",
+      "horse_id": "dionysos-jac-aa"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "NEO DE LA BRUNIE AA",
+      "horse_id": "neo-de-la-brunie-aa"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "SUN BREIZH AA",
+      "horse_id": "sun-breizh-aa"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "NEKTAR DE LAGARDE AA",
+      "horse_id": "nektar-de-lagarde-aa"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "LIBERTINE D ALALIA AA",
+      "horse_id": "libertine-d-alalia-aa"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "DIEGO DE LENZAC AA",
+      "horse_id": "diego-de-lenzac-aa"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "NELSON DE LA BRUNIE AA",
+      "score": 9.0753
+    },
+    {
+      "numero": 4,
+      "cheval": "DEEP PURPLE AA",
+      "score": 5.8325
+    },
+    {
+      "numero": 3,
+      "cheval": "DIONYSOS'JAC AA",
+      "score": 5.2225
+    },
+    {
+      "numero": 1,
+      "cheval": "NEO DE LA BRUNIE AA",
+      "score": 3.327
+    },
+    {
+      "numero": 8,
+      "cheval": "SUN BREIZH AA",
+      "score": 3.1629
+    },
+    {
+      "numero": 2,
+      "cheval": "NEKTAR DE LAGARDE AA",
+      "score": 2.2126
+    },
+    {
+      "numero": 7,
+      "cheval": "LIBERTINE D ALALIA AA",
+      "score": 2.1763
+    },
+    {
+      "numero": 9,
+      "cheval": "DIEGO DE LENZAC AA",
+      "score": 1.6807
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.3376,
+      "entropie_norm": 0.6945,
+      "p_favori": 0.4702,
+      "ratio_1_2": 1.9996
+    },
+    "p_gagnant_dans_selection": 0.9291,
+    "nb_attendu_dans_top5": 3.579,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9991,
+      "3": 0.9435,
+      "4": 0.5555,
+      "5": 0.0808
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T11:45:58+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "DEEP PURPLE AA",
+        "cote": 1.9,
+        "p_gagne": 0.4702,
+        "p_top3": 0.7722,
+        "p_top5": 0.9323,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "NELSON DE LA BRUNIE AA",
+        "cote": 3.6,
+        "p_gagne": 0.2352,
+        "p_top3": 0.5936,
+        "p_top5": 0.8438,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "NEO DE LA BRUNIE AA",
+        "cote": 6.1,
+        "p_gagne": 0.1328,
+        "p_top3": 0.4582,
+        "p_top5": 0.7467,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "DIONYSOS'JAC AA",
+        "cote": 15.0,
+        "p_gagne": 0.05,
+        "p_top3": 0.2772,
+        "p_top5": 0.5455,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 2,
+        "cheval": "NEKTAR DE LAGARDE AA",
+        "cote": 18.0,
+        "p_gagne": 0.0411,
+        "p_top3": 0.2529,
+        "p_top5": 0.5107,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R4C6",
+  "stored_at": "2026-12-13T11:49:21.682815+00:00"
+}
