@@ -1,0 +1,1213 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-maronas-r8c6",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "MARONAS",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T19:20:00+00:00",
+    "race_number": 6,
+    "name": "HANDICAP ESPECIAL JOSE S. RIESTRA Y JOSE P. DE GIULI",
+    "distance_m": 1100,
+    "terrain": null,
+    "prize": 10930.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T18:46:11.028068+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "verbania",
+        "name": "VERBANIA",
+        "number": 1,
+        "odds_pdf": 3.4,
+        "odds_latest": 1.1,
+        "delta": -0.676470588235294,
+        "implied_shift": -0.6149732620320856,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "brave-queen",
+        "name": "BRAVE QUEEN",
+        "number": 2,
+        "odds_pdf": 4.5,
+        "odds_latest": 38.0,
+        "delta": 7.444444444444445,
+        "implied_shift": 0.195906432748538,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "silver-note",
+        "name": "SILVER NOTE",
+        "number": 3,
+        "odds_pdf": 6.5,
+        "odds_latest": 56.0,
+        "delta": 7.615384615384615,
+        "implied_shift": 0.135989010989011,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "ascot-queen",
+        "name": "ASCOT QUEEN",
+        "number": 4,
+        "odds_pdf": 4.1,
+        "odds_latest": 65.0,
+        "delta": 14.853658536585368,
+        "implied_shift": 0.22851782363977488,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "audacia",
+        "name": "AUDACIA",
+        "number": 5,
+        "odds_pdf": 7.5,
+        "odds_latest": 30.0,
+        "delta": 3.0,
+        "implied_shift": 0.1,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "tuca-sun",
+        "name": "TUCA SUN",
+        "number": 6,
+        "odds_pdf": 7.8,
+        "odds_latest": 31.0,
+        "delta": 2.9743589743589745,
+        "implied_shift": 0.09594706368899919,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "verbania",
+      "brave-queen",
+      "silver-note",
+      "ascot-queen",
+      "audacia",
+      "tuca-sun"
+    ],
+    "excluded": [
+      {
+        "horse_id": "brave-queen",
+        "name": "BRAVE QUEEN",
+        "number": 2,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": [
+      "BRAVE QUEEN réintégré : favori aux cotes les plus basses (maintien forcé)"
+    ]
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "tuca-sun",
+        "name": "TUCA SUN",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.579249297019201,
+          "forme": 7.947761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.8614,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "silver-note",
+        "name": "SILVER NOTE",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.697612508011442,
+          "forme": 7.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.8587,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "audacia",
+        "name": "AUDACIA",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.703820906007474,
+          "forme": 7.447761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.7112,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "verbania",
+        "name": "VERBANIA",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.674106537048205,
+          "forme": 5.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3859,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ascot-queen",
+        "name": "ASCOT QUEEN",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.083333333333334,
+          "forme": 7.268656716417911,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.1649,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "brave-queen",
+        "name": "BRAVE QUEEN",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.683562873759993,
+          "forme": 3.2238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.6013,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "tuca-sun",
+      "silver-note",
+      "audacia",
+      "verbania",
+      "ascot-queen",
+      "brave-queen"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "verbania": {
+          "horse_id": "verbania",
+          "name": "VERBANIA",
+          "p_win": 0.12018,
+          "p_top3": 0.4209,
+          "p_top5": 0.88362,
+          "expected_position": 3.6898,
+          "position_distribution": {
+            "1": 0.12018,
+            "2": 0.13676,
+            "3": 0.16396,
+            "4": 0.20764,
+            "5": 0.25508,
+            "6": 0.11638
+          }
+        },
+        "brave-queen": {
+          "horse_id": "brave-queen",
+          "name": "BRAVE QUEEN",
+          "p_win": 0.02942,
+          "p_top3": 0.11528,
+          "p_top5": 0.3361,
+          "expected_position": 5.2624,
+          "position_distribution": {
+            "1": 0.02942,
+            "2": 0.03704,
+            "3": 0.04882,
+            "4": 0.07506,
+            "5": 0.14576,
+            "6": 0.6639
+          }
+        },
+        "silver-note": {
+          "horse_id": "silver-note",
+          "name": "SILVER NOTE",
+          "p_win": 0.25286,
+          "p_top3": 0.70098,
+          "p_top5": 0.97488,
+          "expected_position": 2.7119,
+          "position_distribution": {
+            "1": 0.25286,
+            "2": 0.23506,
+            "3": 0.21306,
+            "4": 0.17048,
+            "5": 0.10342,
+            "6": 0.02512
+          }
+        },
+        "ascot-queen": {
+          "horse_id": "ascot-queen",
+          "name": "ASCOT QUEEN",
+          "p_win": 0.10816,
+          "p_top3": 0.38424,
+          "p_top5": 0.86328,
+          "expected_position": 3.8254,
+          "position_distribution": {
+            "1": 0.10816,
+            "2": 0.12496,
+            "3": 0.15112,
+            "4": 0.20152,
+            "5": 0.27752,
+            "6": 0.13672
+          }
+        },
+        "audacia": {
+          "horse_id": "audacia",
+          "name": "AUDACIA",
+          "p_win": 0.23562,
+          "p_top3": 0.67728,
+          "p_top5": 0.96862,
+          "expected_position": 2.8009,
+          "position_distribution": {
+            "1": 0.23562,
+            "2": 0.22822,
+            "3": 0.21344,
+            "4": 0.1765,
+            "5": 0.11484,
+            "6": 0.03138
+          }
+        },
+        "tuca-sun": {
+          "horse_id": "tuca-sun",
+          "name": "TUCA SUN",
+          "p_win": 0.25376,
+          "p_top3": 0.70132,
+          "p_top5": 0.9735,
+          "expected_position": 2.7096,
+          "position_distribution": {
+            "1": 0.25376,
+            "2": 0.23796,
+            "3": 0.2096,
+            "4": 0.1688,
+            "5": 0.10338,
+            "6": 0.0265
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "tuca-sun",
+          "silver-note",
+          "audacia"
+        ],
+        "23": [
+          "silver-note",
+          "tuca-sun",
+          "audacia"
+        ],
+        "37": [
+          "silver-note",
+          "tuca-sun",
+          "audacia"
+        ],
+        "51": [
+          "tuca-sun",
+          "silver-note",
+          "audacia"
+        ],
+        "73": [
+          "tuca-sun",
+          "silver-note",
+          "audacia"
+        ]
+      },
+      "reference_top": [
+        "audacia",
+        "silver-note",
+        "tuca-sun"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "tuca-sun": 8.0,
+        "silver-note": 7.0,
+        "audacia": 0.0
+      },
+      "order": [
+        "tuca-sun",
+        "silver-note",
+        "audacia"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "tuca-sun": 5.0,
+        "silver-note": 4.0,
+        "audacia": 3.0,
+        "verbania": 2.0,
+        "ascot-queen": 1.0,
+        "brave-queen": 0.0
+      },
+      "order": [
+        "tuca-sun",
+        "silver-note",
+        "audacia",
+        "verbania",
+        "ascot-queen",
+        "brave-queen"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "tuca-sun",
+        "silver-note",
+        "audacia",
+        "verbania",
+        "ascot-queen",
+        "brave-queen"
+      ],
+      "copeland": {
+        "tuca-sun": 5.0,
+        "silver-note": 3.0,
+        "audacia": 1.0,
+        "verbania": -1.0,
+        "ascot-queen": -3.0,
+        "brave-queen": -5.0
+      },
+      "normalized": {
+        "tuca-sun": 1.0,
+        "silver-note": 0.8,
+        "audacia": 0.6,
+        "verbania": 0.4,
+        "ascot-queen": 0.2,
+        "brave-queen": 0.0
+      },
+      "mean_rank": {
+        "tuca-sun": 0.0,
+        "silver-note": 1.0,
+        "audacia": 2.0,
+        "verbania": 3.0,
+        "ascot-queen": 4.0,
+        "brave-queen": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "verbania",
+        "name": "VERBANIA",
+        "number": 1,
+        "signals": [
+          "cote fondue de -68% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "brave-queen",
+        "name": "BRAVE QUEEN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "silver-note",
+        "name": "SILVER NOTE",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ascot-queen",
+        "name": "ASCOT QUEEN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "audacia",
+        "name": "AUDACIA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tuca-sun",
+        "name": "TUCA SUN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "verbania",
+      "silver-note"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ascot-queen",
+          "audacia",
+          "silver-note",
+          "verbania",
+          "brave-queen",
+          "tuca-sun"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:43:45.138194+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "verbania": 0.878994,
+      "brave-queen": 0.025445,
+      "silver-note": 0.017266,
+      "ascot-queen": 0.014875,
+      "audacia": 0.03223,
+      "tuca-sun": 0.03119
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "tuca-sun",
+      "silver-note",
+      "audacia",
+      "verbania",
+      "ascot-queen"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.504,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.0134,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · VERBANIA : aptitude",
+      "n°2 · BRAVE QUEEN : aptitude",
+      "n°3 · SILVER NOTE : aptitude",
+      "n°4 · ASCOT QUEEN : aptitude",
+      "n°5 · AUDACIA : aptitude",
+      "n°6 · TUCA SUN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-13T19:20:00+00:00",
+    "betting_close": "2026-12-13T19:10:00+00:00",
+    "race_started": false,
+    "now": "2026-12-13T18:46:11.053927+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 23.82,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T19:20:00+00:00",
+      "start_paris": "2026-12-13T20:20:00+01:00",
+      "close_lonab": "2026-12-13T19:10:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "verbania",
+          "number": 1,
+          "name": "VERBANIA",
+          "odds": 1.1,
+          "p_win": 0.9073550196053337,
+          "p_top3": 0.99105,
+          "p_top5": 0.99985,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "audacia",
+          "number": 5,
+          "name": "AUDACIA",
+          "odds": 30.0,
+          "p_win": 0.02517774079501192,
+          "p_top3": 0.46545,
+          "p_top5": 0.8589,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "verbania",
+          "number": 1,
+          "name": "VERBANIA",
+          "odds": 1.1,
+          "p_win": 0.9073550196053337,
+          "p_top3": 0.99105,
+          "p_top5": 0.99985,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "audacia",
+          "number": 5,
+          "name": "AUDACIA",
+          "odds": 30.0,
+          "p_win": 0.02517774079501192,
+          "p_top3": 0.46545,
+          "p_top5": 0.8589,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "verbania",
+        "number": 1,
+        "name": "VERBANIA",
+        "odds": 1.1,
+        "p_win": 0.9073550196053337,
+        "p_top3": 0.99105,
+        "p_top5": 0.99985,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "audacia",
+        "number": 5,
+        "name": "AUDACIA",
+        "odds": 30.0,
+        "p_win": 0.02517774079501192,
+        "p_top3": 0.46545,
+        "p_top5": 0.8589,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "tuca-sun",
+        "number": 6,
+        "name": "TUCA SUN",
+        "odds": 31.0,
+        "p_win": 0.02429829777555725,
+        "p_top3": 0.4597,
+        "p_top5": 0.8561,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "brave-queen",
+        "number": 2,
+        "name": "BRAVE QUEEN",
+        "odds": 38.0,
+        "p_win": 0.01948498073997399,
+        "p_top3": 0.4182,
+        "p_top5": 0.8233,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "silver-note",
+        "number": 3,
+        "name": "SILVER NOTE",
+        "odds": 56.0,
+        "p_win": 0.012796731478348963,
+        "p_top3": 0.3491,
+        "p_top5": 0.7484,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "verbania",
+            "number": 1,
+            "name": "VERBANIA",
+            "odds": 1.1,
+            "p_win": 0.9073550196053337,
+            "p_top3": 0.99105,
+            "p_top5": 0.99985,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "audacia",
+            "number": 5,
+            "name": "AUDACIA",
+            "odds": 30.0,
+            "p_win": 0.02517774079501192,
+            "p_top3": 0.46545,
+            "p_top5": 0.8589,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "verbania",
+            "number": 1,
+            "name": "VERBANIA",
+            "odds": 1.1,
+            "p_win": 0.9073550196053337,
+            "p_top3": 0.99105,
+            "p_top5": 0.99985,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "audacia",
+            "number": 5,
+            "name": "AUDACIA",
+            "odds": 30.0,
+            "p_win": 0.02517774079501192,
+            "p_top3": 0.46545,
+            "p_top5": 0.8589,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "TUCA SUN",
+      "horse_id": "tuca-sun"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "SILVER NOTE",
+      "horse_id": "silver-note"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "AUDACIA",
+      "horse_id": "audacia"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "VERBANIA",
+      "horse_id": "verbania"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "ASCOT QUEEN",
+      "horse_id": "ascot-queen"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "BRAVE QUEEN",
+      "horse_id": "brave-queen"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "TUCA SUN",
+      "score": 8.8614
+    },
+    {
+      "numero": 3,
+      "cheval": "SILVER NOTE",
+      "score": 8.8587
+    },
+    {
+      "numero": 5,
+      "cheval": "AUDACIA",
+      "score": 8.7112
+    },
+    {
+      "numero": 1,
+      "cheval": "VERBANIA",
+      "score": 7.3859
+    },
+    {
+      "numero": 4,
+      "cheval": "ASCOT QUEEN",
+      "score": 7.1649
+    },
+    {
+      "numero": 2,
+      "cheval": "BRAVE QUEEN",
+      "score": 4.6013
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 1.2119,
+      "entropie_norm": 0.2528,
+      "p_favori": 0.9074,
+      "ratio_1_2": 36.038
+    },
+    "p_gagnant_dans_selection": 0.9889,
+    "nb_attendu_dans_top5": 4.287,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.2866
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T18:30:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "VERBANIA",
+        "cote": 1.1,
+        "p_gagne": 0.9074,
+        "p_top3": 0.991,
+        "p_top5": 0.9999,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "AUDACIA",
+        "cote": 30.0,
+        "p_gagne": 0.0252,
+        "p_top3": 0.4654,
+        "p_top5": 0.8589,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "TUCA SUN",
+        "cote": 31.0,
+        "p_gagne": 0.0243,
+        "p_top3": 0.4597,
+        "p_top5": 0.8561,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "BRAVE QUEEN",
+        "cote": 38.0,
+        "p_gagne": 0.0195,
+        "p_top3": 0.4182,
+        "p_top5": 0.8233,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 3,
+        "cheval": "SILVER NOTE",
+        "cote": 56.0,
+        "p_gagne": 0.0128,
+        "p_top3": 0.3491,
+        "p_top5": 0.7484,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R8C6",
+  "stored_at": "2026-12-13T18:46:11.063100+00:00"
+}
