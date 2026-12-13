@@ -1,0 +1,1525 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-cherbourg-r10c7",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R10",
+    "hippodrome": "CHERBOURG",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T14:40:00+00:00",
+    "race_number": 7,
+    "name": "PRIX REX ROTARY",
+    "distance_m": 2625,
+    "terrain": null,
+    "prize": 19500.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T17:41:06.824144+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "jalida-de-la-roque",
+        "name": "JALIDA DE LA ROQUE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": 7.3,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ideal-de-fouque",
+        "name": "IDEAL DE FOUQUE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": 41.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jakar-du-moulinet",
+        "name": "JAKAR DU MOULINET",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": 11.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jasmin-du-pohose",
+        "name": "JASMIN DU POHOSE",
+        "number": 4,
+        "odds_pdf": 3.0,
+        "odds_latest": 5.1,
+        "delta": 0.6999999999999998,
+        "implied_shift": 0.13725490196078427,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jolicoeur-d-athos",
+        "name": "JOLICOEUR D'ATHOS",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": 9.4,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "john-angot",
+        "name": "JOHN ANGOT",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": 26.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jaizkibel",
+        "name": "JAIZKIBEL",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": 12.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "iris-renardier",
+        "name": "IRIS RENARDIER",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": 19.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "irafara",
+        "name": "IRAFARA",
+        "number": 9,
+        "odds_pdf": 3.0,
+        "odds_latest": 7.3,
+        "delta": 1.4333333333333333,
+        "implied_shift": 0.1963470319634703,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "intrepide-nemo",
+        "name": "INTREPIDE NEMO",
+        "number": 10,
+        "odds_pdf": 2.0,
+        "odds_latest": 3.2,
+        "delta": 0.6000000000000001,
+        "implied_shift": 0.1875,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "jalida-de-la-roque",
+      "ideal-de-fouque",
+      "jakar-du-moulinet",
+      "jasmin-du-pohose",
+      "jolicoeur-d-athos",
+      "john-angot",
+      "jaizkibel",
+      "iris-renardier",
+      "irafara",
+      "intrepide-nemo"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "jalida-de-la-roque",
+        "name": "JALIDA DE LA ROQUE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.559288236593356,
+          "forme": 6.089552238805971,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.795,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jaizkibel",
+        "name": "JAIZKIBEL",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.236745508089582,
+          "forme": 3.3731343283582085,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.5196,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jasmin-du-pohose",
+        "name": "JASMIN DU POHOSE",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.0599392871964755,
+          "forme": 3.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.0184,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jakar-du-moulinet",
+        "name": "JAKAR DU MOULINET",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.000218685748619,
+          "forme": 4.365671641791045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.7182,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "intrepide-nemo",
+        "name": "INTREPIDE NEMO",
+        "number": 10,
+        "dimensions": {
+          "historique": 5.843881856540084,
+          "forme": 3.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.6927,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jolicoeur-d-athos",
+        "name": "JOLICOEUR D'ATHOS",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.10506416583015,
+          "forme": 2.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.4531,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "john-angot",
+        "name": "JOHN ANGOT",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.984599423242884,
+          "forme": 1.9701492537313432,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.2004,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "irafara",
+        "name": "IRAFARA",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.847186633794198,
+          "forme": 0.7164179104477613,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.1224,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "iris-renardier",
+        "name": "IRIS RENARDIER",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.3665375435514875,
+          "forme": 0.9701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.9681,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ideal-de-fouque",
+        "name": "IDEAL DE FOUQUE",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.84426860222955,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.2219,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "jalida-de-la-roque",
+      "jaizkibel",
+      "jasmin-du-pohose",
+      "jakar-du-moulinet",
+      "intrepide-nemo",
+      "jolicoeur-d-athos",
+      "john-angot",
+      "irafara",
+      "iris-renardier",
+      "ideal-de-fouque"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "jalida-de-la-roque": {
+          "horse_id": "jalida-de-la-roque",
+          "name": "JALIDA DE LA ROQUE",
+          "p_win": 0.16904,
+          "p_top3": 0.47498,
+          "p_top5": 0.71858,
+          "expected_position": 4.0672,
+          "position_distribution": {
+            "1": 0.16904,
+            "2": 0.16012,
+            "3": 0.14582,
+            "4": 0.13068,
+            "5": 0.11292,
+            "6": 0.09556,
+            "7": 0.07606,
+            "8": 0.0576,
+            "9": 0.03542,
+            "10": 0.01678
+          }
+        },
+        "ideal-de-fouque": {
+          "horse_id": "ideal-de-fouque",
+          "name": "IDEAL DE FOUQUE",
+          "p_win": 0.04726,
+          "p_top3": 0.15306,
+          "p_top5": 0.28684,
+          "expected_position": 7.0776,
+          "position_distribution": {
+            "1": 0.04726,
+            "2": 0.05128,
+            "3": 0.05452,
+            "4": 0.0628,
+            "5": 0.07098,
+            "6": 0.08018,
+            "7": 0.09262,
+            "8": 0.1126,
+            "9": 0.14966,
+            "10": 0.2781
+          }
+        },
+        "jakar-du-moulinet": {
+          "horse_id": "jakar-du-moulinet",
+          "name": "JAKAR DU MOULINET",
+          "p_win": 0.10248,
+          "p_top3": 0.31026,
+          "p_top5": 0.52172,
+          "expected_position": 5.3146,
+          "position_distribution": {
+            "1": 0.10248,
+            "2": 0.10386,
+            "3": 0.10392,
+            "4": 0.10514,
+            "5": 0.10632,
+            "6": 0.10624,
+            "7": 0.107,
+            "8": 0.10178,
+            "9": 0.09278,
+            "10": 0.07048
+          }
+        },
+        "jasmin-du-pohose": {
+          "horse_id": "jasmin-du-pohose",
+          "name": "JASMIN DU POHOSE",
+          "p_win": 0.11838,
+          "p_top3": 0.35136,
+          "p_top5": 0.57886,
+          "expected_position": 4.9488,
+          "position_distribution": {
+            "1": 0.11838,
+            "2": 0.11676,
+            "3": 0.11622,
+            "4": 0.11322,
+            "5": 0.11428,
+            "6": 0.10794,
+            "7": 0.09994,
+            "8": 0.08962,
+            "9": 0.07666,
+            "10": 0.04698
+          }
+        },
+        "jolicoeur-d-athos": {
+          "horse_id": "jolicoeur-d-athos",
+          "name": "JOLICOEUR D'ATHOS",
+          "p_win": 0.08896,
+          "p_top3": 0.27352,
+          "p_top5": 0.47162,
+          "expected_position": 5.6397,
+          "position_distribution": {
+            "1": 0.08896,
+            "2": 0.09054,
+            "3": 0.09402,
+            "4": 0.09782,
+            "5": 0.10028,
+            "6": 0.10526,
+            "7": 0.11066,
+            "8": 0.11392,
+            "9": 0.10802,
+            "10": 0.09052
+          }
+        },
+        "john-angot": {
+          "horse_id": "john-angot",
+          "name": "JOHN ANGOT",
+          "p_win": 0.08072,
+          "p_top3": 0.24586,
+          "p_top5": 0.42902,
+          "expected_position": 5.946,
+          "position_distribution": {
+            "1": 0.08072,
+            "2": 0.08038,
+            "3": 0.08476,
+            "4": 0.08886,
+            "5": 0.0943,
+            "6": 0.10132,
+            "7": 0.108,
+            "8": 0.11486,
+            "9": 0.12748,
+            "10": 0.11932
+          }
+        },
+        "jaizkibel": {
+          "horse_id": "jaizkibel",
+          "name": "JAIZKIBEL",
+          "p_win": 0.15014,
+          "p_top3": 0.43078,
+          "p_top5": 0.67026,
+          "expected_position": 4.3674,
+          "position_distribution": {
+            "1": 0.15014,
+            "2": 0.14452,
+            "3": 0.13612,
+            "4": 0.12494,
+            "5": 0.11454,
+            "6": 0.10126,
+            "7": 0.0863,
+            "8": 0.0686,
+            "9": 0.04886,
+            "10": 0.02472
+          }
+        },
+        "iris-renardier": {
+          "horse_id": "iris-renardier",
+          "name": "IRIS RENARDIER",
+          "p_win": 0.06896,
+          "p_top3": 0.21738,
+          "p_top5": 0.39114,
+          "expected_position": 6.2371,
+          "position_distribution": {
+            "1": 0.06896,
+            "2": 0.0705,
+            "3": 0.07792,
+            "4": 0.08344,
+            "5": 0.09032,
+            "6": 0.09542,
+            "7": 0.10786,
+            "8": 0.1205,
+            "9": 0.13428,
+            "10": 0.1508
+          }
+        },
+        "irafara": {
+          "horse_id": "irafara",
+          "name": "IRAFARA",
+          "p_win": 0.07414,
+          "p_top3": 0.2368,
+          "p_top5": 0.41678,
+          "expected_position": 6.0432,
+          "position_distribution": {
+            "1": 0.07414,
+            "2": 0.0808,
+            "3": 0.08186,
+            "4": 0.08752,
+            "5": 0.09246,
+            "6": 0.10044,
+            "7": 0.1048,
+            "8": 0.11814,
+            "9": 0.13028,
+            "10": 0.12956
+          }
+        },
+        "intrepide-nemo": {
+          "horse_id": "intrepide-nemo",
+          "name": "INTREPIDE NEMO",
+          "p_win": 0.09992,
+          "p_top3": 0.306,
+          "p_top5": 0.51518,
+          "expected_position": 5.3583,
+          "position_distribution": {
+            "1": 0.09992,
+            "2": 0.10124,
+            "3": 0.10484,
+            "4": 0.10558,
+            "5": 0.1036,
+            "6": 0.10638,
+            "7": 0.10676,
+            "8": 0.10238,
+            "9": 0.09656,
+            "10": 0.07274
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "jalida-de-la-roque",
+          "jaizkibel",
+          "jasmin-du-pohose"
+        ],
+        "23": [
+          "jalida-de-la-roque",
+          "jaizkibel",
+          "jasmin-du-pohose"
+        ],
+        "37": [
+          "jalida-de-la-roque",
+          "jaizkibel",
+          "jasmin-du-pohose"
+        ],
+        "51": [
+          "jalida-de-la-roque",
+          "jaizkibel",
+          "jasmin-du-pohose"
+        ],
+        "73": [
+          "jalida-de-la-roque",
+          "jaizkibel",
+          "jasmin-du-pohose"
+        ]
+      },
+      "reference_top": [
+        "jaizkibel",
+        "jalida-de-la-roque",
+        "jasmin-du-pohose"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "jalida-de-la-roque": 10.0,
+        "jaizkibel": 5.0,
+        "jasmin-du-pohose": 0.0
+      },
+      "order": [
+        "jalida-de-la-roque",
+        "jaizkibel",
+        "jasmin-du-pohose"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "jalida-de-la-roque": 9.0,
+        "jaizkibel": 8.0,
+        "jasmin-du-pohose": 7.0,
+        "jakar-du-moulinet": 6.0,
+        "intrepide-nemo": 5.0,
+        "jolicoeur-d-athos": 4.0,
+        "john-angot": 3.0,
+        "irafara": 2.0,
+        "iris-renardier": 1.0,
+        "ideal-de-fouque": 0.0
+      },
+      "order": [
+        "jalida-de-la-roque",
+        "jaizkibel",
+        "jasmin-du-pohose",
+        "jakar-du-moulinet",
+        "intrepide-nemo",
+        "jolicoeur-d-athos",
+        "john-angot",
+        "irafara",
+        "iris-renardier",
+        "ideal-de-fouque"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "jalida-de-la-roque",
+        "jaizkibel",
+        "jasmin-du-pohose",
+        "jakar-du-moulinet",
+        "intrepide-nemo",
+        "jolicoeur-d-athos",
+        "john-angot",
+        "irafara",
+        "iris-renardier",
+        "ideal-de-fouque"
+      ],
+      "copeland": {
+        "jalida-de-la-roque": 9.0,
+        "jaizkibel": 7.0,
+        "jasmin-du-pohose": 5.0,
+        "jakar-du-moulinet": 3.0,
+        "intrepide-nemo": 1.0,
+        "jolicoeur-d-athos": -1.0,
+        "john-angot": -3.0,
+        "irafara": -5.0,
+        "iris-renardier": -7.0,
+        "ideal-de-fouque": -9.0
+      },
+      "normalized": {
+        "jalida-de-la-roque": 1.0,
+        "jaizkibel": 0.8889,
+        "jasmin-du-pohose": 0.7778,
+        "jakar-du-moulinet": 0.6667,
+        "intrepide-nemo": 0.5556,
+        "jolicoeur-d-athos": 0.4444,
+        "john-angot": 0.3333,
+        "irafara": 0.2222,
+        "iris-renardier": 0.1111,
+        "ideal-de-fouque": 0.0
+      },
+      "mean_rank": {
+        "jalida-de-la-roque": 0.0,
+        "jaizkibel": 1.0,
+        "jasmin-du-pohose": 2.0,
+        "jakar-du-moulinet": 3.0,
+        "intrepide-nemo": 4.0,
+        "jolicoeur-d-athos": 5.0,
+        "john-angot": 6.0,
+        "irafara": 7.0,
+        "iris-renardier": 8.0,
+        "ideal-de-fouque": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "jalida-de-la-roque",
+        "name": "JALIDA DE LA ROQUE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ideal-de-fouque",
+        "name": "IDEAL DE FOUQUE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jakar-du-moulinet",
+        "name": "JAKAR DU MOULINET",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jasmin-du-pohose",
+        "name": "JASMIN DU POHOSE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jolicoeur-d-athos",
+        "name": "JOLICOEUR D'ATHOS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "john-angot",
+        "name": "JOHN ANGOT",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jaizkibel",
+        "name": "JAIZKIBEL",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iris-renardier",
+        "name": "IRIS RENARDIER",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "irafara",
+        "name": "IRAFARA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "intrepide-nemo",
+        "name": "INTREPIDE NEMO",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "jaizkibel"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T17:38:41.080423+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "jalida-de-la-roque": 0.116222,
+      "ideal-de-fouque": 0.020693,
+      "jakar-du-moulinet": 0.077129,
+      "jasmin-du-pohose": 0.166357,
+      "jolicoeur-d-athos": 0.090258,
+      "john-angot": 0.032632,
+      "jaizkibel": 0.070702,
+      "iris-renardier": 0.044654,
+      "irafara": 0.116222,
+      "intrepide-nemo": 0.265132
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "jalida-de-la-roque",
+      "jaizkibel",
+      "jasmin-du-pohose",
+      "jakar-du-moulinet",
+      "intrepide-nemo"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.58,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.3769,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · JALIDA DE LA ROQUE : aptitude",
+      "n°1 · JALIDA DE LA ROQUE : shoeing",
+      "n°2 · IDEAL DE FOUQUE : aptitude",
+      "n°2 · IDEAL DE FOUQUE : shoeing",
+      "n°3 · JAKAR DU MOULINET : aptitude",
+      "n°3 · JAKAR DU MOULINET : shoeing",
+      "n°4 · JASMIN DU POHOSE : aptitude",
+      "n°4 · JASMIN DU POHOSE : shoeing",
+      "n°5 · JOLICOEUR D'ATHOS : aptitude",
+      "n°5 · JOLICOEUR D'ATHOS : shoeing",
+      "n°6 · JOHN ANGOT : aptitude",
+      "n°6 · JOHN ANGOT : shoeing",
+      "n°7 · JAIZKIBEL : aptitude",
+      "n°7 · JAIZKIBEL : shoeing",
+      "n°8 · IRIS RENARDIER : aptitude",
+      "n°8 · IRIS RENARDIER : shoeing",
+      "n°9 · IRAFARA : aptitude",
+      "n°9 · IRAFARA : shoeing",
+      "n°10 · INTREPIDE NEMO : aptitude",
+      "n°10 · INTREPIDE NEMO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.28 (saturé à 2.0) → 1.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (20 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-13T14:40:00+00:00",
+    "betting_close": "2026-12-13T14:30:00+00:00",
+    "race_started": true,
+    "now": "2026-12-13T17:41:06.860457+00:00",
+    "minutes_late": 191.11,
+    "minutes_to_close": -191.11,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T14:40:00+00:00",
+      "start_paris": "2026-12-13T15:40:00+01:00",
+      "close_lonab": "2026-12-13T14:30:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "intrepide-nemo",
+        "number": 10,
+        "name": "INTREPIDE NEMO",
+        "odds": 3.2,
+        "p_win": 0.2821900825027253,
+        "p_top3": 0.5533,
+        "p_top5": 0.768,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "jasmin-du-pohose",
+        "number": 4,
+        "name": "JASMIN DU POHOSE",
+        "odds": 5.1,
+        "p_win": 0.17023839889778644,
+        "p_top3": 0.4359,
+        "p_top5": 0.6649,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "irafara",
+        "number": 9,
+        "name": "IRAFARA",
+        "odds": 7.3,
+        "p_win": 0.11539178480373015,
+        "p_top3": 0.35285,
+        "p_top5": 0.5831,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "jalida-de-la-roque",
+        "number": 1,
+        "name": "JALIDA DE LA ROQUE",
+        "odds": 7.3,
+        "p_win": 0.11539178480373015,
+        "p_top3": 0.3469,
+        "p_top5": 0.57545,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "jolicoeur-d-athos",
+        "number": 5,
+        "name": "JOLICOEUR D'ATHOS",
+        "odds": 9.4,
+        "p_win": 0.0877229718930879,
+        "p_top3": 0.30215,
+        "p_top5": 0.5147,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "JALIDA DE LA ROQUE",
+      "horse_id": "jalida-de-la-roque"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "JAIZKIBEL",
+      "horse_id": "jaizkibel"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "JASMIN DU POHOSE",
+      "horse_id": "jasmin-du-pohose"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "JAKAR DU MOULINET",
+      "horse_id": "jakar-du-moulinet"
+    },
+    {
+      "rang": 5,
+      "numero": 10,
+      "cheval": "INTREPIDE NEMO",
+      "horse_id": "intrepide-nemo"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "JOLICOEUR D'ATHOS",
+      "horse_id": "jolicoeur-d-athos"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "JOHN ANGOT",
+      "horse_id": "john-angot"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "IRAFARA",
+      "horse_id": "irafara"
+    },
+    {
+      "rang": 9,
+      "numero": 8,
+      "cheval": "IRIS RENARDIER",
+      "horse_id": "iris-renardier"
+    },
+    {
+      "rang": 10,
+      "numero": 2,
+      "cheval": "IDEAL DE FOUQUE",
+      "horse_id": "ideal-de-fouque"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "JALIDA DE LA ROQUE",
+      "score": 5.795
+    },
+    {
+      "numero": 7,
+      "cheval": "JAIZKIBEL",
+      "score": 5.5196
+    },
+    {
+      "numero": 4,
+      "cheval": "JASMIN DU POHOSE",
+      "score": 5.0184
+    },
+    {
+      "numero": 3,
+      "cheval": "JAKAR DU MOULINET",
+      "score": 4.7182
+    },
+    {
+      "numero": 10,
+      "cheval": "INTREPIDE NEMO",
+      "score": 4.6927
+    },
+    {
+      "numero": 5,
+      "cheval": "JOLICOEUR D'ATHOS",
+      "score": 4.4531
+    },
+    {
+      "numero": 6,
+      "cheval": "JOHN ANGOT",
+      "score": 4.2004
+    },
+    {
+      "numero": 9,
+      "cheval": "IRAFARA",
+      "score": 4.1224
+    },
+    {
+      "numero": 8,
+      "cheval": "IRIS RENARDIER",
+      "score": 3.9681
+    },
+    {
+      "numero": 2,
+      "cheval": "IDEAL DE FOUQUE",
+      "score": 3.2219
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.4194,
+      "entropie_norm": 0.8902,
+      "p_favori": 0.2822,
+      "ratio_1_2": 1.6576
+    },
+    "p_gagnant_dans_selection": 0.7745,
+    "nb_attendu_dans_top5": 3.106,
+    "p_au_moins": {
+      "1": 0.9996,
+      "2": 0.9808,
+      "3": 0.7907,
+      "4": 0.3091,
+      "5": 0.026
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T14:42:00+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "79 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 10,
+        "cheval": "INTREPIDE NEMO",
+        "cote": 3.2,
+        "p_gagne": 0.2822,
+        "p_top3": 0.5533,
+        "p_top5": 0.768,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 4,
+        "cheval": "JASMIN DU POHOSE",
+        "cote": 5.1,
+        "p_gagne": 0.1702,
+        "p_top3": 0.4359,
+        "p_top5": 0.6649,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 9,
+        "cheval": "IRAFARA",
+        "cote": 7.3,
+        "p_gagne": 0.1154,
+        "p_top3": 0.3528,
+        "p_top5": 0.5831,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 1,
+        "cheval": "JALIDA DE LA ROQUE",
+        "cote": 7.3,
+        "p_gagne": 0.1154,
+        "p_top3": 0.3469,
+        "p_top5": 0.5755,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "JOLICOEUR D'ATHOS",
+        "cote": 9.4,
+        "p_gagne": 0.0877,
+        "p_top3": 0.3021,
+        "p_top5": 0.5147,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R10C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-13T17:41:06.872707+00:00"
+}
