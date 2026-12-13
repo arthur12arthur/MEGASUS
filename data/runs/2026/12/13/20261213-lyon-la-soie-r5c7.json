@@ -1,0 +1,1210 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-lyon-la-soie-r5c7",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "LYON LA SOIE",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T18:36:00+00:00",
+    "race_number": 7,
+    "name": "PRIX CHAMBOTTE",
+    "distance_m": 1800,
+    "terrain": null,
+    "prize": 14600.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T18:40:59.653661+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "killwining",
+        "name": "KILLWINING",
+        "number": 1,
+        "odds_pdf": 9.5,
+        "odds_latest": 9.0,
+        "delta": -0.05263157894736842,
+        "implied_shift": -0.005847953216374269,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "american-storm",
+        "name": "AMERICAN STORM",
+        "number": 2,
+        "odds_pdf": 14.0,
+        "odds_latest": 19.0,
+        "delta": 0.35714285714285715,
+        "implied_shift": 0.018796992481203006,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "komet-chop",
+        "name": "KOMET CHOP",
+        "number": 3,
+        "odds_pdf": 2.7,
+        "odds_latest": 3.4,
+        "delta": 0.25925925925925913,
+        "implied_shift": 0.07625272331154681,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "very-pretty",
+        "name": "VERY PRETTY",
+        "number": 4,
+        "odds_pdf": 5.7,
+        "odds_latest": 4.5,
+        "delta": -0.2105263157894737,
+        "implied_shift": -0.04678362573099415,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "victor-vitae",
+        "name": "VICTOR VITAE",
+        "number": 5,
+        "odds_pdf": 2.6,
+        "odds_latest": 3.1,
+        "delta": 0.1923076923076923,
+        "implied_shift": 0.06203473945409427,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mon-paulin",
+        "name": "MON PAULIN",
+        "number": 6,
+        "odds_pdf": 13.0,
+        "odds_latest": 5.9,
+        "delta": -0.5461538461538461,
+        "implied_shift": -0.09256844850065188,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "killwining",
+      "american-storm",
+      "komet-chop",
+      "very-pretty",
+      "victor-vitae",
+      "mon-paulin"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "killwining",
+        "name": "KILLWINING",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.643041081926416,
+          "forme": 6.223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5786,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "american-storm",
+        "name": "AMERICAN STORM",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.157578457355665,
+          "forme": 5.555555555555555,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5727,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "komet-chop",
+        "name": "KOMET CHOP",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.03121035254007,
+          "forme": 4.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4939,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "victor-vitae",
+        "name": "VICTOR VITAE",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.92156862745098,
+          "forme": 2.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0994,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "very-pretty",
+        "name": "VERY PRETTY",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.296031595352924,
+          "forme": 5.402985074626866,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9031,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mon-paulin",
+        "name": "MON PAULIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.1102479866506245,
+          "forme": 3.3582089552238803,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8994,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "killwining",
+      "american-storm",
+      "komet-chop",
+      "victor-vitae",
+      "very-pretty",
+      "mon-paulin"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "killwining": {
+          "horse_id": "killwining",
+          "name": "KILLWINING",
+          "p_win": 0.26682,
+          "p_top3": 0.70668,
+          "p_top5": 0.95974,
+          "expected_position": 2.6986,
+          "position_distribution": {
+            "1": 0.26682,
+            "2": 0.24032,
+            "3": 0.19954,
+            "4": 0.15438,
+            "5": 0.09868,
+            "6": 0.04026
+          }
+        },
+        "american-storm": {
+          "horse_id": "american-storm",
+          "name": "AMERICAN STORM",
+          "p_win": 0.26646,
+          "p_top3": 0.70814,
+          "p_top5": 0.9588,
+          "expected_position": 2.6993,
+          "position_distribution": {
+            "1": 0.26646,
+            "2": 0.24156,
+            "3": 0.20012,
+            "4": 0.15112,
+            "5": 0.09954,
+            "6": 0.0412
+          }
+        },
+        "komet-chop": {
+          "horse_id": "komet-chop",
+          "name": "KOMET CHOP",
+          "p_win": 0.15452,
+          "p_top3": 0.50076,
+          "p_top5": 0.87326,
+          "expected_position": 3.458,
+          "position_distribution": {
+            "1": 0.15452,
+            "2": 0.16492,
+            "3": 0.18132,
+            "4": 0.19322,
+            "5": 0.17928,
+            "6": 0.12674
+          }
+        },
+        "very-pretty": {
+          "horse_id": "very-pretty",
+          "name": "VERY PRETTY",
+          "p_win": 0.1148,
+          "p_top3": 0.39656,
+          "p_top5": 0.7932,
+          "expected_position": 3.8729,
+          "position_distribution": {
+            "1": 0.1148,
+            "2": 0.1291,
+            "3": 0.15266,
+            "4": 0.18204,
+            "5": 0.2146,
+            "6": 0.2068
+          }
+        },
+        "victor-vitae": {
+          "horse_id": "victor-vitae",
+          "name": "VICTOR VITAE",
+          "p_win": 0.12638,
+          "p_top3": 0.43132,
+          "p_top5": 0.8253,
+          "expected_position": 3.7339,
+          "position_distribution": {
+            "1": 0.12638,
+            "2": 0.14108,
+            "3": 0.16386,
+            "4": 0.1843,
+            "5": 0.20968,
+            "6": 0.1747
+          }
+        },
+        "mon-paulin": {
+          "horse_id": "mon-paulin",
+          "name": "MON PAULIN",
+          "p_win": 0.07102,
+          "p_top3": 0.25654,
+          "p_top5": 0.5897,
+          "expected_position": 4.5372,
+          "position_distribution": {
+            "1": 0.07102,
+            "2": 0.08302,
+            "3": 0.1025,
+            "4": 0.13494,
+            "5": 0.19822,
+            "6": 0.4103
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "american-storm",
+          "killwining",
+          "komet-chop"
+        ],
+        "23": [
+          "killwining",
+          "american-storm",
+          "komet-chop"
+        ],
+        "37": [
+          "killwining",
+          "american-storm",
+          "komet-chop"
+        ],
+        "51": [
+          "american-storm",
+          "killwining",
+          "komet-chop"
+        ],
+        "73": [
+          "american-storm",
+          "killwining",
+          "komet-chop"
+        ]
+      },
+      "reference_top": [
+        "american-storm",
+        "killwining",
+        "komet-chop"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "american-storm": 8.0,
+        "killwining": 7.0,
+        "komet-chop": 0.0
+      },
+      "order": [
+        "american-storm",
+        "killwining",
+        "komet-chop"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "killwining": 5.0,
+        "american-storm": 4.0,
+        "komet-chop": 3.0,
+        "victor-vitae": 2.0,
+        "very-pretty": 1.0,
+        "mon-paulin": 0.0
+      },
+      "order": [
+        "killwining",
+        "american-storm",
+        "komet-chop",
+        "victor-vitae",
+        "very-pretty",
+        "mon-paulin"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "killwining",
+        "american-storm",
+        "komet-chop",
+        "victor-vitae",
+        "very-pretty",
+        "mon-paulin"
+      ],
+      "copeland": {
+        "killwining": 5.0,
+        "american-storm": 3.0,
+        "komet-chop": 1.0,
+        "victor-vitae": -1.0,
+        "very-pretty": -3.0,
+        "mon-paulin": -5.0
+      },
+      "normalized": {
+        "killwining": 1.0,
+        "american-storm": 0.8,
+        "komet-chop": 0.6,
+        "victor-vitae": 0.4,
+        "very-pretty": 0.2,
+        "mon-paulin": 0.0
+      },
+      "mean_rank": {
+        "killwining": 0.3333,
+        "american-storm": 0.6667,
+        "komet-chop": 2.0,
+        "victor-vitae": 3.0,
+        "very-pretty": 4.0,
+        "mon-paulin": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "killwining",
+        "name": "KILLWINING",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "american-storm",
+        "name": "AMERICAN STORM",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "komet-chop",
+        "name": "KOMET CHOP",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "very-pretty",
+        "name": "VERY PRETTY",
+        "number": 4,
+        "signals": [
+          "cote fondue de -21% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "victor-vitae",
+        "name": "VICTOR VITAE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mon-paulin",
+        "name": "MON PAULIN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "killwining",
+      "american-storm",
+      "very-pretty"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "komet-chop",
+          "mon-paulin",
+          "killwining",
+          "very-pretty",
+          "victor-vitae",
+          "american-storm"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:38:34.268474+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "killwining": 0.094792,
+      "american-storm": 0.044902,
+      "komet-chop": 0.25092,
+      "very-pretty": 0.189584,
+      "victor-vitae": 0.275203,
+      "mon-paulin": 0.144598
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "killwining",
+      "american-storm",
+      "komet-chop",
+      "victor-vitae",
+      "very-pretty"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.509,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.0296,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · KILLWINING : aptitude",
+      "n°2 · AMERICAN STORM : aptitude",
+      "n°3 · KOMET CHOP : aptitude",
+      "n°4 · VERY PRETTY : aptitude",
+      "n°5 · VICTOR VITAE : aptitude",
+      "n°6 · MON PAULIN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.01 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-13T18:36:00+00:00",
+    "betting_close": "2026-12-13T18:26:00+00:00",
+    "race_started": true,
+    "now": "2026-12-13T18:40:59.683729+00:00",
+    "minutes_late": 14.99,
+    "minutes_to_close": -14.99,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T18:36:00+00:00",
+      "start_paris": "2026-12-13T19:36:00+01:00",
+      "close_lonab": "2026-12-13T18:26:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "victor-vitae",
+          "number": 5,
+          "name": "VICTOR VITAE",
+          "odds": 3.1,
+          "p_win": 0.2837014116570098,
+          "p_top3": 0.6569,
+          "p_top5": 0.93585,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "komet-chop",
+          "number": 3,
+          "name": "KOMET CHOP",
+          "odds": 3.4,
+          "p_win": 0.2566624831583807,
+          "p_top3": 0.63715,
+          "p_top5": 0.9242,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "victor-vitae",
+          "number": 5,
+          "name": "VICTOR VITAE",
+          "odds": 3.1,
+          "p_win": 0.2837014116570098,
+          "p_top3": 0.6569,
+          "p_top5": 0.93585,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "komet-chop",
+          "number": 3,
+          "name": "KOMET CHOP",
+          "odds": 3.4,
+          "p_win": 0.2566624831583807,
+          "p_top3": 0.63715,
+          "p_top5": 0.9242,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "victor-vitae",
+        "number": 5,
+        "name": "VICTOR VITAE",
+        "odds": 3.1,
+        "p_win": 0.2837014116570098,
+        "p_top3": 0.6569,
+        "p_top5": 0.93585,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "komet-chop",
+        "number": 3,
+        "name": "KOMET CHOP",
+        "odds": 3.4,
+        "p_win": 0.2566624831583807,
+        "p_top3": 0.63715,
+        "p_top5": 0.9242,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "very-pretty",
+        "number": 4,
+        "name": "VERY PRETTY",
+        "odds": 4.5,
+        "p_win": 0.18939419026214152,
+        "p_top3": 0.55435,
+        "p_top5": 0.8927,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "mon-paulin",
+        "number": 6,
+        "name": "MON PAULIN",
+        "odds": 5.9,
+        "p_win": 0.14119201790991245,
+        "p_top3": 0.4966,
+        "p_top5": 0.8557,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "killwining",
+        "number": 1,
+        "name": "KILLWINING",
+        "odds": 9.0,
+        "p_win": 0.08932228581684026,
+        "p_top3": 0.39235,
+        "p_top5": 0.78105,
+        "system_rank": 1
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "victor-vitae",
+            "number": 5,
+            "name": "VICTOR VITAE",
+            "odds": 3.1,
+            "p_win": 0.2837014116570098,
+            "p_top3": 0.6569,
+            "p_top5": 0.93585,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "komet-chop",
+            "number": 3,
+            "name": "KOMET CHOP",
+            "odds": 3.4,
+            "p_win": 0.2566624831583807,
+            "p_top3": 0.63715,
+            "p_top5": 0.9242,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "victor-vitae",
+            "number": 5,
+            "name": "VICTOR VITAE",
+            "odds": 3.1,
+            "p_win": 0.2837014116570098,
+            "p_top3": 0.6569,
+            "p_top5": 0.93585,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "komet-chop",
+            "number": 3,
+            "name": "KOMET CHOP",
+            "odds": 3.4,
+            "p_win": 0.2566624831583807,
+            "p_top3": 0.63715,
+            "p_top5": 0.9242,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "KILLWINING",
+      "horse_id": "killwining"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "AMERICAN STORM",
+      "horse_id": "american-storm"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "KOMET CHOP",
+      "horse_id": "komet-chop"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "VICTOR VITAE",
+      "horse_id": "victor-vitae"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "VERY PRETTY",
+      "horse_id": "very-pretty"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "MON PAULIN",
+      "horse_id": "mon-paulin"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "KILLWINING",
+      "score": 7.5786
+    },
+    {
+      "numero": 2,
+      "cheval": "AMERICAN STORM",
+      "score": 7.5727
+    },
+    {
+      "numero": 3,
+      "cheval": "KOMET CHOP",
+      "score": 6.4939
+    },
+    {
+      "numero": 5,
+      "cheval": "VICTOR VITAE",
+      "score": 6.0994
+    },
+    {
+      "numero": 4,
+      "cheval": "VERY PRETTY",
+      "score": 5.9031
+    },
+    {
+      "numero": 6,
+      "cheval": "MON PAULIN",
+      "score": 4.8994
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.7231,
+      "entropie_norm": 0.9164,
+      "p_favori": 0.2837,
+      "ratio_1_2": 1.1053
+    },
+    "p_gagnant_dans_selection": 0.9595,
+    "nb_attendu_dans_top5": 4.389,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.3895
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T18:37:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "VICTOR VITAE",
+        "cote": 3.1,
+        "p_gagne": 0.2837,
+        "p_top3": 0.6569,
+        "p_top5": 0.9358,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "KOMET CHOP",
+        "cote": 3.4,
+        "p_gagne": 0.2567,
+        "p_top3": 0.6371,
+        "p_top5": 0.9242,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "VERY PRETTY",
+        "cote": 4.5,
+        "p_gagne": 0.1894,
+        "p_top3": 0.5544,
+        "p_top5": 0.8927,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 6,
+        "cheval": "MON PAULIN",
+        "cote": 5.9,
+        "p_gagne": 0.1412,
+        "p_top3": 0.4966,
+        "p_top5": 0.8557,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 1,
+        "cheval": "KILLWINING",
+        "cote": 9.0,
+        "p_gagne": 0.0893,
+        "p_top3": 0.3923,
+        "p_top5": 0.7811,
+        "rang_systeme": 1
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R5C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-13T18:40:59.697596+00:00"
+}
