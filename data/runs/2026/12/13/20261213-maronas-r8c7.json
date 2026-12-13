@@ -1,0 +1,1084 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-maronas-r8c7",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "MARONAS",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T19:50:00+00:00",
+    "race_number": 7,
+    "name": "GODFREE RAY",
+    "distance_m": 1500,
+    "terrain": null,
+    "prize": 8196.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T18:48:46.584892+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "venite-conmigo",
+        "name": "VENITE CONMIGO",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "lamont",
+        "name": "LAMONT",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ramazzotti",
+        "name": "RAMAZZOTTI",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dinamico",
+        "name": "DINAMICO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kalificado",
+        "name": "KALIFICADO",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tan-feliz",
+        "name": "TAN FELIZ",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "def-leppard",
+        "name": "DEF LEPPARD",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "todos-escuchen",
+        "name": "TODOS ESCUCHEN",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "venite-conmigo"
+    ],
+    "warnings": [
+      "VENITE CONMIGO (venite-conmigo) : aucune cote récente disponible",
+      "LAMONT (lamont) : aucune cote récente disponible",
+      "RAMAZZOTTI (ramazzotti) : aucune cote récente disponible",
+      "DINAMICO (dinamico) : aucune cote récente disponible",
+      "KALIFICADO (kalificado) : aucune cote récente disponible",
+      "TAN FELIZ (tan-feliz) : aucune cote récente disponible",
+      "DEF LEPPARD (def-leppard) : aucune cote récente disponible",
+      "TODOS ESCUCHEN (todos-escuchen) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "lamont",
+      "ramazzotti",
+      "dinamico",
+      "kalificado",
+      "tan-feliz",
+      "def-leppard",
+      "todos-escuchen"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lamont",
+        "name": "LAMONT",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.516095772800931,
+          "forme": 8.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.049,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dinamico",
+        "name": "DINAMICO",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.190476190476191,
+          "forme": 4.992537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6634,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "todos-escuchen",
+        "name": "TODOS ESCUCHEN",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.396741221114004,
+          "forme": 6.222222222222221,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ramazzotti",
+        "name": "RAMAZZOTTI",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.499740554194872,
+          "forme": 4.514925373134329,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5064,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "def-leppard",
+        "name": "DEF LEPPARD",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.201212297276641,
+          "forme": 2.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6464,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kalificado",
+        "name": "KALIFICADO",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.044302346730657,
+          "forme": 2.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.3681,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tan-feliz",
+        "name": "TAN FELIZ",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lamont",
+      "dinamico",
+      "todos-escuchen",
+      "ramazzotti",
+      "def-leppard",
+      "kalificado",
+      "tan-feliz"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "lamont": {
+          "horse_id": "lamont",
+          "name": "LAMONT",
+          "p_win": 0.27956,
+          "p_top3": 0.72532,
+          "p_top5": 0.95816,
+          "expected_position": 2.6505,
+          "position_distribution": {
+            "1": 0.27956,
+            "2": 0.24256,
+            "3": 0.2032,
+            "4": 0.14394,
+            "5": 0.0889,
+            "6": 0.0369,
+            "7": 0.00494
+          }
+        },
+        "ramazzotti": {
+          "horse_id": "ramazzotti",
+          "name": "RAMAZZOTTI",
+          "p_win": 0.13014,
+          "p_top3": 0.43508,
+          "p_top5": 0.81214,
+          "expected_position": 3.7598,
+          "position_distribution": {
+            "1": 0.13014,
+            "2": 0.14606,
+            "3": 0.15888,
+            "4": 0.18536,
+            "5": 0.1917,
+            "6": 0.15408,
+            "7": 0.03378
+          }
+        },
+        "dinamico": {
+          "horse_id": "dinamico",
+          "name": "DINAMICO",
+          "p_win": 0.23414,
+          "p_top3": 0.6574,
+          "p_top5": 0.93684,
+          "expected_position": 2.9019,
+          "position_distribution": {
+            "1": 0.23414,
+            "2": 0.22216,
+            "3": 0.2011,
+            "4": 0.16464,
+            "5": 0.1148,
+            "6": 0.05454,
+            "7": 0.00862
+          }
+        },
+        "kalificado": {
+          "horse_id": "kalificado",
+          "name": "KALIFICADO",
+          "p_win": 0.07306,
+          "p_top3": 0.2661,
+          "p_top5": 0.6023,
+          "expected_position": 4.5951,
+          "position_distribution": {
+            "1": 0.07306,
+            "2": 0.08758,
+            "3": 0.10546,
+            "4": 0.13784,
+            "5": 0.19836,
+            "6": 0.29656,
+            "7": 0.10114
+          }
+        },
+        "tan-feliz": {
+          "horse_id": "tan-feliz",
+          "name": "TAN FELIZ",
+          "p_win": 0.01324,
+          "p_top3": 0.05088,
+          "p_top5": 0.13356,
+          "expected_position": 6.4477,
+          "position_distribution": {
+            "1": 0.01324,
+            "2": 0.01572,
+            "3": 0.02192,
+            "4": 0.03216,
+            "5": 0.05052,
+            "6": 0.10906,
+            "7": 0.75738
+          }
+        },
+        "def-leppard": {
+          "horse_id": "def-leppard",
+          "name": "DEF LEPPARD",
+          "p_win": 0.08448,
+          "p_top3": 0.3016,
+          "p_top5": 0.66058,
+          "expected_position": 4.3952,
+          "position_distribution": {
+            "1": 0.08448,
+            "2": 0.09888,
+            "3": 0.11824,
+            "4": 0.15142,
+            "5": 0.20756,
+            "6": 0.2612,
+            "7": 0.07822
+          }
+        },
+        "todos-escuchen": {
+          "horse_id": "todos-escuchen",
+          "name": "TODOS ESCUCHEN",
+          "p_win": 0.18538,
+          "p_top3": 0.56362,
+          "p_top5": 0.89642,
+          "expected_position": 3.2498,
+          "position_distribution": {
+            "1": 0.18538,
+            "2": 0.18704,
+            "3": 0.1912,
+            "4": 0.18464,
+            "5": 0.14816,
+            "6": 0.08766,
+            "7": 0.01592
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lamont",
+          "dinamico",
+          "todos-escuchen"
+        ],
+        "23": [
+          "lamont",
+          "dinamico",
+          "todos-escuchen"
+        ],
+        "37": [
+          "lamont",
+          "dinamico",
+          "todos-escuchen"
+        ],
+        "51": [
+          "lamont",
+          "dinamico",
+          "todos-escuchen"
+        ],
+        "73": [
+          "lamont",
+          "dinamico",
+          "todos-escuchen"
+        ]
+      },
+      "reference_top": [
+        "dinamico",
+        "lamont",
+        "todos-escuchen"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lamont": 10.0,
+        "dinamico": 5.0,
+        "todos-escuchen": 0.0
+      },
+      "order": [
+        "lamont",
+        "dinamico",
+        "todos-escuchen"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lamont": 6.0,
+        "dinamico": 5.0,
+        "todos-escuchen": 4.0,
+        "ramazzotti": 3.0,
+        "def-leppard": 2.0,
+        "kalificado": 1.0,
+        "tan-feliz": 0.0
+      },
+      "order": [
+        "lamont",
+        "dinamico",
+        "todos-escuchen",
+        "ramazzotti",
+        "def-leppard",
+        "kalificado",
+        "tan-feliz"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lamont",
+        "dinamico",
+        "todos-escuchen",
+        "ramazzotti",
+        "def-leppard",
+        "kalificado",
+        "tan-feliz"
+      ],
+      "copeland": {
+        "lamont": 6.0,
+        "dinamico": 4.0,
+        "todos-escuchen": 2.0,
+        "ramazzotti": 0.0,
+        "def-leppard": -2.0,
+        "kalificado": -4.0,
+        "tan-feliz": -6.0
+      },
+      "normalized": {
+        "lamont": 1.0,
+        "dinamico": 0.8333,
+        "todos-escuchen": 0.6667,
+        "ramazzotti": 0.5,
+        "def-leppard": 0.3333,
+        "kalificado": 0.1667,
+        "tan-feliz": 0.0
+      },
+      "mean_rank": {
+        "lamont": 0.0,
+        "dinamico": 1.0,
+        "todos-escuchen": 2.0,
+        "ramazzotti": 3.0,
+        "def-leppard": 4.0,
+        "kalificado": 5.0,
+        "tan-feliz": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "lamont",
+        "name": "LAMONT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ramazzotti",
+        "name": "RAMAZZOTTI",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dinamico",
+        "name": "DINAMICO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kalificado",
+        "name": "KALIFICADO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tan-feliz",
+        "name": "TAN FELIZ",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "def-leppard",
+        "name": "DEF LEPPARD",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "todos-escuchen",
+        "name": "TODOS ESCUCHEN",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "todos-escuchen"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [
+          "lamont"
+        ],
+        "coverage": 0.143,
+        "usable": false,
+        "note": "couverture insuffisante (14%)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lamont",
+          "todos-escuchen",
+          "tan-feliz",
+          "ramazzotti",
+          "dinamico",
+          "kalificado",
+          "def-leppard"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:46:21.607606+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lamont",
+      "dinamico",
+      "todos-escuchen",
+      "ramazzotti",
+      "def-leppard"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.507,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9282,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.7143
+    },
+    "missing_data": [
+      "n°2 · LAMONT : odds",
+      "n°2 · LAMONT : aptitude",
+      "n°3 · RAMAZZOTTI : odds",
+      "n°3 · RAMAZZOTTI : aptitude",
+      "n°4 · DINAMICO : odds",
+      "n°4 · DINAMICO : aptitude",
+      "n°5 · KALIFICADO : odds",
+      "n°5 · KALIFICADO : aptitude",
+      "n°6 · TAN FELIZ : odds",
+      "n°6 · TAN FELIZ : recent_places",
+      "n°6 · TAN FELIZ : aptitude",
+      "n°7 · DEF LEPPARD : odds",
+      "n°7 · DEF LEPPARD : aptitude",
+      "n°8 · TODOS ESCUCHEN : odds",
+      "n°8 · TODOS ESCUCHEN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.39 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 57% (15 champ(s) manquant(s)) → 5.7/10",
+      "couverture du score = 47% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-13T19:50:00+00:00",
+    "betting_close": "2026-12-13T19:40:00+00:00",
+    "race_started": false,
+    "now": "2026-12-13T18:48:46.613058+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 51.22,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T19:50:00+00:00",
+      "start_paris": "2026-12-13T20:50:00+01:00",
+      "close_lonab": "2026-12-13T19:40:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "LAMONT",
+      "horse_id": "lamont"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "DINAMICO",
+      "horse_id": "dinamico"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "TODOS ESCUCHEN",
+      "horse_id": "todos-escuchen"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "RAMAZZOTTI",
+      "horse_id": "ramazzotti"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "DEF LEPPARD",
+      "horse_id": "def-leppard"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "KALIFICADO",
+      "horse_id": "kalificado"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "TAN FELIZ",
+      "horse_id": "tan-feliz"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "LAMONT",
+      "score": 6.049
+    },
+    {
+      "numero": 4,
+      "cheval": "DINAMICO",
+      "score": 5.6634
+    },
+    {
+      "numero": 8,
+      "cheval": "TODOS ESCUCHEN",
+      "score": 5.2
+    },
+    {
+      "numero": 3,
+      "cheval": "RAMAZZOTTI",
+      "score": 4.5064
+    },
+    {
+      "numero": 7,
+      "cheval": "DEF LEPPARD",
+      "score": 3.6464
+    },
+    {
+      "numero": 5,
+      "cheval": "KALIFICADO",
+      "score": 3.3681
+    },
+    {
+      "numero": 6,
+      "cheval": "TAN FELIZ",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R8C7",
+  "stored_at": "2026-12-13T18:48:46.614503+00:00"
+}
