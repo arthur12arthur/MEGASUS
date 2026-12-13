@@ -1,0 +1,1342 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-lyon-la-soie-r5c6",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "LYON LA SOIE",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T18:04:00+00:00",
+    "race_number": 6,
+    "name": "PRIX DU HARAS DE TIRE-GERBE",
+    "distance_m": 1800,
+    "terrain": null,
+    "prize": 21000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T18:35:45.774504+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "liza-chope",
+        "name": "LIZA CHOPE",
+        "number": 1,
+        "odds_pdf": 17.0,
+        "odds_latest": 13.0,
+        "delta": -0.23529411764705882,
+        "implied_shift": -0.018099547511312222,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "capitaine-charlie",
+        "name": "CAPITAINE CHARLIE",
+        "number": 2,
+        "odds_pdf": 8.0,
+        "odds_latest": 3.9,
+        "delta": -0.5125,
+        "implied_shift": -0.13141025641025644,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "miss-moss",
+        "name": "MISS MOSS",
+        "number": 3,
+        "odds_pdf": 5.1,
+        "odds_latest": 5.9,
+        "delta": 0.15686274509803935,
+        "implied_shift": 0.02658690594882024,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "matinera",
+        "name": "MATINERA",
+        "number": 4,
+        "odds_pdf": 36.0,
+        "odds_latest": 38.0,
+        "delta": 0.05555555555555555,
+        "implied_shift": 0.0014619883040935672,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pearl-of-lips",
+        "name": "PEARL OF LIPS",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 4.4,
+        "delta": -0.6615384615384615,
+        "implied_shift": -0.15034965034965034,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "malu",
+        "name": "MALU",
+        "number": 6,
+        "odds_pdf": 14.0,
+        "odds_latest": 13.0,
+        "delta": -0.07142857142857142,
+        "implied_shift": -0.005494505494505503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "l-apparition",
+        "name": "L'APPARITION",
+        "number": 7,
+        "odds_pdf": 1.7,
+        "odds_latest": 3.4,
+        "delta": 1.0,
+        "implied_shift": 0.29411764705882354,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "distinction",
+        "name": "DISTINCTION",
+        "number": 8,
+        "odds_pdf": 19.0,
+        "odds_latest": 18.0,
+        "delta": -0.05263157894736842,
+        "implied_shift": -0.0029239766081871343,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "liza-chope",
+      "capitaine-charlie",
+      "miss-moss",
+      "pearl-of-lips",
+      "malu",
+      "l-apparition",
+      "distinction"
+    ],
+    "excluded": [
+      {
+        "horse_id": "matinera",
+        "name": "MATINERA",
+        "number": 4,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "capitaine-charlie",
+        "name": "CAPITAINE CHARLIE",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.664494813614341,
+          "forme": 4.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5677,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "liza-chope",
+        "name": "LIZA CHOPE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 3.6417910447761193,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4024,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-moss",
+        "name": "MISS MOSS",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.7884993411895094,
+          "forme": 4.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.8816,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pearl-of-lips",
+        "name": "PEARL OF LIPS",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.7884993411895094,
+          "forme": 2.2222222222222223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.0993,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "malu",
+        "name": "MALU",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "l-apparition",
+        "name": "L'APPARITION",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "distinction",
+        "name": "DISTINCTION",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "capitaine-charlie",
+      "liza-chope",
+      "miss-moss",
+      "pearl-of-lips",
+      "distinction",
+      "l-apparition",
+      "malu"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "liza-chope": {
+          "horse_id": "liza-chope",
+          "name": "LIZA CHOPE",
+          "p_win": 0.26646,
+          "p_top3": 0.7401,
+          "p_top5": 0.9751,
+          "expected_position": 2.6005,
+          "position_distribution": {
+            "1": 0.26646,
+            "2": 0.25376,
+            "3": 0.21988,
+            "4": 0.16082,
+            "5": 0.07418,
+            "6": 0.02156,
+            "7": 0.00334
+          }
+        },
+        "capitaine-charlie": {
+          "horse_id": "capitaine-charlie",
+          "name": "CAPITAINE CHARLIE",
+          "p_win": 0.29316,
+          "p_top3": 0.76664,
+          "p_top5": 0.98046,
+          "expected_position": 2.4945,
+          "position_distribution": {
+            "1": 0.29316,
+            "2": 0.25868,
+            "3": 0.2148,
+            "4": 0.14888,
+            "5": 0.06494,
+            "6": 0.01738,
+            "7": 0.00216
+          }
+        },
+        "miss-moss": {
+          "horse_id": "miss-moss",
+          "name": "MISS MOSS",
+          "p_win": 0.21212,
+          "p_top3": 0.646,
+          "p_top5": 0.9552,
+          "expected_position": 2.9223,
+          "position_distribution": {
+            "1": 0.21212,
+            "2": 0.21316,
+            "3": 0.22072,
+            "4": 0.1999,
+            "5": 0.1093,
+            "6": 0.03796,
+            "7": 0.00684
+          }
+        },
+        "pearl-of-lips": {
+          "horse_id": "pearl-of-lips",
+          "name": "PEARL OF LIPS",
+          "p_win": 0.13924,
+          "p_top3": 0.4907,
+          "p_top5": 0.90364,
+          "expected_position": 3.4528,
+          "position_distribution": {
+            "1": 0.13924,
+            "2": 0.1615,
+            "3": 0.18996,
+            "4": 0.24048,
+            "5": 0.17246,
+            "6": 0.07804,
+            "7": 0.01832
+          }
+        },
+        "malu": {
+          "horse_id": "malu",
+          "name": "MALU",
+          "p_win": 0.02868,
+          "p_top3": 0.11714,
+          "p_top5": 0.39656,
+          "expected_position": 5.5132,
+          "position_distribution": {
+            "1": 0.02868,
+            "2": 0.03658,
+            "3": 0.05188,
+            "4": 0.08492,
+            "5": 0.1945,
+            "6": 0.28052,
+            "7": 0.32292
+          }
+        },
+        "l-apparition": {
+          "horse_id": "l-apparition",
+          "name": "L'APPARITION",
+          "p_win": 0.03088,
+          "p_top3": 0.12008,
+          "p_top5": 0.39326,
+          "expected_position": 5.5111,
+          "position_distribution": {
+            "1": 0.03088,
+            "2": 0.03768,
+            "3": 0.05152,
+            "4": 0.0817,
+            "5": 0.19148,
+            "6": 0.28112,
+            "7": 0.32562
+          }
+        },
+        "distinction": {
+          "horse_id": "distinction",
+          "name": "DISTINCTION",
+          "p_win": 0.02946,
+          "p_top3": 0.11934,
+          "p_top5": 0.39578,
+          "expected_position": 5.5055,
+          "position_distribution": {
+            "1": 0.02946,
+            "2": 0.03864,
+            "3": 0.05124,
+            "4": 0.0833,
+            "5": 0.19314,
+            "6": 0.28342,
+            "7": 0.3208
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "capitaine-charlie",
+          "liza-chope",
+          "miss-moss"
+        ],
+        "23": [
+          "capitaine-charlie",
+          "liza-chope",
+          "miss-moss"
+        ],
+        "37": [
+          "capitaine-charlie",
+          "liza-chope",
+          "miss-moss"
+        ],
+        "51": [
+          "capitaine-charlie",
+          "liza-chope",
+          "miss-moss"
+        ],
+        "73": [
+          "capitaine-charlie",
+          "liza-chope",
+          "miss-moss"
+        ]
+      },
+      "reference_top": [
+        "capitaine-charlie",
+        "liza-chope",
+        "miss-moss"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "capitaine-charlie": 10.0,
+        "liza-chope": 5.0,
+        "miss-moss": 0.0
+      },
+      "order": [
+        "capitaine-charlie",
+        "liza-chope",
+        "miss-moss"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "capitaine-charlie": 6.0,
+        "liza-chope": 5.0,
+        "miss-moss": 4.0,
+        "pearl-of-lips": 3.0,
+        "malu": 2.0,
+        "l-apparition": 1.0,
+        "distinction": 0.0
+      },
+      "order": [
+        "capitaine-charlie",
+        "liza-chope",
+        "miss-moss",
+        "pearl-of-lips",
+        "malu",
+        "l-apparition",
+        "distinction"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "capitaine-charlie",
+        "liza-chope",
+        "miss-moss",
+        "pearl-of-lips",
+        "distinction",
+        "l-apparition",
+        "malu"
+      ],
+      "copeland": {
+        "capitaine-charlie": 6.0,
+        "liza-chope": 4.0,
+        "miss-moss": 2.0,
+        "pearl-of-lips": 0.0,
+        "distinction": -3.0,
+        "l-apparition": -3.0,
+        "malu": -3.0
+      },
+      "normalized": {
+        "capitaine-charlie": 1.0,
+        "liza-chope": 0.8333,
+        "miss-moss": 0.6667,
+        "pearl-of-lips": 0.5,
+        "distinction": 0.25,
+        "l-apparition": 0.25,
+        "malu": 0.25
+      },
+      "mean_rank": {
+        "capitaine-charlie": 0.0,
+        "liza-chope": 1.0,
+        "miss-moss": 2.0,
+        "pearl-of-lips": 3.0,
+        "distinction": 5.0,
+        "l-apparition": 5.0,
+        "malu": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "liza-chope",
+        "name": "LIZA CHOPE",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "capitaine-charlie",
+        "name": "CAPITAINE CHARLIE",
+        "number": 2,
+        "signals": [
+          "cote fondue de -51% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miss-moss",
+        "name": "MISS MOSS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "matinera",
+        "name": "MATINERA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pearl-of-lips",
+        "name": "PEARL OF LIPS",
+        "number": 5,
+        "signals": [
+          "cote fondue de -66% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "malu",
+        "name": "MALU",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "l-apparition",
+        "name": "L'APPARITION",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "distinction",
+        "name": "DISTINCTION",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "liza-chope",
+      "capitaine-charlie",
+      "pearl-of-lips"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "capitaine-charlie",
+          "miss-moss",
+          "malu",
+          "l-apparition",
+          "pearl-of-lips",
+          "distinction",
+          "matinera",
+          "liza-chope"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-13T18:33:20.232381+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "liza-chope": 0.065023,
+      "capitaine-charlie": 0.216744,
+      "miss-moss": 0.143271,
+      "matinera": 0.022245,
+      "pearl-of-lips": 0.192114,
+      "malu": 0.065023,
+      "l-apparition": 0.248618,
+      "distinction": 0.046961
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "capitaine-charlie",
+      "liza-chope",
+      "miss-moss",
+      "pearl-of-lips",
+      "distinction"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.623,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8264,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.5
+    },
+    "missing_data": [
+      "n°1 · LIZA CHOPE : aptitude",
+      "n°2 · CAPITAINE CHARLIE : aptitude",
+      "n°3 · MISS MOSS : aptitude",
+      "n°4 · MATINERA : aptitude",
+      "n°5 · PEARL OF LIPS : aptitude",
+      "n°6 · MALU : aptitude",
+      "n°7 · L'APPARITION : recent_places",
+      "n°7 · L'APPARITION : aptitude",
+      "n°8 · DISTINCTION : recent_places",
+      "n°8 · DISTINCTION : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.17 (saturé à 2.0) → 0.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 75% (10 champ(s) manquant(s)) → 7.5/10",
+      "couverture du score = 44% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-13T18:04:00+00:00",
+    "betting_close": "2026-12-13T17:54:00+00:00",
+    "race_started": true,
+    "now": "2026-12-13T18:35:45.802555+00:00",
+    "minutes_late": 41.76,
+    "minutes_to_close": -41.76,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T18:04:00+00:00",
+      "start_paris": "2026-12-13T19:04:00+01:00",
+      "close_lonab": "2026-12-13T17:54:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "l-apparition",
+          "number": 7,
+          "name": "L'APPARITION",
+          "odds": 3.4,
+          "p_win": 0.2582458008122209,
+          "p_top3": 0.57805,
+          "p_top5": 0.82695,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "capitaine-charlie",
+          "number": 2,
+          "name": "CAPITAINE CHARLIE",
+          "odds": 3.9,
+          "p_win": 0.22254841460016592,
+          "p_top3": 0.5423,
+          "p_top5": 0.80145,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "l-apparition",
+          "number": 7,
+          "name": "L'APPARITION",
+          "odds": 3.4,
+          "p_win": 0.2582458008122209,
+          "p_top3": 0.57805,
+          "p_top5": 0.82695,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "capitaine-charlie",
+          "number": 2,
+          "name": "CAPITAINE CHARLIE",
+          "odds": 3.9,
+          "p_win": 0.22254841460016592,
+          "p_top3": 0.5423,
+          "p_top5": 0.80145,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "l-apparition",
+        "number": 7,
+        "name": "L'APPARITION",
+        "odds": 3.4,
+        "p_win": 0.2582458008122209,
+        "p_top3": 0.57805,
+        "p_top5": 0.82695,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "capitaine-charlie",
+        "number": 2,
+        "name": "CAPITAINE CHARLIE",
+        "odds": 3.9,
+        "p_win": 0.22254841460016592,
+        "p_top3": 0.5423,
+        "p_top5": 0.80145,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "pearl-of-lips",
+        "number": 5,
+        "name": "PEARL OF LIPS",
+        "odds": 4.4,
+        "p_win": 0.19526307355094977,
+        "p_top3": 0.5091,
+        "p_top5": 0.7751,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "miss-moss",
+        "number": 3,
+        "name": "MISS MOSS",
+        "odds": 5.9,
+        "p_win": 0.1420630132022012,
+        "p_top3": 0.43545,
+        "p_top5": 0.72075,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "malu",
+        "number": 6,
+        "name": "MALU",
+        "odds": 13.0,
+        "p_win": 0.06032079841374353,
+        "p_top3": 0.2723,
+        "p_top5": 0.53245,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "l-apparition",
+            "number": 7,
+            "name": "L'APPARITION",
+            "odds": 3.4,
+            "p_win": 0.2582458008122209,
+            "p_top3": 0.57805,
+            "p_top5": 0.82695,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "capitaine-charlie",
+            "number": 2,
+            "name": "CAPITAINE CHARLIE",
+            "odds": 3.9,
+            "p_win": 0.22254841460016592,
+            "p_top3": 0.5423,
+            "p_top5": 0.80145,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "l-apparition",
+            "number": 7,
+            "name": "L'APPARITION",
+            "odds": 3.4,
+            "p_win": 0.2582458008122209,
+            "p_top3": 0.57805,
+            "p_top5": 0.82695,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "capitaine-charlie",
+            "number": 2,
+            "name": "CAPITAINE CHARLIE",
+            "odds": 3.9,
+            "p_win": 0.22254841460016592,
+            "p_top3": 0.5423,
+            "p_top5": 0.80145,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "CAPITAINE CHARLIE",
+      "horse_id": "capitaine-charlie"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "LIZA CHOPE",
+      "horse_id": "liza-chope"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "MISS MOSS",
+      "horse_id": "miss-moss"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "PEARL OF LIPS",
+      "horse_id": "pearl-of-lips"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "DISTINCTION",
+      "horse_id": "distinction"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "L'APPARITION",
+      "horse_id": "l-apparition"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "MALU",
+      "horse_id": "malu"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "CAPITAINE CHARLIE",
+      "score": 4.5677
+    },
+    {
+      "numero": 1,
+      "cheval": "LIZA CHOPE",
+      "score": 4.4024
+    },
+    {
+      "numero": 3,
+      "cheval": "MISS MOSS",
+      "score": 3.8816
+    },
+    {
+      "numero": 5,
+      "cheval": "PEARL OF LIPS",
+      "score": 3.0993
+    },
+    {
+      "numero": 6,
+      "cheval": "MALU",
+      "score": 0.0
+    },
+    {
+      "numero": 7,
+      "cheval": "L'APPARITION",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "DISTINCTION",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.436,
+      "entropie_norm": 0.879,
+      "p_favori": 0.2582,
+      "ratio_1_2": 1.1604
+    },
+    "p_gagnant_dans_selection": 0.8799,
+    "nb_attendu_dans_top5": 3.657,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.964,
+      "4": 0.6067,
+      "5": 0.0859
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T18:05:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 7,
+        "cheval": "L'APPARITION",
+        "cote": 3.4,
+        "p_gagne": 0.2582,
+        "p_top3": 0.578,
+        "p_top5": 0.8269,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 2,
+        "cheval": "CAPITAINE CHARLIE",
+        "cote": 3.9,
+        "p_gagne": 0.2225,
+        "p_top3": 0.5423,
+        "p_top5": 0.8014,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "PEARL OF LIPS",
+        "cote": 4.4,
+        "p_gagne": 0.1953,
+        "p_top3": 0.5091,
+        "p_top5": 0.7751,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "MISS MOSS",
+        "cote": 5.9,
+        "p_gagne": 0.1421,
+        "p_top3": 0.4355,
+        "p_top5": 0.7208,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "MALU",
+        "cote": 13.0,
+        "p_gagne": 0.0603,
+        "p_top3": 0.2723,
+        "p_top5": 0.5324,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R5C6",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-13T18:35:45.813371+00:00"
+}
