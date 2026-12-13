@@ -1,0 +1,5852 @@
+{
+  "analysis_date": "2026-12-03",
+  "study_cutoff": "2026-12-02",
+  "scope": "recherche expérimentale isolée, résultat Top 5",
+  "audit": {
+    "files": 106,
+    "valid_json_files": 106,
+    "invalid_json_files": 0,
+    "invalid_json": [],
+    "empty_course_files": [
+      "data/history/2026/11/20261113.json"
+    ],
+    "courses": 4013,
+    "unique_race_ids": 4013,
+    "missing_race_ids": 0,
+    "duplicate_race_ids": 0,
+    "date_min": "2026-08-17",
+    "date_max": "2026-11-30",
+    "quinte_courses": 105,
+    "courses_with_at_least_five_finishers": 3891,
+    "courses_with_tied_arrival_groups": 61,
+    "tied_arrival_groups": 62,
+    "quinte_top5_boundary_ties": 2,
+    "courses_with_at_least_six_starters": 3924,
+    "courses_with_at_least_six_starters_and_five_finishers": 3839,
+    "participant_rows": 48847,
+    "participant_status_counts": {
+      "PARTANT": 47593,
+      "NON_PARTANT": 1254
+    },
+    "races_with_duplicate_participant_numbers": 0,
+    "races_with_arrival_number_not_a_starter": 0,
+    "courses_where_final_starters_differ_from_declared_count": 1037,
+    "declared_minus_final_starter_count_distribution": {
+      "-6": 1,
+      "-5": 2,
+      "-4": 3,
+      "-3": 28,
+      "-2": 139,
+      "-1": 864,
+      "0": 2976
+    },
+    "music_contaminated_flag_true": 35,
+    "music_contamination_ratio_missing": 87,
+    "direct_odds_timestamp": {
+      "observations": 48051,
+      "before_start": 365,
+      "at_or_after_start": 47686,
+      "share_before_start": 0.0075960958148633744,
+      "share_at_or_after_start": 0.9924039041851366,
+      "median_minutes_from_start": 1.5
+    },
+    "reference_odds_timestamp": {
+      "observations": 42577,
+      "before_start": 41740,
+      "at_or_after_start": 837,
+      "share_before_start": 0.9803414989313479,
+      "share_at_or_after_start": 0.01965850106865209,
+      "median_minutes_from_start": -30.0
+    }
+  },
+  "run_audit": {
+    "runs": 55,
+    "valid_run_json": 55,
+    "invalid_run_json": 0,
+    "runs_after_study_cutoff_excluded": 1,
+    "runs_stored_at_or_after_start": 29,
+    "after_start_explicit_apres_course_true": 5,
+    "after_start_without_apres_course_true": 24,
+    "evaluations": 49,
+    "evaluations_with_final_selection": 28,
+    "runs_with_final_selection": 29,
+    "completed_strictly_prestart_with_result": 25,
+    "completed_prestart_after_close_or_without_close": 1,
+    "actionable_completed_preclose": 24,
+    "actionable_with_official_starter_roster": 22,
+    "actionable_with_proxy_starter_roster": 2,
+    "actionable_with_five_horse_decision_official_roster": 19,
+    "actionable_with_five_horse_decision_all_rosters": 21,
+    "ambiguous_or_missing_prestart_data": [],
+    "evaluation_official_result_mismatches": 0
+  },
+  "live_audit": {
+    "files": 11,
+    "valid_json_files": 11,
+    "invalid_json_files": 0,
+    "invalid_json": []
+  },
+  "evaluation_files_invalid": [],
+  "quinte_pairs": {
+    "courses": 105,
+    "starter_count_distribution": {
+      "12": 2,
+      "13": 6,
+      "14": 7,
+      "15": 32,
+      "16": 39,
+      "17": 7,
+      "18": 12
+    },
+    "discipline_summary": {
+      "ATTELE": {
+        "courses": 51,
+        "observed_courses_with_pair": 47,
+        "expected_courses_with_pair": 42.17145436263086,
+        "observed_pair_count": 73,
+        "expected_pair_count": 65.56690368455078,
+        "observed_courses_with_triple": 13,
+        "expected_courses_with_triple": 11.616721513780336,
+        "observed_pair_rate": 0.9215686274509803,
+        "expected_pair_rate": 0.8268912620123698,
+        "observed_triple_rate": 0.2549019607843137,
+        "expected_triple_rate": 0.22777885321137914
+      },
+      "HAIE": {
+        "courses": 11,
+        "observed_courses_with_pair": 10,
+        "expected_courses_with_pair": 9.053650597768243,
+        "observed_pair_count": 13,
+        "expected_pair_count": 13.971734148204739,
+        "observed_courses_with_triple": 1,
+        "expected_courses_with_triple": 2.4353832442067738,
+        "observed_pair_rate": 0.9090909090909091,
+        "expected_pair_rate": 0.8230591452516585,
+        "observed_triple_rate": 0.09090909090909091,
+        "expected_triple_rate": 0.22139847674607036
+      },
+      "PLAT": {
+        "courses": 39,
+        "observed_courses_with_pair": 33,
+        "expected_courses_with_pair": 31.96458117046351,
+        "observed_pair_count": 52,
+        "expected_pair_count": 48.91269841269842,
+        "observed_courses_with_triple": 12,
+        "expected_courses_with_triple": 8.423723335488042,
+        "observed_pair_rate": 0.8461538461538461,
+        "expected_pair_rate": 0.8196046453965002,
+        "observed_triple_rate": 0.3076923076923077,
+        "expected_triple_rate": 0.2159929060381549
+      },
+      "STEEPLECHASE": {
+        "courses": 4,
+        "observed_courses_with_pair": 2,
+        "expected_courses_with_pair": 3.3537573537573535,
+        "observed_pair_count": 3,
+        "expected_pair_count": 5.243589743589744,
+        "observed_courses_with_triple": 1,
+        "expected_courses_with_triple": 0.9360639360639361,
+        "observed_pair_rate": 0.5,
+        "expected_pair_rate": 0.8384393384393384,
+        "observed_triple_rate": 0.25,
+        "expected_triple_rate": 0.23401598401598403
+      }
+    },
+    "observed_courses_with_at_least_one_consecutive_pair": 92,
+    "observed_any_pair_rate": 0.8761904761904762,
+    "observed_any_pair_wilson_95": [
+      0.7996280033768919,
+      0.9261983577907302
+    ],
+    "expected_courses_with_at_least_one_pair_under_uniform_five_from_actual_starters": 86.54344348461989,
+    "expected_any_pair_rate": 0.8242232712820942,
+    "observed_minus_expected_courses_with_pair": 5.4565565153801145,
+    "observed_minus_expected_rate": 0.051967204908382046,
+    "exact_poisson_binomial_p_one_sided": 0.09719967359779189,
+    "exact_poisson_binomial_p_two_sided": 0.19686142959661015,
+    "observed_total_adjacent_pairs": 141,
+    "observed_mean_adjacent_pairs": 1.3428571428571427,
+    "expected_total_adjacent_pairs": 133.69492598904364,
+    "expected_mean_adjacent_pairs": 1.2732850094194632,
+    "exact_pair_count_p_one_sided": 0.2111022621354653,
+    "exact_pair_count_p_two_sided": 0.4098969643159051,
+    "observed_courses_with_at_least_one_consecutive_triple": 27,
+    "observed_any_triple_rate": 0.2571428571428571,
+    "expected_courses_with_at_least_one_triple_under_uniform_five_from_actual_starters": 23.41189202953908,
+    "expected_any_triple_rate": 0.22297040028132456,
+    "exact_poisson_binomial_triple_p_one_sided": 0.23060208311929284,
+    "exact_poisson_binomial_triple_p_two_sided": 0.40998654623771724,
+    "observed_total_consecutive_triples": 28,
+    "expected_total_consecutive_triples": 27.482830894595576,
+    "exact_triple_count_p_one_sided": 0.4855997392448014
+  },
+  "preliminary_reproduction": {
+    "races": 28,
+    "selection_hits_mean": 2.4285714285714284,
+    "selection_hits_distribution": {
+      "0": 0,
+      "1": 6,
+      "2": 9,
+      "3": 9,
+      "4": 3,
+      "5": 1
+    },
+    "selection_at_least_3": 13,
+    "selection_at_least_4": 4,
+    "selection_all_5": 1,
+    "missing_top5_total": 72,
+    "strictly_prestart_runs": 22,
+    "preclose_runs": 21,
+    "runs_stored_at_or_after_start": 6,
+    "runs_marked_apres_course": 5,
+    "races_with_official_history_starter_roster": 25,
+    "races_with_marketwatch_proxy_starter_roster": 3,
+    "selected_horse_neighbors": {
+      "anchor_strategy": "voisins de la sélection finale de cinq chevaux",
+      "races": 28,
+      "new_candidates": 162,
+      "recovered_top5_misses": 39,
+      "missing_top5_total": 72,
+      "reachable_top5_misses_in_run_signal_roster": 68,
+      "top5_misses_absent_from_run_signal_roster": 4,
+      "candidate_precision": 0.24074074074074073,
+      "missing_top5_coverage": 0.5416666666666666,
+      "reachable_missing_top5_coverage": 0.5735294117647058,
+      "random_expected_recovered_misses": 39.33634421134421,
+      "random_expected_candidate_precision": 0.24281693957619885,
+      "random_expected_missing_top5_coverage": 0.5463381140464474,
+      "observed_minus_random_recovered_misses": -0.3363442113442119,
+      "randomization_null_95_interval_recovered_misses": [
+        32,
+        46
+      ],
+      "exact_randomization_p_one_sided_greater": 0.5949885708753476,
+      "per_race": [
+        {
+          "race_id": "20261020-deauville-clairefontaine-c1",
+          "date": "2026-10-20",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.8
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.3636363636363635
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.9090909090909092
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 3.2
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 3.2
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.0909090909090908
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.6153846153846154
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "candidates": 2,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.3333333333333333
+        },
+        {
+          "race_id": "20261105-paris-vincennes-prix-d-avranches-c1",
+          "date": "2026-11-05",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.3333333333333333
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.5
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.6363636363636365
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.2
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.1818181818181817
+        },
+        {
+          "race_id": "20261113-paris-vincennes-nocturne-c4",
+          "date": "2026-11-13",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 0,
+          "expected_random_recovered_top5_misses": 0.0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.75
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.25
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.5555555555555556
+        },
+        {
+          "race_id": "20261124-deauville-la-touques-c1",
+          "date": "2026-11-24",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.2
+        },
+        {
+          "race_id": "20261125-deauville-la-touques-c1",
+          "date": "2026-11-25",
+          "candidates": 3,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.6
+        },
+        {
+          "race_id": "20261126-paris-vincennes-c1",
+          "date": "2026-11-26",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.8
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.625
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.9090909090909091
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.5555555555555556
+        },
+        {
+          "race_id": "20261130-paris-vincennes-c1",
+          "date": "2026-11-30",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261201-paris-vincennes-c1",
+          "date": "2026-12-01",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0909090909090908
+        },
+        {
+          "race_id": "20261202-deauville-la-touques-c1",
+          "date": "2026-12-02",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.6363636363636365
+        }
+      ]
+    },
+    "rank_top5_neighbors": {
+      "anchor_strategy": "voisins des rangs Hyperion 1–5",
+      "races": 28,
+      "new_candidates": 134,
+      "recovered_top5_misses": 35,
+      "missing_top5_total": 72,
+      "reachable_top5_misses_in_run_signal_roster": 68,
+      "top5_misses_absent_from_run_signal_roster": 4,
+      "candidate_precision": 0.26119402985074625,
+      "missing_top5_coverage": 0.4861111111111111,
+      "reachable_missing_top5_coverage": 0.5147058823529411,
+      "random_expected_recovered_misses": 31.90534188034188,
+      "random_expected_candidate_precision": 0.23809956627120807,
+      "random_expected_missing_top5_coverage": 0.44312974833808166,
+      "observed_minus_random_recovered_misses": 3.0946581196581207,
+      "randomization_null_95_interval_recovered_misses": [
+        25,
+        39
+      ],
+      "exact_randomization_p_one_sided_greater": 0.235894422011739,
+      "per_race": [
+        {
+          "race_id": "20261020-deauville-clairefontaine-c1",
+          "date": "2026-10-20",
+          "candidates": 3,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 0.9
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "candidates": 3,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 0.8181818181818182
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.8
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.9090909090909092
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.4
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.0909090909090908
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.7692307692307693
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "candidates": 2,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.3333333333333333
+        },
+        {
+          "race_id": "20261105-paris-vincennes-prix-d-avranches-c1",
+          "date": "2026-11-05",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.8333333333333334
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.5
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.6363636363636365
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 1.8181818181818181
+        },
+        {
+          "race_id": "20261113-paris-vincennes-nocturne-c4",
+          "date": "2026-11-13",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 0,
+          "expected_random_recovered_top5_misses": 0.0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.75
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 1.875
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.4444444444444444
+        },
+        {
+          "race_id": "20261124-deauville-la-touques-c1",
+          "date": "2026-11-24",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261125-deauville-la-touques-c1",
+          "date": "2026-11-25",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.8
+        },
+        {
+          "race_id": "20261126-paris-vincennes-c1",
+          "date": "2026-11-26",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.5
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.9090909090909091
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "candidates": 3,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.3333333333333333
+        },
+        {
+          "race_id": "20261130-paris-vincennes-c1",
+          "date": "2026-11-30",
+          "candidates": 5,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 1.6666666666666667
+        },
+        {
+          "race_id": "20261201-paris-vincennes-c1",
+          "date": "2026-12-01",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.0909090909090908
+        },
+        {
+          "race_id": "20261202-deauville-la-touques-c1",
+          "date": "2026-12-02",
+          "candidates": 4,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 0.7272727272727273
+        }
+      ]
+    },
+    "rank_top10_neighbors": {
+      "anchor_strategy": "voisins des rangs Hyperion 1–10",
+      "races": 28,
+      "new_candidates": 231,
+      "recovered_top5_misses": 57,
+      "missing_top5_total": 72,
+      "reachable_top5_misses_in_run_signal_roster": 68,
+      "top5_misses_absent_from_run_signal_roster": 4,
+      "candidate_precision": 0.24675324675324675,
+      "missing_top5_coverage": 0.7916666666666666,
+      "reachable_missing_top5_coverage": 0.8382352941176471,
+      "random_expected_recovered_misses": 53.70159285159285,
+      "random_expected_candidate_precision": 0.23247442792897338,
+      "random_expected_missing_top5_coverage": 0.7458554562721229,
+      "observed_minus_random_recovered_misses": 3.2984071484071507,
+      "randomization_null_95_interval_recovered_misses": [
+        48,
+        59
+      ],
+      "exact_randomization_p_one_sided_greater": 0.16761639042989246,
+      "per_race": [
+        {
+          "race_id": "20261020-deauville-clairefontaine-c1",
+          "date": "2026-10-20",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.7
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.4545454545454546
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.6
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.727272727272727
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.8
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 3.6
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.1818181818181817
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.6
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.5384615384615385
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261105-paris-vincennes-prix-d-avranches-c1",
+          "date": "2026-11-05",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.5
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.4545454545454546
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.8
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.909090909090909
+        },
+        {
+          "race_id": "20261113-paris-vincennes-nocturne-c4",
+          "date": "2026-11-13",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 0,
+          "expected_random_recovered_top5_misses": 0.0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "candidates": 12,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 2.25
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.8888888888888888
+        },
+        {
+          "race_id": "20261124-deauville-la-touques-c1",
+          "date": "2026-11-24",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.6
+        },
+        {
+          "race_id": "20261125-deauville-la-touques-c1",
+          "date": "2026-11-25",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.2
+        },
+        {
+          "race_id": "20261126-paris-vincennes-c1",
+          "date": "2026-11-26",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 4,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 3.2
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "candidates": 7,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.2727272727272727
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.6666666666666666
+        },
+        {
+          "race_id": "20261130-paris-vincennes-c1",
+          "date": "2026-11-30",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 2.6666666666666665
+        },
+        {
+          "race_id": "20261201-paris-vincennes-c1",
+          "date": "2026-12-01",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.4545454545454546
+        },
+        {
+          "race_id": "20261202-deauville-la-touques-c1",
+          "date": "2026-12-02",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 1.6363636363636365
+        }
+      ]
+    },
+    "full_rank_neighbors": {
+      "anchor_strategy": "voisins de tout le classement Hyperion",
+      "races": 28,
+      "new_candidates": 290,
+      "recovered_top5_misses": 67,
+      "missing_top5_total": 72,
+      "reachable_top5_misses_in_run_signal_roster": 68,
+      "top5_misses_absent_from_run_signal_roster": 4,
+      "candidate_precision": 0.23103448275862068,
+      "missing_top5_coverage": 0.9305555555555556,
+      "reachable_missing_top5_coverage": 0.9852941176470589,
+      "random_expected_recovered_misses": 67.88888888888889,
+      "random_expected_candidate_precision": 0.23409961685823755,
+      "random_expected_missing_top5_coverage": 0.9429012345679012,
+      "observed_minus_random_recovered_misses": -0.8888888888888857,
+      "randomization_null_95_interval_recovered_misses": [
+        67,
+        68
+      ],
+      "exact_randomization_p_one_sided_greater": 1.0,
+      "per_race": [
+        {
+          "race_id": "20261020-deauville-clairefontaine-c1",
+          "date": "2026-10-20",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 4,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 4.0
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 4,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 4.0
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "candidates": 13,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "candidates": 6,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261105-paris-vincennes-prix-d-avranches-c1",
+          "date": "2026-11-05",
+          "candidates": 12,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "candidates": 12,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 4,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 4.0
+        },
+        {
+          "race_id": "20261113-paris-vincennes-nocturne-c4",
+          "date": "2026-11-13",
+          "candidates": 12,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 0,
+          "expected_random_recovered_top5_misses": 0.0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "candidates": 12,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 3,
+          "reachable_top5_misses": 3,
+          "expected_random_recovered_top5_misses": 3.0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "candidates": 9,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261124-deauville-la-touques-c1",
+          "date": "2026-11-24",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261125-deauville-la-touques-c1",
+          "date": "2026-11-25",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261126-paris-vincennes-c1",
+          "date": "2026-11-26",
+          "candidates": 10,
+          "observed_recovered_top5_misses": 4,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 4.0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 1,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 1.0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "candidates": 8,
+          "observed_recovered_top5_misses": 0,
+          "reachable_top5_misses": 1,
+          "expected_random_recovered_top5_misses": 0.8888888888888888
+        },
+        {
+          "race_id": "20261130-paris-vincennes-c1",
+          "date": "2026-11-30",
+          "candidates": 12,
+          "observed_recovered_top5_misses": 4,
+          "reachable_top5_misses": 4,
+          "expected_random_recovered_top5_misses": 4.0
+        },
+        {
+          "race_id": "20261201-paris-vincennes-c1",
+          "date": "2026-12-01",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        },
+        {
+          "race_id": "20261202-deauville-la-touques-c1",
+          "date": "2026-12-02",
+          "candidates": 11,
+          "observed_recovered_top5_misses": 2,
+          "reachable_top5_misses": 2,
+          "expected_random_recovered_top5_misses": 2.0
+        }
+      ]
+    },
+    "per_race_selection": [
+      {
+        "date": "2026-10-20",
+        "race_id": "20261020-deauville-clairefontaine-c1",
+        "official_top5": [
+          5,
+          13,
+          14,
+          3,
+          15
+        ],
+        "final_selection": [
+          2,
+          4,
+          3,
+          9,
+          14
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": false,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-23",
+        "race_id": "20261023-paris-vincennes-nocturne-c4",
+        "official_top5": [
+          15,
+          12,
+          6,
+          14,
+          16
+        ],
+        "final_selection": [
+          15,
+          11,
+          10,
+          8,
+          6
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 16,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-24",
+        "race_id": "20261024-compiegne-c3",
+        "official_top5": [
+          9,
+          4,
+          7,
+          13,
+          11
+        ],
+        "final_selection": [
+          7,
+          4,
+          9,
+          2,
+          8
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-25",
+        "race_id": "20261025-saint-cloud-c5",
+        "official_top5": [
+          9,
+          13,
+          10,
+          3,
+          4
+        ],
+        "final_selection": [
+          2,
+          3,
+          15,
+          13,
+          8
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 16,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-27",
+        "race_id": "20261027-deauville-la-touques-c1",
+        "official_top5": [
+          10,
+          6,
+          9,
+          15,
+          3
+        ],
+        "final_selection": [
+          2,
+          9,
+          4,
+          13,
+          7
+        ],
+        "selection_hits": 1,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-28",
+        "race_id": "20261028-auteuil-c4",
+        "official_top5": [
+          14,
+          12,
+          11,
+          7,
+          4
+        ],
+        "final_selection": [
+          8,
+          3,
+          14,
+          6,
+          10
+        ],
+        "selection_hits": 1,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-30",
+        "race_id": "20261030-paris-vincennes-nocturne-c5",
+        "official_top5": [
+          7,
+          12,
+          5,
+          3,
+          4
+        ],
+        "final_selection": [
+          10,
+          17,
+          13,
+          16,
+          12
+        ],
+        "selection_hits": 1,
+        "run_marketwatch_starters": 16,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-10-31",
+        "race_id": "20261031-deauville-la-touques-c3",
+        "official_top5": [
+          9,
+          11,
+          3,
+          1,
+          5
+        ],
+        "final_selection": [
+          6,
+          9,
+          11,
+          7,
+          1
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-01",
+        "race_id": "20261101-laval-c4",
+        "official_top5": [
+          17,
+          2,
+          5,
+          12,
+          7
+        ],
+        "final_selection": [
+          4,
+          17,
+          5,
+          18,
+          7
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 18,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-04",
+        "race_id": "20261104-nantes-c2",
+        "official_top5": [
+          12,
+          8,
+          6,
+          3,
+          7
+        ],
+        "final_selection": [
+          12,
+          7,
+          8,
+          6,
+          11
+        ],
+        "selection_hits": 4,
+        "run_marketwatch_starters": 11,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-05",
+        "race_id": "20261105-paris-vincennes-prix-d-avranches-c1",
+        "official_top5": [
+          9,
+          6,
+          15,
+          1,
+          5
+        ],
+        "final_selection": [
+          9,
+          5,
+          16,
+          12,
+          3
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 17,
+        "field_source": "official_history",
+        "strictly_prestart": false,
+        "before_close": false,
+        "stored_at_or_after_start": true
+      },
+      {
+        "date": "2026-11-06",
+        "race_id": "20261106-paris-vincennes-nocturne-c4",
+        "official_top5": [
+          18,
+          2,
+          10,
+          15,
+          3
+        ],
+        "final_selection": [
+          18,
+          2,
+          9,
+          6,
+          7
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 17,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-07",
+        "race_id": "20261107-deauville-la-touques-c3",
+        "official_top5": [
+          1,
+          14,
+          9,
+          13,
+          12
+        ],
+        "final_selection": [
+          1,
+          2,
+          4,
+          7,
+          13
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 16,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-08",
+        "race_id": "20261108-à-saint-cloud-c5",
+        "official_top5": [
+          7,
+          1,
+          10,
+          11,
+          4
+        ],
+        "final_selection": [
+          7,
+          11,
+          1,
+          8,
+          5
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-11",
+        "race_id": "20261111-toulouse-c3",
+        "official_top5": [
+          5,
+          3,
+          7,
+          9,
+          6
+        ],
+        "final_selection": [
+          11,
+          10,
+          3,
+          8,
+          13
+        ],
+        "selection_hits": 1,
+        "run_marketwatch_starters": 16,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-13",
+        "race_id": "20261113-paris-vincennes-nocturne-c4",
+        "official_top5": [
+          8,
+          13,
+          2,
+          6,
+          5
+        ],
+        "final_selection": [
+          5,
+          8,
+          2,
+          6,
+          13
+        ],
+        "selection_hits": 5,
+        "run_marketwatch_starters": 17,
+        "field_source": "run_marketwatch_proxy",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-14",
+        "race_id": "20261114-paris-vincennes-c4",
+        "official_top5": [
+          8,
+          13,
+          5,
+          3,
+          2
+        ],
+        "final_selection": [
+          15,
+          17,
+          8,
+          11,
+          13
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 17,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-15",
+        "race_id": "20261115-auteuil-c6",
+        "official_top5": [
+          9,
+          4,
+          15,
+          10,
+          1
+        ],
+        "final_selection": [
+          7,
+          11,
+          4,
+          1,
+          13
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 13,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-20",
+        "race_id": "20261120-paris-vincennes-nocturne-c4",
+        "official_top5": [
+          5,
+          4,
+          6,
+          13,
+          9
+        ],
+        "final_selection": [
+          5,
+          4,
+          13,
+          14,
+          9
+        ],
+        "selection_hits": 4,
+        "run_marketwatch_starters": 14,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-24",
+        "race_id": "20261124-deauville-la-touques-c1",
+        "official_top5": [
+          16,
+          8,
+          3,
+          2,
+          1
+        ],
+        "final_selection": [
+          12,
+          3,
+          8,
+          13,
+          16
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": false,
+        "before_close": false,
+        "stored_at_or_after_start": true
+      },
+      {
+        "date": "2026-11-25",
+        "race_id": "20261125-deauville-la-touques-c1",
+        "official_top5": [
+          8,
+          7,
+          1,
+          10,
+          5
+        ],
+        "final_selection": [
+          10,
+          9,
+          6,
+          7,
+          1
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": false,
+        "before_close": false,
+        "stored_at_or_after_start": true
+      },
+      {
+        "date": "2026-11-26",
+        "race_id": "20261126-paris-vincennes-c1",
+        "official_top5": [
+          8,
+          1,
+          7,
+          15,
+          16
+        ],
+        "final_selection": [
+          8,
+          14,
+          2,
+          4,
+          9
+        ],
+        "selection_hits": 1,
+        "run_marketwatch_starters": 15,
+        "field_source": "official_history",
+        "strictly_prestart": false,
+        "before_close": false,
+        "stored_at_or_after_start": true
+      },
+      {
+        "date": "2026-11-27",
+        "race_id": "20261127-paris-vincennes-nocturne-c4",
+        "official_top5": [
+          4,
+          8,
+          10,
+          3,
+          14
+        ],
+        "final_selection": [
+          8,
+          5,
+          4,
+          14,
+          10
+        ],
+        "selection_hits": 4,
+        "run_marketwatch_starters": 13,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-28",
+        "race_id": "20261128-paris-vincennes-c4",
+        "official_top5": [
+          7,
+          10,
+          5,
+          12,
+          4
+        ],
+        "final_selection": [
+          7,
+          10,
+          9,
+          1,
+          12
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 16,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-29",
+        "race_id": "20261129-auteuil-c6",
+        "official_top5": [
+          3,
+          15,
+          7,
+          5,
+          16
+        ],
+        "final_selection": [
+          7,
+          5,
+          11,
+          3,
+          1
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 14,
+        "field_source": "official_history",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      },
+      {
+        "date": "2026-11-30",
+        "race_id": "20261130-paris-vincennes-c1",
+        "official_top5": [
+          15,
+          10,
+          14,
+          17,
+          2
+        ],
+        "final_selection": [
+          5,
+          13,
+          15,
+          8,
+          9
+        ],
+        "selection_hits": 1,
+        "run_marketwatch_starters": 17,
+        "field_source": "official_history",
+        "strictly_prestart": false,
+        "before_close": false,
+        "stored_at_or_after_start": true
+      },
+      {
+        "date": "2026-12-01",
+        "race_id": "20261201-paris-vincennes-c1",
+        "official_top5": [
+          12,
+          10,
+          11,
+          6,
+          2
+        ],
+        "final_selection": [
+          5,
+          10,
+          14,
+          3,
+          6
+        ],
+        "selection_hits": 2,
+        "run_marketwatch_starters": 16,
+        "field_source": "run_marketwatch_proxy",
+        "strictly_prestart": false,
+        "before_close": false,
+        "stored_at_or_after_start": true
+      },
+      {
+        "date": "2026-12-02",
+        "race_id": "20261202-deauville-la-touques-c1",
+        "official_top5": [
+          10,
+          2,
+          15,
+          3,
+          14
+        ],
+        "final_selection": [
+          2,
+          10,
+          14,
+          7,
+          5
+        ],
+        "selection_hits": 3,
+        "run_marketwatch_starters": 16,
+        "field_source": "run_marketwatch_proxy",
+        "strictly_prestart": true,
+        "before_close": true,
+        "stored_at_or_after_start": false
+      }
+    ]
+  },
+  "sample": {
+    "primary_races": [
+      {
+        "date": "2026-10-16",
+        "race_id": "20261016-paris-vincennes-nocturne-c4",
+        "hippodrome": "PARIS-VINCENNES NOCTURNE",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 14,
+        "unranked_starters": [
+          6
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          4,
+          11,
+          7,
+          6,
+          13
+        ],
+        "hyperion_rank_top5": [
+          15,
+          14,
+          13,
+          12,
+          11
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": null,
+        "final_selection_hits": null
+      },
+      {
+        "date": "2026-10-17",
+        "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+        "hippodrome": "AUTEUIL - PRIX PRINCE D'ECOUEN",
+        "course_number": 3,
+        "field_source": "official_history",
+        "starters": 18,
+        "ranking_entries": 17,
+        "unranked_starters": [
+          3,
+          12,
+          13
+        ],
+        "ranked_nonstarters": [
+          10,
+          14
+        ],
+        "official_top5": [
+          1,
+          6,
+          4,
+          11,
+          2
+        ],
+        "hyperion_rank_top5": [
+          4,
+          2,
+          7,
+          5,
+          9
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": null,
+        "final_selection_hits": null
+      },
+      {
+        "date": "2026-10-18",
+        "race_id": "20261018-parislongchamp-c3",
+        "hippodrome": "PARISLONGCHAMP",
+        "course_number": 3,
+        "field_source": "official_history",
+        "starters": 16,
+        "ranking_entries": 15,
+        "unranked_starters": [
+          11
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "hyperion_rank_top5": [
+          4,
+          12,
+          1,
+          14,
+          3
+        ],
+        "rank_top5_hits": 1,
+        "final_selection_top5": null,
+        "final_selection_hits": null
+      },
+      {
+        "date": "2026-10-23",
+        "race_id": "20261023-paris-vincennes-nocturne-c4",
+        "hippodrome": "PARIS-VINCENNES NOCTURNE",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 18,
+        "ranking_entries": 16,
+        "unranked_starters": [
+          4,
+          7
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          15,
+          12,
+          6,
+          14,
+          16
+        ],
+        "hyperion_rank_top5": [
+          10,
+          8,
+          11,
+          12,
+          9
+        ],
+        "rank_top5_hits": 1,
+        "final_selection_top5": [
+          15,
+          11,
+          10,
+          8,
+          6
+        ],
+        "final_selection_hits": 2
+      },
+      {
+        "date": "2026-10-24",
+        "race_id": "20261024-compiegne-c3",
+        "hippodrome": "COMPIEGNE",
+        "course_number": 3,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 15,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          9,
+          4,
+          7,
+          13,
+          11
+        ],
+        "hyperion_rank_top5": [
+          1,
+          3,
+          10,
+          2,
+          5
+        ],
+        "rank_top5_hits": 0,
+        "final_selection_top5": [
+          7,
+          4,
+          9,
+          2,
+          8
+        ],
+        "final_selection_hits": 3
+      },
+      {
+        "date": "2026-10-25",
+        "race_id": "20261025-saint-cloud-c5",
+        "hippodrome": "SAINT-CLOUD",
+        "course_number": 5,
+        "field_source": "official_history",
+        "starters": 16,
+        "ranking_entries": 16,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          9,
+          13,
+          10,
+          3,
+          4
+        ],
+        "hyperion_rank_top5": [
+          7,
+          6,
+          13,
+          2,
+          15
+        ],
+        "rank_top5_hits": 1,
+        "final_selection_top5": [
+          2,
+          3,
+          15,
+          13,
+          8
+        ],
+        "final_selection_hits": 2
+      },
+      {
+        "date": "2026-10-27",
+        "race_id": "20261027-deauville-la-touques-c1",
+        "hippodrome": "DEAUVILLE-LA TOUQUES",
+        "course_number": 1,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 15,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          10,
+          6,
+          9,
+          15,
+          3
+        ],
+        "hyperion_rank_top5": [
+          12,
+          2,
+          5,
+          14,
+          10
+        ],
+        "rank_top5_hits": 1,
+        "final_selection_top5": [
+          2,
+          9,
+          4,
+          13,
+          7
+        ],
+        "final_selection_hits": 1
+      },
+      {
+        "date": "2026-10-28",
+        "race_id": "20261028-auteuil-c4",
+        "hippodrome": "AUTEUIL",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 15,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          14,
+          12,
+          11,
+          7,
+          4
+        ],
+        "hyperion_rank_top5": [
+          6,
+          9,
+          3,
+          13,
+          2
+        ],
+        "rank_top5_hits": 0,
+        "final_selection_top5": [
+          8,
+          3,
+          14,
+          6,
+          10
+        ],
+        "final_selection_hits": 1
+      },
+      {
+        "date": "2026-10-30",
+        "race_id": "20261030-paris-vincennes-nocturne-c5",
+        "hippodrome": "PARIS-VINCENNES NOCTURNE",
+        "course_number": 5,
+        "field_source": "official_history",
+        "starters": 17,
+        "ranking_entries": 16,
+        "unranked_starters": [
+          7
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          7,
+          12,
+          5,
+          3,
+          4
+        ],
+        "hyperion_rank_top5": [
+          11,
+          8,
+          2,
+          10,
+          17
+        ],
+        "rank_top5_hits": 0,
+        "final_selection_top5": [
+          10,
+          17,
+          13,
+          16,
+          12
+        ],
+        "final_selection_hits": 1
+      },
+      {
+        "date": "2026-10-31",
+        "race_id": "20261031-deauville-la-touques-c3",
+        "hippodrome": "DEAUVILLE-LA TOUQUES",
+        "course_number": 3,
+        "field_source": "official_history",
+        "starters": 16,
+        "ranking_entries": 15,
+        "unranked_starters": [
+          14
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          9,
+          11,
+          3,
+          1,
+          5
+        ],
+        "hyperion_rank_top5": [
+          8,
+          2,
+          10,
+          3,
+          9
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": [
+          6,
+          9,
+          11,
+          7,
+          1
+        ],
+        "final_selection_hits": 3
+      },
+      {
+        "date": "2026-11-01",
+        "race_id": "20261101-laval-c4",
+        "hippodrome": "LAVAL",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 18,
+        "ranking_entries": 18,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          17,
+          2,
+          5,
+          12,
+          7
+        ],
+        "hyperion_rank_top5": [
+          15,
+          1,
+          17,
+          13,
+          11
+        ],
+        "rank_top5_hits": 1,
+        "final_selection_top5": [
+          4,
+          17,
+          5,
+          18,
+          7
+        ],
+        "final_selection_hits": 3
+      },
+      {
+        "date": "2026-11-04",
+        "race_id": "20261104-nantes-c2",
+        "hippodrome": "NANTES",
+        "course_number": 2,
+        "field_source": "official_history",
+        "starters": 12,
+        "ranking_entries": 11,
+        "unranked_starters": [
+          9
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          12,
+          8,
+          6,
+          3,
+          7
+        ],
+        "hyperion_rank_top5": [
+          8,
+          1,
+          7,
+          12,
+          6
+        ],
+        "rank_top5_hits": 4,
+        "final_selection_top5": [
+          12,
+          7,
+          8,
+          6,
+          11
+        ],
+        "final_selection_hits": 4
+      },
+      {
+        "date": "2026-11-06",
+        "race_id": "20261106-paris-vincennes-nocturne-c4",
+        "hippodrome": "PARIS-VINCENNES NOCTURNE",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 18,
+        "ranking_entries": 17,
+        "unranked_starters": [
+          4
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          18,
+          2,
+          10,
+          15,
+          3
+        ],
+        "hyperion_rank_top5": [
+          10,
+          14,
+          8,
+          2,
+          7
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": [
+          18,
+          2,
+          9,
+          6,
+          7
+        ],
+        "final_selection_hits": 2
+      },
+      {
+        "date": "2026-11-07",
+        "race_id": "20261107-deauville-la-touques-c3",
+        "hippodrome": "DEAUVILLE-LA TOUQUES",
+        "course_number": 3,
+        "field_source": "official_history",
+        "starters": 16,
+        "ranking_entries": 16,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          1,
+          14,
+          9,
+          13,
+          12
+        ],
+        "hyperion_rank_top5": [
+          1,
+          9,
+          15,
+          16,
+          8
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": [
+          1,
+          2,
+          4,
+          7,
+          13
+        ],
+        "final_selection_hits": 2
+      },
+      {
+        "date": "2026-11-08",
+        "race_id": "20261108-à-saint-cloud-c5",
+        "hippodrome": "À                        SAINT-CLOUD",
+        "course_number": 5,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 15,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          7,
+          1,
+          10,
+          11,
+          4
+        ],
+        "hyperion_rank_top5": [
+          7,
+          15,
+          12,
+          10,
+          2
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": [
+          7,
+          11,
+          1,
+          8,
+          5
+        ],
+        "final_selection_hits": 3
+      },
+      {
+        "date": "2026-11-11",
+        "race_id": "20261111-toulouse-c3",
+        "hippodrome": "TOULOUSE",
+        "course_number": 3,
+        "field_source": "official_history",
+        "starters": 16,
+        "ranking_entries": 16,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          5,
+          3,
+          7,
+          9,
+          6
+        ],
+        "hyperion_rank_top5": [
+          6,
+          7,
+          1,
+          5,
+          4
+        ],
+        "rank_top5_hits": 3,
+        "final_selection_top5": [
+          11,
+          10,
+          3,
+          8,
+          13
+        ],
+        "final_selection_hits": 1
+      },
+      {
+        "date": "2026-11-14",
+        "race_id": "20261114-paris-vincennes-c4",
+        "hippodrome": "PARIS-VINCENNES",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 17,
+        "ranking_entries": 17,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          8,
+          13,
+          5,
+          3,
+          2
+        ],
+        "hyperion_rank_top5": [
+          15,
+          8,
+          5,
+          7,
+          17
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": [
+          15,
+          17,
+          8,
+          11,
+          13
+        ],
+        "final_selection_hits": 2
+      },
+      {
+        "date": "2026-11-15",
+        "race_id": "20261115-auteuil-c6",
+        "hippodrome": "AUTEUIL",
+        "course_number": 6,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 13,
+        "unranked_starters": [
+          3,
+          6
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          9,
+          4,
+          15,
+          10,
+          1
+        ],
+        "hyperion_rank_top5": [
+          7,
+          11,
+          10,
+          4,
+          8
+        ],
+        "rank_top5_hits": 2,
+        "final_selection_top5": [
+          7,
+          11,
+          4,
+          1,
+          13
+        ],
+        "final_selection_hits": 2
+      },
+      {
+        "date": "2026-11-20",
+        "race_id": "20261120-paris-vincennes-nocturne-c4",
+        "hippodrome": "PARIS-VINCENNES NOCTURNE",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 14,
+        "unranked_starters": [
+          3
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          5,
+          4,
+          6,
+          13,
+          9
+        ],
+        "hyperion_rank_top5": [
+          4,
+          13,
+          9,
+          11,
+          5
+        ],
+        "rank_top5_hits": 4,
+        "final_selection_top5": [
+          5,
+          4,
+          13,
+          14,
+          9
+        ],
+        "final_selection_hits": 4
+      },
+      {
+        "date": "2026-11-27",
+        "race_id": "20261127-paris-vincennes-nocturne-c4",
+        "hippodrome": "PARIS -VINCENNES NOCTURNE",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 13,
+        "ranking_entries": 13,
+        "unranked_starters": [],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          4,
+          8,
+          10,
+          3,
+          14
+        ],
+        "hyperion_rank_top5": [
+          10,
+          5,
+          1,
+          8,
+          3
+        ],
+        "rank_top5_hits": 3,
+        "final_selection_top5": [
+          8,
+          5,
+          4,
+          14,
+          10
+        ],
+        "final_selection_hits": 4
+      },
+      {
+        "date": "2026-11-28",
+        "race_id": "20261128-paris-vincennes-c4",
+        "hippodrome": "PARIS-VINCENNES",
+        "course_number": 4,
+        "field_source": "official_history",
+        "starters": 16,
+        "ranking_entries": 15,
+        "unranked_starters": [
+          5
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          7,
+          10,
+          5,
+          12,
+          4
+        ],
+        "hyperion_rank_top5": [
+          9,
+          1,
+          10,
+          3,
+          6
+        ],
+        "rank_top5_hits": 1,
+        "final_selection_top5": [
+          7,
+          10,
+          9,
+          1,
+          12
+        ],
+        "final_selection_hits": 3
+      },
+      {
+        "date": "2026-11-29",
+        "race_id": "20261129-auteuil-c6",
+        "hippodrome": "AUTEUIL",
+        "course_number": 6,
+        "field_source": "official_history",
+        "starters": 15,
+        "ranking_entries": 14,
+        "unranked_starters": [
+          15
+        ],
+        "ranked_nonstarters": [],
+        "official_top5": [
+          3,
+          15,
+          7,
+          5,
+          16
+        ],
+        "hyperion_rank_top5": [
+          3,
+          7,
+          6,
+          1,
+          5
+        ],
+        "rank_top5_hits": 3,
+        "final_selection_top5": [
+          7,
+          5,
+          11,
+          3,
+          1
+        ],
+        "final_selection_hits": 3
+      }
+    ],
+    "rankings_covering_all_official_starters": 10,
+    "proxy_races_excluded_from_primary": [
+      {
+        "date": "2026-11-13",
+        "race_id": "20261113-paris-vincennes-nocturne-c4",
+        "field_source": "run_marketwatch_proxy"
+      },
+      {
+        "date": "2026-12-02",
+        "race_id": "20261202-deauville-la-touques-c1",
+        "field_source": "run_marketwatch_proxy"
+      }
+    ],
+    "post_close_races_excluded": [
+      {
+        "date": "2026-10-20",
+        "race_id": "20261020-deauville-clairefontaine-c1"
+      }
+    ]
+  },
+  "baseline": {
+    "rank_top5": {
+      "races": 22,
+      "mean_top5_hits": 1.7727272727272727,
+      "hits_distribution": {
+        "0": 3,
+        "1": 6,
+        "2": 8,
+        "3": 3,
+        "4": 2,
+        "5": 0
+      },
+      "races_at_least_1": 19,
+      "races_at_least_2": 13,
+      "races_at_least_3": 5,
+      "races_at_least_4": 2,
+      "races_with_all_5": 0,
+      "observed_total_top5_hits": 39,
+      "random_expected_mean_top5_hits": 1.6005216189039715,
+      "random_probability_at_least_3_mean": 0.15250435838671134,
+      "randomization_null_95_interval_total_hits": [
+        27,
+        43
+      ],
+      "exact_randomization_p_one_sided_greater": 0.21341395231336116,
+      "exact_randomization_p_two_sided": 0.39932188993173623
+    },
+    "rank_top10": {
+      "races": 22,
+      "mean_top5_hits": 3.4545454545454546,
+      "hits_distribution": {
+        "0": 0,
+        "1": 1,
+        "2": 1,
+        "3": 11,
+        "4": 5,
+        "5": 4
+      },
+      "races_at_least_1": 22,
+      "races_at_least_2": 21,
+      "races_at_least_3": 20,
+      "races_at_least_4": 9,
+      "races_with_all_5": 4,
+      "observed_total_top5_hits": 76,
+      "random_expected_mean_top5_hits": 3.201043237807943,
+      "random_probability_at_least_3_mean": 0.7737022335952816,
+      "randomization_null_95_interval_total_hits": [
+        62,
+        79
+      ],
+      "exact_randomization_p_one_sided_greater": 0.11588430944873387,
+      "exact_randomization_p_two_sided": 0.1981992012989576
+    },
+    "decision_selection": {
+      "races": 19,
+      "mean_top5_hits": 2.4210526315789473,
+      "hits_distribution": {
+        "0": 0,
+        "1": 4,
+        "2": 6,
+        "3": 6,
+        "4": 3,
+        "5": 0
+      },
+      "races_at_least_1": 19,
+      "races_at_least_2": 15,
+      "races_at_least_3": 9,
+      "races_at_least_4": 3,
+      "races_with_all_5": 0,
+      "observed_total_top5_hits": 46,
+      "random_expected_mean_top5_hits": 1.6101800031753595,
+      "random_probability_at_least_3_mean": 0.15530457674420522,
+      "randomization_null_95_interval_total_hits": [
+        23,
+        38
+      ],
+      "exact_randomization_p_one_sided_greater": 6.966581232270763e-05,
+      "exact_randomization_p_two_sided": 9.409329568348964e-05
+    },
+    "decision_vs_rank_top5_common_races": {
+      "races": 19,
+      "mean_hit_difference": 0.631578947368421,
+      "paired_difference_distribution": {
+        "-2": 1,
+        "0": 8,
+        "1": 7,
+        "2": 2,
+        "3": 1
+      },
+      "exact_sign_flip_p_two_sided": 0.03125
+    }
+  },
+  "rank_neighbours": [
+    {
+      "hyperion_rank": 1,
+      "anchor_races": 22,
+      "neighbor_slots": 40,
+      "neighbor_slot_hits": 9,
+      "neighbor_slot_hit_rate": 0.225,
+      "random_expected_slot_hit_rate": 0.3180202048768225,
+      "lower_neighbor_slots": 20,
+      "lower_neighbor_top5_hits": 2,
+      "lower_neighbor_hit_rate": 0.1,
+      "upper_neighbor_slots": 20,
+      "upper_neighbor_top5_hits": 7,
+      "upper_neighbor_hit_rate": 0.35,
+      "races_with_any_neighbor_in_top5": 8,
+      "any_neighbor_rate": 0.36363636363636365,
+      "any_neighbor_wilson_95": [
+        0.19733204670366125,
+        0.5704829190986899
+      ],
+      "random_expected_any_neighbor_rate": 0.5078500487925621,
+      "both_neighbors_available_races": 18,
+      "both_neighbors_in_top5_races": 1,
+      "anchor_and_neighbor_both_in_top5_races": 4,
+      "neighbor_in_top5_when_anchor_not_in_top5": 4,
+      "exact_null_p_one_sided_greater": 0.9451394855115693,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 2,
+      "anchor_races": 22,
+      "neighbor_slots": 39,
+      "neighbor_slot_hits": 13,
+      "neighbor_slot_hit_rate": 0.3333333333333333,
+      "random_expected_slot_hit_rate": 0.31823023423702157,
+      "lower_neighbor_slots": 19,
+      "lower_neighbor_top5_hits": 8,
+      "lower_neighbor_hit_rate": 0.42105263157894735,
+      "upper_neighbor_slots": 20,
+      "upper_neighbor_top5_hits": 5,
+      "upper_neighbor_hit_rate": 0.25,
+      "races_with_any_neighbor_in_top5": 12,
+      "any_neighbor_rate": 0.5454545454545454,
+      "any_neighbor_wilson_95": [
+        0.3465979532073494,
+        0.7307970581918668
+      ],
+      "random_expected_any_neighbor_rate": 0.49779734154734145,
+      "both_neighbors_available_races": 17,
+      "both_neighbors_in_top5_races": 1,
+      "anchor_and_neighbor_both_in_top5_races": 2,
+      "neighbor_in_top5_when_anchor_not_in_top5": 10,
+      "exact_null_p_one_sided_greater": 0.40615789831763294,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 3,
+      "anchor_races": 22,
+      "neighbor_slots": 41,
+      "neighbor_slot_hits": 16,
+      "neighbor_slot_hit_rate": 0.3902439024390244,
+      "random_expected_slot_hit_rate": 0.31890182589608695,
+      "lower_neighbor_slots": 19,
+      "lower_neighbor_top5_hits": 8,
+      "lower_neighbor_hit_rate": 0.42105263157894735,
+      "upper_neighbor_slots": 22,
+      "upper_neighbor_top5_hits": 8,
+      "upper_neighbor_hit_rate": 0.36363636363636365,
+      "races_with_any_neighbor_in_top5": 12,
+      "any_neighbor_rate": 0.5454545454545454,
+      "any_neighbor_wilson_95": [
+        0.3465979532073494,
+        0.7307970581918668
+      ],
+      "random_expected_any_neighbor_rate": 0.5190784037709171,
+      "both_neighbors_available_races": 19,
+      "both_neighbors_in_top5_races": 4,
+      "anchor_and_neighbor_both_in_top5_races": 2,
+      "neighbor_in_top5_when_anchor_not_in_top5": 10,
+      "exact_null_p_one_sided_greater": 0.4874066438207895,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 4,
+      "anchor_races": 22,
+      "neighbor_slots": 41,
+      "neighbor_slot_hits": 14,
+      "neighbor_slot_hit_rate": 0.34146341463414637,
+      "random_expected_slot_hit_rate": 0.31761195722816954,
+      "lower_neighbor_slots": 21,
+      "lower_neighbor_top5_hits": 4,
+      "lower_neighbor_hit_rate": 0.19047619047619047,
+      "upper_neighbor_slots": 20,
+      "upper_neighbor_top5_hits": 10,
+      "upper_neighbor_hit_rate": 0.5,
+      "races_with_any_neighbor_in_top5": 11,
+      "any_neighbor_rate": 0.5,
+      "any_neighbor_wilson_95": [
+        0.3072210627372502,
+        0.6927789372627497
+      ],
+      "random_expected_any_neighbor_rate": 0.5182752296722885,
+      "both_neighbors_available_races": 19,
+      "both_neighbors_in_top5_races": 3,
+      "anchor_and_neighbor_both_in_top5_races": 3,
+      "neighbor_in_top5_when_anchor_not_in_top5": 8,
+      "exact_null_p_one_sided_greater": 0.6520499716077371,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 5,
+      "anchor_races": 22,
+      "neighbor_slots": 42,
+      "neighbor_slot_hits": 15,
+      "neighbor_slot_hit_rate": 0.35714285714285715,
+      "random_expected_slot_hit_rate": 0.3217308290837702,
+      "lower_neighbor_slots": 22,
+      "lower_neighbor_top5_hits": 6,
+      "lower_neighbor_hit_rate": 0.2727272727272727,
+      "upper_neighbor_slots": 20,
+      "upper_neighbor_top5_hits": 9,
+      "upper_neighbor_hit_rate": 0.45,
+      "races_with_any_neighbor_in_top5": 12,
+      "any_neighbor_rate": 0.5454545454545454,
+      "any_neighbor_wilson_95": [
+        0.3465979532073494,
+        0.7307970581918668
+      ],
+      "random_expected_any_neighbor_rate": 0.5318846334889115,
+      "both_neighbors_available_races": 20,
+      "both_neighbors_in_top5_races": 3,
+      "anchor_and_neighbor_both_in_top5_races": 4,
+      "neighbor_in_top5_when_anchor_not_in_top5": 8,
+      "exact_null_p_one_sided_greater": 0.5367714568564632,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 6,
+      "anchor_races": 22,
+      "neighbor_slots": 41,
+      "neighbor_slot_hits": 13,
+      "neighbor_slot_hit_rate": 0.3170731707317073,
+      "random_expected_slot_hit_rate": 0.3205955928337563,
+      "lower_neighbor_slots": 20,
+      "lower_neighbor_top5_hits": 7,
+      "lower_neighbor_hit_rate": 0.35,
+      "upper_neighbor_slots": 21,
+      "upper_neighbor_top5_hits": 6,
+      "upper_neighbor_hit_rate": 0.2857142857142857,
+      "races_with_any_neighbor_in_top5": 12,
+      "any_neighbor_rate": 0.5454545454545454,
+      "any_neighbor_wilson_95": [
+        0.3465979532073494,
+        0.7307970581918668
+      ],
+      "random_expected_any_neighbor_rate": 0.5206009824993783,
+      "both_neighbors_available_races": 19,
+      "both_neighbors_in_top5_races": 1,
+      "anchor_and_neighbor_both_in_top5_races": 3,
+      "neighbor_in_top5_when_anchor_not_in_top5": 9,
+      "exact_null_p_one_sided_greater": 0.4933563980185463,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 7,
+      "anchor_races": 21,
+      "neighbor_slots": 40,
+      "neighbor_slot_hits": 9,
+      "neighbor_slot_hit_rate": 0.225,
+      "random_expected_slot_hit_rate": 0.3220800339366515,
+      "lower_neighbor_slots": 20,
+      "lower_neighbor_top5_hits": 5,
+      "lower_neighbor_hit_rate": 0.25,
+      "upper_neighbor_slots": 20,
+      "upper_neighbor_top5_hits": 4,
+      "upper_neighbor_hit_rate": 0.2,
+      "races_with_any_neighbor_in_top5": 9,
+      "any_neighbor_rate": 0.42857142857142855,
+      "any_neighbor_wilson_95": [
+        0.2446996892537596,
+        0.6345344563069328
+      ],
+      "random_expected_any_neighbor_rate": 0.5322385947385947,
+      "both_neighbors_available_races": 19,
+      "both_neighbors_in_top5_races": 0,
+      "anchor_and_neighbor_both_in_top5_races": 3,
+      "neighbor_in_top5_when_anchor_not_in_top5": 6,
+      "exact_null_p_one_sided_greater": 0.882387025973891,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 8,
+      "anchor_races": 22,
+      "neighbor_slots": 41,
+      "neighbor_slot_hits": 13,
+      "neighbor_slot_hit_rate": 0.3170731707317073,
+      "random_expected_slot_hit_rate": 0.3196444775533728,
+      "lower_neighbor_slots": 20,
+      "lower_neighbor_top5_hits": 7,
+      "lower_neighbor_hit_rate": 0.35,
+      "upper_neighbor_slots": 21,
+      "upper_neighbor_top5_hits": 6,
+      "upper_neighbor_hit_rate": 0.2857142857142857,
+      "races_with_any_neighbor_in_top5": 12,
+      "any_neighbor_rate": 0.5454545454545454,
+      "any_neighbor_wilson_95": [
+        0.3465979532073494,
+        0.7307970581918668
+      ],
+      "random_expected_any_neighbor_rate": 0.5195050604475737,
+      "both_neighbors_available_races": 19,
+      "both_neighbors_in_top5_races": 1,
+      "anchor_and_neighbor_both_in_top5_races": 4,
+      "neighbor_in_top5_when_anchor_not_in_top5": 8,
+      "exact_null_p_one_sided_greater": 0.48902111538156434,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 9,
+      "anchor_races": 22,
+      "neighbor_slots": 39,
+      "neighbor_slot_hits": 13,
+      "neighbor_slot_hit_rate": 0.3333333333333333,
+      "random_expected_slot_hit_rate": 0.32090117440796173,
+      "lower_neighbor_slots": 20,
+      "lower_neighbor_top5_hits": 5,
+      "lower_neighbor_hit_rate": 0.25,
+      "upper_neighbor_slots": 19,
+      "upper_neighbor_top5_hits": 8,
+      "upper_neighbor_hit_rate": 0.42105263157894735,
+      "races_with_any_neighbor_in_top5": 10,
+      "any_neighbor_rate": 0.45454545454545453,
+      "any_neighbor_wilson_95": [
+        0.2692029418081331,
+        0.6534020467926505
+      ],
+      "random_expected_any_neighbor_rate": 0.499433016478471,
+      "both_neighbors_available_races": 17,
+      "both_neighbors_in_top5_races": 3,
+      "anchor_and_neighbor_both_in_top5_races": 3,
+      "neighbor_in_top5_when_anchor_not_in_top5": 7,
+      "exact_null_p_one_sided_greater": 0.7420995780734879,
+      "holm_p_across_ranks": 1.0
+    },
+    {
+      "hyperion_rank": 10,
+      "anchor_races": 22,
+      "neighbor_slots": 40,
+      "neighbor_slot_hits": 14,
+      "neighbor_slot_hit_rate": 0.35,
+      "random_expected_slot_hit_rate": 0.32017031171442933,
+      "lower_neighbor_slots": 21,
+      "lower_neighbor_top5_hits": 6,
+      "lower_neighbor_hit_rate": 0.2857142857142857,
+      "upper_neighbor_slots": 19,
+      "upper_neighbor_top5_hits": 8,
+      "upper_neighbor_hit_rate": 0.42105263157894735,
+      "races_with_any_neighbor_in_top5": 11,
+      "any_neighbor_rate": 0.5,
+      "any_neighbor_wilson_95": [
+        0.3072210627372502,
+        0.6927789372627497
+      ],
+      "random_expected_any_neighbor_rate": 0.5094438389892935,
+      "both_neighbors_available_races": 18,
+      "both_neighbors_in_top5_races": 3,
+      "anchor_and_neighbor_both_in_top5_races": 2,
+      "neighbor_in_top5_when_anchor_not_in_top5": 9,
+      "exact_null_p_one_sided_greater": 0.621345538190901,
+      "holm_p_across_ranks": 1.0
+    }
+  ],
+  "topk_neighbor_strategies": [
+    {
+      "strategy": "neighbors_of_top_1",
+      "races": 22,
+      "total_new_candidates": 25,
+      "mean_new_candidates_per_race": 1.1363636363636365,
+      "successful_new_candidates": 3,
+      "new_candidate_precision": 0.12,
+      "random_expected_successful_candidates": 7.453579753579754,
+      "random_expected_candidate_precision": 0.29814319014319013,
+      "excess_hits_vs_random": -4.453579753579754,
+      "excess_hits_per_race_vs_random": -0.20243544334453425,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 1.9090909090909092,
+      "random_expanded_mean_top5_hits": 2.1115263524354435,
+      "races_with_at_least_one_successful_addition": 3,
+      "successful_additions_with_top5_anchor_also_arriving": 1,
+      "successful_additions_without_top5_anchor_arriving": 2,
+      "unranked_new_candidates": 4,
+      "randomization_null_95_interval_total_hits": [
+        3,
+        12
+      ],
+      "exact_randomization_p_one_sided_greater": 0.9932064550885447,
+      "max_rank": 1,
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.23076923076923078,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 1,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.36363636363636365,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.36363636363636365,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.8,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 2,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 1,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.4166666666666667,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.2727272727272727,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6153846153846154,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.14285714285714285,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.46153846153846156,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.2727272727272727,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.3,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.1,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.25,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.36363636363636365,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.4,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ],
+      "holm_p_across_topk": 1.0
+    },
+    {
+      "strategy": "neighbors_of_top_2",
+      "races": 22,
+      "total_new_candidates": 52,
+      "mean_new_candidates_per_race": 2.3636363636363638,
+      "successful_new_candidates": 12,
+      "new_candidate_precision": 0.23076923076923078,
+      "random_expected_successful_candidates": 15.76928071928072,
+      "random_expected_candidate_precision": 0.30325539844770616,
+      "excess_hits_vs_random": -3.7692807192807205,
+      "excess_hits_per_race_vs_random": -0.1713309417854873,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 2.3181818181818183,
+      "random_expanded_mean_top5_hits": 2.4895127599673055,
+      "races_with_at_least_one_successful_addition": 10,
+      "successful_additions_with_top5_anchor_also_arriving": 2,
+      "successful_additions_without_top5_anchor_arriving": 10,
+      "unranked_new_candidates": 7,
+      "randomization_null_95_interval_total_hits": [
+        10,
+        22
+      ],
+      "exact_randomization_p_one_sided_greater": 0.932164342991189,
+      "max_rank": 2,
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 2,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.46153846153846156,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 3,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.0909090909090908,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.3076923076923077,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 1,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.7272727272727273,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.6,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 2.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 3,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.25,
+          "baseline_hits": 0,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 2,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.5454545454545454,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9230769230769231,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.2857142857142857,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9230769230769231,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5454545454545454,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.9,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.18181818181818182,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.75,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.3,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.75,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.7272727272727273,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.4,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ],
+      "holm_p_across_topk": 1.0
+    },
+    {
+      "strategy": "neighbors_of_top_3",
+      "races": 22,
+      "total_new_candidates": 77,
+      "mean_new_candidates_per_race": 3.5,
+      "successful_new_candidates": 22,
+      "new_candidate_precision": 0.2857142857142857,
+      "random_expected_successful_candidates": 23.703663003663003,
+      "random_expected_candidate_precision": 0.3078397792683507,
+      "excess_hits_vs_random": -1.703663003663003,
+      "excess_hits_per_race_vs_random": -0.0774392274392274,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 2.772727272727273,
+      "random_expanded_mean_top5_hits": 2.8501665001665,
+      "races_with_at_least_one_successful_addition": 13,
+      "successful_additions_with_top5_anchor_also_arriving": 3,
+      "successful_additions_without_top5_anchor_arriving": 19,
+      "unranked_new_candidates": 7,
+      "randomization_null_95_interval_total_hits": [
+        17,
+        30
+      ],
+      "exact_randomization_p_one_sided_greater": 0.7507718134312696,
+      "max_rank": 3,
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 0.9230769230769231,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.4545454545454546,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.3076923076923077,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 3,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 4,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 1.4545454545454546,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 6,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.4,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 5,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 5,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.0833333333333335,
+          "baseline_hits": 0,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 3,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 0.8181818181818182,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.2307692307692308,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.2857142857142857,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9230769230769231,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.8181818181818182,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 5,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.36363636363636365,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 5,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 1.25,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 5,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.0,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 1.0909090909090908,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.4,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ],
+      "holm_p_across_topk": 1.0
+    },
+    {
+      "strategy": "neighbors_of_top_5",
+      "races": 22,
+      "total_new_candidates": 111,
+      "mean_new_candidates_per_race": 5.045454545454546,
+      "successful_new_candidates": 35,
+      "new_candidate_precision": 0.3153153153153153,
+      "random_expected_successful_candidates": 34.49415584415585,
+      "random_expected_candidate_precision": 0.3107581607581608,
+      "excess_hits_vs_random": 0.5058441558441515,
+      "excess_hits_per_race_vs_random": 0.02299291617473416,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 3.3636363636363638,
+      "random_expanded_mean_top5_hits": 3.340643447461629,
+      "races_with_at_least_one_successful_addition": 17,
+      "successful_additions_with_top5_anchor_also_arriving": 8,
+      "successful_additions_without_top5_anchor_arriving": 27,
+      "unranked_new_candidates": 9,
+      "randomization_null_95_interval_total_hits": [
+        28,
+        41
+      ],
+      "exact_randomization_p_one_sided_greater": 0.49862505066273377,
+      "max_rank": 5,
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.3,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 0.9230769230769231,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 5,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.8181818181818181,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6153846153846154,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 4,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 7,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 2.5454545454545454,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 8,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 3.2,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 8,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 4.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 4
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 6,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.5,
+          "baseline_hits": 0,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.0909090909090908,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 6,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.8461538461538463,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 4,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5714285714285714,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 7,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.6153846153846154,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.0909090909090908,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 8,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.4,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.5454545454545454,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 6,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 5,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 2,
+          "unranked_additions": 2,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 6,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.6,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 5,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.25,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 6,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.1818181818181817,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.4,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ],
+      "holm_p_across_topk": 1.0
+    },
+    {
+      "strategy": "neighbors_of_top_10",
+      "races": 22,
+      "total_new_candidates": 184,
+      "mean_new_candidates_per_race": 8.363636363636363,
+      "successful_new_candidates": 60,
+      "new_candidate_precision": 0.32608695652173914,
+      "random_expected_successful_candidates": 55.532517482517484,
+      "random_expected_candidate_precision": 0.3018071602310733,
+      "excess_hits_vs_random": 4.467482517482516,
+      "excess_hits_per_race_vs_random": 0.20306738715829617,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 4.5,
+      "random_expanded_mean_top5_hits": 4.296932612841704,
+      "races_with_at_least_one_successful_addition": 22,
+      "successful_additions_with_top5_anchor_also_arriving": 20,
+      "successful_additions_without_top5_anchor_arriving": 40,
+      "unranked_new_candidates": 14,
+      "randomization_null_95_interval_total_hits": [
+        50,
+        61
+      ],
+      "exact_randomization_p_one_sided_greater": 0.0817736129535347,
+      "max_rank": 10,
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 6,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 1.8,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 6,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.3846153846153846,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 9,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 3.272727272727273,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 10,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 3.076923076923077,
+          "baseline_hits": 1,
+          "unranked_additions": 2,
+          "hit_additions_with_top5_anchor": 2,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 8,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 4.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 4
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 10,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 3.6363636363636362,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 2,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 9,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 3.6,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 9,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 4.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 9,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 3.75,
+          "baseline_hits": 0,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 8,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.1818181818181817,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 10,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 3.076923076923077,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 7,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.0,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 10,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.3076923076923075,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 8,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.1818181818181817,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 3,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 9,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.7,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 8,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.4545454545454546,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 10,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.5,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 7,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.1,
+          "baseline_hits": 2,
+          "unranked_additions": 2,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 9,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 8,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.0,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 8,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 2.909090909090909,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 6,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.2,
+          "baseline_hits": 3,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        }
+      ],
+      "holm_p_across_topk": 0.4088680647676735
+    }
+  ],
+  "additional_strategies": [
+    {
+      "strategy": "voisinage élargi ±1/±2 des rangs 1–5",
+      "races": 22,
+      "total_new_candidates": 162,
+      "mean_new_candidates_per_race": 7.363636363636363,
+      "successful_new_candidates": 52,
+      "new_candidate_precision": 0.32098765432098764,
+      "random_expected_successful_candidates": 49.91037296037297,
+      "random_expected_candidate_precision": 0.3080887219776109,
+      "excess_hits_vs_random": 2.0896270396270324,
+      "excess_hits_per_race_vs_random": 0.09498304725577421,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 4.136363636363637,
+      "random_expanded_mean_top5_hits": 4.041380589107862,
+      "races_with_at_least_one_successful_addition": 20,
+      "successful_additions_with_top5_anchor_also_arriving": 17,
+      "successful_additions_without_top5_anchor_arriving": 35,
+      "unranked_new_candidates": 10,
+      "randomization_null_95_interval_total_hits": [
+        44,
+        55
+      ],
+      "exact_randomization_p_one_sided_greater": 0.2910009638169704,
+      "strategy_label": "voisinage élargi ±1/±2 des rangs 1–5",
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 5,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 1.1538461538461537,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 2,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 8,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 2.909090909090909,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.2307692307692308,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 7,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 3.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 4
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 10,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 3.6363636363636362,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 10,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 4.0,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 10,
+          "observed_added_hits": 5,
+          "expected_random_added_hits": 5.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 5
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 10,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 4.166666666666667,
+          "baseline_hits": 0,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 4
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 7,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 1.9090909090909092,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 3,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 8,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.4615384615384617,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 7,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.0,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 11,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.5384615384615383,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 8,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.1818181818181817,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 10,
+          "observed_added_hits": 3,
+          "expected_random_added_hits": 3.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 0.7272727272727273,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 2,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 9,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.25,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 7,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 2.1,
+          "baseline_hits": 2,
+          "unranked_additions": 2,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 9,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 6,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 7,
+          "observed_added_hits": 4,
+          "expected_random_added_hits": 2.5454545454545454,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 3
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ]
+    },
+    {
+      "strategy": "double confirmation : voisin de ≥2 rangs parmi 1–5",
+      "races": 22,
+      "total_new_candidates": 26,
+      "mean_new_candidates_per_race": 1.1818181818181819,
+      "successful_new_candidates": 6,
+      "new_candidate_precision": 0.23076923076923078,
+      "random_expected_successful_candidates": 7.467365967365967,
+      "random_expected_candidate_precision": 0.2872063833602295,
+      "excess_hits_vs_random": -1.467365967365967,
+      "excess_hits_per_race_vs_random": -0.06669845306208941,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 2.0454545454545454,
+      "random_expanded_mean_top5_hits": 2.1121529985166347,
+      "races_with_at_least_one_successful_addition": 6,
+      "successful_additions_with_top5_anchor_also_arriving": 3,
+      "successful_additions_without_top5_anchor_arriving": 3,
+      "unranked_new_candidates": 1,
+      "randomization_null_95_interval_total_hits": [
+        3,
+        12
+      ],
+      "exact_randomization_p_one_sided_greater": 0.8210691648670149,
+      "strategy_label": "double confirmation : voisin de ≥2 rangs parmi 1–5",
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.6923076923076923,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.7272727272727273,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 1,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.36363636363636365,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.8,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.4166666666666667,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.9230769230769231,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 4,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.23076923076923078,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 1,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.3,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 0,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.0,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 1,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.3,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.2,
+          "baseline_hits": 4,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.75,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 1,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.36363636363636365,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.4,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ]
+    },
+    {
+      "strategy": "double confirmation : voisin de ≥2 rangs parmi 1–10",
+      "races": 22,
+      "total_new_candidates": 81,
+      "mean_new_candidates_per_race": 3.6818181818181817,
+      "successful_new_candidates": 19,
+      "new_candidate_precision": 0.2345679012345679,
+      "random_expected_successful_candidates": 24.446253746253745,
+      "random_expected_candidate_precision": 0.3018056018056018,
+      "excess_hits_vs_random": -5.4462537462537455,
+      "excess_hits_per_race_vs_random": -0.24755698846607935,
+      "baseline_mean_top5_hits": 1.7727272727272727,
+      "expanded_mean_top5_hits": 2.6363636363636362,
+      "random_expanded_mean_top5_hits": 2.883920624829716,
+      "races_with_at_least_one_successful_addition": 14,
+      "successful_additions_with_top5_anchor_also_arriving": 10,
+      "successful_additions_without_top5_anchor_arriving": 9,
+      "unranked_new_candidates": 8,
+      "randomization_null_95_interval_total_hits": [
+        18,
+        31
+      ],
+      "exact_randomization_p_one_sided_greater": 0.9643974407122358,
+      "strategy_label": "double confirmation : voisin de ≥2 rangs parmi 1–10",
+      "per_race": [
+        {
+          "race_id": "20261016-paris-vincennes-nocturne-c4",
+          "date": "2026-10-16",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.2,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261017-auteuil-prix-prince-d-ecouen-c3",
+          "date": "2026-10-17",
+          "additions": 3,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.6923076923076923,
+          "baseline_hits": 2,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261018-parislongchamp-c3",
+          "date": "2026-10-18",
+          "additions": 5,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.8181818181818181,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261023-paris-vincennes-nocturne-c4",
+          "date": "2026-10-23",
+          "additions": 2,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6153846153846154,
+          "baseline_hits": 1,
+          "unranked_additions": 2,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261024-compiegne-c3",
+          "date": "2026-10-24",
+          "additions": 2,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.0,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 2
+        },
+        {
+          "race_id": "20261025-saint-cloud-c5",
+          "date": "2026-10-25",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.4545454545454546,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261027-deauville-la-touques-c1",
+          "date": "2026-10-27",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.6,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261028-auteuil-c4",
+          "date": "2026-10-28",
+          "additions": 5,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 2.5,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261030-paris-vincennes-nocturne-c5",
+          "date": "2026-10-30",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 1.25,
+          "baseline_hits": 0,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261031-deauville-la-touques-c3",
+          "date": "2026-10-31",
+          "additions": 2,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 0.5454545454545454,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261101-laval-c4",
+          "date": "2026-11-01",
+          "additions": 5,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.5384615384615385,
+          "baseline_hits": 1,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261104-nantes-c2",
+          "date": "2026-11-04",
+          "additions": 4,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5714285714285714,
+          "baseline_hits": 4,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261106-paris-vincennes-nocturne-c4",
+          "date": "2026-11-06",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6923076923076923,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261107-deauville-la-touques-c3",
+          "date": "2026-11-07",
+          "additions": 3,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 0.8181818181818182,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 2,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261108-à-saint-cloud-c5",
+          "date": "2026-11-08",
+          "additions": 5,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261111-toulouse-c3",
+          "date": "2026-11-11",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.5454545454545454,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261114-paris-vincennes-c4",
+          "date": "2026-11-14",
+          "additions": 5,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 1.25,
+          "baseline_hits": 2,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261115-auteuil-c6",
+          "date": "2026-11-15",
+          "additions": 5,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.5,
+          "baseline_hits": 2,
+          "unranked_additions": 2,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261120-paris-vincennes-nocturne-c4",
+          "date": "2026-11-20",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.3,
+          "baseline_hits": 4,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261127-paris-vincennes-nocturne-c4",
+          "date": "2026-11-27",
+          "additions": 4,
+          "observed_added_hits": 1,
+          "expected_random_added_hits": 1.0,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 0
+        },
+        {
+          "race_id": "20261128-paris-vincennes-c4",
+          "date": "2026-11-28",
+          "additions": 4,
+          "observed_added_hits": 2,
+          "expected_random_added_hits": 1.4545454545454546,
+          "baseline_hits": 1,
+          "unranked_additions": 1,
+          "hit_additions_with_top5_anchor": 1,
+          "hit_additions_without_top5_anchor": 1
+        },
+        {
+          "race_id": "20261129-auteuil-c6",
+          "date": "2026-11-29",
+          "additions": 3,
+          "observed_added_hits": 0,
+          "expected_random_added_hits": 0.6,
+          "baseline_hits": 3,
+          "unranked_additions": 0,
+          "hit_additions_with_top5_anchor": 0,
+          "hit_additions_without_top5_anchor": 0
+        }
+      ]
+    }
+  ],
+  "weighted_hybrids": [
+    {
+      "keep_hyperion_core": 2,
+      "neighbor_slots": 3,
+      "races": 22,
+      "mean_top5_hits": 1.5,
+      "hits_distribution": {
+        "0": 3,
+        "1": 8,
+        "2": 8,
+        "3": 3,
+        "4": 0,
+        "5": 0
+      },
+      "races_at_least_3_hits": 3,
+      "baseline_rank_top5_mean_hits": 1.7727272727272727,
+      "mean_change_vs_rank_top5": -0.2727272727272727,
+      "paired_changes_distribution": {
+        "-2": 2,
+        "-1": 8,
+        "0": 7,
+        "1": 4,
+        "2": 1
+      },
+      "exact_sign_flip_p_two_sided": 0.3131103515625,
+      "mean_selected_horses": 5.0
+    },
+    {
+      "keep_hyperion_core": 3,
+      "neighbor_slots": 2,
+      "races": 22,
+      "mean_top5_hits": 1.5,
+      "hits_distribution": {
+        "0": 2,
+        "1": 10,
+        "2": 8,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "races_at_least_3_hits": 2,
+      "baseline_rank_top5_mean_hits": 1.7727272727272727,
+      "mean_change_vs_rank_top5": -0.2727272727272727,
+      "paired_changes_distribution": {
+        "-2": 1,
+        "-1": 8,
+        "0": 9,
+        "1": 4
+      },
+      "exact_sign_flip_p_two_sided": 0.213134765625,
+      "mean_selected_horses": 5.0
+    },
+    {
+      "keep_hyperion_core": 4,
+      "neighbor_slots": 1,
+      "races": 22,
+      "mean_top5_hits": 1.7272727272727273,
+      "hits_distribution": {
+        "0": 1,
+        "1": 8,
+        "2": 10,
+        "3": 2,
+        "4": 1,
+        "5": 0
+      },
+      "races_at_least_3_hits": 3,
+      "baseline_rank_top5_mean_hits": 1.7727272727272727,
+      "mean_change_vs_rank_top5": -0.045454545454545456,
+      "paired_changes_distribution": {
+        "-1": 4,
+        "0": 15,
+        "1": 3
+      },
+      "exact_sign_flip_p_two_sided": 1.0,
+      "mean_selected_horses": 5.0
+    }
+  ],
+  "subgroup_exploration": {
+    "discipline": [
+      {
+        "group": "ATTELE",
+        "races": 10,
+        "rank_top5_mean_hits": 2.0,
+        "rank_top5_random_expected_mean_hits": 1.6010086726998494,
+        "top5_neighbor_additions": 49,
+        "top5_neighbor_hits": 12,
+        "top5_neighbor_expected_hits": 12.98016983016983,
+        "top5_neighbor_excess_hits_per_race": -0.09801698301698299
+      },
+      {
+        "group": "HAIE",
+        "races": 4,
+        "rank_top5_mean_hits": 1.25,
+        "rank_top5_random_expected_mean_hits": 1.5972222222222223,
+        "top5_neighbor_additions": 18,
+        "top5_neighbor_hits": 9,
+        "top5_neighbor_expected_hits": 7.323076923076924,
+        "top5_neighbor_excess_hits_per_race": 0.4192307692307691
+      },
+      {
+        "group": "PLAT",
+        "races": 7,
+        "rank_top5_mean_hits": 1.7142857142857142,
+        "rank_top5_random_expected_mean_hits": 1.5922619047619049,
+        "top5_neighbor_additions": 39,
+        "top5_neighbor_hits": 13,
+        "top5_neighbor_expected_hits": 12.690909090909091,
+        "top5_neighbor_excess_hits_per_race": 0.044155844155844094
+      },
+      {
+        "group": "STEEPLECHASE",
+        "races": 1,
+        "rank_top5_mean_hits": 2.0,
+        "rank_top5_random_expected_mean_hits": 1.6666666666666667,
+        "top5_neighbor_additions": 5,
+        "top5_neighbor_hits": 1,
+        "top5_neighbor_expected_hits": 1.5,
+        "top5_neighbor_excess_hits_per_race": -0.5
+      }
+    ],
+    "starter_count": [
+      {
+        "group": "12–14",
+        "races": 2,
+        "rank_top5_mean_hits": 3.5,
+        "rank_top5_random_expected_mean_hits": 2.003205128205128,
+        "top5_neighbor_additions": 9,
+        "top5_neighbor_hits": 1,
+        "top5_neighbor_expected_hits": 1.8214285714285714,
+        "top5_neighbor_excess_hits_per_race": -0.4107142857142857
+      },
+      {
+        "group": "15–16",
+        "races": 14,
+        "rank_top5_mean_hits": 1.7142857142857142,
+        "rank_top5_random_expected_mean_hits": 1.6220238095238098,
+        "top5_neighbor_additions": 71,
+        "top5_neighbor_hits": 25,
+        "top5_neighbor_expected_hits": 23.672727272727272,
+        "top5_neighbor_excess_hits_per_race": 0.09480519480519486
+      },
+      {
+        "group": "17–18",
+        "races": 6,
+        "rank_top5_mean_hits": 1.3333333333333333,
+        "rank_top5_random_expected_mean_hits": 1.4161220043572984,
+        "top5_neighbor_additions": 31,
+        "top5_neighbor_hits": 9,
+        "top5_neighbor_expected_hits": 9.0,
+        "top5_neighbor_excess_hits_per_race": 0.0
+      }
+    ]
+  },
+  "chronological": {
+    "development_2026-10-16_to_2026-10-31": {
+      "races": 10,
+      "rank_top5": {
+        "races": 10,
+        "mean_top5_hits": 1.0,
+        "hits_distribution": {
+          "0": 3,
+          "1": 4,
+          "2": 3,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "races_at_least_1": 7,
+        "races_at_least_2": 3,
+        "races_at_least_3": 0,
+        "races_at_least_4": 0,
+        "races_with_all_5": 0,
+        "observed_total_top5_hits": 10,
+        "random_expected_mean_top5_hits": 1.560253267973856,
+        "random_probability_at_least_3_mean": 0.13975362872421698,
+        "randomization_null_95_interval_total_hits": [
+          10,
+          21
+        ],
+        "exact_randomization_p_one_sided_greater": 0.987298859653241,
+        "exact_randomization_p_two_sided": 0.05017511919551345
+      },
+      "decision_selection": {
+        "races": 7,
+        "mean_top5_hits": 1.8571428571428572,
+        "hits_distribution": {
+          "0": 0,
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 0,
+          "5": 0
+        },
+        "races_at_least_1": 7,
+        "races_at_least_2": 4,
+        "races_at_least_3": 2,
+        "races_at_least_4": 0,
+        "races_with_all_5": 0,
+        "observed_total_top5_hits": 13,
+        "random_expected_mean_top5_hits": 1.5692110177404295,
+        "random_probability_at_least_3_mean": 0.14188962298205995,
+        "randomization_null_95_interval_total_hits": [
+          7,
+          16
+        ],
+        "exact_randomization_p_one_sided_greater": 0.2563533085852841,
+        "exact_randomization_p_two_sided": 0.39978703396306997
+      },
+      "topk_neighbor_addons": [
+        {
+          "strategy": "neighbors_of_top_1",
+          "races": 10,
+          "total_new_candidates": 9,
+          "mean_new_candidates_per_race": 0.9,
+          "successful_new_candidates": 3,
+          "new_candidate_precision": 0.3333333333333333,
+          "random_expected_successful_candidates": 3.4474358974358976,
+          "random_expected_candidate_precision": 0.38304843304843306,
+          "excess_hits_vs_random": -0.4474358974358976,
+          "excess_hits_per_race_vs_random": -0.04474358974358976,
+          "baseline_mean_top5_hits": 1.0,
+          "expanded_mean_top5_hits": 1.3,
+          "random_expanded_mean_top5_hits": 1.3447435897435898,
+          "races_with_at_least_one_successful_addition": 3,
+          "successful_additions_with_top5_anchor_also_arriving": 1,
+          "successful_additions_without_top5_anchor_arriving": 2,
+          "unranked_new_candidates": 1,
+          "randomization_null_95_interval_total_hits": [
+            1,
+            6
+          ],
+          "exact_randomization_p_one_sided_greater": 0.7462356845276965
+        },
+        {
+          "strategy": "neighbors_of_top_2",
+          "races": 10,
+          "total_new_candidates": 22,
+          "mean_new_candidates_per_race": 2.2,
+          "successful_new_candidates": 9,
+          "new_candidate_precision": 0.4090909090909091,
+          "random_expected_successful_candidates": 8.482867132867133,
+          "random_expected_candidate_precision": 0.38558486967577876,
+          "excess_hits_vs_random": 0.517132867132867,
+          "excess_hits_per_race_vs_random": 0.0517132867132867,
+          "baseline_mean_top5_hits": 1.0,
+          "expanded_mean_top5_hits": 1.9,
+          "random_expanded_mean_top5_hits": 1.8482867132867136,
+          "races_with_at_least_one_successful_addition": 7,
+          "successful_additions_with_top5_anchor_also_arriving": 2,
+          "successful_additions_without_top5_anchor_arriving": 7,
+          "unranked_new_candidates": 4,
+          "randomization_null_95_interval_total_hits": [
+            5,
+            12
+          ],
+          "exact_randomization_p_one_sided_greater": 0.49139712359011706
+        },
+        {
+          "strategy": "neighbors_of_top_3",
+          "races": 10,
+          "total_new_candidates": 35,
+          "mean_new_candidates_per_race": 3.5,
+          "successful_new_candidates": 16,
+          "new_candidate_precision": 0.45714285714285713,
+          "random_expected_successful_candidates": 13.441375291375293,
+          "random_expected_candidate_precision": 0.3840392940392941,
+          "excess_hits_vs_random": 2.5586247086247074,
+          "excess_hits_per_race_vs_random": 0.2558624708624707,
+          "baseline_mean_top5_hits": 1.0,
+          "expanded_mean_top5_hits": 2.6,
+          "random_expanded_mean_top5_hits": 2.3441375291375293,
+          "races_with_at_least_one_successful_addition": 7,
+          "successful_additions_with_top5_anchor_also_arriving": 2,
+          "successful_additions_without_top5_anchor_arriving": 14,
+          "unranked_new_candidates": 4,
+          "randomization_null_95_interval_total_hits": [
+            9,
+            18
+          ],
+          "exact_randomization_p_one_sided_greater": 0.1821012447592193
+        },
+        {
+          "strategy": "neighbors_of_top_5",
+          "races": 10,
+          "total_new_candidates": 49,
+          "mean_new_candidates_per_race": 4.9,
+          "successful_new_candidates": 21,
+          "new_candidate_precision": 0.42857142857142855,
+          "random_expected_successful_candidates": 18.993006993006993,
+          "random_expected_candidate_precision": 0.38761238761238764,
+          "excess_hits_vs_random": 2.0069930069930066,
+          "excess_hits_per_race_vs_random": 0.20069930069930067,
+          "baseline_mean_top5_hits": 1.0,
+          "expanded_mean_top5_hits": 3.1,
+          "random_expanded_mean_top5_hits": 2.8993006993006993,
+          "races_with_at_least_one_successful_addition": 8,
+          "successful_additions_with_top5_anchor_also_arriving": 3,
+          "successful_additions_without_top5_anchor_arriving": 18,
+          "unranked_new_candidates": 4,
+          "randomization_null_95_interval_total_hits": [
+            15,
+            24
+          ],
+          "exact_randomization_p_one_sided_greater": 0.25608487969472876
+        },
+        {
+          "strategy": "neighbors_of_top_10",
+          "races": 10,
+          "total_new_candidates": 84,
+          "mean_new_candidates_per_race": 8.4,
+          "successful_new_candidates": 34,
+          "new_candidate_precision": 0.40476190476190477,
+          "random_expected_successful_candidates": 31.202447552447552,
+          "random_expected_candidate_precision": 0.37145770895770897,
+          "excess_hits_vs_random": 2.797552447552448,
+          "excess_hits_per_race_vs_random": 0.2797552447552448,
+          "baseline_mean_top5_hits": 1.0,
+          "expanded_mean_top5_hits": 4.4,
+          "random_expanded_mean_top5_hits": 4.120244755244755,
+          "races_with_at_least_one_successful_addition": 10,
+          "successful_additions_with_top5_anchor_also_arriving": 10,
+          "successful_additions_without_top5_anchor_arriving": 24,
+          "unranked_new_candidates": 7,
+          "randomization_null_95_interval_total_hits": [
+            27,
+            35
+          ],
+          "exact_randomization_p_one_sided_greater": 0.1343781690576685
+        }
+      ],
+      "weighted_hybrids": [
+        {
+          "keep_hyperion_core": 2,
+          "neighbor_slots": 3,
+          "races": 10,
+          "mean_top5_hits": 1.4,
+          "hits_distribution": {
+            "0": 2,
+            "1": 3,
+            "2": 4,
+            "3": 1,
+            "4": 0,
+            "5": 0
+          },
+          "races_at_least_3_hits": 1,
+          "baseline_rank_top5_mean_hits": 1.0,
+          "mean_change_vs_rank_top5": 0.4,
+          "paired_changes_distribution": {
+            "-1": 2,
+            "0": 3,
+            "1": 4,
+            "2": 1
+          },
+          "exact_sign_flip_p_two_sided": 0.359375,
+          "mean_selected_horses": 5.0
+        },
+        {
+          "keep_hyperion_core": 3,
+          "neighbor_slots": 2,
+          "races": 10,
+          "mean_top5_hits": 1.1,
+          "hits_distribution": {
+            "0": 2,
+            "1": 5,
+            "2": 3,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "races_at_least_3_hits": 0,
+          "baseline_rank_top5_mean_hits": 1.0,
+          "mean_change_vs_rank_top5": 0.1,
+          "paired_changes_distribution": {
+            "-1": 3,
+            "0": 3,
+            "1": 4
+          },
+          "exact_sign_flip_p_two_sided": 1.0,
+          "mean_selected_horses": 5.0
+        },
+        {
+          "keep_hyperion_core": 4,
+          "neighbor_slots": 1,
+          "races": 10,
+          "mean_top5_hits": 1.2,
+          "hits_distribution": {
+            "0": 1,
+            "1": 6,
+            "2": 3,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "races_at_least_3_hits": 0,
+          "baseline_rank_top5_mean_hits": 1.0,
+          "mean_change_vs_rank_top5": 0.2,
+          "paired_changes_distribution": {
+            "-1": 1,
+            "0": 6,
+            "1": 3
+          },
+          "exact_sign_flip_p_two_sided": 0.625,
+          "mean_selected_horses": 5.0
+        }
+      ]
+    },
+    "later_2026-11-01_to_2026-11-29": {
+      "races": 12,
+      "rank_top5": {
+        "races": 12,
+        "mean_top5_hits": 2.4166666666666665,
+        "hits_distribution": {
+          "0": 0,
+          "1": 2,
+          "2": 5,
+          "3": 3,
+          "4": 2,
+          "5": 0
+        },
+        "races_at_least_1": 12,
+        "races_at_least_2": 10,
+        "races_at_least_3": 5,
+        "races_at_least_4": 2,
+        "races_with_all_5": 0,
+        "observed_total_top5_hits": 29,
+        "random_expected_mean_top5_hits": 1.6340785780124014,
+        "random_probability_at_least_3_mean": 0.16312996643878996,
+        "randomization_null_95_interval_total_hits": [
+          14,
+          26
+        ],
+        "exact_randomization_p_one_sided_greater": 0.0020637629429590292,
+        "exact_randomization_p_two_sided": 0.003128911360740901
+      },
+      "decision_selection": {
+        "races": 12,
+        "mean_top5_hits": 2.75,
+        "hits_distribution": {
+          "0": 0,
+          "1": 1,
+          "2": 4,
+          "3": 4,
+          "4": 3,
+          "5": 0
+        },
+        "races_at_least_1": 12,
+        "races_at_least_2": 11,
+        "races_at_least_3": 7,
+        "races_at_least_4": 3,
+        "races_with_all_5": 0,
+        "observed_total_top5_hits": 33,
+        "random_expected_mean_top5_hits": 1.6340785780124014,
+        "random_probability_at_least_3_mean": 0.16312996643878996,
+        "randomization_null_95_interval_total_hits": [
+          14,
+          26
+        ],
+        "exact_randomization_p_one_sided_greater": 1.686115053444028e-05,
+        "exact_randomization_p_two_sided": 1.9565552078601005e-05
+      },
+      "topk_neighbor_addons": [
+        {
+          "strategy": "neighbors_of_top_1",
+          "races": 12,
+          "total_new_candidates": 16,
+          "mean_new_candidates_per_race": 1.3333333333333333,
+          "successful_new_candidates": 0,
+          "new_candidate_precision": 0.0,
+          "random_expected_successful_candidates": 4.006143856143856,
+          "random_expected_candidate_precision": 0.250383991008991,
+          "excess_hits_vs_random": -4.006143856143856,
+          "excess_hits_per_race_vs_random": -0.33384532134532136,
+          "baseline_mean_top5_hits": 2.4166666666666665,
+          "expanded_mean_top5_hits": 2.4166666666666665,
+          "random_expanded_mean_top5_hits": 2.750511988011988,
+          "races_with_at_least_one_successful_addition": 0,
+          "successful_additions_with_top5_anchor_also_arriving": 0,
+          "successful_additions_without_top5_anchor_arriving": 0,
+          "unranked_new_candidates": 3,
+          "randomization_null_95_interval_total_hits": [
+            1,
+            7
+          ],
+          "exact_randomization_p_one_sided_greater": 1.0
+        },
+        {
+          "strategy": "neighbors_of_top_2",
+          "races": 12,
+          "total_new_candidates": 30,
+          "mean_new_candidates_per_race": 2.5,
+          "successful_new_candidates": 3,
+          "new_candidate_precision": 0.1,
+          "random_expected_successful_candidates": 7.286413586413587,
+          "random_expected_candidate_precision": 0.24288045288045287,
+          "excess_hits_vs_random": -4.286413586413587,
+          "excess_hits_per_race_vs_random": -0.3572011322011322,
+          "baseline_mean_top5_hits": 2.4166666666666665,
+          "expanded_mean_top5_hits": 2.6666666666666665,
+          "random_expanded_mean_top5_hits": 3.023867798867799,
+          "races_with_at_least_one_successful_addition": 3,
+          "successful_additions_with_top5_anchor_also_arriving": 0,
+          "successful_additions_without_top5_anchor_arriving": 3,
+          "unranked_new_candidates": 3,
+          "randomization_null_95_interval_total_hits": [
+            3,
+            11
+          ],
+          "exact_randomization_p_one_sided_greater": 0.9928270081939435
+        },
+        {
+          "strategy": "neighbors_of_top_3",
+          "races": 12,
+          "total_new_candidates": 42,
+          "mean_new_candidates_per_race": 3.5,
+          "successful_new_candidates": 6,
+          "new_candidate_precision": 0.14285714285714285,
+          "random_expected_successful_candidates": 10.262287712287714,
+          "random_expected_candidate_precision": 0.24434018362589796,
+          "excess_hits_vs_random": -4.262287712287714,
+          "excess_hits_per_race_vs_random": -0.3551906426906428,
+          "baseline_mean_top5_hits": 2.4166666666666665,
+          "expanded_mean_top5_hits": 2.9166666666666665,
+          "random_expanded_mean_top5_hits": 3.27185730935731,
+          "races_with_at_least_one_successful_addition": 6,
+          "successful_additions_with_top5_anchor_also_arriving": 1,
+          "successful_additions_without_top5_anchor_arriving": 5,
+          "unranked_new_candidates": 3,
+          "randomization_null_95_interval_total_hits": [
+            6,
+            15
+          ],
+          "exact_randomization_p_one_sided_greater": 0.9837878650680397
+        },
+        {
+          "strategy": "neighbors_of_top_5",
+          "races": 12,
+          "total_new_candidates": 62,
+          "mean_new_candidates_per_race": 5.166666666666667,
+          "successful_new_candidates": 14,
+          "new_candidate_precision": 0.22580645161290322,
+          "random_expected_successful_candidates": 15.50114885114885,
+          "random_expected_candidate_precision": 0.2500185298572395,
+          "excess_hits_vs_random": -1.5011488511488498,
+          "excess_hits_per_race_vs_random": -0.12509573759573747,
+          "baseline_mean_top5_hits": 2.4166666666666665,
+          "expanded_mean_top5_hits": 3.5833333333333335,
+          "random_expanded_mean_top5_hits": 3.708429070929071,
+          "races_with_at_least_one_successful_addition": 9,
+          "successful_additions_with_top5_anchor_also_arriving": 5,
+          "successful_additions_without_top5_anchor_arriving": 9,
+          "unranked_new_candidates": 5,
+          "randomization_null_95_interval_total_hits": [
+            11,
+            20
+          ],
+          "exact_randomization_p_one_sided_greater": 0.7994347373068007
+        },
+        {
+          "strategy": "neighbors_of_top_10",
+          "races": 12,
+          "total_new_candidates": 100,
+          "mean_new_candidates_per_race": 8.333333333333334,
+          "successful_new_candidates": 26,
+          "new_candidate_precision": 0.26,
+          "random_expected_successful_candidates": 24.33006993006993,
+          "random_expected_candidate_precision": 0.24330069930069928,
+          "excess_hits_vs_random": 1.6699300699300714,
+          "excess_hits_per_race_vs_random": 0.1391608391608393,
+          "baseline_mean_top5_hits": 2.4166666666666665,
+          "expanded_mean_top5_hits": 4.583333333333333,
+          "random_expanded_mean_top5_hits": 4.444172494172494,
+          "races_with_at_least_one_successful_addition": 12,
+          "successful_additions_with_top5_anchor_also_arriving": 10,
+          "successful_additions_without_top5_anchor_arriving": 16,
+          "unranked_new_candidates": 7,
+          "randomization_null_95_interval_total_hits": [
+            20,
+            28
+          ],
+          "exact_randomization_p_one_sided_greater": 0.28222354158884444
+        }
+      ],
+      "weighted_hybrids": [
+        {
+          "keep_hyperion_core": 2,
+          "neighbor_slots": 3,
+          "races": 12,
+          "mean_top5_hits": 1.5833333333333333,
+          "hits_distribution": {
+            "0": 1,
+            "1": 5,
+            "2": 4,
+            "3": 2,
+            "4": 0,
+            "5": 0
+          },
+          "races_at_least_3_hits": 2,
+          "baseline_rank_top5_mean_hits": 2.4166666666666665,
+          "mean_change_vs_rank_top5": -0.8333333333333334,
+          "paired_changes_distribution": {
+            "-2": 2,
+            "-1": 6,
+            "0": 4
+          },
+          "exact_sign_flip_p_two_sided": 0.0078125,
+          "mean_selected_horses": 5.0
+        },
+        {
+          "keep_hyperion_core": 3,
+          "neighbor_slots": 2,
+          "races": 12,
+          "mean_top5_hits": 1.8333333333333333,
+          "hits_distribution": {
+            "0": 0,
+            "1": 5,
+            "2": 5,
+            "3": 1,
+            "4": 1,
+            "5": 0
+          },
+          "races_at_least_3_hits": 2,
+          "baseline_rank_top5_mean_hits": 2.4166666666666665,
+          "mean_change_vs_rank_top5": -0.5833333333333334,
+          "paired_changes_distribution": {
+            "-2": 1,
+            "-1": 5,
+            "0": 6
+          },
+          "exact_sign_flip_p_two_sided": 0.03125,
+          "mean_selected_horses": 5.0
+        },
+        {
+          "keep_hyperion_core": 4,
+          "neighbor_slots": 1,
+          "races": 12,
+          "mean_top5_hits": 2.1666666666666665,
+          "hits_distribution": {
+            "0": 0,
+            "1": 2,
+            "2": 7,
+            "3": 2,
+            "4": 1,
+            "5": 0
+          },
+          "races_at_least_3_hits": 3,
+          "baseline_rank_top5_mean_hits": 2.4166666666666665,
+          "mean_change_vs_rank_top5": -0.25,
+          "paired_changes_distribution": {
+            "-1": 3,
+            "0": 9
+          },
+          "exact_sign_flip_p_two_sided": 0.25,
+          "mean_selected_horses": 5.0
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Les arrivées PMU sont les labels; aucun classement n'est recalculé à partir de données post-course.",
+    "Les résultats de la période ultérieure ne constituent pas une validation scellée ou pré-enregistrée.",
+    "Les comparaisons aléatoires sont exactes et conditionnées par le champ et le nombre d'ajouts par course.",
+    "Le script n'importe pas le package hyperion et ne modifie aucun fichier hors de son répertoire de recherche."
+  ],
+  "extended_report_summary": {
+    "consensus_multi_sources": "non évaluable (sources d'ordre d'apparition exclues, 5 courses Equidia seules)",
+    "monte_carlo": "descriptif (10/22 couverture, calibration Brier Top5 0.2313, log-loss 0.6635, pas de test incrémental)",
+    "hades": "descriptif (72 signaux, 23.6% Top5, formats historiques variables, pas de contrôle nul)",
+    "neighbor_budget_equal": "non significatif (Top5 p=0.499, Top10 p=0.082 brut / p=0.409 Holm, hybrides p>=0.213)",
+    "decision_final": "Resultat D : donnees insuffisantes pour conclure",
+    "blocked_axes": [
+      "consensus multi-sources (absence de sources indépendantes)",
+      "gain incrémental Monte Carlo (données descriptives, couverture incomplète)",
+      "gain incrémental HADES (signaux descriptifs, pas de contrôle nul)",
+      "validation indépendante (échantillon 22 courses insuffisant, pas de période scellée)"
+    ]
+  }
+}
