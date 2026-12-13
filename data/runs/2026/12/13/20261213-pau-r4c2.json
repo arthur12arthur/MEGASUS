@@ -1,0 +1,1256 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261213-pau-r4c2",
+  "date": "2026-12-13",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PAU",
+    "date": "2026-12-13",
+    "start_time": "2026-12-13T11:00:00+00:00",
+    "race_number": 2,
+    "name": "PRIX JEAN-LUC LAVAL",
+    "distance_m": 3900,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/13122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-13T11:00:18.713370+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "zaochen-enki",
+        "name": "ZAOCHEN ENKI",
+        "number": 1,
+        "odds_pdf": 2.2,
+        "odds_latest": 2.1,
+        "delta": -0.04545454545454549,
+        "implied_shift": -0.021645021645021634,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lanzarote",
+        "name": "LANZAROTE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "lehahiah",
+        "name": "LEHAHIAH",
+        "number": 3,
+        "odds_pdf": 8.0,
+        "odds_latest": 5.2,
+        "delta": -0.35,
+        "implied_shift": -0.06730769230769229,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "london-wood",
+        "name": "LONDON WOOD",
+        "number": 4,
+        "odds_pdf": 12.0,
+        "odds_latest": 27.0,
+        "delta": 1.25,
+        "implied_shift": 0.046296296296296294,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "liverpool-sivola",
+        "name": "LIVERPOOL SIVOLA",
+        "number": 5,
+        "odds_pdf": 3.6,
+        "odds_latest": 5.8,
+        "delta": 0.611111111111111,
+        "implied_shift": 0.1053639846743295,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "saint-robin",
+        "name": "SAINT ROBIN",
+        "number": 6,
+        "odds_pdf": 8.4,
+        "odds_latest": 6.2,
+        "delta": -0.2619047619047619,
+        "implied_shift": -0.042242703533026116,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "lizzy-du-quartier",
+        "name": "LIZZY DU QUARTIER",
+        "number": 7,
+        "odds_pdf": 13.0,
+        "odds_latest": 12.0,
+        "delta": -0.07692307692307693,
+        "implied_shift": -0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lande-d-oudairies",
+        "name": "LANDE D'OUDAIRIES",
+        "number": 8,
+        "odds_pdf": 17.0,
+        "odds_latest": 18.0,
+        "delta": 0.058823529411764705,
+        "implied_shift": 0.0032679738562091526,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "lanzarote"
+    ],
+    "warnings": [
+      "LANZAROTE (lanzarote) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "zaochen-enki",
+      "lehahiah",
+      "liverpool-sivola",
+      "saint-robin",
+      "lizzy-du-quartier",
+      "lande-d-oudairies"
+    ],
+    "excluded": [
+      {
+        "horse_id": "london-wood",
+        "name": "LONDON WOOD",
+        "number": 4,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "zaochen-enki",
+        "name": "ZAOCHEN ENKI",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.545454545454547,
+          "forme": 7.9402985074626855,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.8735,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lehahiah",
+        "name": "LEHAHIAH",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.8130206385139065,
+          "forme": 6.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.5976,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lande-d-oudairies",
+        "name": "LANDE D'OUDAIRIES",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.410158569139281,
+          "forme": 4.343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.1264,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lizzy-du-quartier",
+        "name": "LIZZY DU QUARTIER",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.240924406279488,
+          "forme": 4.358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0342,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "saint-robin",
+        "name": "SAINT ROBIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.637724975422765,
+          "forme": 0.7462686567164178,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3343,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "liverpool-sivola",
+        "name": "LIVERPOOL SIVOLA",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.79641955546965,
+          "forme": 2.888888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.4165,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "zaochen-enki",
+      "lehahiah",
+      "lande-d-oudairies",
+      "lizzy-du-quartier",
+      "saint-robin",
+      "liverpool-sivola"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "zaochen-enki": {
+          "horse_id": "zaochen-enki",
+          "name": "ZAOCHEN ENKI",
+          "p_win": 0.48992,
+          "p_top3": 0.9166,
+          "p_top5": 0.99718,
+          "expected_position": 1.8434,
+          "position_distribution": {
+            "1": 0.48992,
+            "2": 0.28378,
+            "3": 0.1429,
+            "4": 0.06256,
+            "5": 0.01802,
+            "6": 0.00282
+          }
+        },
+        "lehahiah": {
+          "horse_id": "lehahiah",
+          "name": "LEHAHIAH",
+          "p_win": 0.15648,
+          "p_top3": 0.59386,
+          "p_top5": 0.9443,
+          "expected_position": 3.1401,
+          "position_distribution": {
+            "1": 0.15648,
+            "2": 0.2128,
+            "3": 0.22458,
+            "4": 0.20216,
+            "5": 0.14828,
+            "6": 0.0557
+          }
+        },
+        "liverpool-sivola": {
+          "horse_id": "liverpool-sivola",
+          "name": "LIVERPOOL SIVOLA",
+          "p_win": 0.03008,
+          "p_top3": 0.14652,
+          "p_top5": 0.41466,
+          "expected_position": 5.0847,
+          "position_distribution": {
+            "1": 0.03008,
+            "2": 0.04942,
+            "3": 0.06702,
+            "4": 0.09806,
+            "5": 0.17008,
+            "6": 0.58534
+          }
+        },
+        "saint-robin": {
+          "horse_id": "saint-robin",
+          "name": "SAINT ROBIN",
+          "p_win": 0.08182,
+          "p_top3": 0.3588,
+          "p_top5": 0.82848,
+          "expected_position": 3.9688,
+          "position_distribution": {
+            "1": 0.08182,
+            "2": 0.1188,
+            "3": 0.15818,
+            "4": 0.2027,
+            "5": 0.26698,
+            "6": 0.17152
+          }
+        },
+        "lizzy-du-quartier": {
+          "horse_id": "lizzy-du-quartier",
+          "name": "LIZZY DU QUARTIER",
+          "p_win": 0.11656,
+          "p_top3": 0.48344,
+          "p_top5": 0.90526,
+          "expected_position": 3.5118,
+          "position_distribution": {
+            "1": 0.11656,
+            "2": 0.16382,
+            "3": 0.20306,
+            "4": 0.21912,
+            "5": 0.2027,
+            "6": 0.09474
+          }
+        },
+        "lande-d-oudairies": {
+          "horse_id": "lande-d-oudairies",
+          "name": "LANDE D'OUDAIRIES",
+          "p_win": 0.12514,
+          "p_top3": 0.50078,
+          "p_top5": 0.91012,
+          "expected_position": 3.4513,
+          "position_distribution": {
+            "1": 0.12514,
+            "2": 0.17138,
+            "3": 0.20426,
+            "4": 0.2154,
+            "5": 0.19394,
+            "6": 0.08988
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "zaochen-enki",
+          "lehahiah",
+          "lande-d-oudairies"
+        ],
+        "23": [
+          "zaochen-enki",
+          "lehahiah",
+          "lande-d-oudairies"
+        ],
+        "37": [
+          "zaochen-enki",
+          "lehahiah",
+          "lande-d-oudairies"
+        ],
+        "51": [
+          "zaochen-enki",
+          "lehahiah",
+          "lande-d-oudairies"
+        ],
+        "73": [
+          "zaochen-enki",
+          "lehahiah",
+          "lande-d-oudairies"
+        ]
+      },
+      "reference_top": [
+        "lande-d-oudairies",
+        "lehahiah",
+        "zaochen-enki"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "zaochen-enki": 10.0,
+        "lehahiah": 5.0,
+        "lande-d-oudairies": 0.0
+      },
+      "order": [
+        "zaochen-enki",
+        "lehahiah",
+        "lande-d-oudairies"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "zaochen-enki": 5.0,
+        "lehahiah": 4.0,
+        "lande-d-oudairies": 3.0,
+        "lizzy-du-quartier": 2.0,
+        "saint-robin": 1.0,
+        "liverpool-sivola": 0.0
+      },
+      "order": [
+        "zaochen-enki",
+        "lehahiah",
+        "lande-d-oudairies",
+        "lizzy-du-quartier",
+        "saint-robin",
+        "liverpool-sivola"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "zaochen-enki",
+        "lehahiah",
+        "lande-d-oudairies",
+        "lizzy-du-quartier",
+        "saint-robin",
+        "liverpool-sivola"
+      ],
+      "copeland": {
+        "zaochen-enki": 5.0,
+        "lehahiah": 3.0,
+        "lande-d-oudairies": 1.0,
+        "lizzy-du-quartier": -1.0,
+        "saint-robin": -3.0,
+        "liverpool-sivola": -5.0
+      },
+      "normalized": {
+        "zaochen-enki": 1.0,
+        "lehahiah": 0.8,
+        "lande-d-oudairies": 0.6,
+        "lizzy-du-quartier": 0.4,
+        "saint-robin": 0.2,
+        "liverpool-sivola": 0.0
+      },
+      "mean_rank": {
+        "zaochen-enki": 0.0,
+        "lehahiah": 1.0,
+        "lande-d-oudairies": 2.0,
+        "lizzy-du-quartier": 3.0,
+        "saint-robin": 4.0,
+        "liverpool-sivola": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "zaochen-enki",
+        "name": "ZAOCHEN ENKI",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lehahiah",
+        "name": "LEHAHIAH",
+        "number": 3,
+        "signals": [
+          "cote fondue de -35% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "london-wood",
+        "name": "LONDON WOOD",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "liverpool-sivola",
+        "name": "LIVERPOOL SIVOLA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "saint-robin",
+        "name": "SAINT ROBIN",
+        "number": 6,
+        "signals": [
+          "cote fondue de -26% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lizzy-du-quartier",
+        "name": "LIZZY DU QUARTIER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lande-d-oudairies",
+        "name": "LANDE D'OUDAIRIES",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "lehahiah",
+      "saint-robin",
+      "lande-d-oudairies"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "zaochen-enki",
+          "liverpool-sivola",
+          "saint-robin",
+          "lehahiah",
+          "london-wood",
+          "lizzy-du-quartier",
+          "lande-d-oudairies"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-13T11:00:12.699508+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "zaochen-enki": 0.404192,
+      "lehahiah": 0.163232,
+      "london-wood": 0.031437,
+      "liverpool-sivola": 0.146346,
+      "saint-robin": 0.136904,
+      "lizzy-du-quartier": 0.070734,
+      "lande-d-oudairies": 0.047156
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "zaochen-enki",
+      "lehahiah",
+      "lande-d-oudairies",
+      "lizzy-du-quartier",
+      "saint-robin"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ZAOCHEN ENKI : aptitude",
+      "n°3 · LEHAHIAH : aptitude",
+      "n°4 · LONDON WOOD : aptitude",
+      "n°5 · LIVERPOOL SIVOLA : aptitude",
+      "n°6 · SAINT ROBIN : aptitude",
+      "n°7 · LIZZY DU QUARTIER : aptitude",
+      "n°8 · LANDE D'OUDAIRIES : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.28 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-13T11:00:00+00:00",
+    "betting_close": "2026-12-13T10:50:00+00:00",
+    "race_started": true,
+    "now": "2026-12-13T11:00:18.735027+00:00",
+    "minutes_late": 10.31,
+    "minutes_to_close": -10.31,
+    "schedule": {
+      "start_ouagadougou": "2026-12-13T11:00:00+00:00",
+      "start_paris": "2026-12-13T12:00:00+01:00",
+      "close_lonab": "2026-12-13T10:50:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "zaochen-enki",
+          "number": 1,
+          "name": "ZAOCHEN ENKI",
+          "odds": 2.1,
+          "p_win": 0.4297776823043067,
+          "p_top3": 0.76,
+          "p_top5": 0.94065,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "lehahiah",
+          "number": 3,
+          "name": "LEHAHIAH",
+          "odds": 5.2,
+          "p_win": 0.16079176974489912,
+          "p_top3": 0.5068,
+          "p_top5": 0.8105,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "zaochen-enki",
+          "number": 1,
+          "name": "ZAOCHEN ENKI",
+          "odds": 2.1,
+          "p_win": 0.4297776823043067,
+          "p_top3": 0.76,
+          "p_top5": 0.94065,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "lehahiah",
+          "number": 3,
+          "name": "LEHAHIAH",
+          "odds": 5.2,
+          "p_win": 0.16079176974489912,
+          "p_top3": 0.5068,
+          "p_top5": 0.8105,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "zaochen-enki",
+        "number": 1,
+        "name": "ZAOCHEN ENKI",
+        "odds": 2.1,
+        "p_win": 0.4297776823043067,
+        "p_top3": 0.76,
+        "p_top5": 0.94065,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "lehahiah",
+        "number": 3,
+        "name": "LEHAHIAH",
+        "odds": 5.2,
+        "p_win": 0.16079176974489912,
+        "p_top3": 0.5068,
+        "p_top5": 0.8105,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "liverpool-sivola",
+        "number": 5,
+        "name": "LIVERPOOL SIVOLA",
+        "odds": 5.8,
+        "p_win": 0.142837179973797,
+        "p_top3": 0.4808,
+        "p_top5": 0.7968,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "saint-robin",
+        "number": 6,
+        "name": "SAINT ROBIN",
+        "odds": 6.2,
+        "p_win": 0.1328727525643221,
+        "p_top3": 0.46375,
+        "p_top5": 0.78515,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "lizzy-du-quartier",
+        "number": 7,
+        "name": "LIZZY DU QUARTIER",
+        "odds": 12.0,
+        "p_win": 0.0649336798883553,
+        "p_top3": 0.32435,
+        "p_top5": 0.6442,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "zaochen-enki",
+            "number": 1,
+            "name": "ZAOCHEN ENKI",
+            "odds": 2.1,
+            "p_win": 0.4297776823043067,
+            "p_top3": 0.76,
+            "p_top5": 0.94065,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "lehahiah",
+            "number": 3,
+            "name": "LEHAHIAH",
+            "odds": 5.2,
+            "p_win": 0.16079176974489912,
+            "p_top3": 0.5068,
+            "p_top5": 0.8105,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "zaochen-enki",
+            "number": 1,
+            "name": "ZAOCHEN ENKI",
+            "odds": 2.1,
+            "p_win": 0.4297776823043067,
+            "p_top3": 0.76,
+            "p_top5": 0.94065,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "lehahiah",
+            "number": 3,
+            "name": "LEHAHIAH",
+            "odds": 5.2,
+            "p_win": 0.16079176974489912,
+            "p_top3": 0.5068,
+            "p_top5": 0.8105,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "ZAOCHEN ENKI",
+      "horse_id": "zaochen-enki"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "LEHAHIAH",
+      "horse_id": "lehahiah"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "LANDE D'OUDAIRIES",
+      "horse_id": "lande-d-oudairies"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "LIZZY DU QUARTIER",
+      "horse_id": "lizzy-du-quartier"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "SAINT ROBIN",
+      "horse_id": "saint-robin"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "LIVERPOOL SIVOLA",
+      "horse_id": "liverpool-sivola"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "ZAOCHEN ENKI",
+      "score": 8.8735
+    },
+    {
+      "numero": 3,
+      "cheval": "LEHAHIAH",
+      "score": 6.5976
+    },
+    {
+      "numero": 8,
+      "cheval": "LANDE D'OUDAIRIES",
+      "score": 6.1264
+    },
+    {
+      "numero": 7,
+      "cheval": "LIZZY DU QUARTIER",
+      "score": 6.0342
+    },
+    {
+      "numero": 6,
+      "cheval": "SAINT ROBIN",
+      "score": 5.3343
+    },
+    {
+      "numero": 5,
+      "cheval": "LIVERPOOL SIVOLA",
+      "score": 3.4165
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.9168,
+      "entropie_norm": 0.8277,
+      "p_favori": 0.4298,
+      "ratio_1_2": 2.6729
+    },
+    "p_gagnant_dans_selection": 0.9319,
+    "nb_attendu_dans_top5": 3.977,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.801,
+      "5": 0.1764
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-13T11:00:06+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "ZAOCHEN ENKI",
+        "cote": 2.1,
+        "p_gagne": 0.4298,
+        "p_top3": 0.76,
+        "p_top5": 0.9406,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "LEHAHIAH",
+        "cote": 5.2,
+        "p_gagne": 0.1608,
+        "p_top3": 0.5068,
+        "p_top5": 0.8105,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "LIVERPOOL SIVOLA",
+        "cote": 5.8,
+        "p_gagne": 0.1428,
+        "p_top3": 0.4808,
+        "p_top5": 0.7968,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 6,
+        "cheval": "SAINT ROBIN",
+        "cote": 6.2,
+        "p_gagne": 0.1329,
+        "p_top3": 0.4637,
+        "p_top5": 0.7852,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 7,
+        "cheval": "LIZZY DU QUARTIER",
+        "cote": 12.0,
+        "p_gagne": 0.0649,
+        "p_top3": 0.3244,
+        "p_top5": 0.6442,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-13:R4C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-13T11:00:18.741304+00:00"
+}
