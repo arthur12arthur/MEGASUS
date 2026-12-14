@@ -1,0 +1,1522 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261214-chantilly-r1c1",
+  "date": "2026-12-14",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-14",
+    "start_time": "2026-12-14T10:25:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DU MARAIS DE LA TROUBLERIE",
+    "distance_m": 1900,
+    "terrain": null,
+    "prize": 15400.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/14122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-14T10:24:10.345369+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "dorianello",
+        "name": "DORIANELLO",
+        "number": 1,
+        "odds_pdf": 9.9,
+        "odds_latest": 12.0,
+        "delta": 0.21212121212121207,
+        "implied_shift": 0.01767676767676768,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mana-maha",
+        "name": "MANA MAHA",
+        "number": 2,
+        "odds_pdf": 5.5,
+        "odds_latest": 6.1,
+        "delta": 0.10909090909090903,
+        "implied_shift": 0.01788375558867361,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "modern-spirit",
+        "name": "MODERN SPIRIT",
+        "number": 3,
+        "odds_pdf": 9.6,
+        "odds_latest": 11.0,
+        "delta": 0.14583333333333337,
+        "implied_shift": 0.01325757575757576,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zacapo",
+        "name": "ZACAPO",
+        "number": 4,
+        "odds_pdf": 15.0,
+        "odds_latest": 14.0,
+        "delta": -0.06666666666666667,
+        "implied_shift": -0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "grand-chelem",
+        "name": "GRAND CHELEM",
+        "number": 5,
+        "odds_pdf": 3.5,
+        "odds_latest": 4.3,
+        "delta": 0.2285714285714285,
+        "implied_shift": 0.05315614617940198,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "liseo",
+        "name": "LISEO",
+        "number": 6,
+        "odds_pdf": 4.5,
+        "odds_latest": 3.2,
+        "delta": -0.28888888888888886,
+        "implied_shift": -0.09027777777777779,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "mr-filerin",
+        "name": "MR FILERIN",
+        "number": 7,
+        "odds_pdf": 9.9,
+        "odds_latest": 8.8,
+        "delta": -0.11111111111111108,
+        "implied_shift": -0.012626262626262624,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "windburn",
+        "name": "WINDBURN",
+        "number": 8,
+        "odds_pdf": 16.0,
+        "odds_latest": 23.0,
+        "delta": 0.4375,
+        "implied_shift": 0.019021739130434784,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "matt-machine",
+        "name": "MATT MACHINE",
+        "number": 9,
+        "odds_pdf": 18.0,
+        "odds_latest": 13.0,
+        "delta": -0.2777777777777778,
+        "implied_shift": -0.021367521367521375,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "dorianello",
+      "mana-maha",
+      "modern-spirit",
+      "zacapo",
+      "grand-chelem",
+      "liseo",
+      "mr-filerin",
+      "windburn",
+      "matt-machine"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "mana-maha",
+        "name": "MANA MAHA",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.560037585171577,
+          "forme": 7.611940298507463,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5829,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mr-filerin",
+        "name": "MR FILERIN",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.306439784760704,
+          "forme": 6.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4737,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dorianello",
+        "name": "DORIANELLO",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.487562189054726,
+          "forme": 4.865671641791045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3339,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "liseo",
+        "name": "LISEO",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.771117537372842,
+          "forme": 5.738805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3169,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "matt-machine",
+        "name": "MATT MACHINE",
+        "number": 9,
+        "dimensions": {
+          "historique": 8.091407800946278,
+          "forme": 1.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3389,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "grand-chelem",
+        "name": "GRAND CHELEM",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.424944633504172,
+          "forme": 4.626865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0738,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "modern-spirit",
+        "name": "MODERN SPIRIT",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.63665293143569,
+          "forme": 3.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0497,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "windburn",
+        "name": "WINDBURN",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.434033415642516,
+          "forme": 2.761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.818,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zacapo",
+        "name": "ZACAPO",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.1793382174248155,
+          "forme": 1.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4801,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "mana-maha",
+      "mr-filerin",
+      "dorianello",
+      "liseo",
+      "matt-machine",
+      "grand-chelem",
+      "modern-spirit",
+      "windburn",
+      "zacapo"
+    ],
+    "stability": 0.6,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "dorianello": {
+          "horse_id": "dorianello",
+          "name": "DORIANELLO",
+          "p_win": 0.13398,
+          "p_top3": 0.40888,
+          "p_top5": 0.67132,
+          "expected_position": 4.3378,
+          "position_distribution": {
+            "1": 0.13398,
+            "2": 0.13524,
+            "3": 0.13966,
+            "4": 0.13442,
+            "5": 0.12802,
+            "6": 0.11922,
+            "7": 0.09564,
+            "8": 0.07258,
+            "9": 0.04124
+          }
+        },
+        "mana-maha": {
+          "horse_id": "mana-maha",
+          "name": "MANA MAHA",
+          "p_win": 0.25084,
+          "p_top3": 0.6326,
+          "p_top5": 0.86674,
+          "expected_position": 3.1164,
+          "position_distribution": {
+            "1": 0.25084,
+            "2": 0.21236,
+            "3": 0.1694,
+            "4": 0.13536,
+            "5": 0.09878,
+            "6": 0.06712,
+            "7": 0.04044,
+            "8": 0.01984,
+            "9": 0.00586
+          }
+        },
+        "modern-spirit": {
+          "horse_id": "modern-spirit",
+          "name": "MODERN SPIRIT",
+          "p_win": 0.06936,
+          "p_top3": 0.2297,
+          "p_top5": 0.42924,
+          "expected_position": 5.7235,
+          "position_distribution": {
+            "1": 0.06936,
+            "2": 0.07786,
+            "3": 0.08248,
+            "4": 0.09524,
+            "5": 0.1043,
+            "6": 0.12122,
+            "7": 0.13494,
+            "8": 0.15474,
+            "9": 0.15986
+          }
+        },
+        "zacapo": {
+          "horse_id": "zacapo",
+          "name": "ZACAPO",
+          "p_win": 0.05224,
+          "p_top3": 0.17626,
+          "p_top5": 0.3434,
+          "expected_position": 6.2856,
+          "position_distribution": {
+            "1": 0.05224,
+            "2": 0.05902,
+            "3": 0.065,
+            "4": 0.0779,
+            "5": 0.08924,
+            "6": 0.10558,
+            "7": 0.13016,
+            "8": 0.1698,
+            "9": 0.25106
+          }
+        },
+        "grand-chelem": {
+          "horse_id": "grand-chelem",
+          "name": "GRAND CHELEM",
+          "p_win": 0.0708,
+          "p_top3": 0.23624,
+          "p_top5": 0.44084,
+          "expected_position": 5.6698,
+          "position_distribution": {
+            "1": 0.0708,
+            "2": 0.0769,
+            "3": 0.08854,
+            "4": 0.09738,
+            "5": 0.10722,
+            "6": 0.11986,
+            "7": 0.13518,
+            "8": 0.14856,
+            "9": 0.15556
+          }
+        },
+        "liseo": {
+          "horse_id": "liseo",
+          "name": "LISEO",
+          "p_win": 0.13312,
+          "p_top3": 0.40748,
+          "p_top5": 0.66982,
+          "expected_position": 4.346,
+          "position_distribution": {
+            "1": 0.13312,
+            "2": 0.1362,
+            "3": 0.13816,
+            "4": 0.13384,
+            "5": 0.1285,
+            "6": 0.11656,
+            "7": 0.10056,
+            "8": 0.07264,
+            "9": 0.04042
+          }
+        },
+        "mr-filerin": {
+          "horse_id": "mr-filerin",
+          "name": "MR FILERIN",
+          "p_win": 0.14606,
+          "p_top3": 0.4332,
+          "p_top5": 0.6966,
+          "expected_position": 4.1832,
+          "position_distribution": {
+            "1": 0.14606,
+            "2": 0.14512,
+            "3": 0.14202,
+            "4": 0.13542,
+            "5": 0.12798,
+            "6": 0.1131,
+            "7": 0.0932,
+            "8": 0.06564,
+            "9": 0.03146
+          }
+        },
+        "windburn": {
+          "horse_id": "windburn",
+          "name": "WINDBURN",
+          "p_win": 0.06178,
+          "p_top3": 0.2087,
+          "p_top5": 0.3964,
+          "expected_position": 5.9406,
+          "position_distribution": {
+            "1": 0.06178,
+            "2": 0.06926,
+            "3": 0.07766,
+            "4": 0.0883,
+            "5": 0.0994,
+            "6": 0.1145,
+            "7": 0.13646,
+            "8": 0.15886,
+            "9": 0.19378
+          }
+        },
+        "matt-machine": {
+          "horse_id": "matt-machine",
+          "name": "MATT MACHINE",
+          "p_win": 0.08182,
+          "p_top3": 0.26694,
+          "p_top5": 0.48564,
+          "expected_position": 5.397,
+          "position_distribution": {
+            "1": 0.08182,
+            "2": 0.08804,
+            "3": 0.09708,
+            "4": 0.10214,
+            "5": 0.11656,
+            "6": 0.12284,
+            "7": 0.13342,
+            "8": 0.13734,
+            "9": 0.12076
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "mana-maha",
+          "mr-filerin",
+          "dorianello"
+        ],
+        "23": [
+          "mana-maha",
+          "mr-filerin",
+          "dorianello"
+        ],
+        "37": [
+          "mana-maha",
+          "mr-filerin",
+          "liseo"
+        ],
+        "51": [
+          "mana-maha",
+          "mr-filerin",
+          "liseo"
+        ],
+        "73": [
+          "mana-maha",
+          "mr-filerin",
+          "dorianello"
+        ]
+      },
+      "reference_top": [
+        "dorianello",
+        "mana-maha",
+        "mr-filerin"
+      ],
+      "stable_seeds": 3,
+      "stability": 0.6,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "mana-maha": 10.0,
+        "mr-filerin": 5.0,
+        "dorianello": 0.0,
+        "liseo": 0.0
+      },
+      "order": [
+        "mana-maha",
+        "mr-filerin",
+        "dorianello",
+        "liseo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "mana-maha": 8.0,
+        "mr-filerin": 7.0,
+        "dorianello": 6.0,
+        "liseo": 5.0,
+        "matt-machine": 4.0,
+        "grand-chelem": 3.0,
+        "modern-spirit": 2.0,
+        "windburn": 1.0,
+        "zacapo": 0.0
+      },
+      "order": [
+        "mana-maha",
+        "mr-filerin",
+        "dorianello",
+        "liseo",
+        "matt-machine",
+        "grand-chelem",
+        "modern-spirit",
+        "windburn",
+        "zacapo"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "mana-maha",
+        "mr-filerin",
+        "dorianello",
+        "liseo",
+        "matt-machine",
+        "grand-chelem",
+        "modern-spirit",
+        "windburn",
+        "zacapo"
+      ],
+      "copeland": {
+        "mana-maha": 8.0,
+        "mr-filerin": 6.0,
+        "dorianello": 4.0,
+        "liseo": 2.0,
+        "matt-machine": 0.0,
+        "grand-chelem": -2.0,
+        "modern-spirit": -4.0,
+        "windburn": -6.0,
+        "zacapo": -8.0
+      },
+      "normalized": {
+        "mana-maha": 1.0,
+        "mr-filerin": 0.875,
+        "dorianello": 0.75,
+        "liseo": 0.625,
+        "matt-machine": 0.5,
+        "grand-chelem": 0.375,
+        "modern-spirit": 0.25,
+        "windburn": 0.125,
+        "zacapo": 0.0
+      },
+      "mean_rank": {
+        "mana-maha": 0.0,
+        "mr-filerin": 1.0,
+        "dorianello": 2.0,
+        "liseo": 3.0,
+        "matt-machine": 4.0,
+        "grand-chelem": 5.0,
+        "modern-spirit": 6.0,
+        "windburn": 7.0,
+        "zacapo": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 3/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "dorianello",
+        "name": "DORIANELLO",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mana-maha",
+        "name": "MANA MAHA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "modern-spirit",
+        "name": "MODERN SPIRIT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zacapo",
+        "name": "ZACAPO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "grand-chelem",
+        "name": "GRAND CHELEM",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "liseo",
+        "name": "LISEO",
+        "number": 6,
+        "signals": [
+          "cote fondue de -29% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mr-filerin",
+        "name": "MR FILERIN",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "windburn",
+        "name": "WINDBURN",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "matt-machine",
+        "name": "MATT MACHINE",
+        "number": 9,
+        "signals": [
+          "cote fondue de -28% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "dorianello",
+      "liseo",
+      "matt-machine"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "mana-maha",
+          "grand-chelem",
+          "dorianello",
+          "liseo",
+          "mr-filerin",
+          "modern-spirit",
+          "zacapo",
+          "windburn",
+          "matt-machine"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:24:06.175292+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "dorianello": 0.070105,
+      "mana-maha": 0.137911,
+      "modern-spirit": 0.076478,
+      "zacapo": 0.06009,
+      "grand-chelem": 0.195641,
+      "liseo": 0.262892,
+      "mr-filerin": 0.095597,
+      "windburn": 0.036576,
+      "matt-machine": 0.064712
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "mana-maha",
+      "mr-filerin",
+      "dorianello",
+      "liseo",
+      "matt-machine"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.164,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 5.5459,
+      "stabilite_seeds": 6.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · DORIANELLO : aptitude",
+      "n°2 · MANA MAHA : aptitude",
+      "n°3 · MODERN SPIRIT : aptitude",
+      "n°4 · ZACAPO : aptitude",
+      "n°5 · GRAND CHELEM : aptitude",
+      "n°6 · LISEO : aptitude",
+      "n°7 · MR FILERIN : aptitude",
+      "n°8 · WINDBURN : aptitude",
+      "n°9 · MATT MACHINE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.11 (saturé à 2.0) → 5.5/10",
+      "stabilité inter-seeds = 60% → 6.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-14T10:25:00+00:00",
+    "betting_close": "2026-12-14T10:15:00+00:00",
+    "race_started": false,
+    "now": "2026-12-14T10:24:10.376515+00:00",
+    "minutes_late": 9.17,
+    "minutes_to_close": -9.17,
+    "schedule": {
+      "start_ouagadougou": "2026-12-14T10:25:00+00:00",
+      "start_paris": "2026-12-14T11:25:00+01:00",
+      "close_lonab": "2026-12-14T10:15:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "liseo",
+          "number": 6,
+          "name": "LISEO",
+          "odds": 3.2,
+          "p_win": 0.27811144396930476,
+          "p_top3": 0.57025,
+          "p_top5": 0.7875,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "grand-chelem",
+          "number": 5,
+          "name": "GRAND CHELEM",
+          "odds": 4.3,
+          "p_win": 0.20187527675676514,
+          "p_top3": 0.4799,
+          "p_top5": 0.72065,
+          "system_rank": 6
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "liseo",
+          "number": 6,
+          "name": "LISEO",
+          "odds": 3.2,
+          "p_win": 0.27811144396930476,
+          "p_top3": 0.57025,
+          "p_top5": 0.7875,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "grand-chelem",
+          "number": 5,
+          "name": "GRAND CHELEM",
+          "odds": 4.3,
+          "p_win": 0.20187527675676514,
+          "p_top3": 0.4799,
+          "p_top5": 0.72065,
+          "system_rank": 6
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "liseo",
+        "number": 6,
+        "name": "LISEO",
+        "odds": 3.2,
+        "p_win": 0.27811144396930476,
+        "p_top3": 0.57025,
+        "p_top5": 0.7875,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "grand-chelem",
+        "number": 5,
+        "name": "GRAND CHELEM",
+        "odds": 4.3,
+        "p_win": 0.20187527675676514,
+        "p_top3": 0.4799,
+        "p_top5": 0.72065,
+        "system_rank": 6
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mana-maha",
+        "number": 2,
+        "name": "MANA MAHA",
+        "odds": 6.1,
+        "p_win": 0.138171935548956,
+        "p_top3": 0.4028,
+        "p_top5": 0.6454,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "mr-filerin",
+        "number": 7,
+        "name": "MR FILERIN",
+        "odds": 8.8,
+        "p_win": 0.0928646486715521,
+        "p_top3": 0.31975,
+        "p_top5": 0.5661,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "modern-spirit",
+        "number": 3,
+        "name": "MODERN SPIRIT",
+        "odds": 11.0,
+        "p_win": 0.07290727948022194,
+        "p_top3": 0.27705,
+        "p_top5": 0.5023,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "liseo",
+            "number": 6,
+            "name": "LISEO",
+            "odds": 3.2,
+            "p_win": 0.27811144396930476,
+            "p_top3": 0.57025,
+            "p_top5": 0.7875,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "grand-chelem",
+            "number": 5,
+            "name": "GRAND CHELEM",
+            "odds": 4.3,
+            "p_win": 0.20187527675676514,
+            "p_top3": 0.4799,
+            "p_top5": 0.72065,
+            "system_rank": 6
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "liseo",
+            "number": 6,
+            "name": "LISEO",
+            "odds": 3.2,
+            "p_win": 0.27811144396930476,
+            "p_top3": 0.57025,
+            "p_top5": 0.7875,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "grand-chelem",
+            "number": 5,
+            "name": "GRAND CHELEM",
+            "odds": 4.3,
+            "p_win": 0.20187527675676514,
+            "p_top3": 0.4799,
+            "p_top5": 0.72065,
+            "system_rank": 6
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "MANA MAHA",
+      "horse_id": "mana-maha"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "MR FILERIN",
+      "horse_id": "mr-filerin"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "DORIANELLO",
+      "horse_id": "dorianello"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "LISEO",
+      "horse_id": "liseo"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "MATT MACHINE",
+      "horse_id": "matt-machine"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "GRAND CHELEM",
+      "horse_id": "grand-chelem"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "MODERN SPIRIT",
+      "horse_id": "modern-spirit"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "WINDBURN",
+      "horse_id": "windburn"
+    },
+    {
+      "rang": 9,
+      "numero": 4,
+      "cheval": "ZACAPO",
+      "horse_id": "zacapo"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "MANA MAHA",
+      "score": 7.5829
+    },
+    {
+      "numero": 7,
+      "cheval": "MR FILERIN",
+      "score": 6.4737
+    },
+    {
+      "numero": 1,
+      "cheval": "DORIANELLO",
+      "score": 6.3339
+    },
+    {
+      "numero": 6,
+      "cheval": "LISEO",
+      "score": 6.3169
+    },
+    {
+      "numero": 9,
+      "cheval": "MATT MACHINE",
+      "score": 5.3389
+    },
+    {
+      "numero": 5,
+      "cheval": "GRAND CHELEM",
+      "score": 5.0738
+    },
+    {
+      "numero": 3,
+      "cheval": "MODERN SPIRIT",
+      "score": 5.0497
+    },
+    {
+      "numero": 8,
+      "cheval": "WINDBURN",
+      "score": 4.818
+    },
+    {
+      "numero": 4,
+      "cheval": "ZACAPO",
+      "score": 4.4801
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 6.1178,
+      "entropie_norm": 0.9048,
+      "p_favori": 0.2781,
+      "ratio_1_2": 1.3776
+    },
+    "p_gagnant_dans_selection": 0.7841,
+    "nb_attendu_dans_top5": 3.222,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9927,
+      "3": 0.8407,
+      "4": 0.3576,
+      "5": 0.031
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-14T10:23:58+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "84 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "LISEO",
+        "cote": 3.2,
+        "p_gagne": 0.2781,
+        "p_top3": 0.5703,
+        "p_top5": 0.7875,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "GRAND CHELEM",
+        "cote": 4.3,
+        "p_gagne": 0.2019,
+        "p_top3": 0.4799,
+        "p_top5": 0.7207,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 2,
+        "cheval": "MANA MAHA",
+        "cote": 6.1,
+        "p_gagne": 0.1382,
+        "p_top3": 0.4028,
+        "p_top5": 0.6454,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "MR FILERIN",
+        "cote": 8.8,
+        "p_gagne": 0.0929,
+        "p_top3": 0.3197,
+        "p_top5": 0.5661,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "MODERN SPIRIT",
+        "cote": 11.0,
+        "p_gagne": 0.0729,
+        "p_top3": 0.2771,
+        "p_top5": 0.5023,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-14:R1C1",
+  "stored_at": "2026-12-14T10:24:10.416155+00:00"
+}
