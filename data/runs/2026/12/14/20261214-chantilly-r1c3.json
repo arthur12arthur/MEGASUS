@@ -1,0 +1,1533 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261214-chantilly-r1c3",
+  "date": "2026-12-14",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-14",
+    "start_time": "2026-12-14T11:35:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE L'ANCIEN POTAGER",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 27400.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/14122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-14T10:25:08.011190+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "montmorency",
+        "name": "MONTMORENCY",
+        "number": 1,
+        "odds_pdf": 3.0,
+        "odds_latest": 3.3,
+        "delta": 0.09999999999999994,
+        "implied_shift": 0.030303030303030276,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "no-tie",
+        "name": "NO TIE",
+        "number": 2,
+        "odds_pdf": 4.0,
+        "odds_latest": 4.9,
+        "delta": 0.2250000000000001,
+        "implied_shift": 0.0459183673469388,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "al-bouraq",
+        "name": "AL BOURAQ",
+        "number": 3,
+        "odds_pdf": 15.0,
+        "odds_latest": 17.0,
+        "delta": 0.13333333333333333,
+        "implied_shift": 0.00784313725490196,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vaticano",
+        "name": "VATICANO",
+        "number": 4,
+        "odds_pdf": 26.0,
+        "odds_latest": 30.0,
+        "delta": 0.15384615384615385,
+        "implied_shift": 0.005128205128205131,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "slemen",
+        "name": "SLEMEN",
+        "number": 5,
+        "odds_pdf": 11.0,
+        "odds_latest": 10.0,
+        "delta": -0.09090909090909091,
+        "implied_shift": -0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "saxon-ice",
+        "name": "SAXON ICE",
+        "number": 6,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pitchou",
+        "name": "PITCHOU",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "frantz",
+        "name": "FRANTZ",
+        "number": 8,
+        "odds_pdf": 13.0,
+        "odds_latest": 16.0,
+        "delta": 0.23076923076923078,
+        "implied_shift": 0.014423076923076927,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mr-diop",
+        "name": "MR DIOP",
+        "number": 9,
+        "odds_pdf": 5.1,
+        "odds_latest": 3.5,
+        "delta": -0.31372549019607837,
+        "implied_shift": -0.08963585434173665,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "vertigo",
+        "name": "VERTIGO",
+        "number": 10,
+        "odds_pdf": 27.0,
+        "odds_latest": 26.0,
+        "delta": -0.037037037037037035,
+        "implied_shift": -0.0014245014245014287,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "pitchou"
+    ],
+    "warnings": [
+      "PITCHOU (pitchou) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "montmorency",
+      "no-tie",
+      "al-bouraq",
+      "vaticano",
+      "slemen",
+      "saxon-ice",
+      "frantz",
+      "mr-diop",
+      "vertigo"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "no-tie",
+        "name": "NO TIE",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.330508474576272,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1454,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "montmorency",
+        "name": "MONTMORENCY",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.025299494363648,
+          "forme": 6.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1142,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "frantz",
+        "name": "FRANTZ",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.031990898595174,
+          "forme": 4.666666666666667,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.3112,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "slemen",
+        "name": "SLEMEN",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.8955812542523565,
+          "forme": 4.055555555555555,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.966,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "saxon-ice",
+        "name": "SAXON ICE",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.414556418202433,
+          "forme": 2.6666666666666665,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.0855,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "al-bouraq",
+        "name": "AL BOURAQ",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vaticano",
+        "name": "VATICANO",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mr-diop",
+        "name": "MR DIOP",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vertigo",
+        "name": "VERTIGO",
+        "number": 10,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "no-tie",
+      "montmorency",
+      "frantz",
+      "slemen",
+      "saxon-ice",
+      "al-bouraq",
+      "mr-diop",
+      "vaticano",
+      "vertigo"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "montmorency": {
+          "horse_id": "montmorency",
+          "name": "MONTMORENCY",
+          "p_win": 0.25522,
+          "p_top3": 0.6833,
+          "p_top5": 0.93792,
+          "expected_position": 2.8195,
+          "position_distribution": {
+            "1": 0.25522,
+            "2": 0.23026,
+            "3": 0.19782,
+            "4": 0.15512,
+            "5": 0.0995,
+            "6": 0.04544,
+            "7": 0.01368,
+            "8": 0.00268,
+            "9": 0.00028
+          }
+        },
+        "no-tie": {
+          "horse_id": "no-tie",
+          "name": "NO TIE",
+          "p_win": 0.25976,
+          "p_top3": 0.69056,
+          "p_top5": 0.94158,
+          "expected_position": 2.791,
+          "position_distribution": {
+            "1": 0.25976,
+            "2": 0.23242,
+            "3": 0.19838,
+            "4": 0.15302,
+            "5": 0.098,
+            "6": 0.04274,
+            "7": 0.01282,
+            "8": 0.00272,
+            "9": 0.00014
+          }
+        },
+        "al-bouraq": {
+          "horse_id": "al-bouraq",
+          "name": "AL BOURAQ",
+          "p_win": 0.01892,
+          "p_top3": 0.074,
+          "p_top5": 0.18534,
+          "expected_position": 6.9771,
+          "position_distribution": {
+            "1": 0.01892,
+            "2": 0.02346,
+            "3": 0.03162,
+            "4": 0.04294,
+            "5": 0.0684,
+            "6": 0.13396,
+            "7": 0.19586,
+            "8": 0.23566,
+            "9": 0.24918
+          }
+        },
+        "vaticano": {
+          "horse_id": "vaticano",
+          "name": "VATICANO",
+          "p_win": 0.0189,
+          "p_top3": 0.07336,
+          "p_top5": 0.18574,
+          "expected_position": 6.9621,
+          "position_distribution": {
+            "1": 0.0189,
+            "2": 0.02452,
+            "3": 0.02994,
+            "4": 0.04378,
+            "5": 0.0686,
+            "6": 0.13728,
+            "7": 0.1975,
+            "8": 0.23528,
+            "9": 0.2442
+          }
+        },
+        "slemen": {
+          "horse_id": "slemen",
+          "name": "SLEMEN",
+          "p_win": 0.1423,
+          "p_top3": 0.47026,
+          "p_top5": 0.82496,
+          "expected_position": 3.6946,
+          "position_distribution": {
+            "1": 0.1423,
+            "2": 0.15712,
+            "3": 0.17084,
+            "4": 0.18326,
+            "5": 0.17144,
+            "6": 0.10948,
+            "7": 0.04842,
+            "8": 0.0148,
+            "9": 0.00234
+          }
+        },
+        "saxon-ice": {
+          "horse_id": "saxon-ice",
+          "name": "SAXON ICE",
+          "p_win": 0.09368,
+          "p_top3": 0.32616,
+          "p_top5": 0.68262,
+          "expected_position": 4.4187,
+          "position_distribution": {
+            "1": 0.09368,
+            "2": 0.10638,
+            "3": 0.1261,
+            "4": 0.15594,
+            "5": 0.20052,
+            "6": 0.17054,
+            "7": 0.09852,
+            "8": 0.04014,
+            "9": 0.00818
+          }
+        },
+        "frantz": {
+          "horse_id": "frantz",
+          "name": "FRANTZ",
+          "p_win": 0.1722,
+          "p_top3": 0.53266,
+          "p_top5": 0.86694,
+          "expected_position": 3.4228,
+          "position_distribution": {
+            "1": 0.1722,
+            "2": 0.17816,
+            "3": 0.1823,
+            "4": 0.17992,
+            "5": 0.15436,
+            "6": 0.0874,
+            "7": 0.03506,
+            "8": 0.0093,
+            "9": 0.0013
+          }
+        },
+        "mr-diop": {
+          "horse_id": "mr-diop",
+          "name": "MR DIOP",
+          "p_win": 0.01946,
+          "p_top3": 0.07446,
+          "p_top5": 0.18582,
+          "expected_position": 6.9579,
+          "position_distribution": {
+            "1": 0.01946,
+            "2": 0.02362,
+            "3": 0.03138,
+            "4": 0.0423,
+            "5": 0.06906,
+            "6": 0.13884,
+            "7": 0.19952,
+            "8": 0.22948,
+            "9": 0.24634
+          }
+        },
+        "vertigo": {
+          "horse_id": "vertigo",
+          "name": "VERTIGO",
+          "p_win": 0.01956,
+          "p_top3": 0.07524,
+          "p_top5": 0.18908,
+          "expected_position": 6.9562,
+          "position_distribution": {
+            "1": 0.01956,
+            "2": 0.02406,
+            "3": 0.03162,
+            "4": 0.04372,
+            "5": 0.07012,
+            "6": 0.13432,
+            "7": 0.19862,
+            "8": 0.22994,
+            "9": 0.24804
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "no-tie",
+          "montmorency",
+          "frantz"
+        ],
+        "23": [
+          "no-tie",
+          "montmorency",
+          "frantz"
+        ],
+        "37": [
+          "no-tie",
+          "montmorency",
+          "frantz"
+        ],
+        "51": [
+          "no-tie",
+          "montmorency",
+          "frantz"
+        ],
+        "73": [
+          "no-tie",
+          "montmorency",
+          "frantz"
+        ]
+      },
+      "reference_top": [
+        "frantz",
+        "montmorency",
+        "no-tie"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "no-tie": 10.0,
+        "montmorency": 5.0,
+        "frantz": 0.0
+      },
+      "order": [
+        "no-tie",
+        "montmorency",
+        "frantz"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "no-tie": 8.0,
+        "montmorency": 7.0,
+        "frantz": 6.0,
+        "slemen": 5.0,
+        "saxon-ice": 4.0,
+        "al-bouraq": 3.0,
+        "vaticano": 2.0,
+        "mr-diop": 1.0,
+        "vertigo": 0.0
+      },
+      "order": [
+        "no-tie",
+        "montmorency",
+        "frantz",
+        "slemen",
+        "saxon-ice",
+        "al-bouraq",
+        "vaticano",
+        "mr-diop",
+        "vertigo"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "no-tie",
+        "montmorency",
+        "frantz",
+        "slemen",
+        "saxon-ice",
+        "al-bouraq",
+        "mr-diop",
+        "vaticano",
+        "vertigo"
+      ],
+      "copeland": {
+        "no-tie": 8.0,
+        "montmorency": 6.0,
+        "frantz": 4.0,
+        "slemen": 2.0,
+        "saxon-ice": 0.0,
+        "vertigo": -3.5,
+        "mr-diop": -3.5,
+        "vaticano": -3.5,
+        "al-bouraq": -3.5
+      },
+      "normalized": {
+        "no-tie": 1.0,
+        "montmorency": 0.875,
+        "frantz": 0.75,
+        "slemen": 0.625,
+        "saxon-ice": 0.5,
+        "vertigo": 0.2812,
+        "mr-diop": 0.2812,
+        "vaticano": 0.2812,
+        "al-bouraq": 0.2812
+      },
+      "mean_rank": {
+        "no-tie": 0.0,
+        "montmorency": 1.0,
+        "frantz": 2.0,
+        "slemen": 3.0,
+        "saxon-ice": 4.0,
+        "vertigo": 6.5,
+        "mr-diop": 6.5,
+        "vaticano": 6.5,
+        "al-bouraq": 6.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "montmorency",
+        "name": "MONTMORENCY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "no-tie",
+        "name": "NO TIE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "al-bouraq",
+        "name": "AL BOURAQ",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vaticano",
+        "name": "VATICANO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "slemen",
+        "name": "SLEMEN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "saxon-ice",
+        "name": "SAXON ICE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "frantz",
+        "name": "FRANTZ",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mr-diop",
+        "name": "MR DIOP",
+        "number": 9,
+        "signals": [
+          "cote fondue de -31% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vertigo",
+        "name": "VERTIGO",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "frantz",
+      "mr-diop"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "montmorency",
+          "no-tie",
+          "mr-diop",
+          "slemen",
+          "saxon-ice",
+          "frantz",
+          "al-bouraq",
+          "vaticano",
+          "vertigo"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-14T10:25:05.955900+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "montmorency": 0.255518,
+      "no-tie": 0.172084,
+      "al-bouraq": 0.049601,
+      "vaticano": 0.028107,
+      "slemen": 0.084321,
+      "saxon-ice": 0.084321,
+      "frantz": 0.052701,
+      "mr-diop": 0.240917,
+      "vertigo": 0.032431
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "no-tie",
+      "montmorency",
+      "frantz",
+      "slemen",
+      "saxon-ice"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.436,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.1563,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.5556
+    },
+    "missing_data": [
+      "n°1 · MONTMORENCY : aptitude",
+      "n°2 · NO TIE : aptitude",
+      "n°3 · AL BOURAQ : aptitude",
+      "n°4 · VATICANO : aptitude",
+      "n°5 · SLEMEN : aptitude",
+      "n°6 · SAXON ICE : aptitude",
+      "n°8 · FRANTZ : aptitude",
+      "n°9 · MR DIOP : recent_places",
+      "n°9 · MR DIOP : aptitude",
+      "n°10 · VERTIGO : recent_places",
+      "n°10 · VERTIGO : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.03 (saturé à 2.0) → 0.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 76% (11 champ(s) manquant(s)) → 7.6/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-14T11:35:00+00:00",
+    "betting_close": "2026-12-14T11:25:00+00:00",
+    "race_started": false,
+    "now": "2026-12-14T10:25:08.040070+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 59.87,
+    "schedule": {
+      "start_ouagadougou": "2026-12-14T11:35:00+00:00",
+      "start_paris": "2026-12-14T12:35:00+01:00",
+      "close_lonab": "2026-12-14T11:25:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "montmorency",
+          "number": 1,
+          "name": "MONTMORENCY",
+          "odds": 3.3,
+          "p_win": 0.2675021767259653,
+          "p_top3": 0.56725,
+          "p_top5": 0.8014,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "mr-diop",
+          "number": 9,
+          "name": "MR DIOP",
+          "odds": 3.5,
+          "p_win": 0.25096837857472637,
+          "p_top3": 0.5529,
+          "p_top5": 0.79235,
+          "system_rank": 7
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "montmorency",
+          "number": 1,
+          "name": "MONTMORENCY",
+          "odds": 3.3,
+          "p_win": 0.2675021767259653,
+          "p_top3": 0.56725,
+          "p_top5": 0.8014,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "mr-diop",
+          "number": 9,
+          "name": "MR DIOP",
+          "odds": 3.5,
+          "p_win": 0.25096837857472637,
+          "p_top3": 0.5529,
+          "p_top5": 0.79235,
+          "system_rank": 7
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "montmorency",
+        "number": 1,
+        "name": "MONTMORENCY",
+        "odds": 3.3,
+        "p_win": 0.2675021767259653,
+        "p_top3": 0.56725,
+        "p_top5": 0.8014,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "mr-diop",
+        "number": 9,
+        "name": "MR DIOP",
+        "odds": 3.5,
+        "p_win": 0.25096837857472637,
+        "p_top3": 0.5529,
+        "p_top5": 0.79235,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "no-tie",
+        "number": 2,
+        "name": "NO TIE",
+        "odds": 4.9,
+        "p_win": 0.17424983509203884,
+        "p_top3": 0.46655,
+        "p_top5": 0.7167,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "slemen",
+        "number": 5,
+        "name": "SLEMEN",
+        "odds": 10.0,
+        "p_win": 0.08039924775238246,
+        "p_top3": 0.30505,
+        "p_top5": 0.5473,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "saxon-ice",
+        "number": 6,
+        "name": "SAXON ICE",
+        "odds": 10.0,
+        "p_win": 0.08039924775238246,
+        "p_top3": 0.3138,
+        "p_top5": 0.55545,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "montmorency",
+            "number": 1,
+            "name": "MONTMORENCY",
+            "odds": 3.3,
+            "p_win": 0.2675021767259653,
+            "p_top3": 0.56725,
+            "p_top5": 0.8014,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "mr-diop",
+            "number": 9,
+            "name": "MR DIOP",
+            "odds": 3.5,
+            "p_win": 0.25096837857472637,
+            "p_top3": 0.5529,
+            "p_top5": 0.79235,
+            "system_rank": 7
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "montmorency",
+            "number": 1,
+            "name": "MONTMORENCY",
+            "odds": 3.3,
+            "p_win": 0.2675021767259653,
+            "p_top3": 0.56725,
+            "p_top5": 0.8014,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "mr-diop",
+            "number": 9,
+            "name": "MR DIOP",
+            "odds": 3.5,
+            "p_win": 0.25096837857472637,
+            "p_top3": 0.5529,
+            "p_top5": 0.79235,
+            "system_rank": 7
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "NO TIE",
+      "horse_id": "no-tie"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "MONTMORENCY",
+      "horse_id": "montmorency"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "FRANTZ",
+      "horse_id": "frantz"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "SLEMEN",
+      "horse_id": "slemen"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "SAXON ICE",
+      "horse_id": "saxon-ice"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "AL BOURAQ",
+      "horse_id": "al-bouraq"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "MR DIOP",
+      "horse_id": "mr-diop"
+    },
+    {
+      "rang": 8,
+      "numero": 4,
+      "cheval": "VATICANO",
+      "horse_id": "vaticano"
+    },
+    {
+      "rang": 9,
+      "numero": 10,
+      "cheval": "VERTIGO",
+      "horse_id": "vertigo"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "NO TIE",
+      "score": 5.1454
+    },
+    {
+      "numero": 1,
+      "cheval": "MONTMORENCY",
+      "score": 5.1142
+    },
+    {
+      "numero": 8,
+      "cheval": "FRANTZ",
+      "score": 4.3112
+    },
+    {
+      "numero": 5,
+      "cheval": "SLEMEN",
+      "score": 3.966
+    },
+    {
+      "numero": 6,
+      "cheval": "SAXON ICE",
+      "score": 3.0855
+    },
+    {
+      "numero": 3,
+      "cheval": "AL BOURAQ",
+      "score": 0.0
+    },
+    {
+      "numero": 4,
+      "cheval": "VATICANO",
+      "score": 0.0
+    },
+    {
+      "numero": 9,
+      "cheval": "MR DIOP",
+      "score": 0.0
+    },
+    {
+      "numero": 10,
+      "cheval": "VERTIGO",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.446,
+      "entropie_norm": 0.8593,
+      "p_favori": 0.2675,
+      "ratio_1_2": 1.0659
+    },
+    "p_gagnant_dans_selection": 0.8534,
+    "nb_attendu_dans_top5": 3.413,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9956,
+      "3": 0.8982,
+      "4": 0.462,
+      "5": 0.0574
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-14T10:15:13+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "90 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "MONTMORENCY",
+        "cote": 3.3,
+        "p_gagne": 0.2675,
+        "p_top3": 0.5673,
+        "p_top5": 0.8014,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 9,
+        "cheval": "MR DIOP",
+        "cote": 3.5,
+        "p_gagne": 0.251,
+        "p_top3": 0.5529,
+        "p_top5": 0.7923,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 2,
+        "cheval": "NO TIE",
+        "cote": 4.9,
+        "p_gagne": 0.1742,
+        "p_top3": 0.4666,
+        "p_top5": 0.7167,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "SLEMEN",
+        "cote": 10.0,
+        "p_gagne": 0.0804,
+        "p_top3": 0.305,
+        "p_top5": 0.5473,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "SAXON ICE",
+        "cote": 10.0,
+        "p_gagne": 0.0804,
+        "p_top3": 0.3138,
+        "p_top5": 0.5554,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-14:R1C3",
+  "stored_at": "2026-12-14T10:25:08.047053+00:00"
+}
