@@ -1,0 +1,1484 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261215-vincennes-r4c1",
+  "date": "2026-12-15",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-15",
+    "start_time": "2026-12-15T13:12:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DES IRIS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 38000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/15122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-15T23:55:18.813432+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "oscar-de-villodon",
+        "name": "OSCAR DE VILLODON",
+        "number": 1,
+        "odds_pdf": 31.0,
+        "odds_latest": 70.0,
+        "delta": 1.2580645161290323,
+        "implied_shift": 0.017972350230414748,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oliu-mag",
+        "name": "OLIU MAG",
+        "number": 2,
+        "odds_pdf": 38.0,
+        "odds_latest": 39.0,
+        "delta": 0.02631578947368421,
+        "implied_shift": 0.0006747638326585689,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "one-way-to-win",
+        "name": "ONE WAY TO WIN",
+        "number": 3,
+        "odds_pdf": 1.6,
+        "odds_latest": 1.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oboy-bilou",
+        "name": "OBOY BILOU",
+        "number": 4,
+        "odds_pdf": 22.0,
+        "odds_latest": 45.0,
+        "delta": 1.0454545454545454,
+        "implied_shift": 0.023232323232323233,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "only-mensch",
+        "name": "ONLY MENSCH",
+        "number": 5,
+        "odds_pdf": 4.2,
+        "odds_latest": 4.0,
+        "delta": -0.04761904761904766,
+        "implied_shift": -0.011904761904761918,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "orage-vinci",
+        "name": "ORAGE VINCI",
+        "number": 6,
+        "odds_pdf": 22.0,
+        "odds_latest": 36.0,
+        "delta": 0.6363636363636364,
+        "implied_shift": 0.01767676767676768,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "othello-as",
+        "name": "OTHELLO AS",
+        "number": 7,
+        "odds_pdf": 12.0,
+        "odds_latest": 8.8,
+        "delta": -0.2666666666666666,
+        "implied_shift": -0.030303030303030304,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "outstanding",
+        "name": "OUTSTANDING",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "oregon-trail",
+        "name": "OREGON TRAIL",
+        "number": 9,
+        "odds_pdf": 14.0,
+        "odds_latest": 10.0,
+        "delta": -0.2857142857142857,
+        "implied_shift": -0.02857142857142858,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "othan-de-godrel",
+        "name": "OTHAN DE GODREL",
+        "number": 10,
+        "odds_pdf": 81.0,
+        "odds_latest": 106.0,
+        "delta": 0.30864197530864196,
+        "implied_shift": 0.0029117167481947353,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "outstanding"
+    ],
+    "warnings": [
+      "OUTSTANDING (outstanding) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "oscar-de-villodon",
+      "oliu-mag",
+      "one-way-to-win",
+      "oboy-bilou",
+      "only-mensch",
+      "orage-vinci",
+      "othello-as",
+      "oregon-trail"
+    ],
+    "excluded": [
+      {
+        "horse_id": "othan-de-godrel",
+        "name": "OTHAN DE GODREL",
+        "number": 10,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "one-way-to-win",
+        "name": "ONE WAY TO WIN",
+        "number": 3,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 8.88888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.5062,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "only-mensch",
+        "name": "ONLY MENSCH",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.992340699629978,
+          "forme": 8.88888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.5019,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "othello-as",
+        "name": "OTHELLO AS",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.15331159507933,
+          "forme": 8.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.863,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oscar-de-villodon",
+        "name": "OSCAR DE VILLODON",
+        "number": 1,
+        "dimensions": {
+          "historique": 3.9391681433402908,
+          "forme": 4.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.1637,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oboy-bilou",
+        "name": "OBOY BILOU",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.634017951295925,
+          "forme": 1.8805970149253732,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.4103,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "orage-vinci",
+        "name": "ORAGE VINCI",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.416144086664704,
+          "forme": 2.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.3821,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oregon-trail",
+        "name": "OREGON TRAIL",
+        "number": 9,
+        "dimensions": {
+          "historique": 3.9164776188975687,
+          "forme": 1.9591836734693875,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.0466,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oliu-mag",
+        "name": "OLIU MAG",
+        "number": 2,
+        "dimensions": {
+          "historique": 3.9877528224961423,
+          "forme": 0.47761194029850745,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.4277,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "only-mensch",
+      "one-way-to-win",
+      "othello-as",
+      "oscar-de-villodon",
+      "oboy-bilou",
+      "orage-vinci",
+      "oregon-trail",
+      "oliu-mag"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "oscar-de-villodon": {
+          "horse_id": "oscar-de-villodon",
+          "name": "OSCAR DE VILLODON",
+          "p_win": 0.03,
+          "p_top3": 0.1951,
+          "p_top5": 0.58256,
+          "expected_position": 5.0476,
+          "position_distribution": {
+            "1": 0.03,
+            "2": 0.0453,
+            "3": 0.1198,
+            "4": 0.1864,
+            "5": 0.20106,
+            "6": 0.1879,
+            "7": 0.147,
+            "8": 0.08254
+          }
+        },
+        "oliu-mag": {
+          "horse_id": "oliu-mag",
+          "name": "OLIU MAG",
+          "p_win": 0.01222,
+          "p_top3": 0.081,
+          "p_top5": 0.28836,
+          "expected_position": 6.3285,
+          "position_distribution": {
+            "1": 0.01222,
+            "2": 0.01866,
+            "3": 0.05012,
+            "4": 0.08814,
+            "5": 0.11922,
+            "6": 0.15202,
+            "7": 0.20916,
+            "8": 0.35046
+          }
+        },
+        "one-way-to-win": {
+          "horse_id": "one-way-to-win",
+          "name": "ONE WAY TO WIN",
+          "p_win": 0.41684,
+          "p_top3": 0.94496,
+          "p_top5": 0.9988,
+          "expected_position": 1.8603,
+          "position_distribution": {
+            "1": 0.41684,
+            "2": 0.37266,
+            "3": 0.15546,
+            "4": 0.04476,
+            "5": 0.00908,
+            "6": 0.00114,
+            "7": 4e-05,
+            "8": 2e-05
+          }
+        },
+        "oboy-bilou": {
+          "horse_id": "oboy-bilou",
+          "name": "OBOY BILOU",
+          "p_win": 0.01986,
+          "p_top3": 0.13768,
+          "p_top5": 0.4463,
+          "expected_position": 5.5944,
+          "position_distribution": {
+            "1": 0.01986,
+            "2": 0.03126,
+            "3": 0.08656,
+            "4": 0.138,
+            "5": 0.17062,
+            "6": 0.19262,
+            "7": 0.19712,
+            "8": 0.16396
+          }
+        },
+        "only-mensch": {
+          "horse_id": "only-mensch",
+          "name": "ONLY MENSCH",
+          "p_win": 0.41658,
+          "p_top3": 0.9453,
+          "p_top5": 0.9985,
+          "expected_position": 1.8592,
+          "position_distribution": {
+            "1": 0.41658,
+            "2": 0.37546,
+            "3": 0.15326,
+            "4": 0.04326,
+            "5": 0.00994,
+            "6": 0.00134,
+            "7": 0.00014,
+            "8": 2e-05
+          }
+        },
+        "orage-vinci": {
+          "horse_id": "orage-vinci",
+          "name": "ORAGE VINCI",
+          "p_win": 0.02004,
+          "p_top3": 0.13292,
+          "p_top5": 0.44034,
+          "expected_position": 5.6234,
+          "position_distribution": {
+            "1": 0.02004,
+            "2": 0.0296,
+            "3": 0.08328,
+            "4": 0.13682,
+            "5": 0.1706,
+            "6": 0.19384,
+            "7": 0.19556,
+            "8": 0.17026
+          }
+        },
+        "othello-as": {
+          "horse_id": "othello-as",
+          "name": "OTHELLO AS",
+          "p_win": 0.06774,
+          "p_top3": 0.44698,
+          "p_top5": 0.86268,
+          "expected_position": 3.8192,
+          "position_distribution": {
+            "1": 0.06774,
+            "2": 0.10032,
+            "3": 0.27892,
+            "4": 0.24706,
+            "5": 0.16864,
+            "6": 0.08896,
+            "7": 0.03798,
+            "8": 0.01038
+          }
+        },
+        "oregon-trail": {
+          "horse_id": "oregon-trail",
+          "name": "OREGON TRAIL",
+          "p_win": 0.01672,
+          "p_top3": 0.11606,
+          "p_top5": 0.38246,
+          "expected_position": 5.8674,
+          "position_distribution": {
+            "1": 0.01672,
+            "2": 0.02674,
+            "3": 0.0726,
+            "4": 0.11556,
+            "5": 0.15084,
+            "6": 0.18218,
+            "7": 0.213,
+            "8": 0.22236
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "one-way-to-win",
+          "only-mensch",
+          "othello-as"
+        ],
+        "23": [
+          "only-mensch",
+          "one-way-to-win",
+          "othello-as"
+        ],
+        "37": [
+          "only-mensch",
+          "one-way-to-win",
+          "othello-as"
+        ],
+        "51": [
+          "only-mensch",
+          "one-way-to-win",
+          "othello-as"
+        ],
+        "73": [
+          "one-way-to-win",
+          "only-mensch",
+          "othello-as"
+        ]
+      },
+      "reference_top": [
+        "one-way-to-win",
+        "only-mensch",
+        "othello-as"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "one-way-to-win": 7.0,
+        "only-mensch": 8.0,
+        "othello-as": 0.0
+      },
+      "order": [
+        "only-mensch",
+        "one-way-to-win",
+        "othello-as"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "one-way-to-win": 7.0,
+        "only-mensch": 6.0,
+        "othello-as": 5.0,
+        "oscar-de-villodon": 4.0,
+        "oboy-bilou": 3.0,
+        "orage-vinci": 2.0,
+        "oregon-trail": 1.0,
+        "oliu-mag": 0.0
+      },
+      "order": [
+        "one-way-to-win",
+        "only-mensch",
+        "othello-as",
+        "oscar-de-villodon",
+        "oboy-bilou",
+        "orage-vinci",
+        "oregon-trail",
+        "oliu-mag"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "only-mensch",
+        "one-way-to-win",
+        "othello-as",
+        "oscar-de-villodon",
+        "oboy-bilou",
+        "orage-vinci",
+        "oregon-trail",
+        "oliu-mag"
+      ],
+      "copeland": {
+        "only-mensch": 7.0,
+        "one-way-to-win": 5.0,
+        "othello-as": 3.0,
+        "oscar-de-villodon": 1.0,
+        "oboy-bilou": -1.0,
+        "orage-vinci": -3.0,
+        "oregon-trail": -5.0,
+        "oliu-mag": -7.0
+      },
+      "normalized": {
+        "only-mensch": 1.0,
+        "one-way-to-win": 0.8571,
+        "othello-as": 0.7143,
+        "oscar-de-villodon": 0.5714,
+        "oboy-bilou": 0.4286,
+        "orage-vinci": 0.2857,
+        "oregon-trail": 0.1429,
+        "oliu-mag": 0.0
+      },
+      "mean_rank": {
+        "only-mensch": 0.3333,
+        "one-way-to-win": 0.6667,
+        "othello-as": 2.0,
+        "oscar-de-villodon": 3.0,
+        "oboy-bilou": 4.0,
+        "orage-vinci": 5.0,
+        "oregon-trail": 6.0,
+        "oliu-mag": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "oscar-de-villodon",
+        "name": "OSCAR DE VILLODON",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 4 vs marché 8)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oliu-mag",
+        "name": "OLIU MAG",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "one-way-to-win",
+        "name": "ONE WAY TO WIN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oboy-bilou",
+        "name": "OBOY BILOU",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "only-mensch",
+        "name": "ONLY MENSCH",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "orage-vinci",
+        "name": "ORAGE VINCI",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "othello-as",
+        "name": "OTHELLO AS",
+        "number": 7,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oregon-trail",
+        "name": "OREGON TRAIL",
+        "number": 9,
+        "signals": [
+          "cote fondue de -29% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "othan-de-godrel",
+        "name": "OTHAN DE GODREL",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "oscar-de-villodon",
+      "othello-as",
+      "oregon-trail"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "one-way-to-win",
+          "oliu-mag",
+          "othello-as",
+          "oboy-bilou",
+          "only-mensch",
+          "oregon-trail",
+          "orage-vinci",
+          "oscar-de-villodon",
+          "othan-de-godrel"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-15T23:52:54.267863+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "oscar-de-villodon": 0.012025,
+      "oliu-mag": 0.021583,
+      "one-way-to-win": 0.526096,
+      "oboy-bilou": 0.018706,
+      "only-mensch": 0.210438,
+      "orage-vinci": 0.023382,
+      "othello-as": 0.095654,
+      "oregon-trail": 0.084175,
+      "othan-de-godrel": 0.007941
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "only-mensch",
+      "one-way-to-win",
+      "othello-as",
+      "oscar-de-villodon",
+      "oboy-bilou"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.173,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.0213,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · OSCAR DE VILLODON : aptitude",
+      "n°1 · OSCAR DE VILLODON : shoeing",
+      "n°2 · OLIU MAG : aptitude",
+      "n°2 · OLIU MAG : shoeing",
+      "n°3 · ONE WAY TO WIN : aptitude",
+      "n°3 · ONE WAY TO WIN : shoeing",
+      "n°4 · OBOY BILOU : aptitude",
+      "n°4 · OBOY BILOU : shoeing",
+      "n°5 · ONLY MENSCH : aptitude",
+      "n°5 · ONLY MENSCH : shoeing",
+      "n°6 · ORAGE VINCI : aptitude",
+      "n°6 · ORAGE VINCI : shoeing",
+      "n°7 · OTHELLO AS : aptitude",
+      "n°7 · OTHELLO AS : shoeing",
+      "n°9 · OREGON TRAIL : aptitude",
+      "n°9 · OREGON TRAIL : shoeing",
+      "n°10 · OTHAN DE GODREL : aptitude",
+      "n°10 · OTHAN DE GODREL : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-15T13:12:00+00:00",
+    "betting_close": "2026-12-15T13:02:00+00:00",
+    "race_started": true,
+    "now": "2026-12-15T23:55:18.834126+00:00",
+    "minutes_late": 653.31,
+    "minutes_to_close": -653.31,
+    "schedule": {
+      "start_ouagadougou": "2026-12-15T13:12:00+00:00",
+      "start_paris": "2026-12-15T14:12:00+01:00",
+      "close_lonab": "2026-12-15T13:02:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "one-way-to-win",
+          "number": 3,
+          "name": "ONE WAY TO WIN",
+          "odds": 1.6,
+          "p_win": 0.5604033067435501,
+          "p_top3": 0.8408,
+          "p_top5": 0.96715,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "only-mensch",
+          "number": 5,
+          "name": "ONLY MENSCH",
+          "odds": 4.0,
+          "p_win": 0.20749820199704283,
+          "p_top3": 0.5982,
+          "p_top5": 0.8608,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "one-way-to-win",
+          "number": 3,
+          "name": "ONE WAY TO WIN",
+          "odds": 1.6,
+          "p_win": 0.5604033067435501,
+          "p_top3": 0.8408,
+          "p_top5": 0.96715,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "only-mensch",
+          "number": 5,
+          "name": "ONLY MENSCH",
+          "odds": 4.0,
+          "p_win": 0.20749820199704283,
+          "p_top3": 0.5982,
+          "p_top5": 0.8608,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "one-way-to-win",
+        "number": 3,
+        "name": "ONE WAY TO WIN",
+        "odds": 1.6,
+        "p_win": 0.5604033067435501,
+        "p_top3": 0.8408,
+        "p_top5": 0.96715,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "only-mensch",
+        "number": 5,
+        "name": "ONLY MENSCH",
+        "odds": 4.0,
+        "p_win": 0.20749820199704283,
+        "p_top3": 0.5982,
+        "p_top5": 0.8608,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "othello-as",
+        "number": 7,
+        "name": "OTHELLO AS",
+        "odds": 8.8,
+        "p_win": 0.08825217652797063,
+        "p_top3": 0.4095,
+        "p_top5": 0.7231,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "oregon-trail",
+        "number": 9,
+        "name": "OREGON TRAIL",
+        "odds": 10.0,
+        "p_win": 0.0768294963893004,
+        "p_top3": 0.3822,
+        "p_top5": 0.69145,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "orage-vinci",
+        "number": 6,
+        "name": "ORAGE VINCI",
+        "odds": 36.0,
+        "p_win": 0.01915707435363544,
+        "p_top3": 0.19285,
+        "p_top5": 0.42365,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "one-way-to-win",
+            "number": 3,
+            "name": "ONE WAY TO WIN",
+            "odds": 1.6,
+            "p_win": 0.5604033067435501,
+            "p_top3": 0.8408,
+            "p_top5": 0.96715,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "only-mensch",
+            "number": 5,
+            "name": "ONLY MENSCH",
+            "odds": 4.0,
+            "p_win": 0.20749820199704283,
+            "p_top3": 0.5982,
+            "p_top5": 0.8608,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "one-way-to-win",
+            "number": 3,
+            "name": "ONE WAY TO WIN",
+            "odds": 1.6,
+            "p_win": 0.5604033067435501,
+            "p_top3": 0.8408,
+            "p_top5": 0.96715,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "only-mensch",
+            "number": 5,
+            "name": "ONLY MENSCH",
+            "odds": 4.0,
+            "p_win": 0.20749820199704283,
+            "p_top3": 0.5982,
+            "p_top5": 0.8608,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "ONLY MENSCH",
+      "horse_id": "only-mensch"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "ONE WAY TO WIN",
+      "horse_id": "one-way-to-win"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "OTHELLO AS",
+      "horse_id": "othello-as"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "OSCAR DE VILLODON",
+      "horse_id": "oscar-de-villodon"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "OBOY BILOU",
+      "horse_id": "oboy-bilou"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "ORAGE VINCI",
+      "horse_id": "orage-vinci"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "OREGON TRAIL",
+      "horse_id": "oregon-trail"
+    },
+    {
+      "rang": 8,
+      "numero": 2,
+      "cheval": "OLIU MAG",
+      "horse_id": "oliu-mag"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "ONE WAY TO WIN",
+      "score": 9.5062
+    },
+    {
+      "numero": 5,
+      "cheval": "ONLY MENSCH",
+      "score": 9.5019
+    },
+    {
+      "numero": 7,
+      "cheval": "OTHELLO AS",
+      "score": 5.863
+    },
+    {
+      "numero": 1,
+      "cheval": "OSCAR DE VILLODON",
+      "score": 4.1637
+    },
+    {
+      "numero": 4,
+      "cheval": "OBOY BILOU",
+      "score": 3.4103
+    },
+    {
+      "numero": 6,
+      "cheval": "ORAGE VINCI",
+      "score": 3.3821
+    },
+    {
+      "numero": 9,
+      "cheval": "OREGON TRAIL",
+      "score": 3.0466
+    },
+    {
+      "numero": 2,
+      "cheval": "OLIU MAG",
+      "score": 2.4277
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.6895,
+      "entropie_norm": 0.6127,
+      "p_favori": 0.5604,
+      "ratio_1_2": 2.7008
+    },
+    "p_gagnant_dans_selection": 0.9513,
+    "nb_attendu_dans_top5": 3.666,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9994,
+      "3": 0.9594,
+      "4": 0.6157,
+      "5": 0.0917
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-15T13:13:00+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "ONE WAY TO WIN",
+        "cote": 1.6,
+        "p_gagne": 0.5604,
+        "p_top3": 0.8408,
+        "p_top5": 0.9671,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "ONLY MENSCH",
+        "cote": 4.0,
+        "p_gagne": 0.2075,
+        "p_top3": 0.5982,
+        "p_top5": 0.8608,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "OTHELLO AS",
+        "cote": 8.8,
+        "p_gagne": 0.0883,
+        "p_top3": 0.4095,
+        "p_top5": 0.7231,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 9,
+        "cheval": "OREGON TRAIL",
+        "cote": 10.0,
+        "p_gagne": 0.0768,
+        "p_top3": 0.3822,
+        "p_top5": 0.6915,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 6,
+        "cheval": "ORAGE VINCI",
+        "cote": 36.0,
+        "p_gagne": 0.0192,
+        "p_top3": 0.1928,
+        "p_top5": 0.4237,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-15:R4C1",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-15T23:55:18.841655+00:00"
+}
