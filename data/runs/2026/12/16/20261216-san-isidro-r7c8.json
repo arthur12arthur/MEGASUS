@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-san-isidro-r7c8",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T20:45:00+00:00",
+    "race_number": 8,
+    "name": "CLASICO TRESIETE (L)",
+    "distance_m": 2000,
+    "terrain": null,
+    "prize": 22632.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T20:22:39.299353+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "capricho-de-mar",
+        "name": "CAPRICHO DE MAR",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nevado-pampa",
+        "name": "NEVADO PAMPA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "iraqi",
+        "name": "IRAQI",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "out-of-the-blue",
+        "name": "OUT OF THE BLUE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "heroe-con-gloria",
+        "name": "HEROE CON GLORIA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "the-great-forest",
+        "name": "THE GREAT FOREST",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "viejo-variete",
+        "name": "VIEJO VARIETE",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "great-daddy",
+        "name": "GREAT DADDY",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "great-daddy"
+    ],
+    "warnings": [
+      "CAPRICHO DE MAR (capricho-de-mar) : aucune cote récente disponible",
+      "NEVADO PAMPA (nevado-pampa) : aucune cote récente disponible",
+      "IRAQI (iraqi) : aucune cote récente disponible",
+      "OUT OF THE BLUE (out-of-the-blue) : aucune cote récente disponible",
+      "HEROE CON GLORIA (heroe-con-gloria) : aucune cote récente disponible",
+      "THE GREAT FOREST (the-great-forest) : aucune cote récente disponible",
+      "VIEJO VARIETE (viejo-variete) : aucune cote récente disponible",
+      "GREAT DADDY (great-daddy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "capricho-de-mar",
+      "nevado-pampa",
+      "iraqi",
+      "out-of-the-blue",
+      "heroe-con-gloria",
+      "the-great-forest",
+      "viejo-variete"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "viejo-variete",
+        "name": "VIEJO VARIETE",
+        "number": 7,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.508474576271186,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.4637,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "iraqi",
+        "name": "IRAQI",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.287396388472065,
+          "forme": 8.305084745762711,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2952,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "out-of-the-blue",
+        "name": "OUT OF THE BLUE",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.406832970083263,
+          "forme": 3.4576271186440675,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.7892,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "the-great-forest",
+        "name": "THE GREAT FOREST",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.54946464896248,
+          "forme": 3.8983050847457625,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.503,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "heroe-con-gloria",
+        "name": "HEROE CON GLORIA",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.958770269207332,
+          "forme": 4.406779661016949,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3959,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "capricho-de-mar",
+        "name": "CAPRICHO DE MAR",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.6419167416127785,
+          "forme": 5.576271186440677,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.173,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nevado-pampa",
+        "name": "NEVADO PAMPA",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.6436215782986885,
+          "forme": 4.889830508474576,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.872,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "viejo-variete",
+      "iraqi",
+      "out-of-the-blue",
+      "the-great-forest",
+      "heroe-con-gloria",
+      "capricho-de-mar",
+      "nevado-pampa"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "capricho-de-mar": {
+          "horse_id": "capricho-de-mar",
+          "name": "CAPRICHO DE MAR",
+          "p_win": 0.08628,
+          "p_top3": 0.29758,
+          "p_top5": 0.59716,
+          "expected_position": 4.6172,
+          "position_distribution": {
+            "1": 0.08628,
+            "2": 0.0958,
+            "3": 0.1155,
+            "4": 0.13898,
+            "5": 0.1606,
+            "6": 0.186,
+            "7": 0.21684
+          }
+        },
+        "nevado-pampa": {
+          "horse_id": "nevado-pampa",
+          "name": "NEVADO PAMPA",
+          "p_win": 0.07494,
+          "p_top3": 0.26428,
+          "p_top5": 0.53708,
+          "expected_position": 4.8464,
+          "position_distribution": {
+            "1": 0.07494,
+            "2": 0.08704,
+            "3": 0.1023,
+            "4": 0.12128,
+            "5": 0.15152,
+            "6": 0.19266,
+            "7": 0.27026
+          }
+        },
+        "iraqi": {
+          "horse_id": "iraqi",
+          "name": "IRAQI",
+          "p_win": 0.25206,
+          "p_top3": 0.66828,
+          "p_top5": 0.91866,
+          "expected_position": 2.8859,
+          "position_distribution": {
+            "1": 0.25206,
+            "2": 0.22842,
+            "3": 0.1878,
+            "4": 0.14834,
+            "5": 0.10204,
+            "6": 0.05936,
+            "7": 0.02198
+          }
+        },
+        "out-of-the-blue": {
+          "horse_id": "out-of-the-blue",
+          "name": "OUT OF THE BLUE",
+          "p_win": 0.1188,
+          "p_top3": 0.3936,
+          "p_top5": 0.71892,
+          "expected_position": 4.0931,
+          "position_distribution": {
+            "1": 0.1188,
+            "2": 0.12922,
+            "3": 0.14558,
+            "4": 0.1583,
+            "5": 0.16702,
+            "6": 0.15676,
+            "7": 0.12432
+          }
+        },
+        "heroe-con-gloria": {
+          "horse_id": "heroe-con-gloria",
+          "name": "HEROE CON GLORIA",
+          "p_win": 0.0938,
+          "p_top3": 0.333,
+          "p_top5": 0.63966,
+          "expected_position": 4.4336,
+          "position_distribution": {
+            "1": 0.0938,
+            "2": 0.11162,
+            "3": 0.12758,
+            "4": 0.1433,
+            "5": 0.16336,
+            "6": 0.17856,
+            "7": 0.18178
+          }
+        },
+        "the-great-forest": {
+          "horse_id": "the-great-forest",
+          "name": "THE GREAT FOREST",
+          "p_win": 0.1013,
+          "p_top3": 0.34628,
+          "p_top5": 0.65832,
+          "expected_position": 4.3487,
+          "position_distribution": {
+            "1": 0.1013,
+            "2": 0.1151,
+            "3": 0.12988,
+            "4": 0.14902,
+            "5": 0.16302,
+            "6": 0.17542,
+            "7": 0.16626
+          }
+        },
+        "viejo-variete": {
+          "horse_id": "viejo-variete",
+          "name": "VIEJO VARIETE",
+          "p_win": 0.27282,
+          "p_top3": 0.69698,
+          "p_top5": 0.9302,
+          "expected_position": 2.7752,
+          "position_distribution": {
+            "1": 0.27282,
+            "2": 0.2328,
+            "3": 0.19136,
+            "4": 0.14078,
+            "5": 0.09244,
+            "6": 0.05124,
+            "7": 0.01856
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "viejo-variete",
+          "iraqi",
+          "out-of-the-blue"
+        ],
+        "23": [
+          "viejo-variete",
+          "iraqi",
+          "out-of-the-blue"
+        ],
+        "37": [
+          "viejo-variete",
+          "iraqi",
+          "out-of-the-blue"
+        ],
+        "51": [
+          "viejo-variete",
+          "iraqi",
+          "out-of-the-blue"
+        ],
+        "73": [
+          "viejo-variete",
+          "iraqi",
+          "out-of-the-blue"
+        ]
+      },
+      "reference_top": [
+        "iraqi",
+        "out-of-the-blue",
+        "viejo-variete"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "viejo-variete": 10.0,
+        "iraqi": 5.0,
+        "out-of-the-blue": 0.0
+      },
+      "order": [
+        "viejo-variete",
+        "iraqi",
+        "out-of-the-blue"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "viejo-variete": 6.0,
+        "iraqi": 5.0,
+        "out-of-the-blue": 4.0,
+        "the-great-forest": 3.0,
+        "heroe-con-gloria": 2.0,
+        "capricho-de-mar": 1.0,
+        "nevado-pampa": 0.0
+      },
+      "order": [
+        "viejo-variete",
+        "iraqi",
+        "out-of-the-blue",
+        "the-great-forest",
+        "heroe-con-gloria",
+        "capricho-de-mar",
+        "nevado-pampa"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "viejo-variete",
+        "iraqi",
+        "out-of-the-blue",
+        "the-great-forest",
+        "heroe-con-gloria",
+        "capricho-de-mar",
+        "nevado-pampa"
+      ],
+      "copeland": {
+        "viejo-variete": 6.0,
+        "iraqi": 4.0,
+        "out-of-the-blue": 2.0,
+        "the-great-forest": 0.0,
+        "heroe-con-gloria": -2.0,
+        "capricho-de-mar": -4.0,
+        "nevado-pampa": -6.0
+      },
+      "normalized": {
+        "viejo-variete": 1.0,
+        "iraqi": 0.8333,
+        "out-of-the-blue": 0.6667,
+        "the-great-forest": 0.5,
+        "heroe-con-gloria": 0.3333,
+        "capricho-de-mar": 0.1667,
+        "nevado-pampa": 0.0
+      },
+      "mean_rank": {
+        "viejo-variete": 0.0,
+        "iraqi": 1.0,
+        "out-of-the-blue": 2.0,
+        "the-great-forest": 3.0,
+        "heroe-con-gloria": 4.0,
+        "capricho-de-mar": 5.0,
+        "nevado-pampa": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "capricho-de-mar",
+        "name": "CAPRICHO DE MAR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nevado-pampa",
+        "name": "NEVADO PAMPA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iraqi",
+        "name": "IRAQI",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "out-of-the-blue",
+        "name": "OUT OF THE BLUE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "heroe-con-gloria",
+        "name": "HEROE CON GLORIA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "the-great-forest",
+        "name": "THE GREAT FOREST",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "viejo-variete",
+        "name": "VIEJO VARIETE",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "viejo-variete"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "out-of-the-blue",
+          "viejo-variete",
+          "heroe-con-gloria",
+          "the-great-forest",
+          "capricho-de-mar",
+          "nevado-pampa",
+          "iraqi"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:20:13.782162+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "viejo-variete",
+      "iraqi",
+      "out-of-the-blue",
+      "the-great-forest",
+      "heroe-con-gloria"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.253,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8427,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · CAPRICHO DE MAR : odds",
+      "n°1 · CAPRICHO DE MAR : aptitude",
+      "n°2 · NEVADO PAMPA : odds",
+      "n°2 · NEVADO PAMPA : aptitude",
+      "n°3 · IRAQI : odds",
+      "n°3 · IRAQI : aptitude",
+      "n°4 · OUT OF THE BLUE : odds",
+      "n°4 · OUT OF THE BLUE : aptitude",
+      "n°5 · HEROE CON GLORIA : odds",
+      "n°5 · HEROE CON GLORIA : aptitude",
+      "n°6 · THE GREAT FOREST : odds",
+      "n°6 · THE GREAT FOREST : aptitude",
+      "n°7 · VIEJO VARIETE : odds",
+      "n°7 · VIEJO VARIETE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.17 (saturé à 2.0) → 0.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-16T20:45:00+00:00",
+    "betting_close": "2026-12-16T20:35:00+00:00",
+    "race_started": false,
+    "now": "2026-12-16T20:22:39.327485+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 12.34,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T20:45:00+00:00",
+      "start_paris": "2026-12-16T21:45:00+01:00",
+      "close_lonab": "2026-12-16T20:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "VIEJO VARIETE",
+      "horse_id": "viejo-variete"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "IRAQI",
+      "horse_id": "iraqi"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "OUT OF THE BLUE",
+      "horse_id": "out-of-the-blue"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "THE GREAT FOREST",
+      "horse_id": "the-great-forest"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "HEROE CON GLORIA",
+      "horse_id": "heroe-con-gloria"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "CAPRICHO DE MAR",
+      "horse_id": "capricho-de-mar"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "NEVADO PAMPA",
+      "horse_id": "nevado-pampa"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "VIEJO VARIETE",
+      "score": 8.4637
+    },
+    {
+      "numero": 3,
+      "cheval": "IRAQI",
+      "score": 8.2952
+    },
+    {
+      "numero": 4,
+      "cheval": "OUT OF THE BLUE",
+      "score": 6.7892
+    },
+    {
+      "numero": 6,
+      "cheval": "THE GREAT FOREST",
+      "score": 6.503
+    },
+    {
+      "numero": 5,
+      "cheval": "HEROE CON GLORIA",
+      "score": 6.3959
+    },
+    {
+      "numero": 1,
+      "cheval": "CAPRICHO DE MAR",
+      "score": 6.173
+    },
+    {
+      "numero": 2,
+      "cheval": "NEVADO PAMPA",
+      "score": 5.872
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R7C8",
+  "stored_at": "2026-12-16T20:22:39.329015+00:00"
+}
