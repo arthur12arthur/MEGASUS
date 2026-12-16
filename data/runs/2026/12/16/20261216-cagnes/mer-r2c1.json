@@ -1,0 +1,1408 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-cagnes/mer-r2c1",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T10:55:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DU GENERAL DU CORAIL",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 19000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T10:20:57.569402+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "bel-eclat",
+        "name": "BEL ECLAT",
+        "number": 1,
+        "odds_pdf": 1.9,
+        "odds_latest": 2.0,
+        "delta": 0.052631578947368474,
+        "implied_shift": 0.02631578947368418,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "campo-grande",
+        "name": "CAMPO GRANDE",
+        "number": 2,
+        "odds_pdf": 9.3,
+        "odds_latest": 8.1,
+        "delta": -0.12903225806451624,
+        "implied_shift": -0.015929908403026702,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mellow-du-large",
+        "name": "MELLOW DU LARGE",
+        "number": 3,
+        "odds_pdf": 24.0,
+        "odds_latest": 27.0,
+        "delta": 0.125,
+        "implied_shift": 0.004629629629629629,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "magic-dancer",
+        "name": "MAGIC DANCER",
+        "number": 4,
+        "odds_pdf": 5.8,
+        "odds_latest": 5.8,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "santorini",
+        "name": "SANTORINI",
+        "number": 5,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mightywood",
+        "name": "MIGHTYWOOD",
+        "number": 6,
+        "odds_pdf": 7.3,
+        "odds_latest": 6.9,
+        "delta": -0.05479452054794513,
+        "implied_shift": -0.007941234862021057,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "decisif",
+        "name": "DECISIF",
+        "number": 7,
+        "odds_pdf": 15.0,
+        "odds_latest": 16.0,
+        "delta": 0.06666666666666667,
+        "implied_shift": 0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "guapa-de-ceres",
+        "name": "GUAPA DE CERES",
+        "number": 8,
+        "odds_pdf": 20.0,
+        "odds_latest": 19.0,
+        "delta": -0.05,
+        "implied_shift": -0.0026315789473684154,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "bel-eclat",
+      "campo-grande",
+      "mellow-du-large",
+      "magic-dancer",
+      "santorini",
+      "mightywood",
+      "decisif",
+      "guapa-de-ceres"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "bel-eclat",
+        "name": "BEL ECLAT",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.125,
+          "forme": 6.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.273,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mightywood",
+        "name": "MIGHTYWOOD",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.246353772894326,
+          "forme": 3.7611940298507465,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2061,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "guapa-de-ceres",
+        "name": "GUAPA DE CERES",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.7486543000811725,
+          "forme": 3.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.0042,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "decisif",
+        "name": "DECISIF",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.514495256843849,
+          "forme": 1.9402985074626866,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0183,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "campo-grande",
+        "name": "CAMPO GRANDE",
+        "number": 2,
+        "dimensions": {
+          "historique": 3.906409510254725,
+          "forme": 3.8656716417910446,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.8894,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "santorini",
+        "name": "SANTORINI",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.815935638423629,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.8812,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "magic-dancer",
+        "name": "MAGIC DANCER",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.419789573606171,
+          "forme": 2.5373134328358207,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.6318,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mellow-du-large",
+        "name": "MELLOW DU LARGE",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.381003300234414,
+          "forme": 1.164179104477612,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.453,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "bel-eclat",
+      "mightywood",
+      "guapa-de-ceres",
+      "decisif",
+      "campo-grande",
+      "santorini",
+      "magic-dancer",
+      "mellow-du-large"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "bel-eclat": {
+          "horse_id": "bel-eclat",
+          "name": "BEL ECLAT",
+          "p_win": 0.40152,
+          "p_top3": 0.83512,
+          "p_top5": 0.9739,
+          "expected_position": 2.1993,
+          "position_distribution": {
+            "1": 0.40152,
+            "2": 0.26886,
+            "3": 0.16474,
+            "4": 0.09224,
+            "5": 0.04654,
+            "6": 0.0195,
+            "7": 0.0056,
+            "8": 0.001
+          }
+        },
+        "campo-grande": {
+          "horse_id": "campo-grande",
+          "name": "CAMPO GRANDE",
+          "p_win": 0.07316,
+          "p_top3": 0.27416,
+          "p_top5": 0.54664,
+          "expected_position": 4.9686,
+          "position_distribution": {
+            "1": 0.07316,
+            "2": 0.09088,
+            "3": 0.11012,
+            "4": 0.12658,
+            "5": 0.1459,
+            "6": 0.1589,
+            "7": 0.16158,
+            "8": 0.13288
+          }
+        },
+        "mellow-du-large": {
+          "horse_id": "mellow-du-large",
+          "name": "MELLOW DU LARGE",
+          "p_win": 0.03476,
+          "p_top3": 0.1398,
+          "p_top5": 0.30862,
+          "expected_position": 6.1782,
+          "position_distribution": {
+            "1": 0.03476,
+            "2": 0.04656,
+            "3": 0.05848,
+            "4": 0.07688,
+            "5": 0.09194,
+            "6": 0.12284,
+            "7": 0.17772,
+            "8": 0.39082
+          }
+        },
+        "magic-dancer": {
+          "horse_id": "magic-dancer",
+          "name": "MAGIC DANCER",
+          "p_win": 0.0662,
+          "p_top3": 0.24962,
+          "p_top5": 0.50378,
+          "expected_position": 5.1658,
+          "position_distribution": {
+            "1": 0.0662,
+            "2": 0.08236,
+            "3": 0.10106,
+            "4": 0.1174,
+            "5": 0.13676,
+            "6": 0.15644,
+            "7": 0.17856,
+            "8": 0.16122
+          }
+        },
+        "santorini": {
+          "horse_id": "santorini",
+          "name": "SANTORINI",
+          "p_win": 0.0722,
+          "p_top3": 0.27392,
+          "p_top5": 0.54784,
+          "expected_position": 4.9634,
+          "position_distribution": {
+            "1": 0.0722,
+            "2": 0.09174,
+            "3": 0.10998,
+            "4": 0.13066,
+            "5": 0.14326,
+            "6": 0.1568,
+            "7": 0.16484,
+            "8": 0.13052
+          }
+        },
+        "mightywood": {
+          "horse_id": "mightywood",
+          "name": "MIGHTYWOOD",
+          "p_win": 0.14212,
+          "p_top3": 0.48476,
+          "p_top5": 0.78786,
+          "expected_position": 3.759,
+          "position_distribution": {
+            "1": 0.14212,
+            "2": 0.16922,
+            "3": 0.17342,
+            "4": 0.16174,
+            "5": 0.14136,
+            "6": 0.11046,
+            "7": 0.07174,
+            "8": 0.02994
+          }
+        },
+        "decisif": {
+          "horse_id": "decisif",
+          "name": "DECISIF",
+          "p_win": 0.0777,
+          "p_top3": 0.29272,
+          "p_top5": 0.57348,
+          "expected_position": 4.8369,
+          "position_distribution": {
+            "1": 0.0777,
+            "2": 0.09788,
+            "3": 0.11714,
+            "4": 0.13448,
+            "5": 0.14628,
+            "6": 0.1566,
+            "7": 0.15626,
+            "8": 0.11366
+          }
+        },
+        "guapa-de-ceres": {
+          "horse_id": "guapa-de-ceres",
+          "name": "GUAPA DE CERES",
+          "p_win": 0.13234,
+          "p_top3": 0.4499,
+          "p_top5": 0.75788,
+          "expected_position": 3.9287,
+          "position_distribution": {
+            "1": 0.13234,
+            "2": 0.1525,
+            "3": 0.16506,
+            "4": 0.16002,
+            "5": 0.14796,
+            "6": 0.11846,
+            "7": 0.0837,
+            "8": 0.03996
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "bel-eclat",
+          "mightywood",
+          "guapa-de-ceres"
+        ],
+        "23": [
+          "bel-eclat",
+          "mightywood",
+          "guapa-de-ceres"
+        ],
+        "37": [
+          "bel-eclat",
+          "mightywood",
+          "guapa-de-ceres"
+        ],
+        "51": [
+          "bel-eclat",
+          "mightywood",
+          "guapa-de-ceres"
+        ],
+        "73": [
+          "bel-eclat",
+          "mightywood",
+          "guapa-de-ceres"
+        ]
+      },
+      "reference_top": [
+        "bel-eclat",
+        "guapa-de-ceres",
+        "mightywood"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "bel-eclat": 10.0,
+        "mightywood": 5.0,
+        "guapa-de-ceres": 0.0
+      },
+      "order": [
+        "bel-eclat",
+        "mightywood",
+        "guapa-de-ceres"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "bel-eclat": 7.0,
+        "mightywood": 6.0,
+        "guapa-de-ceres": 5.0,
+        "decisif": 4.0,
+        "campo-grande": 3.0,
+        "santorini": 2.0,
+        "magic-dancer": 1.0,
+        "mellow-du-large": 0.0
+      },
+      "order": [
+        "bel-eclat",
+        "mightywood",
+        "guapa-de-ceres",
+        "decisif",
+        "campo-grande",
+        "santorini",
+        "magic-dancer",
+        "mellow-du-large"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "bel-eclat",
+        "mightywood",
+        "guapa-de-ceres",
+        "decisif",
+        "campo-grande",
+        "santorini",
+        "magic-dancer",
+        "mellow-du-large"
+      ],
+      "copeland": {
+        "bel-eclat": 7.0,
+        "mightywood": 5.0,
+        "guapa-de-ceres": 3.0,
+        "decisif": 1.0,
+        "santorini": -1.5,
+        "campo-grande": -1.5,
+        "magic-dancer": -5.0,
+        "mellow-du-large": -7.0
+      },
+      "normalized": {
+        "bel-eclat": 1.0,
+        "mightywood": 0.8571,
+        "guapa-de-ceres": 0.7143,
+        "decisif": 0.5714,
+        "santorini": 0.3929,
+        "campo-grande": 0.3929,
+        "magic-dancer": 0.1429,
+        "mellow-du-large": 0.0
+      },
+      "mean_rank": {
+        "bel-eclat": 0.0,
+        "mightywood": 1.0,
+        "guapa-de-ceres": 2.0,
+        "decisif": 3.0,
+        "santorini": 4.5,
+        "campo-grande": 4.5,
+        "magic-dancer": 6.0,
+        "mellow-du-large": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "bel-eclat",
+        "name": "BEL ECLAT",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "campo-grande",
+        "name": "CAMPO GRANDE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mellow-du-large",
+        "name": "MELLOW DU LARGE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "magic-dancer",
+        "name": "MAGIC DANCER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "santorini",
+        "name": "SANTORINI",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mightywood",
+        "name": "MIGHTYWOOD",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "decisif",
+        "name": "DECISIF",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "guapa-de-ceres",
+        "name": "GUAPA DE CERES",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "guapa-de-ceres"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "bel-eclat",
+          "magic-dancer",
+          "mightywood",
+          "campo-grande",
+          "mellow-du-large",
+          "santorini",
+          "decisif",
+          "guapa-de-ceres"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:20:54.385640+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "bel-eclat": 0.422342,
+      "campo-grande": 0.104282,
+      "mellow-du-large": 0.031285,
+      "magic-dancer": 0.145635,
+      "santorini": 0.076789,
+      "mightywood": 0.122418,
+      "decisif": 0.052793,
+      "guapa-de-ceres": 0.044457
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "bel-eclat",
+      "mightywood",
+      "guapa-de-ceres",
+      "decisif",
+      "campo-grande"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · BEL ECLAT : aptitude",
+      "n°2 · CAMPO GRANDE : aptitude",
+      "n°3 · MELLOW DU LARGE : aptitude",
+      "n°4 · MAGIC DANCER : aptitude",
+      "n°5 · SANTORINI : aptitude",
+      "n°6 · MIGHTYWOOD : aptitude",
+      "n°7 · DECISIF : aptitude",
+      "n°8 · GUAPA DE CERES : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.07 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-16T10:55:00+00:00",
+    "betting_close": "2026-12-16T10:45:00+00:00",
+    "race_started": false,
+    "now": "2026-12-16T10:20:57.595175+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 24.04,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T10:55:00+00:00",
+      "start_paris": "2026-12-16T11:55:00+01:00",
+      "close_lonab": "2026-12-16T10:45:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "bel-eclat",
+          "number": 1,
+          "name": "BEL ECLAT",
+          "odds": 2.0,
+          "p_win": 0.4535709152320694,
+          "p_top3": 0.75185,
+          "p_top5": 0.91995,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "magic-dancer",
+          "number": 4,
+          "name": "MAGIC DANCER",
+          "odds": 5.8,
+          "p_win": 0.142977285985036,
+          "p_top3": 0.4537,
+          "p_top5": 0.7367,
+          "system_rank": 7
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "bel-eclat",
+          "number": 1,
+          "name": "BEL ECLAT",
+          "odds": 2.0,
+          "p_win": 0.4535709152320694,
+          "p_top3": 0.75185,
+          "p_top5": 0.91995,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "magic-dancer",
+          "number": 4,
+          "name": "MAGIC DANCER",
+          "odds": 5.8,
+          "p_win": 0.142977285985036,
+          "p_top3": 0.4537,
+          "p_top5": 0.7367,
+          "system_rank": 7
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "bel-eclat",
+        "number": 1,
+        "name": "BEL ECLAT",
+        "odds": 2.0,
+        "p_win": 0.4535709152320694,
+        "p_top3": 0.75185,
+        "p_top5": 0.91995,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "magic-dancer",
+        "number": 4,
+        "name": "MAGIC DANCER",
+        "odds": 5.8,
+        "p_win": 0.142977285985036,
+        "p_top3": 0.4537,
+        "p_top5": 0.7367,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mightywood",
+        "number": 6,
+        "name": "MIGHTYWOOD",
+        "odds": 6.9,
+        "p_win": 0.11843715137997597,
+        "p_top3": 0.40895,
+        "p_top5": 0.69955,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "campo-grande",
+        "number": 2,
+        "name": "CAMPO GRANDE",
+        "odds": 8.1,
+        "p_win": 0.09953635121634447,
+        "p_top3": 0.37465,
+        "p_top5": 0.6619,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "santorini",
+        "number": 5,
+        "name": "SANTORINI",
+        "odds": 11.0,
+        "p_win": 0.07142823748063921,
+        "p_top3": 0.32205,
+        "p_top5": 0.59355,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "bel-eclat",
+            "number": 1,
+            "name": "BEL ECLAT",
+            "odds": 2.0,
+            "p_win": 0.4535709152320694,
+            "p_top3": 0.75185,
+            "p_top5": 0.91995,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "magic-dancer",
+            "number": 4,
+            "name": "MAGIC DANCER",
+            "odds": 5.8,
+            "p_win": 0.142977285985036,
+            "p_top3": 0.4537,
+            "p_top5": 0.7367,
+            "system_rank": 7
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "bel-eclat",
+            "number": 1,
+            "name": "BEL ECLAT",
+            "odds": 2.0,
+            "p_win": 0.4535709152320694,
+            "p_top3": 0.75185,
+            "p_top5": 0.91995,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "magic-dancer",
+            "number": 4,
+            "name": "MAGIC DANCER",
+            "odds": 5.8,
+            "p_win": 0.142977285985036,
+            "p_top3": 0.4537,
+            "p_top5": 0.7367,
+            "system_rank": 7
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "BEL ECLAT",
+      "horse_id": "bel-eclat"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "MIGHTYWOOD",
+      "horse_id": "mightywood"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "GUAPA DE CERES",
+      "horse_id": "guapa-de-ceres"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "DECISIF",
+      "horse_id": "decisif"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "CAMPO GRANDE",
+      "horse_id": "campo-grande"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "SANTORINI",
+      "horse_id": "santorini"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "MAGIC DANCER",
+      "horse_id": "magic-dancer"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "MELLOW DU LARGE",
+      "horse_id": "mellow-du-large"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "BEL ECLAT",
+      "score": 7.273
+    },
+    {
+      "numero": 6,
+      "cheval": "MIGHTYWOOD",
+      "score": 5.2061
+    },
+    {
+      "numero": 8,
+      "cheval": "GUAPA DE CERES",
+      "score": 5.0042
+    },
+    {
+      "numero": 7,
+      "cheval": "DECISIF",
+      "score": 4.0183
+    },
+    {
+      "numero": 2,
+      "cheval": "CAMPO GRANDE",
+      "score": 3.8894
+    },
+    {
+      "numero": 5,
+      "cheval": "SANTORINI",
+      "score": 3.8812
+    },
+    {
+      "numero": 4,
+      "cheval": "MAGIC DANCER",
+      "score": 3.6318
+    },
+    {
+      "numero": 3,
+      "cheval": "MELLOW DU LARGE",
+      "score": 2.453
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.8497,
+      "entropie_norm": 0.8067,
+      "p_favori": 0.4536,
+      "ratio_1_2": 3.1723
+    },
+    "p_gagnant_dans_selection": 0.8838,
+    "nb_attendu_dans_top5": 3.612,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9535,
+      "4": 0.577,
+      "5": 0.0811
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-16T10:15:24+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "BEL ECLAT",
+        "cote": 2.0,
+        "p_gagne": 0.4536,
+        "p_top3": 0.7519,
+        "p_top5": 0.92,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "MAGIC DANCER",
+        "cote": 5.8,
+        "p_gagne": 0.143,
+        "p_top3": 0.4537,
+        "p_top5": 0.7367,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 6,
+        "cheval": "MIGHTYWOOD",
+        "cote": 6.9,
+        "p_gagne": 0.1184,
+        "p_top3": 0.4089,
+        "p_top5": 0.6996,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "CAMPO GRANDE",
+        "cote": 8.1,
+        "p_gagne": 0.0995,
+        "p_top3": 0.3746,
+        "p_top5": 0.6619,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "SANTORINI",
+        "cote": 11.0,
+        "p_gagne": 0.0714,
+        "p_top3": 0.3221,
+        "p_top5": 0.5936,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R2C1",
+  "stored_at": "2026-12-16T10:20:57.601819+00:00"
+}
