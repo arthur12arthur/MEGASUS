@@ -1,0 +1,1626 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-cagnes/mer-r2c4",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T12:27:00+00:00",
+    "race_number": 4,
+    "name": "PRIX LE BOUIF",
+    "distance_m": 4000,
+    "terrain": null,
+    "prize": 19000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T14:51:28.451667+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "montserrat",
+        "name": "MONTSERRAT",
+        "number": 1,
+        "odds_pdf": 15.0,
+        "odds_latest": 12.0,
+        "delta": -0.2,
+        "implied_shift": -0.016666666666666663,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "dunstall-star",
+        "name": "DUNSTALL STAR",
+        "number": 2,
+        "odds_pdf": 7.1,
+        "odds_latest": 7.2,
+        "delta": 0.014084507042253596,
+        "implied_shift": 0.001956181533646323,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rock-and-roll",
+        "name": "ROCK AND ROLL",
+        "number": 3,
+        "odds_pdf": 1.9,
+        "odds_latest": 2.2,
+        "delta": 0.15789473684210542,
+        "implied_shift": 0.07177033492822965,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "galiway-d-ange",
+        "name": "GALIWAY D'ANGE",
+        "number": 4,
+        "odds_pdf": 12.0,
+        "odds_latest": 15.0,
+        "delta": 0.25,
+        "implied_shift": 0.016666666666666663,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cow-boy",
+        "name": "COW BOY",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 14.0,
+        "delta": 0.4,
+        "implied_shift": 0.02857142857142858,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "worth-a-team",
+        "name": "WORTH A TEAM",
+        "number": 6,
+        "odds_pdf": 25.0,
+        "odds_latest": 27.0,
+        "delta": 0.08,
+        "implied_shift": 0.002962962962962966,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lutteur-baie",
+        "name": "LUTTEUR BAIE",
+        "number": 7,
+        "odds_pdf": 17.0,
+        "odds_latest": 22.0,
+        "delta": 0.29411764705882354,
+        "implied_shift": 0.01336898395721925,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "le-petit-nice",
+        "name": "LE PETIT NICE",
+        "number": 8,
+        "odds_pdf": 8.6,
+        "odds_latest": 4.1,
+        "delta": -0.5232558139534884,
+        "implied_shift": -0.1276233692569484,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "champagne-blue",
+        "name": "CHAMPAGNE BLUE",
+        "number": 9,
+        "odds_pdf": 39.0,
+        "odds_latest": 76.0,
+        "delta": 0.9487179487179487,
+        "implied_shift": 0.012483130904183536,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "golden-beach",
+        "name": "GOLDEN BEACH",
+        "number": 10,
+        "odds_pdf": 34.0,
+        "odds_latest": 31.0,
+        "delta": -0.08823529411764706,
+        "implied_shift": -0.002846299810246679,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "montserrat",
+      "dunstall-star",
+      "rock-and-roll",
+      "galiway-d-ange",
+      "cow-boy",
+      "worth-a-team",
+      "lutteur-baie",
+      "le-petit-nice",
+      "champagne-blue",
+      "golden-beach"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "le-petit-nice",
+        "name": "LE PETIT NICE",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.455985124466109,
+          "forme": 4.552238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2405,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "montserrat",
+        "name": "MONTSERRAT",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.970497484943011,
+          "forme": 3.8805970149253732,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.6771,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rock-and-roll",
+        "name": "ROCK AND ROLL",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.666666666666668,
+          "forme": 3.223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2255,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "worth-a-team",
+        "name": "WORTH A TEAM",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.6524786940906155,
+          "forme": 2.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.0173,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "golden-beach",
+        "name": "GOLDEN BEACH",
+        "number": 10,
+        "dimensions": {
+          "historique": 6.728507827982048,
+          "forme": 2.1791044776119404,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.8241,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lutteur-baie",
+        "name": "LUTTEUR BAIE",
+        "number": 7,
+        "dimensions": {
+          "historique": 3.827957821134731,
+          "forme": 4.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0249,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dunstall-star",
+        "name": "DUNSTALL STAR",
+        "number": 2,
+        "dimensions": {
+          "historique": 3.2170090847604382,
+          "forme": 4.059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.5698,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "champagne-blue",
+        "name": "CHAMPAGNE BLUE",
+        "number": 9,
+        "dimensions": {
+          "historique": 2.6757964013053877,
+          "forme": 3.4576271186440675,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.0031,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cow-boy",
+        "name": "COW BOY",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.5317301773985936,
+          "forme": 1.9701492537313432,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.878,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "galiway-d-ange",
+        "name": "GALIWAY D'ANGE",
+        "number": 4,
+        "dimensions": {
+          "historique": 2.857695729170446,
+          "forme": 1.3880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.2425,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "le-petit-nice",
+      "montserrat",
+      "rock-and-roll",
+      "worth-a-team",
+      "golden-beach",
+      "lutteur-baie",
+      "dunstall-star",
+      "champagne-blue",
+      "cow-boy",
+      "galiway-d-ange"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "montserrat": {
+          "horse_id": "montserrat",
+          "name": "MONTSERRAT",
+          "p_win": 0.16456,
+          "p_top3": 0.47802,
+          "p_top5": 0.7418,
+          "expected_position": 3.9498,
+          "position_distribution": {
+            "1": 0.16456,
+            "2": 0.16244,
+            "3": 0.15102,
+            "4": 0.14106,
+            "5": 0.12272,
+            "6": 0.09998,
+            "7": 0.07584,
+            "8": 0.04958,
+            "9": 0.02596,
+            "10": 0.00684
+          }
+        },
+        "dunstall-star": {
+          "horse_id": "dunstall-star",
+          "name": "DUNSTALL STAR",
+          "p_win": 0.0578,
+          "p_top3": 0.1927,
+          "p_top5": 0.36724,
+          "expected_position": 6.2902,
+          "position_distribution": {
+            "1": 0.0578,
+            "2": 0.06492,
+            "3": 0.06998,
+            "4": 0.08044,
+            "5": 0.0941,
+            "6": 0.10648,
+            "7": 0.1255,
+            "8": 0.1398,
+            "9": 0.14526,
+            "10": 0.11572
+          }
+        },
+        "rock-and-roll": {
+          "horse_id": "rock-and-roll",
+          "name": "ROCK AND ROLL",
+          "p_win": 0.13572,
+          "p_top3": 0.40442,
+          "p_top5": 0.65718,
+          "expected_position": 4.428,
+          "position_distribution": {
+            "1": 0.13572,
+            "2": 0.13364,
+            "3": 0.13506,
+            "4": 0.12918,
+            "5": 0.12358,
+            "6": 0.11772,
+            "7": 0.09628,
+            "8": 0.07072,
+            "9": 0.04186,
+            "10": 0.01624
+          }
+        },
+        "galiway-d-ange": {
+          "horse_id": "galiway-d-ange",
+          "name": "GALIWAY D'ANGE",
+          "p_win": 0.03042,
+          "p_top3": 0.10366,
+          "p_top5": 0.20374,
+          "expected_position": 7.6685,
+          "position_distribution": {
+            "1": 0.03042,
+            "2": 0.03386,
+            "3": 0.03938,
+            "4": 0.04522,
+            "5": 0.05486,
+            "6": 0.06946,
+            "7": 0.08626,
+            "8": 0.1225,
+            "9": 0.1839,
+            "10": 0.33414
+          }
+        },
+        "cow-boy": {
+          "horse_id": "cow-boy",
+          "name": "COW BOY",
+          "p_win": 0.04078,
+          "p_top3": 0.13996,
+          "p_top5": 0.26992,
+          "expected_position": 7.0439,
+          "position_distribution": {
+            "1": 0.04078,
+            "2": 0.04608,
+            "3": 0.0531,
+            "4": 0.0607,
+            "5": 0.06926,
+            "6": 0.08612,
+            "7": 0.1089,
+            "8": 0.14112,
+            "9": 0.18478,
+            "10": 0.20916
+          }
+        },
+        "worth-a-team": {
+          "horse_id": "worth-a-team",
+          "name": "WORTH A TEAM",
+          "p_win": 0.12274,
+          "p_top3": 0.36986,
+          "p_top5": 0.62058,
+          "expected_position": 4.6577,
+          "position_distribution": {
+            "1": 0.12274,
+            "2": 0.1237,
+            "3": 0.12342,
+            "4": 0.1249,
+            "5": 0.12582,
+            "6": 0.11874,
+            "7": 0.10346,
+            "8": 0.0841,
+            "9": 0.05202,
+            "10": 0.0211
+          }
+        },
+        "lutteur-baie": {
+          "horse_id": "lutteur-baie",
+          "name": "LUTTEUR BAIE",
+          "p_win": 0.07322,
+          "p_top3": 0.23866,
+          "p_top5": 0.4408,
+          "expected_position": 5.7827,
+          "position_distribution": {
+            "1": 0.07322,
+            "2": 0.0779,
+            "3": 0.08754,
+            "4": 0.09534,
+            "5": 0.1068,
+            "6": 0.11496,
+            "7": 0.12764,
+            "8": 0.1297,
+            "9": 0.1141,
+            "10": 0.0728
+          }
+        },
+        "le-petit-nice": {
+          "horse_id": "le-petit-nice",
+          "name": "LE PETIT NICE",
+          "p_win": 0.2215,
+          "p_top3": 0.58338,
+          "p_top5": 0.82788,
+          "expected_position": 3.3855,
+          "position_distribution": {
+            "1": 0.2215,
+            "2": 0.194,
+            "3": 0.16788,
+            "4": 0.13704,
+            "5": 0.10746,
+            "6": 0.07768,
+            "7": 0.0516,
+            "8": 0.02848,
+            "9": 0.0118,
+            "10": 0.00256
+          }
+        },
+        "champagne-blue": {
+          "horse_id": "champagne-blue",
+          "name": "CHAMPAGNE BLUE",
+          "p_win": 0.04312,
+          "p_top3": 0.14888,
+          "p_top5": 0.28586,
+          "expected_position": 6.9156,
+          "position_distribution": {
+            "1": 0.04312,
+            "2": 0.05054,
+            "3": 0.05522,
+            "4": 0.06278,
+            "5": 0.0742,
+            "6": 0.08974,
+            "7": 0.11268,
+            "8": 0.14218,
+            "9": 0.17638,
+            "10": 0.19316
+          }
+        },
+        "golden-beach": {
+          "horse_id": "golden-beach",
+          "name": "GOLDEN BEACH",
+          "p_win": 0.11014,
+          "p_top3": 0.34046,
+          "p_top5": 0.585,
+          "expected_position": 4.878,
+          "position_distribution": {
+            "1": 0.11014,
+            "2": 0.11292,
+            "3": 0.1174,
+            "4": 0.12334,
+            "5": 0.1212,
+            "6": 0.11912,
+            "7": 0.11184,
+            "8": 0.09182,
+            "9": 0.06394,
+            "10": 0.02828
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "le-petit-nice",
+          "montserrat",
+          "rock-and-roll"
+        ],
+        "23": [
+          "le-petit-nice",
+          "montserrat",
+          "rock-and-roll"
+        ],
+        "37": [
+          "le-petit-nice",
+          "montserrat",
+          "rock-and-roll"
+        ],
+        "51": [
+          "le-petit-nice",
+          "montserrat",
+          "rock-and-roll"
+        ],
+        "73": [
+          "le-petit-nice",
+          "montserrat",
+          "rock-and-roll"
+        ]
+      },
+      "reference_top": [
+        "le-petit-nice",
+        "montserrat",
+        "rock-and-roll"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "le-petit-nice": 10.0,
+        "montserrat": 5.0,
+        "rock-and-roll": 0.0
+      },
+      "order": [
+        "le-petit-nice",
+        "montserrat",
+        "rock-and-roll"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "le-petit-nice": 9.0,
+        "montserrat": 8.0,
+        "rock-and-roll": 7.0,
+        "worth-a-team": 6.0,
+        "golden-beach": 5.0,
+        "lutteur-baie": 4.0,
+        "dunstall-star": 3.0,
+        "champagne-blue": 2.0,
+        "cow-boy": 1.0,
+        "galiway-d-ange": 0.0
+      },
+      "order": [
+        "le-petit-nice",
+        "montserrat",
+        "rock-and-roll",
+        "worth-a-team",
+        "golden-beach",
+        "lutteur-baie",
+        "dunstall-star",
+        "champagne-blue",
+        "cow-boy",
+        "galiway-d-ange"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "le-petit-nice",
+        "montserrat",
+        "rock-and-roll",
+        "worth-a-team",
+        "golden-beach",
+        "lutteur-baie",
+        "dunstall-star",
+        "champagne-blue",
+        "cow-boy",
+        "galiway-d-ange"
+      ],
+      "copeland": {
+        "le-petit-nice": 9.0,
+        "montserrat": 7.0,
+        "rock-and-roll": 5.0,
+        "worth-a-team": 3.0,
+        "golden-beach": 1.0,
+        "lutteur-baie": -1.0,
+        "dunstall-star": -3.0,
+        "champagne-blue": -5.0,
+        "cow-boy": -7.0,
+        "galiway-d-ange": -9.0
+      },
+      "normalized": {
+        "le-petit-nice": 1.0,
+        "montserrat": 0.8889,
+        "rock-and-roll": 0.7778,
+        "worth-a-team": 0.6667,
+        "golden-beach": 0.5556,
+        "lutteur-baie": 0.4444,
+        "dunstall-star": 0.3333,
+        "champagne-blue": 0.2222,
+        "cow-boy": 0.1111,
+        "galiway-d-ange": 0.0
+      },
+      "mean_rank": {
+        "le-petit-nice": 0.0,
+        "montserrat": 1.0,
+        "rock-and-roll": 2.0,
+        "worth-a-team": 3.0,
+        "golden-beach": 4.0,
+        "lutteur-baie": 5.0,
+        "dunstall-star": 6.0,
+        "champagne-blue": 7.0,
+        "cow-boy": 8.0,
+        "galiway-d-ange": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "montserrat",
+        "name": "MONTSERRAT",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dunstall-star",
+        "name": "DUNSTALL STAR",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rock-and-roll",
+        "name": "ROCK AND ROLL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "galiway-d-ange",
+        "name": "GALIWAY D'ANGE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cow-boy",
+        "name": "COW BOY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "worth-a-team",
+        "name": "WORTH A TEAM",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 4 vs marché 8)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lutteur-baie",
+        "name": "LUTTEUR BAIE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "le-petit-nice",
+        "name": "LE PETIT NICE",
+        "number": 8,
+        "signals": [
+          "cote fondue de -52% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "champagne-blue",
+        "name": "CHAMPAGNE BLUE",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "golden-beach",
+        "name": "GOLDEN BEACH",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "worth-a-team",
+      "le-petit-nice"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "rock-and-roll",
+          "galiway-d-ange",
+          "cow-boy",
+          "le-petit-nice",
+          "dunstall-star",
+          "montserrat",
+          "lutteur-baie",
+          "golden-beach",
+          "worth-a-team",
+          "champagne-blue"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T14:49:03.269224+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "montserrat": 0.070224,
+      "dunstall-star": 0.117041,
+      "rock-and-roll": 0.383042,
+      "galiway-d-ange": 0.056179,
+      "cow-boy": 0.060192,
+      "worth-a-team": 0.031211,
+      "lutteur-baie": 0.038304,
+      "le-petit-nice": 0.205535,
+      "champagne-blue": 0.011088,
+      "golden-beach": 0.027184
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "le-petit-nice",
+      "montserrat",
+      "rock-and-roll",
+      "worth-a-team",
+      "golden-beach"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.8171,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · MONTSERRAT : aptitude",
+      "n°2 · DUNSTALL STAR : aptitude",
+      "n°3 · ROCK AND ROLL : aptitude",
+      "n°4 · GALIWAY D'ANGE : aptitude",
+      "n°5 · COW BOY : aptitude",
+      "n°6 · WORTH A TEAM : aptitude",
+      "n°7 · LUTTEUR BAIE : aptitude",
+      "n°8 · LE PETIT NICE : aptitude",
+      "n°9 · CHAMPAGNE BLUE : aptitude",
+      "n°10 · GOLDEN BEACH : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.56 (saturé à 2.0) → 2.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (10 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-16T12:27:00+00:00",
+    "betting_close": "2026-12-16T12:17:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T14:51:28.475932+00:00",
+    "minutes_late": 154.47,
+    "minutes_to_close": -154.47,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T12:27:00+00:00",
+      "start_paris": "2026-12-16T13:27:00+01:00",
+      "close_lonab": "2026-12-16T12:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "rock-and-roll",
+          "number": 3,
+          "name": "ROCK AND ROLL",
+          "odds": 2.2,
+          "p_win": 0.4114692593136706,
+          "p_top3": 0.6947,
+          "p_top5": 0.8731,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "le-petit-nice",
+          "number": 8,
+          "name": "LE PETIT NICE",
+          "odds": 4.1,
+          "p_win": 0.2095003591329369,
+          "p_top3": 0.51695,
+          "p_top5": 0.76145,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "rock-and-roll",
+          "number": 3,
+          "name": "ROCK AND ROLL",
+          "odds": 2.2,
+          "p_win": 0.4114692593136706,
+          "p_top3": 0.6947,
+          "p_top5": 0.8731,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "le-petit-nice",
+          "number": 8,
+          "name": "LE PETIT NICE",
+          "odds": 4.1,
+          "p_win": 0.2095003591329369,
+          "p_top3": 0.51695,
+          "p_top5": 0.76145,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "rock-and-roll",
+        "number": 3,
+        "name": "ROCK AND ROLL",
+        "odds": 2.2,
+        "p_win": 0.4114692593136706,
+        "p_top3": 0.6947,
+        "p_top5": 0.8731,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "le-petit-nice",
+        "number": 8,
+        "name": "LE PETIT NICE",
+        "odds": 4.1,
+        "p_win": 0.2095003591329369,
+        "p_top3": 0.51695,
+        "p_top5": 0.76145,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "dunstall-star",
+        "number": 2,
+        "name": "DUNSTALL STAR",
+        "odds": 7.2,
+        "p_win": 0.11376814626103829,
+        "p_top3": 0.37505,
+        "p_top5": 0.6259,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "montserrat",
+        "number": 1,
+        "name": "MONTSERRAT",
+        "odds": 12.0,
+        "p_win": 0.06538378871940993,
+        "p_top3": 0.28155,
+        "p_top5": 0.5141,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "cow-boy",
+        "number": 5,
+        "name": "COW BOY",
+        "odds": 14.0,
+        "p_win": 0.05531968245828838,
+        "p_top3": 0.2583,
+        "p_top5": 0.4804,
+        "system_rank": 9
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "rock-and-roll",
+            "number": 3,
+            "name": "ROCK AND ROLL",
+            "odds": 2.2,
+            "p_win": 0.4114692593136706,
+            "p_top3": 0.6947,
+            "p_top5": 0.8731,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "le-petit-nice",
+            "number": 8,
+            "name": "LE PETIT NICE",
+            "odds": 4.1,
+            "p_win": 0.2095003591329369,
+            "p_top3": 0.51695,
+            "p_top5": 0.76145,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "rock-and-roll",
+            "number": 3,
+            "name": "ROCK AND ROLL",
+            "odds": 2.2,
+            "p_win": 0.4114692593136706,
+            "p_top3": 0.6947,
+            "p_top5": 0.8731,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "le-petit-nice",
+            "number": 8,
+            "name": "LE PETIT NICE",
+            "odds": 4.1,
+            "p_win": 0.2095003591329369,
+            "p_top3": 0.51695,
+            "p_top5": 0.76145,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "LE PETIT NICE",
+      "horse_id": "le-petit-nice"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "MONTSERRAT",
+      "horse_id": "montserrat"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "ROCK AND ROLL",
+      "horse_id": "rock-and-roll"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "WORTH A TEAM",
+      "horse_id": "worth-a-team"
+    },
+    {
+      "rang": 5,
+      "numero": 10,
+      "cheval": "GOLDEN BEACH",
+      "horse_id": "golden-beach"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "LUTTEUR BAIE",
+      "horse_id": "lutteur-baie"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "DUNSTALL STAR",
+      "horse_id": "dunstall-star"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "CHAMPAGNE BLUE",
+      "horse_id": "champagne-blue"
+    },
+    {
+      "rang": 9,
+      "numero": 5,
+      "cheval": "COW BOY",
+      "horse_id": "cow-boy"
+    },
+    {
+      "rang": 10,
+      "numero": 4,
+      "cheval": "GALIWAY D'ANGE",
+      "horse_id": "galiway-d-ange"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "LE PETIT NICE",
+      "score": 6.2405
+    },
+    {
+      "numero": 1,
+      "cheval": "MONTSERRAT",
+      "score": 5.6771
+    },
+    {
+      "numero": 3,
+      "cheval": "ROCK AND ROLL",
+      "score": 5.2255
+    },
+    {
+      "numero": 6,
+      "cheval": "WORTH A TEAM",
+      "score": 5.0173
+    },
+    {
+      "numero": 10,
+      "cheval": "GOLDEN BEACH",
+      "score": 4.8241
+    },
+    {
+      "numero": 7,
+      "cheval": "LUTTEUR BAIE",
+      "score": 4.0249
+    },
+    {
+      "numero": 2,
+      "cheval": "DUNSTALL STAR",
+      "score": 3.5698
+    },
+    {
+      "numero": 9,
+      "cheval": "CHAMPAGNE BLUE",
+      "score": 3.0031
+    },
+    {
+      "numero": 5,
+      "cheval": "COW BOY",
+      "score": 2.878
+    },
+    {
+      "numero": 4,
+      "cheval": "GALIWAY D'ANGE",
+      "score": 2.2425
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.1908,
+      "entropie_norm": 0.7701,
+      "p_favori": 0.4115,
+      "ratio_1_2": 1.9641
+    },
+    "p_gagnant_dans_selection": 0.8521,
+    "nb_attendu_dans_top5": 3.255,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9913,
+      "3": 0.8462,
+      "4": 0.3785,
+      "5": 0.0389
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-16T12:27:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "85 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "ROCK AND ROLL",
+        "cote": 2.2,
+        "p_gagne": 0.4115,
+        "p_top3": 0.6947,
+        "p_top5": 0.8731,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 8,
+        "cheval": "LE PETIT NICE",
+        "cote": 4.1,
+        "p_gagne": 0.2095,
+        "p_top3": 0.517,
+        "p_top5": 0.7614,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "DUNSTALL STAR",
+        "cote": 7.2,
+        "p_gagne": 0.1138,
+        "p_top3": 0.375,
+        "p_top5": 0.6259,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 1,
+        "cheval": "MONTSERRAT",
+        "cote": 12.0,
+        "p_gagne": 0.0654,
+        "p_top3": 0.2816,
+        "p_top5": 0.5141,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "COW BOY",
+        "cote": 14.0,
+        "p_gagne": 0.0553,
+        "p_top3": 0.2583,
+        "p_top5": 0.4804,
+        "rang_systeme": 9
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R2C4",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T14:51:28.483549+00:00"
+}
