@@ -1,0 +1,1205 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-solvalla-r6c5",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T18:51:00+00:00",
+    "race_number": 5,
+    "name": "PRIX DE GABARRET                        SUEDE",
+    "distance_m": 2140,
+    "terrain": null,
+    "prize": 26679.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T20:02:46.947593+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "the-pope",
+        "name": "THE POPE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jerry-lee",
+        "name": "JERRY LEE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lingot-d-or",
+        "name": "LINGOT D'OR",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "matador-sisu",
+        "name": "MATADOR SISU",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mansell",
+        "name": "MANSELL",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "eye-to-eye",
+        "name": "EYE TO EYE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zermatt",
+        "name": "ZERMATT",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "our-own-style",
+        "name": "OUR OWN STYLE",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "THE POPE (the-pope) : aucune cote récente disponible",
+      "JERRY LEE (jerry-lee) : aucune cote récente disponible",
+      "LINGOT D'OR (lingot-d-or) : aucune cote récente disponible",
+      "MATADOR SISU (matador-sisu) : aucune cote récente disponible",
+      "MANSELL (mansell) : aucune cote récente disponible",
+      "EYE TO EYE (eye-to-eye) : aucune cote récente disponible",
+      "ZERMATT (zermatt) : aucune cote récente disponible",
+      "OUR OWN STYLE (our-own-style) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "the-pope",
+      "jerry-lee",
+      "lingot-d-or",
+      "matador-sisu",
+      "mansell",
+      "eye-to-eye",
+      "zermatt",
+      "our-own-style"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "eye-to-eye",
+        "name": "EYE TO EYE",
+        "number": 6,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.402985074626867,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.4013,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mansell",
+        "name": "MANSELL",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.7252055247859,
+          "forme": 6.119402985074626,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.1226,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "our-own-style",
+        "name": "OUR OWN STYLE",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.51160895410963,
+          "forme": 5.626865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7851,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "the-pope",
+        "name": "THE POPE",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.842971767209308,
+          "forme": 5.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7502,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "matador-sisu",
+        "name": "MATADOR SISU",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.684139901258703,
+          "forme": 4.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.463,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zermatt",
+        "name": "ZERMATT",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.61239244658467,
+          "forme": 3.9477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.0948,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jerry-lee",
+        "name": "JERRY LEE",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.610345844654466,
+          "forme": 3.171641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.7487,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lingot-d-or",
+        "name": "LINGOT D'OR",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.391511703643744,
+          "forme": 3.432835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.7432,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "eye-to-eye",
+      "mansell",
+      "our-own-style",
+      "the-pope",
+      "matador-sisu",
+      "zermatt",
+      "jerry-lee",
+      "lingot-d-or"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "the-pope": {
+          "horse_id": "the-pope",
+          "name": "THE POPE",
+          "p_win": 0.1338,
+          "p_top3": 0.40216,
+          "p_top5": 0.6701,
+          "expected_position": 4.2789,
+          "position_distribution": {
+            "1": 0.1338,
+            "2": 0.1352,
+            "3": 0.13316,
+            "4": 0.13698,
+            "5": 0.13096,
+            "6": 0.1272,
+            "7": 0.11226,
+            "8": 0.09044
+          }
+        },
+        "jerry-lee": {
+          "horse_id": "jerry-lee",
+          "name": "JERRY LEE",
+          "p_win": 0.07958,
+          "p_top3": 0.26092,
+          "p_top5": 0.47912,
+          "expected_position": 5.2639,
+          "position_distribution": {
+            "1": 0.07958,
+            "2": 0.08784,
+            "3": 0.0935,
+            "4": 0.10146,
+            "5": 0.11674,
+            "6": 0.133,
+            "7": 0.16246,
+            "8": 0.22542
+          }
+        },
+        "lingot-d-or": {
+          "horse_id": "lingot-d-or",
+          "name": "LINGOT D'OR",
+          "p_win": 0.08152,
+          "p_top3": 0.26176,
+          "p_top5": 0.47972,
+          "expected_position": 5.2531,
+          "position_distribution": {
+            "1": 0.08152,
+            "2": 0.08686,
+            "3": 0.09338,
+            "4": 0.10306,
+            "5": 0.1149,
+            "6": 0.13322,
+            "7": 0.16478,
+            "8": 0.22228
+          }
+        },
+        "matador-sisu": {
+          "horse_id": "matador-sisu",
+          "name": "MATADOR SISU",
+          "p_win": 0.12044,
+          "p_top3": 0.36506,
+          "p_top5": 0.6201,
+          "expected_position": 4.5274,
+          "position_distribution": {
+            "1": 0.12044,
+            "2": 0.11934,
+            "3": 0.12528,
+            "4": 0.12644,
+            "5": 0.1286,
+            "6": 0.1306,
+            "7": 0.13428,
+            "8": 0.11502
+          }
+        },
+        "mansell": {
+          "horse_id": "mansell",
+          "name": "MANSELL",
+          "p_win": 0.16008,
+          "p_top3": 0.47098,
+          "p_top5": 0.73984,
+          "expected_position": 3.9043,
+          "position_distribution": {
+            "1": 0.16008,
+            "2": 0.15928,
+            "3": 0.15162,
+            "4": 0.1385,
+            "5": 0.13036,
+            "6": 0.11444,
+            "7": 0.08742,
+            "8": 0.0583
+          }
+        },
+        "eye-to-eye": {
+          "horse_id": "eye-to-eye",
+          "name": "EYE TO EYE",
+          "p_win": 0.18818,
+          "p_top3": 0.52286,
+          "p_top5": 0.78416,
+          "expected_position": 3.6344,
+          "position_distribution": {
+            "1": 0.18818,
+            "2": 0.17356,
+            "3": 0.16112,
+            "4": 0.14086,
+            "5": 0.12044,
+            "6": 0.10152,
+            "7": 0.07358,
+            "8": 0.04074
+          }
+        },
+        "zermatt": {
+          "horse_id": "zermatt",
+          "name": "ZERMATT",
+          "p_win": 0.09548,
+          "p_top3": 0.30492,
+          "p_top5": 0.54686,
+          "expected_position": 4.9155,
+          "position_distribution": {
+            "1": 0.09548,
+            "2": 0.10198,
+            "3": 0.10746,
+            "4": 0.11642,
+            "5": 0.12552,
+            "6": 0.13616,
+            "7": 0.15242,
+            "8": 0.16456
+          }
+        },
+        "our-own-style": {
+          "horse_id": "our-own-style",
+          "name": "OUR OWN STYLE",
+          "p_win": 0.14092,
+          "p_top3": 0.41134,
+          "p_top5": 0.6801,
+          "expected_position": 4.2224,
+          "position_distribution": {
+            "1": 0.14092,
+            "2": 0.13594,
+            "3": 0.13448,
+            "4": 0.13628,
+            "5": 0.13248,
+            "6": 0.12386,
+            "7": 0.1128,
+            "8": 0.08324
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "eye-to-eye",
+          "mansell",
+          "our-own-style"
+        ],
+        "23": [
+          "eye-to-eye",
+          "mansell",
+          "our-own-style"
+        ],
+        "37": [
+          "eye-to-eye",
+          "mansell",
+          "our-own-style"
+        ],
+        "51": [
+          "eye-to-eye",
+          "mansell",
+          "our-own-style"
+        ],
+        "73": [
+          "eye-to-eye",
+          "mansell",
+          "our-own-style"
+        ]
+      },
+      "reference_top": [
+        "eye-to-eye",
+        "mansell",
+        "our-own-style"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "eye-to-eye": 10.0,
+        "mansell": 5.0,
+        "our-own-style": 0.0
+      },
+      "order": [
+        "eye-to-eye",
+        "mansell",
+        "our-own-style"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "eye-to-eye": 7.0,
+        "mansell": 6.0,
+        "our-own-style": 5.0,
+        "the-pope": 4.0,
+        "matador-sisu": 3.0,
+        "zermatt": 2.0,
+        "jerry-lee": 1.0,
+        "lingot-d-or": 0.0
+      },
+      "order": [
+        "eye-to-eye",
+        "mansell",
+        "our-own-style",
+        "the-pope",
+        "matador-sisu",
+        "zermatt",
+        "jerry-lee",
+        "lingot-d-or"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "eye-to-eye",
+        "mansell",
+        "our-own-style",
+        "the-pope",
+        "matador-sisu",
+        "zermatt",
+        "jerry-lee",
+        "lingot-d-or"
+      ],
+      "copeland": {
+        "eye-to-eye": 7.0,
+        "mansell": 5.0,
+        "our-own-style": 3.0,
+        "the-pope": 1.0,
+        "matador-sisu": -1.0,
+        "zermatt": -3.0,
+        "lingot-d-or": -5.5,
+        "jerry-lee": -5.5
+      },
+      "normalized": {
+        "eye-to-eye": 1.0,
+        "mansell": 0.8571,
+        "our-own-style": 0.7143,
+        "the-pope": 0.5714,
+        "matador-sisu": 0.4286,
+        "zermatt": 0.2857,
+        "lingot-d-or": 0.1071,
+        "jerry-lee": 0.1071
+      },
+      "mean_rank": {
+        "eye-to-eye": 0.0,
+        "mansell": 1.0,
+        "our-own-style": 2.0,
+        "the-pope": 3.0,
+        "matador-sisu": 4.0,
+        "zermatt": 5.0,
+        "lingot-d-or": 6.5,
+        "jerry-lee": 6.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "the-pope",
+        "name": "THE POPE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jerry-lee",
+        "name": "JERRY LEE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lingot-d-or",
+        "name": "LINGOT D'OR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "matador-sisu",
+        "name": "MATADOR SISU",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mansell",
+        "name": "MANSELL",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "eye-to-eye",
+        "name": "EYE TO EYE",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zermatt",
+        "name": "ZERMATT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "our-own-style",
+        "name": "OUR OWN STYLE",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "mansell",
+      "eye-to-eye",
+      "our-own-style"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "eye-to-eye",
+          "zermatt",
+          "matador-sisu",
+          "the-pope",
+          "jerry-lee",
+          "mansell",
+          "lingot-d-or",
+          "our-own-style"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-16T20:02:38.173667+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "eye-to-eye",
+      "mansell",
+      "our-own-style",
+      "the-pope",
+      "matador-sisu"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.168,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.3935,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · THE POPE : odds",
+      "n°1 · THE POPE : aptitude",
+      "n°1 · THE POPE : shoeing",
+      "n°2 · JERRY LEE : odds",
+      "n°2 · JERRY LEE : aptitude",
+      "n°2 · JERRY LEE : shoeing",
+      "n°3 · LINGOT D'OR : odds",
+      "n°3 · LINGOT D'OR : aptitude",
+      "n°3 · LINGOT D'OR : shoeing",
+      "n°4 · MATADOR SISU : odds",
+      "n°4 · MATADOR SISU : aptitude",
+      "n°4 · MATADOR SISU : shoeing",
+      "n°5 · MANSELL : odds",
+      "n°5 · MANSELL : aptitude",
+      "n°5 · MANSELL : shoeing",
+      "n°6 · EYE TO EYE : odds",
+      "n°6 · EYE TO EYE : aptitude",
+      "n°6 · EYE TO EYE : shoeing",
+      "n°7 · ZERMATT : odds",
+      "n°7 · ZERMATT : aptitude",
+      "n°7 · ZERMATT : shoeing",
+      "n°8 · OUR OWN STYLE : odds",
+      "n°8 · OUR OWN STYLE : aptitude",
+      "n°8 · OUR OWN STYLE : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.28 (saturé à 2.0) → 1.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (24 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-16T18:51:00+00:00",
+    "betting_close": "2026-12-16T18:41:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T20:02:46.977213+00:00",
+    "minutes_late": 81.78,
+    "minutes_to_close": -81.78,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T18:51:00+00:00",
+      "start_paris": "2026-12-16T19:51:00+01:00",
+      "close_lonab": "2026-12-16T18:41:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "EYE TO EYE",
+      "horse_id": "eye-to-eye"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "MANSELL",
+      "horse_id": "mansell"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "OUR OWN STYLE",
+      "horse_id": "our-own-style"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "THE POPE",
+      "horse_id": "the-pope"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "MATADOR SISU",
+      "horse_id": "matador-sisu"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "ZERMATT",
+      "horse_id": "zermatt"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "JERRY LEE",
+      "horse_id": "jerry-lee"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "LINGOT D'OR",
+      "horse_id": "lingot-d-or"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "EYE TO EYE",
+      "score": 8.4013
+    },
+    {
+      "numero": 5,
+      "cheval": "MANSELL",
+      "score": 8.1226
+    },
+    {
+      "numero": 8,
+      "cheval": "OUR OWN STYLE",
+      "score": 7.7851
+    },
+    {
+      "numero": 1,
+      "cheval": "THE POPE",
+      "score": 7.7502
+    },
+    {
+      "numero": 4,
+      "cheval": "MATADOR SISU",
+      "score": 7.463
+    },
+    {
+      "numero": 7,
+      "cheval": "ZERMATT",
+      "score": 7.0948
+    },
+    {
+      "numero": 2,
+      "cheval": "JERRY LEE",
+      "score": 6.7487
+    },
+    {
+      "numero": 3,
+      "cheval": "LINGOT D'OR",
+      "score": 6.7432
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R6C5",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T20:02:46.978830+00:00"
+}
