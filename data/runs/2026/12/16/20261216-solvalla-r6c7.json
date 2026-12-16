@@ -1,0 +1,1311 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-solvalla-r6c7",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T19:41:00+00:00",
+    "race_number": 7,
+    "name": "PRIX DE MONPAZIER                       SUEDE",
+    "distance_m": 1640,
+    "terrain": null,
+    "prize": 12870.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T20:09:34.385162+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "pearl-di-quattro",
+        "name": "PEARL DI QUATTRO",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "true-identity",
+        "name": "TRUE IDENTITY",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "midas-mana",
+        "name": "MIDAS MANA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mellby-minerva",
+        "name": "MELLBY MINERVA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "drag-racing",
+        "name": "DRAG RACING",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "unique-princess",
+        "name": "UNIQUE PRINCESS",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tangerina",
+        "name": "TANGERINA",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nephtys-boko",
+        "name": "NEPHTYS BOKO",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "princessofthedawn",
+        "name": "PRINCESSOFTHEDAWN",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "PEARL DI QUATTRO (pearl-di-quattro) : aucune cote récente disponible",
+      "TRUE IDENTITY (true-identity) : aucune cote récente disponible",
+      "MIDAS MANA (midas-mana) : aucune cote récente disponible",
+      "MELLBY MINERVA (mellby-minerva) : aucune cote récente disponible",
+      "DRAG RACING (drag-racing) : aucune cote récente disponible",
+      "UNIQUE PRINCESS (unique-princess) : aucune cote récente disponible",
+      "TANGERINA (tangerina) : aucune cote récente disponible",
+      "NEPHTYS BOKO (nephtys-boko) : aucune cote récente disponible",
+      "PRINCESSOFTHEDAWN (princessofthedawn) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "pearl-di-quattro",
+      "true-identity",
+      "midas-mana",
+      "mellby-minerva",
+      "drag-racing",
+      "unique-princess",
+      "tangerina",
+      "nephtys-boko",
+      "princessofthedawn"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nephtys-boko",
+        "name": "NEPHTYS BOKO",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.843283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7081,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "true-identity",
+        "name": "TRUE IDENTITY",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.218074020250294,
+          "forme": 4.865671641791045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.2837,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "princessofthedawn",
+        "name": "PRINCESSOFTHEDAWN",
+        "number": 9,
+        "dimensions": {
+          "historique": 9.737513373327799,
+          "forme": 4.074626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.2207,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "unique-princess",
+        "name": "UNIQUE PRINCESS",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.525861033071205,
+          "forme": 4.119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.123,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "drag-racing",
+        "name": "DRAG RACING",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.35258009126268,
+          "forme": 4.097014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.0168,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pearl-di-quattro",
+        "name": "PEARL DI QUATTRO",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.148248643263837,
+          "forme": 3.41044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.5981,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tangerina",
+        "name": "TANGERINA",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.83769772057202,
+          "forme": 2.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.5267,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mellby-minerva",
+        "name": "MELLBY MINERVA",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.334332725369077,
+          "forme": 3.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.5257,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "midas-mana",
+        "name": "MIDAS MANA",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.247557572953307,
+          "forme": 2.4552238805970155,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2287,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nephtys-boko",
+      "true-identity",
+      "princessofthedawn",
+      "unique-princess",
+      "drag-racing",
+      "pearl-di-quattro",
+      "tangerina",
+      "mellby-minerva",
+      "midas-mana"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "pearl-di-quattro": {
+          "horse_id": "pearl-di-quattro",
+          "name": "PEARL DI QUATTRO",
+          "p_win": 0.0931,
+          "p_top3": 0.28642,
+          "p_top5": 0.49682,
+          "expected_position": 5.3477,
+          "position_distribution": {
+            "1": 0.0931,
+            "2": 0.09364,
+            "3": 0.09968,
+            "4": 0.10306,
+            "5": 0.10734,
+            "6": 0.11368,
+            "7": 0.1209,
+            "8": 0.12648,
+            "9": 0.14212
+          }
+        },
+        "true-identity": {
+          "horse_id": "true-identity",
+          "name": "TRUE IDENTITY",
+          "p_win": 0.13148,
+          "p_top3": 0.38382,
+          "p_top5": 0.6232,
+          "expected_position": 4.5888,
+          "position_distribution": {
+            "1": 0.13148,
+            "2": 0.12938,
+            "3": 0.12296,
+            "4": 0.12132,
+            "5": 0.11806,
+            "6": 0.1137,
+            "7": 0.10194,
+            "8": 0.09212,
+            "9": 0.06904
+          }
+        },
+        "midas-mana": {
+          "horse_id": "midas-mana",
+          "name": "MIDAS MANA",
+          "p_win": 0.07698,
+          "p_top3": 0.23962,
+          "p_top5": 0.4273,
+          "expected_position": 5.7784,
+          "position_distribution": {
+            "1": 0.07698,
+            "2": 0.08026,
+            "3": 0.08238,
+            "4": 0.08964,
+            "5": 0.09804,
+            "6": 0.10788,
+            "7": 0.11962,
+            "8": 0.1464,
+            "9": 0.1988
+          }
+        },
+        "mellby-minerva": {
+          "horse_id": "mellby-minerva",
+          "name": "MELLBY MINERVA",
+          "p_win": 0.0883,
+          "p_top3": 0.27554,
+          "p_top5": 0.48288,
+          "expected_position": 5.4375,
+          "position_distribution": {
+            "1": 0.0883,
+            "2": 0.09048,
+            "3": 0.09676,
+            "4": 0.10214,
+            "5": 0.1052,
+            "6": 0.1127,
+            "7": 0.12034,
+            "8": 0.13186,
+            "9": 0.15222
+          }
+        },
+        "drag-racing": {
+          "horse_id": "drag-racing",
+          "name": "DRAG RACING",
+          "p_win": 0.1116,
+          "p_top3": 0.34468,
+          "p_top5": 0.57738,
+          "expected_position": 4.8788,
+          "position_distribution": {
+            "1": 0.1116,
+            "2": 0.11418,
+            "3": 0.1189,
+            "4": 0.11796,
+            "5": 0.11474,
+            "6": 0.11174,
+            "7": 0.11232,
+            "8": 0.10716,
+            "9": 0.0914
+          }
+        },
+        "unique-princess": {
+          "horse_id": "unique-princess",
+          "name": "UNIQUE PRINCESS",
+          "p_win": 0.1207,
+          "p_top3": 0.36096,
+          "p_top5": 0.5952,
+          "expected_position": 4.7567,
+          "position_distribution": {
+            "1": 0.1207,
+            "2": 0.12114,
+            "3": 0.11912,
+            "4": 0.11726,
+            "5": 0.11698,
+            "6": 0.11426,
+            "7": 0.10824,
+            "8": 0.10156,
+            "9": 0.08074
+          }
+        },
+        "tangerina": {
+          "horse_id": "tangerina",
+          "name": "TANGERINA",
+          "p_win": 0.08982,
+          "p_top3": 0.28102,
+          "p_top5": 0.48088,
+          "expected_position": 5.432,
+          "position_distribution": {
+            "1": 0.08982,
+            "2": 0.09442,
+            "3": 0.09678,
+            "4": 0.09666,
+            "5": 0.1032,
+            "6": 0.11022,
+            "7": 0.12392,
+            "8": 0.13324,
+            "9": 0.15174
+          }
+        },
+        "nephtys-boko": {
+          "horse_id": "nephtys-boko",
+          "name": "NEPHTYS BOKO",
+          "p_win": 0.16226,
+          "p_top3": 0.45354,
+          "p_top5": 0.7034,
+          "expected_position": 4.1219,
+          "position_distribution": {
+            "1": 0.16226,
+            "2": 0.15108,
+            "3": 0.1402,
+            "4": 0.1306,
+            "5": 0.11926,
+            "6": 0.10368,
+            "7": 0.0872,
+            "8": 0.06574,
+            "9": 0.03998
+          }
+        },
+        "princessofthedawn": {
+          "horse_id": "princessofthedawn",
+          "name": "PRINCESSOFTHEDAWN",
+          "p_win": 0.12576,
+          "p_top3": 0.3744,
+          "p_top5": 0.61294,
+          "expected_position": 4.6582,
+          "position_distribution": {
+            "1": 0.12576,
+            "2": 0.12542,
+            "3": 0.12322,
+            "4": 0.12136,
+            "5": 0.11718,
+            "6": 0.11214,
+            "7": 0.10552,
+            "8": 0.09544,
+            "9": 0.07396
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nephtys-boko",
+          "true-identity",
+          "princessofthedawn"
+        ],
+        "23": [
+          "nephtys-boko",
+          "true-identity",
+          "princessofthedawn"
+        ],
+        "37": [
+          "nephtys-boko",
+          "true-identity",
+          "princessofthedawn"
+        ],
+        "51": [
+          "nephtys-boko",
+          "true-identity",
+          "princessofthedawn"
+        ],
+        "73": [
+          "nephtys-boko",
+          "true-identity",
+          "princessofthedawn"
+        ]
+      },
+      "reference_top": [
+        "nephtys-boko",
+        "princessofthedawn",
+        "true-identity"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nephtys-boko": 10.0,
+        "true-identity": 5.0,
+        "princessofthedawn": 0.0
+      },
+      "order": [
+        "nephtys-boko",
+        "true-identity",
+        "princessofthedawn"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nephtys-boko": 8.0,
+        "true-identity": 7.0,
+        "princessofthedawn": 6.0,
+        "unique-princess": 5.0,
+        "drag-racing": 4.0,
+        "pearl-di-quattro": 3.0,
+        "tangerina": 2.0,
+        "mellby-minerva": 1.0,
+        "midas-mana": 0.0
+      },
+      "order": [
+        "nephtys-boko",
+        "true-identity",
+        "princessofthedawn",
+        "unique-princess",
+        "drag-racing",
+        "pearl-di-quattro",
+        "tangerina",
+        "mellby-minerva",
+        "midas-mana"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nephtys-boko",
+        "true-identity",
+        "princessofthedawn",
+        "unique-princess",
+        "drag-racing",
+        "pearl-di-quattro",
+        "tangerina",
+        "mellby-minerva",
+        "midas-mana"
+      ],
+      "copeland": {
+        "nephtys-boko": 8.0,
+        "true-identity": 6.0,
+        "princessofthedawn": 4.0,
+        "unique-princess": 2.0,
+        "drag-racing": 0.0,
+        "pearl-di-quattro": -2.0,
+        "tangerina": -4.0,
+        "mellby-minerva": -6.0,
+        "midas-mana": -8.0
+      },
+      "normalized": {
+        "nephtys-boko": 1.0,
+        "true-identity": 0.875,
+        "princessofthedawn": 0.75,
+        "unique-princess": 0.625,
+        "drag-racing": 0.5,
+        "pearl-di-quattro": 0.375,
+        "tangerina": 0.25,
+        "mellby-minerva": 0.125,
+        "midas-mana": 0.0
+      },
+      "mean_rank": {
+        "nephtys-boko": 0.0,
+        "true-identity": 1.0,
+        "princessofthedawn": 2.0,
+        "unique-princess": 3.0,
+        "drag-racing": 4.0,
+        "pearl-di-quattro": 5.0,
+        "tangerina": 6.0,
+        "mellby-minerva": 7.0,
+        "midas-mana": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "pearl-di-quattro",
+        "name": "PEARL DI QUATTRO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "true-identity",
+        "name": "TRUE IDENTITY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "midas-mana",
+        "name": "MIDAS MANA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mellby-minerva",
+        "name": "MELLBY MINERVA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "drag-racing",
+        "name": "DRAG RACING",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "unique-princess",
+        "name": "UNIQUE PRINCESS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tangerina",
+        "name": "TANGERINA",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nephtys-boko",
+        "name": "NEPHTYS BOKO",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 7 rangs plus haut que le marché (interne 1 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "princessofthedawn",
+        "name": "PRINCESSOFTHEDAWN",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 3 vs marché 9)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nephtys-boko",
+      "princessofthedawn"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "drag-racing",
+          "princessofthedawn",
+          "true-identity",
+          "tangerina",
+          "nephtys-boko",
+          "midas-mana",
+          "pearl-di-quattro",
+          "mellby-minerva",
+          "unique-princess"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:07:09.069238+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nephtys-boko",
+      "true-identity",
+      "princessofthedawn",
+      "unique-princess",
+      "drag-racing"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.387,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.1223,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · PEARL DI QUATTRO : odds",
+      "n°1 · PEARL DI QUATTRO : aptitude",
+      "n°1 · PEARL DI QUATTRO : shoeing",
+      "n°2 · TRUE IDENTITY : odds",
+      "n°2 · TRUE IDENTITY : aptitude",
+      "n°2 · TRUE IDENTITY : shoeing",
+      "n°3 · MIDAS MANA : odds",
+      "n°3 · MIDAS MANA : aptitude",
+      "n°3 · MIDAS MANA : shoeing",
+      "n°4 · MELLBY MINERVA : odds",
+      "n°4 · MELLBY MINERVA : aptitude",
+      "n°4 · MELLBY MINERVA : shoeing",
+      "n°5 · DRAG RACING : odds",
+      "n°5 · DRAG RACING : aptitude",
+      "n°5 · DRAG RACING : shoeing",
+      "n°6 · UNIQUE PRINCESS : odds",
+      "n°6 · UNIQUE PRINCESS : aptitude",
+      "n°6 · UNIQUE PRINCESS : shoeing",
+      "n°7 · TANGERINA : odds",
+      "n°7 · TANGERINA : aptitude",
+      "n°7 · TANGERINA : shoeing",
+      "n°8 · NEPHTYS BOKO : odds",
+      "n°8 · NEPHTYS BOKO : aptitude",
+      "n°8 · NEPHTYS BOKO : shoeing",
+      "n°9 · PRINCESSOFTHEDAWN : odds",
+      "n°9 · PRINCESSOFTHEDAWN : aptitude",
+      "n°9 · PRINCESSOFTHEDAWN : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.42 (saturé à 2.0) → 2.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (27 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-16T19:41:00+00:00",
+    "betting_close": "2026-12-16T19:31:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T20:09:34.420049+00:00",
+    "minutes_late": 38.57,
+    "minutes_to_close": -38.57,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T19:41:00+00:00",
+      "start_paris": "2026-12-16T20:41:00+01:00",
+      "close_lonab": "2026-12-16T19:31:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "NEPHTYS BOKO",
+      "horse_id": "nephtys-boko"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "TRUE IDENTITY",
+      "horse_id": "true-identity"
+    },
+    {
+      "rang": 3,
+      "numero": 9,
+      "cheval": "PRINCESSOFTHEDAWN",
+      "horse_id": "princessofthedawn"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "UNIQUE PRINCESS",
+      "horse_id": "unique-princess"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "DRAG RACING",
+      "horse_id": "drag-racing"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "PEARL DI QUATTRO",
+      "horse_id": "pearl-di-quattro"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "TANGERINA",
+      "horse_id": "tangerina"
+    },
+    {
+      "rang": 8,
+      "numero": 4,
+      "cheval": "MELLBY MINERVA",
+      "horse_id": "mellby-minerva"
+    },
+    {
+      "rang": 9,
+      "numero": 3,
+      "cheval": "MIDAS MANA",
+      "horse_id": "midas-mana"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "NEPHTYS BOKO",
+      "score": 7.7081
+    },
+    {
+      "numero": 2,
+      "cheval": "TRUE IDENTITY",
+      "score": 7.2837
+    },
+    {
+      "numero": 9,
+      "cheval": "PRINCESSOFTHEDAWN",
+      "score": 7.2207
+    },
+    {
+      "numero": 6,
+      "cheval": "UNIQUE PRINCESS",
+      "score": 7.123
+    },
+    {
+      "numero": 5,
+      "cheval": "DRAG RACING",
+      "score": 7.0168
+    },
+    {
+      "numero": 1,
+      "cheval": "PEARL DI QUATTRO",
+      "score": 6.5981
+    },
+    {
+      "numero": 7,
+      "cheval": "TANGERINA",
+      "score": 6.5267
+    },
+    {
+      "numero": 4,
+      "cheval": "MELLBY MINERVA",
+      "score": 6.5257
+    },
+    {
+      "numero": 3,
+      "cheval": "MIDAS MANA",
+      "score": 6.2287
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R6C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T20:09:34.421732+00:00"
+}
