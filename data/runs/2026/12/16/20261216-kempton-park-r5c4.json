@@ -1,0 +1,1311 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-kempton-park-r5c4",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "KEMPTON PARK",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T17:45:00+00:00",
+    "race_number": 4,
+    "name": "HANDICAP (CLASS 4)",
+    "distance_m": 2200,
+    "terrain": null,
+    "prize": 14457.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T20:00:46.732234+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "god-of-fire",
+        "name": "GOD OF FIRE",
+        "number": 1,
+        "odds_pdf": 12.0,
+        "odds_latest": 23.0,
+        "delta": 0.9166666666666666,
+        "implied_shift": 0.03985507246376811,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "dambuster",
+        "name": "DAMBUSTER",
+        "number": 2,
+        "odds_pdf": 11.0,
+        "odds_latest": 19.0,
+        "delta": 0.7272727272727273,
+        "implied_shift": 0.038277511961722493,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "forest-gate",
+        "name": "FOREST GATE",
+        "number": 3,
+        "odds_pdf": 12.0,
+        "odds_latest": 8.7,
+        "delta": -0.2750000000000001,
+        "implied_shift": -0.03160919540229887,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "dust-cover",
+        "name": "DUST COVER",
+        "number": 4,
+        "odds_pdf": 4.9,
+        "odds_latest": 3.3,
+        "delta": -0.32653061224489804,
+        "implied_shift": -0.09894867037724184,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kokoluna",
+        "name": "KOKOLUNA",
+        "number": 5,
+        "odds_pdf": 4.8,
+        "odds_latest": 9.1,
+        "delta": 0.8958333333333334,
+        "implied_shift": 0.09844322344322345,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "arbaawy",
+        "name": "ARBAAWY",
+        "number": 6,
+        "odds_pdf": 5.2,
+        "odds_latest": 3.2,
+        "delta": -0.3846153846153846,
+        "implied_shift": -0.12019230769230771,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "champion-lawman",
+        "name": "CHAMPION LAWMAN",
+        "number": 7,
+        "odds_pdf": 3.1,
+        "odds_latest": 4.1,
+        "delta": 0.32258064516129015,
+        "implied_shift": 0.07867820613690005,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "god-of-fire",
+      "dambuster",
+      "forest-gate",
+      "dust-cover",
+      "kokoluna",
+      "arbaawy",
+      "champion-lawman"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "kokoluna",
+        "name": "KOKOLUNA",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.697659883464599,
+          "forme": 6.4179104477611935,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2546,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dust-cover",
+        "name": "DUST COVER",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.87674027842992,
+          "forme": 5.940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5847,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "champion-lawman",
+        "name": "CHAMPION LAWMAN",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.259991780066434,
+          "forme": 6.474576271186441,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4744,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dambuster",
+        "name": "DAMBUSTER",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.802420454960284,
+          "forme": 4.73469387755102,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0126,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "god-of-fire",
+        "name": "GOD OF FIRE",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.86091498275441,
+          "forme": 3.8805970149253732,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6696,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "arbaawy",
+        "name": "ARBAAWY",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 6.44776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.637,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "forest-gate",
+        "name": "FOREST GATE",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.639213510207193,
+          "forme": 2.6101694915254234,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8664,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "kokoluna",
+      "dust-cover",
+      "champion-lawman",
+      "dambuster",
+      "god-of-fire",
+      "arbaawy",
+      "forest-gate"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "god-of-fire": {
+          "horse_id": "god-of-fire",
+          "name": "GOD OF FIRE",
+          "p_win": 0.1154,
+          "p_top3": 0.38362,
+          "p_top5": 0.71316,
+          "expected_position": 4.1184,
+          "position_distribution": {
+            "1": 0.1154,
+            "2": 0.12858,
+            "3": 0.13964,
+            "4": 0.156,
+            "5": 0.17354,
+            "6": 0.17266,
+            "7": 0.11418
+          }
+        },
+        "dambuster": {
+          "horse_id": "dambuster",
+          "name": "DAMBUSTER",
+          "p_win": 0.1407,
+          "p_top3": 0.4436,
+          "p_top5": 0.7755,
+          "expected_position": 3.8194,
+          "position_distribution": {
+            "1": 0.1407,
+            "2": 0.14982,
+            "3": 0.15308,
+            "4": 0.16616,
+            "5": 0.16574,
+            "6": 0.14504,
+            "7": 0.07946
+          }
+        },
+        "forest-gate": {
+          "horse_id": "forest-gate",
+          "name": "FOREST GATE",
+          "p_win": 0.04954,
+          "p_top3": 0.17308,
+          "p_top5": 0.37586,
+          "expected_position": 5.4686,
+          "position_distribution": {
+            "1": 0.04954,
+            "2": 0.05548,
+            "3": 0.06806,
+            "4": 0.0848,
+            "5": 0.11798,
+            "6": 0.19412,
+            "7": 0.43002
+          }
+        },
+        "dust-cover": {
+          "horse_id": "dust-cover",
+          "name": "DUST COVER",
+          "p_win": 0.18638,
+          "p_top3": 0.55106,
+          "p_top5": 0.859,
+          "expected_position": 3.3586,
+          "position_distribution": {
+            "1": 0.18638,
+            "2": 0.18372,
+            "3": 0.18096,
+            "4": 0.16636,
+            "5": 0.14158,
+            "6": 0.09842,
+            "7": 0.04258
+          }
+        },
+        "kokoluna": {
+          "horse_id": "kokoluna",
+          "name": "KOKOLUNA",
+          "p_win": 0.25812,
+          "p_top3": 0.67578,
+          "p_top5": 0.9242,
+          "expected_position": 2.8537,
+          "position_distribution": {
+            "1": 0.25812,
+            "2": 0.2285,
+            "3": 0.18916,
+            "4": 0.14502,
+            "5": 0.1034,
+            "6": 0.05654,
+            "7": 0.01926
+          }
+        },
+        "arbaawy": {
+          "horse_id": "arbaawy",
+          "name": "ARBAAWY",
+          "p_win": 0.07158,
+          "p_top3": 0.24448,
+          "p_top5": 0.51104,
+          "expected_position": 4.9263,
+          "position_distribution": {
+            "1": 0.07158,
+            "2": 0.0791,
+            "3": 0.0938,
+            "4": 0.11522,
+            "5": 0.15134,
+            "6": 0.22514,
+            "7": 0.26382
+          }
+        },
+        "champion-lawman": {
+          "horse_id": "champion-lawman",
+          "name": "CHAMPION LAWMAN",
+          "p_win": 0.17828,
+          "p_top3": 0.52838,
+          "p_top5": 0.84124,
+          "expected_position": 3.4549,
+          "position_distribution": {
+            "1": 0.17828,
+            "2": 0.1748,
+            "3": 0.1753,
+            "4": 0.16644,
+            "5": 0.14642,
+            "6": 0.10808,
+            "7": 0.05068
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "kokoluna",
+          "dust-cover",
+          "champion-lawman"
+        ],
+        "23": [
+          "kokoluna",
+          "dust-cover",
+          "champion-lawman"
+        ],
+        "37": [
+          "kokoluna",
+          "dust-cover",
+          "champion-lawman"
+        ],
+        "51": [
+          "kokoluna",
+          "dust-cover",
+          "champion-lawman"
+        ],
+        "73": [
+          "kokoluna",
+          "dust-cover",
+          "champion-lawman"
+        ]
+      },
+      "reference_top": [
+        "champion-lawman",
+        "dust-cover",
+        "kokoluna"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "kokoluna": 10.0,
+        "dust-cover": 5.0,
+        "champion-lawman": 0.0
+      },
+      "order": [
+        "kokoluna",
+        "dust-cover",
+        "champion-lawman"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "kokoluna": 6.0,
+        "dust-cover": 5.0,
+        "champion-lawman": 4.0,
+        "dambuster": 3.0,
+        "god-of-fire": 2.0,
+        "arbaawy": 1.0,
+        "forest-gate": 0.0
+      },
+      "order": [
+        "kokoluna",
+        "dust-cover",
+        "champion-lawman",
+        "dambuster",
+        "god-of-fire",
+        "arbaawy",
+        "forest-gate"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "kokoluna",
+        "dust-cover",
+        "champion-lawman",
+        "dambuster",
+        "god-of-fire",
+        "arbaawy",
+        "forest-gate"
+      ],
+      "copeland": {
+        "kokoluna": 6.0,
+        "dust-cover": 4.0,
+        "champion-lawman": 2.0,
+        "dambuster": 0.0,
+        "god-of-fire": -2.0,
+        "arbaawy": -4.0,
+        "forest-gate": -6.0
+      },
+      "normalized": {
+        "kokoluna": 1.0,
+        "dust-cover": 0.8333,
+        "champion-lawman": 0.6667,
+        "dambuster": 0.5,
+        "god-of-fire": 0.3333,
+        "arbaawy": 0.1667,
+        "forest-gate": 0.0
+      },
+      "mean_rank": {
+        "kokoluna": 0.0,
+        "dust-cover": 1.0,
+        "champion-lawman": 2.0,
+        "dambuster": 3.0,
+        "god-of-fire": 4.0,
+        "arbaawy": 5.0,
+        "forest-gate": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "god-of-fire",
+        "name": "GOD OF FIRE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dambuster",
+        "name": "DAMBUSTER",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "forest-gate",
+        "name": "FOREST GATE",
+        "number": 3,
+        "signals": [
+          "cote fondue de -28% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dust-cover",
+        "name": "DUST COVER",
+        "number": 4,
+        "signals": [
+          "cote fondue de -33% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kokoluna",
+        "name": "KOKOLUNA",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "arbaawy",
+        "name": "ARBAAWY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "champion-lawman",
+        "name": "CHAMPION LAWMAN",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "forest-gate",
+      "dust-cover",
+      "kokoluna"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "arbaawy",
+          "dust-cover",
+          "kokoluna",
+          "god-of-fire",
+          "forest-gate",
+          "dambuster",
+          "champion-lawman"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:00:41.124319+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "god-of-fire": 0.036834,
+      "dambuster": 0.044589,
+      "forest-gate": 0.097378,
+      "dust-cover": 0.256724,
+      "kokoluna": 0.093098,
+      "arbaawy": 0.264746,
+      "champion-lawman": 0.206631
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "kokoluna",
+      "dust-cover",
+      "champion-lawman",
+      "dambuster",
+      "god-of-fire"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.505,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 3.3493,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · GOD OF FIRE : aptitude",
+      "n°2 · DAMBUSTER : aptitude",
+      "n°3 · FOREST GATE : aptitude",
+      "n°4 · DUST COVER : aptitude",
+      "n°5 · KOKOLUNA : aptitude",
+      "n°6 · ARBAAWY : aptitude",
+      "n°7 · CHAMPION LAWMAN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.67 (saturé à 2.0) → 3.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-16T17:45:00+00:00",
+    "betting_close": "2026-12-16T17:35:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T20:00:46.760229+00:00",
+    "minutes_late": 145.78,
+    "minutes_to_close": -145.78,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T17:45:00+00:00",
+      "start_paris": "2026-12-16T18:45:00+01:00",
+      "close_lonab": "2026-12-16T17:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "arbaawy",
+          "number": 6,
+          "name": "ARBAAWY",
+          "odds": 3.2,
+          "p_win": 0.27364580308246383,
+          "p_top3": 0.6209,
+          "p_top5": 0.8846,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "dust-cover",
+          "number": 4,
+          "name": "DUST COVER",
+          "odds": 3.3,
+          "p_win": 0.2646660575616037,
+          "p_top3": 0.6168,
+          "p_top5": 0.8794,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "arbaawy",
+          "number": 6,
+          "name": "ARBAAWY",
+          "odds": 3.2,
+          "p_win": 0.27364580308246383,
+          "p_top3": 0.6209,
+          "p_top5": 0.8846,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "dust-cover",
+          "number": 4,
+          "name": "DUST COVER",
+          "odds": 3.3,
+          "p_win": 0.2646660575616037,
+          "p_top3": 0.6168,
+          "p_top5": 0.8794,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "arbaawy",
+        "number": 6,
+        "name": "ARBAAWY",
+        "odds": 3.2,
+        "p_win": 0.27364580308246383,
+        "p_top3": 0.6209,
+        "p_top5": 0.8846,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "dust-cover",
+        "number": 4,
+        "name": "DUST COVER",
+        "odds": 3.3,
+        "p_win": 0.2646660575616037,
+        "p_top3": 0.6168,
+        "p_top5": 0.8794,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "champion-lawman",
+        "number": 7,
+        "name": "CHAMPION LAWMAN",
+        "odds": 4.1,
+        "p_win": 0.2091613216491005,
+        "p_top3": 0.55465,
+        "p_top5": 0.8487,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "forest-gate",
+        "number": 3,
+        "name": "FOREST GATE",
+        "odds": 8.7,
+        "p_win": 0.09251287712697694,
+        "p_top3": 0.37855,
+        "p_top5": 0.70115,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "kokoluna",
+        "number": 5,
+        "name": "KOKOLUNA",
+        "odds": 9.1,
+        "p_win": 0.08811185238024083,
+        "p_top3": 0.3606,
+        "p_top5": 0.6839,
+        "system_rank": 1
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "arbaawy",
+            "number": 6,
+            "name": "ARBAAWY",
+            "odds": 3.2,
+            "p_win": 0.27364580308246383,
+            "p_top3": 0.6209,
+            "p_top5": 0.8846,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "dust-cover",
+            "number": 4,
+            "name": "DUST COVER",
+            "odds": 3.3,
+            "p_win": 0.2646660575616037,
+            "p_top3": 0.6168,
+            "p_top5": 0.8794,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "arbaawy",
+            "number": 6,
+            "name": "ARBAAWY",
+            "odds": 3.2,
+            "p_win": 0.27364580308246383,
+            "p_top3": 0.6209,
+            "p_top5": 0.8846,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "dust-cover",
+            "number": 4,
+            "name": "DUST COVER",
+            "odds": 3.3,
+            "p_win": 0.2646660575616037,
+            "p_top3": 0.6168,
+            "p_top5": 0.8794,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "KOKOLUNA",
+      "horse_id": "kokoluna"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "DUST COVER",
+      "horse_id": "dust-cover"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "CHAMPION LAWMAN",
+      "horse_id": "champion-lawman"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "DAMBUSTER",
+      "horse_id": "dambuster"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "GOD OF FIRE",
+      "horse_id": "god-of-fire"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "ARBAAWY",
+      "horse_id": "arbaawy"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "FOREST GATE",
+      "horse_id": "forest-gate"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "KOKOLUNA",
+      "score": 8.2546
+    },
+    {
+      "numero": 4,
+      "cheval": "DUST COVER",
+      "score": 7.5847
+    },
+    {
+      "numero": 7,
+      "cheval": "CHAMPION LAWMAN",
+      "score": 7.4744
+    },
+    {
+      "numero": 2,
+      "cheval": "DAMBUSTER",
+      "score": 7.0126
+    },
+    {
+      "numero": 1,
+      "cheval": "GOD OF FIRE",
+      "score": 6.6696
+    },
+    {
+      "numero": 6,
+      "cheval": "ARBAAWY",
+      "score": 5.637
+    },
+    {
+      "numero": 3,
+      "cheval": "FOREST GATE",
+      "score": 4.8664
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 4.8166,
+      "entropie_norm": 0.8771,
+      "p_favori": 0.2736,
+      "ratio_1_2": 1.0339
+    },
+    "p_gagnant_dans_selection": 0.9285,
+    "nb_attendu_dans_top5": 3.998,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.808,
+      "5": 0.1898
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-16T17:47:00+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "ARBAAWY",
+        "cote": 3.2,
+        "p_gagne": 0.2736,
+        "p_top3": 0.6209,
+        "p_top5": 0.8846,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 4,
+        "cheval": "DUST COVER",
+        "cote": 3.3,
+        "p_gagne": 0.2647,
+        "p_top3": 0.6168,
+        "p_top5": 0.8794,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "CHAMPION LAWMAN",
+        "cote": 4.1,
+        "p_gagne": 0.2092,
+        "p_top3": 0.5546,
+        "p_top5": 0.8487,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "FOREST GATE",
+        "cote": 8.7,
+        "p_gagne": 0.0925,
+        "p_top3": 0.3785,
+        "p_top5": 0.7012,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 5,
+        "cheval": "KOKOLUNA",
+        "cote": 9.1,
+        "p_gagne": 0.0881,
+        "p_top3": 0.3606,
+        "p_top5": 0.6839,
+        "rang_systeme": 1
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R5C4",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T20:00:46.771069+00:00"
+}
