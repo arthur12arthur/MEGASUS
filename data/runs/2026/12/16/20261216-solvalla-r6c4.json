@@ -1,0 +1,1122 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-solvalla-r6c4",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SOLVALLA",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T18:27:00+00:00",
+    "race_number": 4,
+    "name": "PRIX DE DINAN                           SUEDE",
+    "distance_m": 1640,
+    "terrain": null,
+    "prize": 12870.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T20:01:52.489938+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "time-to-run",
+        "name": "TIME TO RUN",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "eolo-wise-l.",
+        "name": "EOLO WISE L.",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "icon-mearas",
+        "name": "ICON MEARAS",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "django-silver",
+        "name": "DJANGO SILVER",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "eyesight",
+        "name": "EYESIGHT",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "flying-fortress",
+        "name": "FLYING FORTRESS",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "m.h.harderthancash",
+        "name": "M.H.HARDERTHANCASH",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "youcan-taffordme",
+        "name": "YOUCAN'TAFFORDME",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "steady-roc",
+        "name": "STEADY ROC",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "eolo-wise-l.",
+      "steady-roc"
+    ],
+    "warnings": [
+      "TIME TO RUN (time-to-run) : aucune cote récente disponible",
+      "EOLO WISE L. (eolo-wise-l.) : aucune cote récente disponible",
+      "ICON MEARAS (icon-mearas) : aucune cote récente disponible",
+      "DJANGO SILVER (django-silver) : aucune cote récente disponible",
+      "EYESIGHT (eyesight) : aucune cote récente disponible",
+      "FLYING FORTRESS (flying-fortress) : aucune cote récente disponible",
+      "M.H.HARDERTHANCASH (m.h.harderthancash) : aucune cote récente disponible",
+      "YOUCAN'TAFFORDME (youcan-taffordme) : aucune cote récente disponible",
+      "STEADY ROC (steady-roc) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "time-to-run",
+      "icon-mearas",
+      "django-silver",
+      "eyesight",
+      "flying-fortress",
+      "m.h.harderthancash",
+      "youcan-taffordme"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "m.h.harderthancash",
+        "name": "M.H.HARDERTHANCASH",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.61179648929556,
+          "forme": 7.91044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.8556,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "eyesight",
+        "name": "EYESIGHT",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.835633238912742,
+          "forme": 6.753731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.4659,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "youcan-taffordme",
+        "name": "YOUCAN'TAFFORDME",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.814958537449254,
+          "forme": 5.91044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.0796,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "time-to-run",
+        "name": "TIME TO RUN",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.98140689866925,
+          "forme": 5.626865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.0461,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "django-silver",
+        "name": "DJANGO SILVER",
+        "number": 4,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.567164179104478,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5854,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "flying-fortress",
+        "name": "FLYING FORTRESS",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.171908090226141,
+          "forme": 5.35820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.4769,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "icon-mearas",
+        "name": "ICON MEARAS",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.9024696028472,
+          "forme": 2.6865671641791042,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6954,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "m.h.harderthancash",
+      "eyesight",
+      "youcan-taffordme",
+      "time-to-run",
+      "django-silver",
+      "flying-fortress",
+      "icon-mearas"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "time-to-run": {
+          "horse_id": "time-to-run",
+          "name": "TIME TO RUN",
+          "p_win": 0.14494,
+          "p_top3": 0.44454,
+          "p_top5": 0.74922,
+          "expected_position": 3.8781,
+          "position_distribution": {
+            "1": 0.14494,
+            "2": 0.15018,
+            "3": 0.14942,
+            "4": 0.1531,
+            "5": 0.15158,
+            "6": 0.14118,
+            "7": 0.1096
+          }
+        },
+        "icon-mearas": {
+          "horse_id": "icon-mearas",
+          "name": "ICON MEARAS",
+          "p_win": 0.07512,
+          "p_top3": 0.25268,
+          "p_top5": 0.49282,
+          "expected_position": 4.9842,
+          "position_distribution": {
+            "1": 0.07512,
+            "2": 0.08398,
+            "3": 0.09358,
+            "4": 0.1081,
+            "5": 0.13204,
+            "6": 0.18244,
+            "7": 0.32474
+          }
+        },
+        "django-silver": {
+          "horse_id": "django-silver",
+          "name": "DJANGO SILVER",
+          "p_win": 0.1171,
+          "p_top3": 0.37346,
+          "p_top5": 0.66808,
+          "expected_position": 4.2508,
+          "position_distribution": {
+            "1": 0.1171,
+            "2": 0.12388,
+            "3": 0.13248,
+            "4": 0.13994,
+            "5": 0.15468,
+            "6": 0.1681,
+            "7": 0.16382
+          }
+        },
+        "eyesight": {
+          "horse_id": "eyesight",
+          "name": "EYESIGHT",
+          "p_win": 0.1815,
+          "p_top3": 0.52386,
+          "p_top5": 0.82152,
+          "expected_position": 3.5034,
+          "position_distribution": {
+            "1": 0.1815,
+            "2": 0.17528,
+            "3": 0.16708,
+            "4": 0.15838,
+            "5": 0.13928,
+            "6": 0.10918,
+            "7": 0.0693
+          }
+        },
+        "flying-fortress": {
+          "horse_id": "flying-fortress",
+          "name": "FLYING FORTRESS",
+          "p_win": 0.10806,
+          "p_top3": 0.35494,
+          "p_top5": 0.64412,
+          "expected_position": 4.3535,
+          "position_distribution": {
+            "1": 0.10806,
+            "2": 0.11802,
+            "3": 0.12886,
+            "4": 0.14038,
+            "5": 0.1488,
+            "6": 0.17388,
+            "7": 0.182
+          }
+        },
+        "m.h.harderthancash": {
+          "horse_id": "m.h.harderthancash",
+          "name": "M.H.HARDERTHANCASH",
+          "p_win": 0.22228,
+          "p_top3": 0.5957,
+          "p_top5": 0.86804,
+          "expected_position": 3.1915,
+          "position_distribution": {
+            "1": 0.22228,
+            "2": 0.19814,
+            "3": 0.17528,
+            "4": 0.14984,
+            "5": 0.1225,
+            "6": 0.08848,
+            "7": 0.04348
+          }
+        },
+        "youcan-taffordme": {
+          "horse_id": "youcan-taffordme",
+          "name": "YOUCAN'TAFFORDME",
+          "p_win": 0.151,
+          "p_top3": 0.45482,
+          "p_top5": 0.7562,
+          "expected_position": 3.8384,
+          "position_distribution": {
+            "1": 0.151,
+            "2": 0.15052,
+            "3": 0.1533,
+            "4": 0.15026,
+            "5": 0.15112,
+            "6": 0.13674,
+            "7": 0.10706
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "m.h.harderthancash",
+          "eyesight",
+          "youcan-taffordme"
+        ],
+        "23": [
+          "m.h.harderthancash",
+          "eyesight",
+          "youcan-taffordme"
+        ],
+        "37": [
+          "m.h.harderthancash",
+          "eyesight",
+          "youcan-taffordme"
+        ],
+        "51": [
+          "m.h.harderthancash",
+          "eyesight",
+          "youcan-taffordme"
+        ],
+        "73": [
+          "m.h.harderthancash",
+          "eyesight",
+          "youcan-taffordme"
+        ]
+      },
+      "reference_top": [
+        "eyesight",
+        "m.h.harderthancash",
+        "youcan-taffordme"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "m.h.harderthancash": 10.0,
+        "eyesight": 5.0,
+        "youcan-taffordme": 0.0
+      },
+      "order": [
+        "m.h.harderthancash",
+        "eyesight",
+        "youcan-taffordme"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "m.h.harderthancash": 6.0,
+        "eyesight": 5.0,
+        "youcan-taffordme": 4.0,
+        "time-to-run": 3.0,
+        "django-silver": 2.0,
+        "flying-fortress": 1.0,
+        "icon-mearas": 0.0
+      },
+      "order": [
+        "m.h.harderthancash",
+        "eyesight",
+        "youcan-taffordme",
+        "time-to-run",
+        "django-silver",
+        "flying-fortress",
+        "icon-mearas"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "m.h.harderthancash",
+        "eyesight",
+        "youcan-taffordme",
+        "time-to-run",
+        "django-silver",
+        "flying-fortress",
+        "icon-mearas"
+      ],
+      "copeland": {
+        "m.h.harderthancash": 6.0,
+        "eyesight": 4.0,
+        "youcan-taffordme": 2.0,
+        "time-to-run": 0.0,
+        "django-silver": -2.0,
+        "flying-fortress": -4.0,
+        "icon-mearas": -6.0
+      },
+      "normalized": {
+        "m.h.harderthancash": 1.0,
+        "eyesight": 0.8333,
+        "youcan-taffordme": 0.6667,
+        "time-to-run": 0.5,
+        "django-silver": 0.3333,
+        "flying-fortress": 0.1667,
+        "icon-mearas": 0.0
+      },
+      "mean_rank": {
+        "m.h.harderthancash": 0.0,
+        "eyesight": 1.0,
+        "youcan-taffordme": 2.0,
+        "time-to-run": 3.0,
+        "django-silver": 4.0,
+        "flying-fortress": 5.0,
+        "icon-mearas": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "time-to-run",
+        "name": "TIME TO RUN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "icon-mearas",
+        "name": "ICON MEARAS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "django-silver",
+        "name": "DJANGO SILVER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "eyesight",
+        "name": "EYESIGHT",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "flying-fortress",
+        "name": "FLYING FORTRESS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "m.h.harderthancash",
+        "name": "M.H.HARDERTHANCASH",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "youcan-taffordme",
+        "name": "YOUCAN'TAFFORDME",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "m.h.harderthancash",
+      "youcan-taffordme"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "django-silver",
+          "eyesight",
+          "time-to-run",
+          "m.h.harderthancash",
+          "icon-mearas",
+          "youcan-taffordme",
+          "flying-fortress"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T20:01:46.126897+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "m.h.harderthancash",
+      "eyesight",
+      "youcan-taffordme",
+      "time-to-run",
+      "django-silver"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.335,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9487,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · TIME TO RUN : odds",
+      "n°1 · TIME TO RUN : aptitude",
+      "n°1 · TIME TO RUN : shoeing",
+      "n°3 · ICON MEARAS : odds",
+      "n°3 · ICON MEARAS : aptitude",
+      "n°3 · ICON MEARAS : shoeing",
+      "n°4 · DJANGO SILVER : odds",
+      "n°4 · DJANGO SILVER : aptitude",
+      "n°4 · DJANGO SILVER : shoeing",
+      "n°5 · EYESIGHT : odds",
+      "n°5 · EYESIGHT : aptitude",
+      "n°5 · EYESIGHT : shoeing",
+      "n°6 · FLYING FORTRESS : odds",
+      "n°6 · FLYING FORTRESS : aptitude",
+      "n°6 · FLYING FORTRESS : shoeing",
+      "n°7 · M.H.HARDERTHANCASH : odds",
+      "n°7 · M.H.HARDERTHANCASH : aptitude",
+      "n°7 · M.H.HARDERTHANCASH : shoeing",
+      "n°8 · YOUCAN'TAFFORDME : odds",
+      "n°8 · YOUCAN'TAFFORDME : aptitude",
+      "n°8 · YOUCAN'TAFFORDME : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.39 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (21 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-16T18:27:00+00:00",
+    "betting_close": "2026-12-16T18:17:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T20:01:52.517872+00:00",
+    "minutes_late": 104.88,
+    "minutes_to_close": -104.88,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T18:27:00+00:00",
+      "start_paris": "2026-12-16T19:27:00+01:00",
+      "close_lonab": "2026-12-16T18:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "M.H.HARDERTHANCASH",
+      "horse_id": "m.h.harderthancash"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "EYESIGHT",
+      "horse_id": "eyesight"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "YOUCAN'TAFFORDME",
+      "horse_id": "youcan-taffordme"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "TIME TO RUN",
+      "horse_id": "time-to-run"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "DJANGO SILVER",
+      "horse_id": "django-silver"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "FLYING FORTRESS",
+      "horse_id": "flying-fortress"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "ICON MEARAS",
+      "horse_id": "icon-mearas"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "M.H.HARDERTHANCASH",
+      "score": 8.8556
+    },
+    {
+      "numero": 5,
+      "cheval": "EYESIGHT",
+      "score": 8.4659
+    },
+    {
+      "numero": 8,
+      "cheval": "YOUCAN'TAFFORDME",
+      "score": 8.0796
+    },
+    {
+      "numero": 1,
+      "cheval": "TIME TO RUN",
+      "score": 8.0461
+    },
+    {
+      "numero": 4,
+      "cheval": "DJANGO SILVER",
+      "score": 7.5854
+    },
+    {
+      "numero": 6,
+      "cheval": "FLYING FORTRESS",
+      "score": 7.4769
+    },
+    {
+      "numero": 3,
+      "cheval": "ICON MEARAS",
+      "score": 6.6954
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R6C4",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T20:01:52.519527+00:00"
+}
