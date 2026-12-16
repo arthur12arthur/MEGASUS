@@ -1,0 +1,1317 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261215-mons-(ghlin)-r6c5",
+  "date": "2026-12-15",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-15",
+    "start_time": "2026-12-15T20:10:00+00:00",
+    "race_number": 5,
+    "name": "PRIX MOZAMBIQUE                         BELGIQUE",
+    "distance_m": 1750,
+    "terrain": null,
+    "prize": 3500.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/15122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T01:02:53.268603+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "hillsborough",
+        "name": "HILLSBOROUGH",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "origetti",
+        "name": "ORIGETTI",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ettore-ross",
+        "name": "ETTORE ROSS",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oasis",
+        "name": "OASIS",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fireworks-as",
+        "name": "FIREWORKS AS",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "amazing-grace-e.p.",
+        "name": "AMAZING GRACE E.P.",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rhea-dl",
+        "name": "RHEA DL",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hello-charly",
+        "name": "HELLO CHARLY",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "poulin-d-or-sh",
+        "name": "POULIN D'OR SH",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "HILLSBOROUGH (hillsborough) : aucune cote récente disponible",
+      "ORIGETTI (origetti) : aucune cote récente disponible",
+      "ETTORE ROSS (ettore-ross) : aucune cote récente disponible",
+      "OASIS (oasis) : aucune cote récente disponible",
+      "FIREWORKS AS (fireworks-as) : aucune cote récente disponible",
+      "AMAZING GRACE E.P. (amazing-grace-e.p.) : aucune cote récente disponible",
+      "RHEA DL (rhea-dl) : aucune cote récente disponible",
+      "HELLO CHARLY (hello-charly) : aucune cote récente disponible",
+      "POULIN D'OR SH (poulin-d-or-sh) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "hillsborough",
+      "origetti",
+      "ettore-ross",
+      "oasis",
+      "fireworks-as",
+      "amazing-grace-e.p.",
+      "rhea-dl",
+      "hello-charly",
+      "poulin-d-or-sh"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "poulin-d-or-sh",
+        "name": "POULIN D'OR SH",
+        "number": 9,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 9.477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.7678,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "amazing-grace-e.p.",
+        "name": "AMAZING GRACE E.P.",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.977775578575125,
+          "forme": 6.074626865671642,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.243,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rhea-dl",
+        "name": "RHEA DL",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.950146605474265,
+          "forme": 5.880597014925374,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.1415,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "origetti",
+        "name": "ORIGETTI",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.95440878849996,
+          "forme": 5.611940298507463,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.0244,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fireworks-as",
+        "name": "FIREWORKS AS",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.937176343604385,
+          "forme": 5.171641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.8192,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hillsborough",
+        "name": "HILLSBOROUGH",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.845064503777404,
+          "forme": 4.925373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.6585,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ettore-ross",
+        "name": "ETTORE ROSS",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.982019367886169,
+          "forme": 2.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.4411,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oasis",
+        "name": "OASIS",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.6796912832028,
+          "forme": 0.5970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.6429,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hello-charly",
+        "name": "HELLO CHARLY",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.464607828411905,
+          "forme": 3.1194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.4223,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "poulin-d-or-sh",
+      "amazing-grace-e.p.",
+      "rhea-dl",
+      "origetti",
+      "fireworks-as",
+      "hillsborough",
+      "ettore-ross",
+      "oasis",
+      "hello-charly"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "hillsborough": {
+          "horse_id": "hillsborough",
+          "name": "HILLSBOROUGH",
+          "p_win": 0.10134,
+          "p_top3": 0.3323,
+          "p_top5": 0.60132,
+          "expected_position": 4.7156,
+          "position_distribution": {
+            "1": 0.10134,
+            "2": 0.11022,
+            "3": 0.12074,
+            "4": 0.13084,
+            "5": 0.13818,
+            "6": 0.13956,
+            "7": 0.12946,
+            "8": 0.0932,
+            "9": 0.03646
+          }
+        },
+        "origetti": {
+          "horse_id": "origetti",
+          "name": "ORIGETTI",
+          "p_win": 0.1228,
+          "p_top3": 0.3889,
+          "p_top5": 0.66926,
+          "expected_position": 4.3551,
+          "position_distribution": {
+            "1": 0.1228,
+            "2": 0.12982,
+            "3": 0.13628,
+            "4": 0.1391,
+            "5": 0.14126,
+            "6": 0.12948,
+            "7": 0.10894,
+            "8": 0.06918,
+            "9": 0.02314
+          }
+        },
+        "ettore-ross": {
+          "horse_id": "ettore-ross",
+          "name": "ETTORE ROSS",
+          "p_win": 0.05404,
+          "p_top3": 0.18934,
+          "p_top5": 0.37466,
+          "expected_position": 5.9416,
+          "position_distribution": {
+            "1": 0.05404,
+            "2": 0.06352,
+            "3": 0.07178,
+            "4": 0.08474,
+            "5": 0.10058,
+            "6": 0.1271,
+            "7": 0.17268,
+            "8": 0.19808,
+            "9": 0.12748
+          }
+        },
+        "oasis": {
+          "horse_id": "oasis",
+          "name": "OASIS",
+          "p_win": 0.03558,
+          "p_top3": 0.13036,
+          "p_top5": 0.26554,
+          "expected_position": 6.6566,
+          "position_distribution": {
+            "1": 0.03558,
+            "2": 0.04226,
+            "3": 0.05252,
+            "4": 0.05998,
+            "5": 0.0752,
+            "6": 0.10074,
+            "7": 0.14786,
+            "8": 0.24918,
+            "9": 0.23668
+          }
+        },
+        "fireworks-as": {
+          "horse_id": "fireworks-as",
+          "name": "FIREWORKS AS",
+          "p_win": 0.1081,
+          "p_top3": 0.35672,
+          "p_top5": 0.63246,
+          "expected_position": 4.5535,
+          "position_distribution": {
+            "1": 0.1081,
+            "2": 0.12066,
+            "3": 0.12796,
+            "4": 0.13558,
+            "5": 0.14016,
+            "6": 0.13514,
+            "7": 0.12144,
+            "8": 0.0825,
+            "9": 0.02846
+          }
+        },
+        "amazing-grace-e.p.": {
+          "horse_id": "amazing-grace-e.p.",
+          "name": "AMAZING GRACE E.P.",
+          "p_win": 0.1363,
+          "p_top3": 0.42404,
+          "p_top5": 0.70836,
+          "expected_position": 4.1414,
+          "position_distribution": {
+            "1": 0.1363,
+            "2": 0.14262,
+            "3": 0.14512,
+            "4": 0.14518,
+            "5": 0.13914,
+            "6": 0.12264,
+            "7": 0.09694,
+            "8": 0.05488,
+            "9": 0.01718
+          }
+        },
+        "rhea-dl": {
+          "horse_id": "rhea-dl",
+          "name": "RHEA DL",
+          "p_win": 0.13018,
+          "p_top3": 0.40634,
+          "p_top5": 0.68624,
+          "expected_position": 4.2461,
+          "position_distribution": {
+            "1": 0.13018,
+            "2": 0.13608,
+            "3": 0.14008,
+            "4": 0.14216,
+            "5": 0.13774,
+            "6": 0.13044,
+            "7": 0.10272,
+            "8": 0.06086,
+            "9": 0.01974
+          }
+        },
+        "hello-charly": {
+          "horse_id": "hello-charly",
+          "name": "HELLO CHARLY",
+          "p_win": 0.01972,
+          "p_top3": 0.0723,
+          "p_top5": 0.14934,
+          "expected_position": 7.6028,
+          "position_distribution": {
+            "1": 0.01972,
+            "2": 0.0232,
+            "3": 0.02938,
+            "4": 0.0327,
+            "5": 0.04434,
+            "6": 0.06176,
+            "7": 0.09524,
+            "8": 0.18412,
+            "9": 0.50954
+          }
+        },
+        "poulin-d-or-sh": {
+          "horse_id": "poulin-d-or-sh",
+          "name": "POULIN D'OR SH",
+          "p_win": 0.29194,
+          "p_top3": 0.6997,
+          "p_top5": 0.91282,
+          "expected_position": 2.7872,
+          "position_distribution": {
+            "1": 0.29194,
+            "2": 0.23162,
+            "3": 0.17614,
+            "4": 0.12972,
+            "5": 0.0834,
+            "6": 0.05314,
+            "7": 0.02472,
+            "8": 0.008,
+            "9": 0.00132
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "poulin-d-or-sh",
+          "amazing-grace-e.p.",
+          "rhea-dl"
+        ],
+        "23": [
+          "poulin-d-or-sh",
+          "amazing-grace-e.p.",
+          "rhea-dl"
+        ],
+        "37": [
+          "poulin-d-or-sh",
+          "amazing-grace-e.p.",
+          "rhea-dl"
+        ],
+        "51": [
+          "poulin-d-or-sh",
+          "amazing-grace-e.p.",
+          "rhea-dl"
+        ],
+        "73": [
+          "poulin-d-or-sh",
+          "amazing-grace-e.p.",
+          "rhea-dl"
+        ]
+      },
+      "reference_top": [
+        "amazing-grace-e.p.",
+        "poulin-d-or-sh",
+        "rhea-dl"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "poulin-d-or-sh": 10.0,
+        "amazing-grace-e.p.": 5.0,
+        "rhea-dl": 0.0
+      },
+      "order": [
+        "poulin-d-or-sh",
+        "amazing-grace-e.p.",
+        "rhea-dl"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "poulin-d-or-sh": 8.0,
+        "amazing-grace-e.p.": 7.0,
+        "rhea-dl": 6.0,
+        "origetti": 5.0,
+        "fireworks-as": 4.0,
+        "hillsborough": 3.0,
+        "ettore-ross": 2.0,
+        "oasis": 1.0,
+        "hello-charly": 0.0
+      },
+      "order": [
+        "poulin-d-or-sh",
+        "amazing-grace-e.p.",
+        "rhea-dl",
+        "origetti",
+        "fireworks-as",
+        "hillsborough",
+        "ettore-ross",
+        "oasis",
+        "hello-charly"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "poulin-d-or-sh",
+        "amazing-grace-e.p.",
+        "rhea-dl",
+        "origetti",
+        "fireworks-as",
+        "hillsborough",
+        "ettore-ross",
+        "oasis",
+        "hello-charly"
+      ],
+      "copeland": {
+        "poulin-d-or-sh": 8.0,
+        "amazing-grace-e.p.": 6.0,
+        "rhea-dl": 4.0,
+        "origetti": 2.0,
+        "fireworks-as": 0.0,
+        "hillsborough": -2.0,
+        "ettore-ross": -4.0,
+        "oasis": -6.0,
+        "hello-charly": -8.0
+      },
+      "normalized": {
+        "poulin-d-or-sh": 1.0,
+        "amazing-grace-e.p.": 0.875,
+        "rhea-dl": 0.75,
+        "origetti": 0.625,
+        "fireworks-as": 0.5,
+        "hillsborough": 0.375,
+        "ettore-ross": 0.25,
+        "oasis": 0.125,
+        "hello-charly": 0.0
+      },
+      "mean_rank": {
+        "poulin-d-or-sh": 0.0,
+        "amazing-grace-e.p.": 1.0,
+        "rhea-dl": 2.0,
+        "origetti": 3.0,
+        "fireworks-as": 4.0,
+        "hillsborough": 5.0,
+        "ettore-ross": 6.0,
+        "oasis": 7.0,
+        "hello-charly": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "hillsborough",
+        "name": "HILLSBOROUGH",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "origetti",
+        "name": "ORIGETTI",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ettore-ross",
+        "name": "ETTORE ROSS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oasis",
+        "name": "OASIS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fireworks-as",
+        "name": "FIREWORKS AS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "amazing-grace-e.p.",
+        "name": "AMAZING GRACE E.P.",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rhea-dl",
+        "name": "RHEA DL",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hello-charly",
+        "name": "HELLO CHARLY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "poulin-d-or-sh",
+        "name": "POULIN D'OR SH",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 8 rangs plus haut que le marché (interne 1 vs marché 9)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "amazing-grace-e.p.",
+      "rhea-dl",
+      "poulin-d-or-sh"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "origetti",
+          "hillsborough",
+          "amazing-grace-e.p.",
+          "fireworks-as",
+          "poulin-d-or-sh",
+          "oasis",
+          "rhea-dl",
+          "ettore-ross",
+          "hello-charly"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T01:00:27.957454+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "poulin-d-or-sh",
+      "amazing-grace-e.p.",
+      "rhea-dl",
+      "origetti",
+      "fireworks-as"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 7.6239,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · HILLSBOROUGH : odds",
+      "n°1 · HILLSBOROUGH : aptitude",
+      "n°1 · HILLSBOROUGH : shoeing",
+      "n°2 · ORIGETTI : odds",
+      "n°2 · ORIGETTI : aptitude",
+      "n°2 · ORIGETTI : shoeing",
+      "n°3 · ETTORE ROSS : odds",
+      "n°3 · ETTORE ROSS : aptitude",
+      "n°3 · ETTORE ROSS : shoeing",
+      "n°4 · OASIS : odds",
+      "n°4 · OASIS : aptitude",
+      "n°4 · OASIS : shoeing",
+      "n°5 · FIREWORKS AS : odds",
+      "n°5 · FIREWORKS AS : aptitude",
+      "n°5 · FIREWORKS AS : shoeing",
+      "n°6 · AMAZING GRACE E.P. : odds",
+      "n°6 · AMAZING GRACE E.P. : aptitude",
+      "n°6 · AMAZING GRACE E.P. : shoeing",
+      "n°7 · RHEA DL : odds",
+      "n°7 · RHEA DL : aptitude",
+      "n°7 · RHEA DL : shoeing",
+      "n°8 · HELLO CHARLY : odds",
+      "n°8 · HELLO CHARLY : aptitude",
+      "n°8 · HELLO CHARLY : shoeing",
+      "n°9 · POULIN D'OR SH : odds",
+      "n°9 · POULIN D'OR SH : aptitude",
+      "n°9 · POULIN D'OR SH : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.52 (saturé à 2.0) → 7.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (27 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-15T20:10:00+00:00",
+    "betting_close": "2026-12-15T20:00:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T01:02:53.291779+00:00",
+    "minutes_late": 302.89,
+    "minutes_to_close": -302.89,
+    "schedule": {
+      "start_ouagadougou": "2026-12-15T20:10:00+00:00",
+      "start_paris": "2026-12-15T21:10:00+01:00",
+      "close_lonab": "2026-12-15T20:00:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "POULIN D'OR SH",
+      "horse_id": "poulin-d-or-sh"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "AMAZING GRACE E.P.",
+      "horse_id": "amazing-grace-e.p."
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "RHEA DL",
+      "horse_id": "rhea-dl"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "ORIGETTI",
+      "horse_id": "origetti"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "FIREWORKS AS",
+      "horse_id": "fireworks-as"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "HILLSBOROUGH",
+      "horse_id": "hillsborough"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "ETTORE ROSS",
+      "horse_id": "ettore-ross"
+    },
+    {
+      "rang": 8,
+      "numero": 4,
+      "cheval": "OASIS",
+      "horse_id": "oasis"
+    },
+    {
+      "rang": 9,
+      "numero": 8,
+      "cheval": "HELLO CHARLY",
+      "horse_id": "hello-charly"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "POULIN D'OR SH",
+      "score": 9.7678
+    },
+    {
+      "numero": 6,
+      "cheval": "AMAZING GRACE E.P.",
+      "score": 8.243
+    },
+    {
+      "numero": 7,
+      "cheval": "RHEA DL",
+      "score": 8.1415
+    },
+    {
+      "numero": 2,
+      "cheval": "ORIGETTI",
+      "score": 8.0244
+    },
+    {
+      "numero": 5,
+      "cheval": "FIREWORKS AS",
+      "score": 7.8192
+    },
+    {
+      "numero": 1,
+      "cheval": "HILLSBOROUGH",
+      "score": 7.6585
+    },
+    {
+      "numero": 3,
+      "cheval": "ETTORE ROSS",
+      "score": 6.4411
+    },
+    {
+      "numero": 4,
+      "cheval": "OASIS",
+      "score": 5.6429
+    },
+    {
+      "numero": 8,
+      "cheval": "HELLO CHARLY",
+      "score": 4.4223
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-15:R6C5",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T01:02:53.292942+00:00"
+}
