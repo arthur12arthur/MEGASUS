@@ -1,0 +1,1201 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-cagnes/mer-r2c2",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T11:25:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DU COL DE FENESTRE",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 19000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T10:21:18.119993+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mata-d-or",
+        "name": "MATA D'OR",
+        "number": 1,
+        "odds_pdf": 4.0,
+        "odds_latest": 4.6,
+        "delta": 0.1499999999999999,
+        "implied_shift": 0.03260869565217389,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "name": "MOURIR D'ENVIE",
+        "number": 2,
+        "odds_pdf": 10.0,
+        "odds_latest": 12.0,
+        "delta": 0.2,
+        "implied_shift": 0.016666666666666677,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "meursault-charme",
+        "name": "MEURSAULT CHARME",
+        "number": 3,
+        "odds_pdf": 5.0,
+        "odds_latest": 7.1,
+        "delta": 0.41999999999999993,
+        "implied_shift": 0.05915492957746479,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "alazena",
+        "name": "ALAZENA",
+        "number": 4,
+        "odds_pdf": 13.0,
+        "odds_latest": 12.0,
+        "delta": -0.07692307692307693,
+        "implied_shift": -0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "stellina-rose",
+        "name": "STELLINA ROSE",
+        "number": 5,
+        "odds_pdf": 2.9,
+        "odds_latest": 2.0,
+        "delta": -0.31034482758620685,
+        "implied_shift": -0.15517241379310343,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "miss-olivate",
+        "name": "MISS OLIVATE",
+        "number": 6,
+        "odds_pdf": 4.9,
+        "odds_latest": 6.5,
+        "delta": 0.3265306122448979,
+        "implied_shift": 0.05023547880690735,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "mata-d-or",
+      "mourir-d-envie",
+      "meursault-charme",
+      "alazena",
+      "stellina-rose",
+      "miss-olivate"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "stellina-rose",
+        "name": "STELLINA ROSE",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.002152230242956,
+          "forme": 3.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.3018,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mata-d-or",
+        "name": "MATA D'OR",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 3.9104477611940296,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.5439,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-olivate",
+        "name": "MISS OLIVATE",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.405256850257663,
+          "forme": 3.529850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0388,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "meursault-charme",
+        "name": "MEURSAULT CHARME",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.239710224315051,
+          "forme": 2.8955223880597014,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.677,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "alazena",
+        "name": "ALAZENA",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.0791135235882763,
+          "forme": 3.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.146,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "name": "MOURIR D'ENVIE",
+        "number": 2,
+        "dimensions": {
+          "historique": 3.0284599845051696,
+          "forme": 2.761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.9166,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "stellina-rose",
+      "mata-d-or",
+      "miss-olivate",
+      "meursault-charme",
+      "alazena",
+      "mourir-d-envie"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mata-d-or": {
+          "horse_id": "mata-d-or",
+          "name": "MATA D'OR",
+          "p_win": 0.1712,
+          "p_top3": 0.58504,
+          "p_top5": 0.91812,
+          "expected_position": 3.1754,
+          "position_distribution": {
+            "1": 0.1712,
+            "2": 0.20588,
+            "3": 0.20796,
+            "4": 0.18808,
+            "5": 0.145,
+            "6": 0.08188
+          }
+        },
+        "mourir-d-envie": {
+          "horse_id": "mourir-d-envie",
+          "name": "MOURIR D'ENVIE",
+          "p_win": 0.07554,
+          "p_top3": 0.3056,
+          "p_top5": 0.68132,
+          "expected_position": 4.2935,
+          "position_distribution": {
+            "1": 0.07554,
+            "2": 0.10002,
+            "3": 0.13004,
+            "4": 0.16286,
+            "5": 0.21286,
+            "6": 0.31868
+          }
+        },
+        "meursault-charme": {
+          "horse_id": "meursault-charme",
+          "name": "MEURSAULT CHARME",
+          "p_win": 0.11226,
+          "p_top3": 0.41866,
+          "p_top5": 0.81786,
+          "expected_position": 3.7907,
+          "position_distribution": {
+            "1": 0.11226,
+            "2": 0.1381,
+            "3": 0.1683,
+            "4": 0.19146,
+            "5": 0.20774,
+            "6": 0.18214
+          }
+        },
+        "alazena": {
+          "horse_id": "alazena",
+          "name": "ALAZENA",
+          "p_win": 0.08398,
+          "p_top3": 0.33526,
+          "p_top5": 0.72652,
+          "expected_position": 4.1506,
+          "position_distribution": {
+            "1": 0.08398,
+            "2": 0.11028,
+            "3": 0.141,
+            "4": 0.1741,
+            "5": 0.21716,
+            "6": 0.27348
+          }
+        },
+        "stellina-rose": {
+          "horse_id": "stellina-rose",
+          "name": "STELLINA ROSE",
+          "p_win": 0.42262,
+          "p_top3": 0.86786,
+          "p_top5": 0.99036,
+          "expected_position": 2.0636,
+          "position_distribution": {
+            "1": 0.42262,
+            "2": 0.27902,
+            "3": 0.16622,
+            "4": 0.08602,
+            "5": 0.03648,
+            "6": 0.00964
+          }
+        },
+        "miss-olivate": {
+          "horse_id": "miss-olivate",
+          "name": "MISS OLIVATE",
+          "p_win": 0.1344,
+          "p_top3": 0.48758,
+          "p_top5": 0.86582,
+          "expected_position": 3.526,
+          "position_distribution": {
+            "1": 0.1344,
+            "2": 0.1667,
+            "3": 0.18648,
+            "4": 0.19748,
+            "5": 0.18076,
+            "6": 0.13418
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "stellina-rose",
+          "mata-d-or",
+          "miss-olivate"
+        ],
+        "23": [
+          "stellina-rose",
+          "mata-d-or",
+          "miss-olivate"
+        ],
+        "37": [
+          "stellina-rose",
+          "mata-d-or",
+          "miss-olivate"
+        ],
+        "51": [
+          "stellina-rose",
+          "mata-d-or",
+          "miss-olivate"
+        ],
+        "73": [
+          "stellina-rose",
+          "mata-d-or",
+          "miss-olivate"
+        ]
+      },
+      "reference_top": [
+        "mata-d-or",
+        "miss-olivate",
+        "stellina-rose"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "stellina-rose": 10.0,
+        "mata-d-or": 5.0,
+        "miss-olivate": 0.0
+      },
+      "order": [
+        "stellina-rose",
+        "mata-d-or",
+        "miss-olivate"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "stellina-rose": 5.0,
+        "mata-d-or": 4.0,
+        "miss-olivate": 3.0,
+        "meursault-charme": 2.0,
+        "alazena": 1.0,
+        "mourir-d-envie": 0.0
+      },
+      "order": [
+        "stellina-rose",
+        "mata-d-or",
+        "miss-olivate",
+        "meursault-charme",
+        "alazena",
+        "mourir-d-envie"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "stellina-rose",
+        "mata-d-or",
+        "miss-olivate",
+        "meursault-charme",
+        "alazena",
+        "mourir-d-envie"
+      ],
+      "copeland": {
+        "stellina-rose": 5.0,
+        "mata-d-or": 3.0,
+        "miss-olivate": 1.0,
+        "meursault-charme": -1.0,
+        "alazena": -3.0,
+        "mourir-d-envie": -5.0
+      },
+      "normalized": {
+        "stellina-rose": 1.0,
+        "mata-d-or": 0.8,
+        "miss-olivate": 0.6,
+        "meursault-charme": 0.4,
+        "alazena": 0.2,
+        "mourir-d-envie": 0.0
+      },
+      "mean_rank": {
+        "stellina-rose": 0.0,
+        "mata-d-or": 1.0,
+        "miss-olivate": 2.0,
+        "meursault-charme": 3.0,
+        "alazena": 4.0,
+        "mourir-d-envie": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mata-d-or",
+        "name": "MATA D'OR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mourir-d-envie",
+        "name": "MOURIR D'ENVIE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "meursault-charme",
+        "name": "MEURSAULT CHARME",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "alazena",
+        "name": "ALAZENA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "stellina-rose",
+        "name": "STELLINA ROSE",
+        "number": 5,
+        "signals": [
+          "cote fondue de -31% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miss-olivate",
+        "name": "MISS OLIVATE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "stellina-rose"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "stellina-rose",
+          "mata-d-or",
+          "miss-olivate",
+          "mourir-d-envie",
+          "meursault-charme",
+          "alazena"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-16T10:21:14.702477+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "mata-d-or": 0.184425,
+      "mourir-d-envie": 0.070696,
+      "meursault-charme": 0.119487,
+      "alazena": 0.070696,
+      "stellina-rose": 0.424178,
+      "miss-olivate": 0.130516
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "stellina-rose",
+      "mata-d-or",
+      "miss-olivate",
+      "meursault-charme",
+      "alazena"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 8.7897,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · MATA D'OR : aptitude",
+      "n°2 · MOURIR D'ENVIE : aptitude",
+      "n°3 · MEURSAULT CHARME : aptitude",
+      "n°4 · ALAZENA : aptitude",
+      "n°5 · STELLINA ROSE : aptitude",
+      "n°6 · MISS OLIVATE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.76 (saturé à 2.0) → 8.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-16T11:25:00+00:00",
+    "betting_close": "2026-12-16T11:15:00+00:00",
+    "race_started": false,
+    "now": "2026-12-16T10:21:18.141556+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 53.7,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T11:25:00+00:00",
+      "start_paris": "2026-12-16T12:25:00+01:00",
+      "close_lonab": "2026-12-16T11:15:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "stellina-rose",
+          "number": 5,
+          "name": "STELLINA ROSE",
+          "odds": 2.0,
+          "p_win": 0.44971110407026504,
+          "p_top3": 0.79295,
+          "p_top5": 0.9701,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "mata-d-or",
+          "number": 1,
+          "name": "MATA D'OR",
+          "odds": 4.6,
+          "p_win": 0.18226870942535472,
+          "p_top3": 0.5678,
+          "p_top5": 0.89425,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "stellina-rose",
+          "number": 5,
+          "name": "STELLINA ROSE",
+          "odds": 2.0,
+          "p_win": 0.44971110407026504,
+          "p_top3": 0.79295,
+          "p_top5": 0.9701,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "mata-d-or",
+          "number": 1,
+          "name": "MATA D'OR",
+          "odds": 4.6,
+          "p_win": 0.18226870942535472,
+          "p_top3": 0.5678,
+          "p_top5": 0.89425,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "stellina-rose",
+        "number": 5,
+        "name": "STELLINA ROSE",
+        "odds": 2.0,
+        "p_win": 0.44971110407026504,
+        "p_top3": 0.79295,
+        "p_top5": 0.9701,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "mata-d-or",
+        "number": 1,
+        "name": "MATA D'OR",
+        "odds": 4.6,
+        "p_win": 0.18226870942535472,
+        "p_top3": 0.5678,
+        "p_top5": 0.89425,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "miss-olivate",
+        "number": 6,
+        "name": "MISS OLIVATE",
+        "odds": 6.5,
+        "p_win": 0.12528482849314296,
+        "p_top3": 0.48465,
+        "p_top5": 0.8483,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "meursault-charme",
+        "number": 3,
+        "name": "MEURSAULT CHARME",
+        "odds": 7.1,
+        "p_win": 0.11384684715848112,
+        "p_top3": 0.4627,
+        "p_top5": 0.83305,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "alazena",
+        "number": 4,
+        "name": "ALAZENA",
+        "odds": 12.0,
+        "p_win": 0.0644442554263781,
+        "p_top3": 0.3421,
+        "p_top5": 0.72725,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "stellina-rose",
+            "number": 5,
+            "name": "STELLINA ROSE",
+            "odds": 2.0,
+            "p_win": 0.44971110407026504,
+            "p_top3": 0.79295,
+            "p_top5": 0.9701,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "mata-d-or",
+            "number": 1,
+            "name": "MATA D'OR",
+            "odds": 4.6,
+            "p_win": 0.18226870942535472,
+            "p_top3": 0.5678,
+            "p_top5": 0.89425,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "stellina-rose",
+            "number": 5,
+            "name": "STELLINA ROSE",
+            "odds": 2.0,
+            "p_win": 0.44971110407026504,
+            "p_top3": 0.79295,
+            "p_top5": 0.9701,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "mata-d-or",
+            "number": 1,
+            "name": "MATA D'OR",
+            "odds": 4.6,
+            "p_win": 0.18226870942535472,
+            "p_top3": 0.5678,
+            "p_top5": 0.89425,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "STELLINA ROSE",
+      "horse_id": "stellina-rose"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "MATA D'OR",
+      "horse_id": "mata-d-or"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "MISS OLIVATE",
+      "horse_id": "miss-olivate"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "MEURSAULT CHARME",
+      "horse_id": "meursault-charme"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "ALAZENA",
+      "horse_id": "alazena"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "MOURIR D'ENVIE",
+      "horse_id": "mourir-d-envie"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "STELLINA ROSE",
+      "score": 6.3018
+    },
+    {
+      "numero": 1,
+      "cheval": "MATA D'OR",
+      "score": 4.5439
+    },
+    {
+      "numero": 6,
+      "cheval": "MISS OLIVATE",
+      "score": 4.0388
+    },
+    {
+      "numero": 3,
+      "cheval": "MEURSAULT CHARME",
+      "score": 3.677
+    },
+    {
+      "numero": 4,
+      "cheval": "ALAZENA",
+      "score": 3.146
+    },
+    {
+      "numero": 2,
+      "cheval": "MOURIR D'ENVIE",
+      "score": 2.9166
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.6707,
+      "entropie_norm": 0.8543,
+      "p_favori": 0.4497,
+      "ratio_1_2": 2.4673
+    },
+    "p_gagnant_dans_selection": 0.9353,
+    "nb_attendu_dans_top5": 4.273,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.273
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-16T10:15:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "STELLINA ROSE",
+        "cote": 2.0,
+        "p_gagne": 0.4497,
+        "p_top3": 0.793,
+        "p_top5": 0.9701,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "MATA D'OR",
+        "cote": 4.6,
+        "p_gagne": 0.1823,
+        "p_top3": 0.5678,
+        "p_top5": 0.8942,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "MISS OLIVATE",
+        "cote": 6.5,
+        "p_gagne": 0.1253,
+        "p_top3": 0.4847,
+        "p_top5": 0.8483,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "MEURSAULT CHARME",
+        "cote": 7.1,
+        "p_gagne": 0.1138,
+        "p_top3": 0.4627,
+        "p_top5": 0.833,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "ALAZENA",
+        "cote": 12.0,
+        "p_gagne": 0.0644,
+        "p_top3": 0.3421,
+        "p_top5": 0.7272,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R2C2",
+  "stored_at": "2026-12-16T10:21:18.147330+00:00"
+}
