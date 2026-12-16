@@ -1,0 +1,1231 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261216-kempton-park-r5c8",
+  "date": "2026-12-16",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "KEMPTON PARK",
+    "date": "2026-12-16",
+    "start_time": "2026-12-16T19:45:00+00:00",
+    "race_number": 8,
+    "name": "HANDICAP (CLASS 2)",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 31324.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/16122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-16T20:12:12.570461+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mitbaahy",
+        "name": "MITBAAHY",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "annaf",
+        "name": "ANNAF",
+        "number": 2,
+        "odds_pdf": 2.2,
+        "odds_latest": 1.9,
+        "delta": -0.13636363636363646,
+        "implied_shift": -0.07177033492822965,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ferrous",
+        "name": "FERROUS",
+        "number": 3,
+        "odds_pdf": 6.6,
+        "odds_latest": 6.8,
+        "delta": 0.03030303030303033,
+        "implied_shift": 0.00445632798573975,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dandana",
+        "name": "DANDANA",
+        "number": 4,
+        "odds_pdf": 4.0,
+        "odds_latest": 4.9,
+        "delta": 0.2250000000000001,
+        "implied_shift": 0.0459183673469388,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "lakers",
+        "name": "LAKERS",
+        "number": 5,
+        "odds_pdf": 7.7,
+        "odds_latest": 9.5,
+        "delta": 0.23376623376623373,
+        "implied_shift": 0.02460697197539302,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "berkshire-whisper",
+        "name": "BERKSHIRE WHISPER",
+        "number": 6,
+        "odds_pdf": 9.8,
+        "odds_latest": 19.0,
+        "delta": 0.9387755102040815,
+        "implied_shift": 0.04940923737916218,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "veblen-good",
+        "name": "VEBLEN GOOD",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 6.5,
+        "delta": -0.35,
+        "implied_shift": -0.05384615384615385,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "sea-baaeed",
+        "name": "SEA BAAEED",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "mitbaahy",
+      "sea-baaeed"
+    ],
+    "warnings": [
+      "MITBAAHY (mitbaahy) : aucune cote récente disponible",
+      "SEA BAAEED (sea-baaeed) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "annaf",
+      "ferrous",
+      "dandana",
+      "lakers",
+      "berkshire-whisper",
+      "veblen-good"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "dandana",
+        "name": "DANDANA",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.723686769678066,
+          "forme": 6.477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.7354,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "annaf",
+        "name": "ANNAF",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.086419753086421,
+          "forme": 3.7313432835820897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1702,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ferrous",
+        "name": "FERROUS",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.221687830159192,
+          "forme": 2.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8256,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lakers",
+        "name": "LAKERS",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.877327832868296,
+          "forme": 1.8582089552238807,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.6689,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "veblen-good",
+        "name": "VEBLEN GOOD",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.817314026655675,
+          "forme": 2.925373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5449,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "berkshire-whisper",
+        "name": "BERKSHIRE WHISPER",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.253057994076429,
+          "forme": 0.5970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.3244,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "dandana",
+      "annaf",
+      "ferrous",
+      "lakers",
+      "veblen-good",
+      "berkshire-whisper"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "annaf": {
+          "horse_id": "annaf",
+          "name": "ANNAF",
+          "p_win": 0.1877,
+          "p_top3": 0.6158,
+          "p_top5": 0.93408,
+          "expected_position": 3.0566,
+          "position_distribution": {
+            "1": 0.1877,
+            "2": 0.21598,
+            "3": 0.21212,
+            "4": 0.18632,
+            "5": 0.13196,
+            "6": 0.06592
+          }
+        },
+        "ferrous": {
+          "horse_id": "ferrous",
+          "name": "FERROUS",
+          "p_win": 0.1569,
+          "p_top3": 0.55276,
+          "p_top5": 0.90774,
+          "expected_position": 3.2855,
+          "position_distribution": {
+            "1": 0.1569,
+            "2": 0.19152,
+            "3": 0.20434,
+            "4": 0.19596,
+            "5": 0.15902,
+            "6": 0.09226
+          }
+        },
+        "dandana": {
+          "horse_id": "dandana",
+          "name": "DANDANA",
+          "p_win": 0.40906,
+          "p_top3": 0.86504,
+          "p_top5": 0.99162,
+          "expected_position": 2.09,
+          "position_distribution": {
+            "1": 0.40906,
+            "2": 0.27982,
+            "3": 0.17616,
+            "4": 0.09034,
+            "5": 0.03624,
+            "6": 0.00838
+          }
+        },
+        "lakers": {
+          "horse_id": "lakers",
+          "name": "LAKERS",
+          "p_win": 0.0876,
+          "p_top3": 0.34322,
+          "p_top5": 0.75204,
+          "expected_position": 4.0892,
+          "position_distribution": {
+            "1": 0.0876,
+            "2": 0.11206,
+            "3": 0.14356,
+            "4": 0.18502,
+            "5": 0.2238,
+            "6": 0.24796
+          }
+        },
+        "berkshire-whisper": {
+          "horse_id": "berkshire-whisper",
+          "name": "BERKSHIRE WHISPER",
+          "p_win": 0.07474,
+          "p_top3": 0.2953,
+          "p_top5": 0.68502,
+          "expected_position": 4.3129,
+          "position_distribution": {
+            "1": 0.07474,
+            "2": 0.09394,
+            "3": 0.12662,
+            "4": 0.16804,
+            "5": 0.22168,
+            "6": 0.31498
+          }
+        },
+        "veblen-good": {
+          "horse_id": "veblen-good",
+          "name": "VEBLEN GOOD",
+          "p_win": 0.084,
+          "p_top3": 0.32788,
+          "p_top5": 0.7295,
+          "expected_position": 4.1657,
+          "position_distribution": {
+            "1": 0.084,
+            "2": 0.10668,
+            "3": 0.1372,
+            "4": 0.17432,
+            "5": 0.2273,
+            "6": 0.2705
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "dandana",
+          "annaf",
+          "ferrous"
+        ],
+        "23": [
+          "dandana",
+          "annaf",
+          "ferrous"
+        ],
+        "37": [
+          "dandana",
+          "annaf",
+          "ferrous"
+        ],
+        "51": [
+          "dandana",
+          "annaf",
+          "ferrous"
+        ],
+        "73": [
+          "dandana",
+          "annaf",
+          "ferrous"
+        ]
+      },
+      "reference_top": [
+        "annaf",
+        "dandana",
+        "ferrous"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "dandana": 10.0,
+        "annaf": 5.0,
+        "ferrous": 0.0
+      },
+      "order": [
+        "dandana",
+        "annaf",
+        "ferrous"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "dandana": 5.0,
+        "annaf": 4.0,
+        "ferrous": 3.0,
+        "lakers": 2.0,
+        "veblen-good": 1.0,
+        "berkshire-whisper": 0.0
+      },
+      "order": [
+        "dandana",
+        "annaf",
+        "ferrous",
+        "lakers",
+        "veblen-good",
+        "berkshire-whisper"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "dandana",
+        "annaf",
+        "ferrous",
+        "lakers",
+        "veblen-good",
+        "berkshire-whisper"
+      ],
+      "copeland": {
+        "dandana": 5.0,
+        "annaf": 3.0,
+        "ferrous": 1.0,
+        "lakers": -1.0,
+        "veblen-good": -3.0,
+        "berkshire-whisper": -5.0
+      },
+      "normalized": {
+        "dandana": 1.0,
+        "annaf": 0.8,
+        "ferrous": 0.6,
+        "lakers": 0.4,
+        "veblen-good": 0.2,
+        "berkshire-whisper": 0.0
+      },
+      "mean_rank": {
+        "dandana": 0.0,
+        "annaf": 1.0,
+        "ferrous": 2.0,
+        "lakers": 3.0,
+        "veblen-good": 4.0,
+        "berkshire-whisper": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "annaf",
+        "name": "ANNAF",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ferrous",
+        "name": "FERROUS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dandana",
+        "name": "DANDANA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lakers",
+        "name": "LAKERS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "berkshire-whisper",
+        "name": "BERKSHIRE WHISPER",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "veblen-good",
+        "name": "VEBLEN GOOD",
+        "number": 7,
+        "signals": [
+          "cote fondue de -35% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "veblen-good"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "annaf",
+          "berkshire-whisper",
+          "veblen-good",
+          "ferrous",
+          "dandana",
+          "lakers"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-16T20:09:46.512407+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "annaf": 0.442581,
+      "ferrous": 0.123662,
+      "dandana": 0.171613,
+      "lakers": 0.088516,
+      "berkshire-whisper": 0.044258,
+      "veblen-good": 0.12937
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "dandana",
+      "annaf",
+      "ferrous",
+      "lakers",
+      "veblen-good"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.848,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 7.8261,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°2 · ANNAF : aptitude",
+      "n°3 · FERROUS : aptitude",
+      "n°4 · DANDANA : aptitude",
+      "n°5 · LAKERS : aptitude",
+      "n°6 · BERKSHIRE WHISPER : aptitude",
+      "n°7 · VEBLEN GOOD : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.57 (saturé à 2.0) → 7.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-16T19:45:00+00:00",
+    "betting_close": "2026-12-16T19:35:00+00:00",
+    "race_started": true,
+    "now": "2026-12-16T20:12:12.596928+00:00",
+    "minutes_late": 37.21,
+    "minutes_to_close": -37.21,
+    "schedule": {
+      "start_ouagadougou": "2026-12-16T19:45:00+00:00",
+      "start_paris": "2026-12-16T20:45:00+01:00",
+      "close_lonab": "2026-12-16T19:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "annaf",
+          "number": 2,
+          "name": "ANNAF",
+          "odds": 1.9,
+          "p_win": 0.4696096806033693,
+          "p_top3": 0.80355,
+          "p_top5": 0.97395,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "dandana",
+          "number": 4,
+          "name": "DANDANA",
+          "odds": 4.9,
+          "p_win": 0.1681163532824046,
+          "p_top3": 0.5591,
+          "p_top5": 0.8924,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "annaf",
+          "number": 2,
+          "name": "ANNAF",
+          "odds": 1.9,
+          "p_win": 0.4696096806033693,
+          "p_top3": 0.80355,
+          "p_top5": 0.97395,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "dandana",
+          "number": 4,
+          "name": "DANDANA",
+          "odds": 4.9,
+          "p_win": 0.1681163532824046,
+          "p_top3": 0.5591,
+          "p_top5": 0.8924,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "annaf",
+        "number": 2,
+        "name": "ANNAF",
+        "odds": 1.9,
+        "p_win": 0.4696096806033693,
+        "p_top3": 0.80355,
+        "p_top5": 0.97395,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "dandana",
+        "number": 4,
+        "name": "DANDANA",
+        "odds": 4.9,
+        "p_win": 0.1681163532824046,
+        "p_top3": 0.5591,
+        "p_top5": 0.8924,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "veblen-good",
+        "number": 7,
+        "name": "VEBLEN GOOD",
+        "odds": 6.5,
+        "p_win": 0.12375068678813417,
+        "p_top3": 0.4893,
+        "p_top5": 0.857,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "ferrous",
+        "number": 3,
+        "name": "FERROUS",
+        "odds": 6.8,
+        "p_win": 0.11784201403332065,
+        "p_top3": 0.4762,
+        "p_top5": 0.84985,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "lakers",
+        "number": 5,
+        "name": "LAKERS",
+        "odds": 9.5,
+        "p_win": 0.08200566698273741,
+        "p_top3": 0.39755,
+        "p_top5": 0.7903,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "annaf",
+            "number": 2,
+            "name": "ANNAF",
+            "odds": 1.9,
+            "p_win": 0.4696096806033693,
+            "p_top3": 0.80355,
+            "p_top5": 0.97395,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "dandana",
+            "number": 4,
+            "name": "DANDANA",
+            "odds": 4.9,
+            "p_win": 0.1681163532824046,
+            "p_top3": 0.5591,
+            "p_top5": 0.8924,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "annaf",
+            "number": 2,
+            "name": "ANNAF",
+            "odds": 1.9,
+            "p_win": 0.4696096806033693,
+            "p_top3": 0.80355,
+            "p_top5": 0.97395,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "dandana",
+            "number": 4,
+            "name": "DANDANA",
+            "odds": 4.9,
+            "p_win": 0.1681163532824046,
+            "p_top3": 0.5591,
+            "p_top5": 0.8924,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "DANDANA",
+      "horse_id": "dandana"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "ANNAF",
+      "horse_id": "annaf"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "FERROUS",
+      "horse_id": "ferrous"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "LAKERS",
+      "horse_id": "lakers"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "VEBLEN GOOD",
+      "horse_id": "veblen-good"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "BERKSHIRE WHISPER",
+      "horse_id": "berkshire-whisper"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "DANDANA",
+      "score": 7.7354
+    },
+    {
+      "numero": 2,
+      "cheval": "ANNAF",
+      "score": 6.1702
+    },
+    {
+      "numero": 3,
+      "cheval": "FERROUS",
+      "score": 5.8256
+    },
+    {
+      "numero": 5,
+      "cheval": "LAKERS",
+      "score": 4.6689
+    },
+    {
+      "numero": 7,
+      "cheval": "VEBLEN GOOD",
+      "score": 4.5449
+    },
+    {
+      "numero": 6,
+      "cheval": "BERKSHIRE WHISPER",
+      "score": 4.3244
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.4938,
+      "entropie_norm": 0.835,
+      "p_favori": 0.4696,
+      "ratio_1_2": 2.7934
+    },
+    "p_gagnant_dans_selection": 0.9611,
+    "nb_attendu_dans_top5": 4.364,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.3635
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-16T19:45:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "ANNAF",
+        "cote": 1.9,
+        "p_gagne": 0.4696,
+        "p_top3": 0.8035,
+        "p_top5": 0.9739,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "DANDANA",
+        "cote": 4.9,
+        "p_gagne": 0.1681,
+        "p_top3": 0.5591,
+        "p_top5": 0.8924,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "VEBLEN GOOD",
+        "cote": 6.5,
+        "p_gagne": 0.1238,
+        "p_top3": 0.4893,
+        "p_top5": 0.857,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "FERROUS",
+        "cote": 6.8,
+        "p_gagne": 0.1178,
+        "p_top3": 0.4762,
+        "p_top5": 0.8498,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "LAKERS",
+        "cote": 9.5,
+        "p_gagne": 0.082,
+        "p_top3": 0.3976,
+        "p_top5": 0.7903,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-16:R5C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-16T20:12:12.606204+00:00"
+}
