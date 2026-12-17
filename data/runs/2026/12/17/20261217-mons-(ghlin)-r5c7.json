@@ -1,0 +1,963 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261217-mons-(ghlin)-r5c7",
+  "date": "2026-12-17",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-17",
+    "start_time": "2026-12-17T20:47:00+00:00",
+    "race_number": 7,
+    "name": "ALL AGES RACE",
+    "distance_m": 1550,
+    "terrain": null,
+    "prize": 6000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/17122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-17T19:43:33.162460+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "tex-d.a.",
+        "name": "TEX D.A.",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dream-seq",
+        "name": "DREAM SEQ",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "carpo-d.a.",
+        "name": "CARPO D.A.",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ektor-d.a.",
+        "name": "EKTOR D.A.",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ashaleea-du-nil",
+        "name": "ASHALEEA DU NIL",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "valentina-p",
+        "name": "VALENTINA P",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "TEX D.A. (tex-d.a.) : aucune cote récente disponible",
+      "DREAM SEQ (dream-seq) : aucune cote récente disponible",
+      "CARPO D.A. (carpo-d.a.) : aucune cote récente disponible",
+      "EKTOR D.A. (ektor-d.a.) : aucune cote récente disponible",
+      "ASHALEEA DU NIL (ashaleea-du-nil) : aucune cote récente disponible",
+      "VALENTINA P (valentina-p) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "tex-d.a.",
+      "dream-seq",
+      "carpo-d.a.",
+      "ektor-d.a.",
+      "ashaleea-du-nil",
+      "valentina-p"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "dream-seq",
+        "name": "DREAM SEQ",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.846153846153847,
+          "forme": 5.067796610169491,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.1837,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "valentina-p",
+        "name": "VALENTINA P",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.955516126989836,
+          "forme": 6.135593220338984,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.1548,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tex-d.a.",
+        "name": "TEX D.A.",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.976671377389434,
+          "forme": 6.029850746268656,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0001,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ashaleea-du-nil",
+        "name": "ASHALEEA DU NIL",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.64225126837999,
+          "forme": 6.238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9047,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ektor-d.a.",
+        "name": "EKTOR D.A.",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.8451704579775776,
+          "forme": 5.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.3927,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "carpo-d.a.",
+        "name": "CARPO D.A.",
+        "number": 3,
+        "dimensions": {
+          "historique": 2.524035828668951,
+          "forme": 3.326530612244898,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.8771,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "dream-seq",
+      "valentina-p",
+      "tex-d.a.",
+      "ashaleea-du-nil",
+      "ektor-d.a.",
+      "carpo-d.a."
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "tex-d.a.": {
+          "horse_id": "tex-d.a.",
+          "name": "TEX D.A.",
+          "p_win": 0.16094,
+          "p_top3": 0.54466,
+          "p_top5": 0.93688,
+          "expected_position": 3.2541,
+          "position_distribution": {
+            "1": 0.16094,
+            "2": 0.17858,
+            "3": 0.20514,
+            "4": 0.21922,
+            "5": 0.173,
+            "6": 0.06312
+          }
+        },
+        "dream-seq": {
+          "horse_id": "dream-seq",
+          "name": "DREAM SEQ",
+          "p_win": 0.29296,
+          "p_top3": 0.7645,
+          "p_top5": 0.98406,
+          "expected_position": 2.4923,
+          "position_distribution": {
+            "1": 0.29296,
+            "2": 0.26076,
+            "3": 0.21078,
+            "4": 0.14796,
+            "5": 0.0716,
+            "6": 0.01594
+          }
+        },
+        "carpo-d.a.": {
+          "horse_id": "carpo-d.a.",
+          "name": "CARPO D.A.",
+          "p_win": 0.03304,
+          "p_top3": 0.13482,
+          "p_top5": 0.40856,
+          "expected_position": 5.1242,
+          "position_distribution": {
+            "1": 0.03304,
+            "2": 0.04276,
+            "3": 0.05902,
+            "4": 0.08876,
+            "5": 0.18498,
+            "6": 0.59144
+          }
+        },
+        "ektor-d.a.": {
+          "horse_id": "ektor-d.a.",
+          "name": "EKTOR D.A.",
+          "p_win": 0.07082,
+          "p_top3": 0.27544,
+          "p_top5": 0.75654,
+          "expected_position": 4.2952,
+          "position_distribution": {
+            "1": 0.07082,
+            "2": 0.08804,
+            "3": 0.11658,
+            "4": 0.16772,
+            "5": 0.31338,
+            "6": 0.24346
+          }
+        },
+        "ashaleea-du-nil": {
+          "horse_id": "ashaleea-du-nil",
+          "name": "ASHALEEA DU NIL",
+          "p_win": 0.15204,
+          "p_top3": 0.52544,
+          "p_top5": 0.93096,
+          "expected_position": 3.317,
+          "position_distribution": {
+            "1": 0.15204,
+            "2": 0.17406,
+            "3": 0.19934,
+            "4": 0.22302,
+            "5": 0.1825,
+            "6": 0.06904
+          }
+        },
+        "valentina-p": {
+          "horse_id": "valentina-p",
+          "name": "VALENTINA P",
+          "p_win": 0.2902,
+          "p_top3": 0.75514,
+          "p_top5": 0.983,
+          "expected_position": 2.5172,
+          "position_distribution": {
+            "1": 0.2902,
+            "2": 0.2558,
+            "3": 0.20914,
+            "4": 0.15332,
+            "5": 0.07454,
+            "6": 0.017
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "dream-seq",
+          "valentina-p",
+          "tex-d.a."
+        ],
+        "23": [
+          "dream-seq",
+          "valentina-p",
+          "tex-d.a."
+        ],
+        "37": [
+          "dream-seq",
+          "valentina-p",
+          "tex-d.a."
+        ],
+        "51": [
+          "dream-seq",
+          "valentina-p",
+          "tex-d.a."
+        ],
+        "73": [
+          "valentina-p",
+          "dream-seq",
+          "tex-d.a."
+        ]
+      },
+      "reference_top": [
+        "dream-seq",
+        "tex-d.a.",
+        "valentina-p"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "dream-seq": 9.0,
+        "valentina-p": 6.0,
+        "tex-d.a.": 0.0
+      },
+      "order": [
+        "dream-seq",
+        "valentina-p",
+        "tex-d.a."
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "dream-seq": 5.0,
+        "valentina-p": 4.0,
+        "tex-d.a.": 3.0,
+        "ashaleea-du-nil": 2.0,
+        "ektor-d.a.": 1.0,
+        "carpo-d.a.": 0.0
+      },
+      "order": [
+        "dream-seq",
+        "valentina-p",
+        "tex-d.a.",
+        "ashaleea-du-nil",
+        "ektor-d.a.",
+        "carpo-d.a."
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "dream-seq",
+        "valentina-p",
+        "tex-d.a.",
+        "ashaleea-du-nil",
+        "ektor-d.a.",
+        "carpo-d.a."
+      ],
+      "copeland": {
+        "dream-seq": 5.0,
+        "valentina-p": 3.0,
+        "tex-d.a.": 1.0,
+        "ashaleea-du-nil": -1.0,
+        "ektor-d.a.": -3.0,
+        "carpo-d.a.": -5.0
+      },
+      "normalized": {
+        "dream-seq": 1.0,
+        "valentina-p": 0.8,
+        "tex-d.a.": 0.6,
+        "ashaleea-du-nil": 0.4,
+        "ektor-d.a.": 0.2,
+        "carpo-d.a.": 0.0
+      },
+      "mean_rank": {
+        "dream-seq": 0.0,
+        "valentina-p": 1.0,
+        "tex-d.a.": 2.0,
+        "ashaleea-du-nil": 3.0,
+        "ektor-d.a.": 4.0,
+        "carpo-d.a.": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "tex-d.a.",
+        "name": "TEX D.A.",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dream-seq",
+        "name": "DREAM SEQ",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "carpo-d.a.",
+        "name": "CARPO D.A.",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ektor-d.a.",
+        "name": "EKTOR D.A.",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ashaleea-du-nil",
+        "name": "ASHALEEA DU NIL",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "valentina-p",
+        "name": "VALENTINA P",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "valentina-p"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "dream-seq",
+          "ashaleea-du-nil",
+          "valentina-p",
+          "tex-d.a.",
+          "carpo-d.a.",
+          "ektor-d.a."
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:41:07.343167+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "dream-seq",
+      "valentina-p",
+      "tex-d.a.",
+      "ashaleea-du-nil",
+      "ektor-d.a."
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.043,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.1446,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · TEX D.A. : odds",
+      "n°1 · TEX D.A. : aptitude",
+      "n°2 · DREAM SEQ : odds",
+      "n°2 · DREAM SEQ : aptitude",
+      "n°3 · CARPO D.A. : odds",
+      "n°3 · CARPO D.A. : aptitude",
+      "n°4 · EKTOR D.A. : odds",
+      "n°4 · EKTOR D.A. : aptitude",
+      "n°5 · ASHALEEA DU NIL : odds",
+      "n°5 · ASHALEEA DU NIL : aptitude",
+      "n°6 · VALENTINA P : odds",
+      "n°6 · VALENTINA P : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.03 (saturé à 2.0) → 0.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-17T20:47:00+00:00",
+    "betting_close": "2026-12-17T20:37:00+00:00",
+    "race_started": false,
+    "now": "2026-12-17T19:43:33.184991+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 53.45,
+    "schedule": {
+      "start_ouagadougou": "2026-12-17T20:47:00+00:00",
+      "start_paris": "2026-12-17T21:47:00+01:00",
+      "close_lonab": "2026-12-17T20:37:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "DREAM SEQ",
+      "horse_id": "dream-seq"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "VALENTINA P",
+      "horse_id": "valentina-p"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "TEX D.A.",
+      "horse_id": "tex-d.a."
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "ASHALEEA DU NIL",
+      "horse_id": "ashaleea-du-nil"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "EKTOR D.A.",
+      "horse_id": "ektor-d.a."
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "CARPO D.A.",
+      "horse_id": "carpo-d.a."
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "DREAM SEQ",
+      "score": 7.1837
+    },
+    {
+      "numero": 6,
+      "cheval": "VALENTINA P",
+      "score": 7.1548
+    },
+    {
+      "numero": 1,
+      "cheval": "TEX D.A.",
+      "score": 6.0001
+    },
+    {
+      "numero": 5,
+      "cheval": "ASHALEEA DU NIL",
+      "score": 5.9047
+    },
+    {
+      "numero": 4,
+      "cheval": "EKTOR D.A.",
+      "score": 4.3927
+    },
+    {
+      "numero": 3,
+      "cheval": "CARPO D.A.",
+      "score": 2.8771
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-17:R5C7",
+  "stored_at": "2026-12-17T19:43:33.186289+00:00"
+}
