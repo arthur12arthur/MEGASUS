@@ -1,0 +1,1175 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261217-gulfstream-park-r6c6",
+  "date": "2026-12-17",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-17",
+    "start_time": "2026-12-17T19:58:00+00:00",
+    "race_number": 6,
+    "name": "CLAIMING 1600",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 22121.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/17122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-17T19:33:15.350856+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "to-joey",
+        "name": "TO JOEY",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mesopotamia",
+        "name": "MESOPOTAMIA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "show-boat",
+        "name": "SHOW BOAT",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "teofimo",
+        "name": "TEOFIMO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jackpot-cree",
+        "name": "JACKPOT CREE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "my-boy-stan",
+        "name": "MY BOY STAN",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sunday-song",
+        "name": "SUNDAY SONG",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mosai",
+        "name": "MOSAI",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "TO JOEY (to-joey) : aucune cote récente disponible",
+      "MESOPOTAMIA (mesopotamia) : aucune cote récente disponible",
+      "SHOW BOAT (show-boat) : aucune cote récente disponible",
+      "TEOFIMO (teofimo) : aucune cote récente disponible",
+      "JACKPOT CREE (jackpot-cree) : aucune cote récente disponible",
+      "MY BOY STAN (my-boy-stan) : aucune cote récente disponible",
+      "SUNDAY SONG (sunday-song) : aucune cote récente disponible",
+      "MOSAI (mosai) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "to-joey",
+      "mesopotamia",
+      "show-boat",
+      "teofimo",
+      "jackpot-cree",
+      "my-boy-stan",
+      "sunday-song",
+      "mosai"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "mesopotamia",
+        "name": "MESOPOTAMIA",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.558842972010519,
+          "forme": 6.220338983050848,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5299,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jackpot-cree",
+        "name": "JACKPOT CREE",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.099181205096938,
+          "forme": 7.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0818,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-boy-stan",
+        "name": "MY BOY STAN",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.151648912534267,
+          "forme": 5.169491525423728,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8395,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "to-joey",
+        "name": "TO JOEY",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.161561487159509,
+          "forme": 5.9850746268656705,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6439,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mosai",
+        "name": "MOSAI",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.786509117123747,
+          "forme": 6.1044776119402995,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4864,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "teofimo",
+        "name": "TEOFIMO",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.388888888888888,
+          "forme": 5.91044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1784,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "show-boat",
+        "name": "SHOW BOAT",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.7967548795626636,
+          "forme": 5.932203389830508,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8564,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sunday-song",
+        "name": "SUNDAY SONG",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.783021683043994,
+          "forme": 5.925373134328359,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8457,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "mesopotamia",
+      "jackpot-cree",
+      "my-boy-stan",
+      "to-joey",
+      "mosai",
+      "teofimo",
+      "show-boat",
+      "sunday-song"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "to-joey": {
+          "horse_id": "to-joey",
+          "name": "TO JOEY",
+          "p_win": 0.12508,
+          "p_top3": 0.37956,
+          "p_top5": 0.64008,
+          "expected_position": 4.4261,
+          "position_distribution": {
+            "1": 0.12508,
+            "2": 0.12614,
+            "3": 0.12834,
+            "4": 0.13174,
+            "5": 0.12878,
+            "6": 0.13264,
+            "7": 0.1212,
+            "8": 0.10608
+          }
+        },
+        "mesopotamia": {
+          "horse_id": "mesopotamia",
+          "name": "MESOPOTAMIA",
+          "p_win": 0.19298,
+          "p_top3": 0.5343,
+          "p_top5": 0.7974,
+          "expected_position": 3.5741,
+          "position_distribution": {
+            "1": 0.19298,
+            "2": 0.18116,
+            "3": 0.16016,
+            "4": 0.14104,
+            "5": 0.12206,
+            "6": 0.09314,
+            "7": 0.07062,
+            "8": 0.03884
+          }
+        },
+        "show-boat": {
+          "horse_id": "show-boat",
+          "name": "SHOW BOAT",
+          "p_win": 0.0846,
+          "p_top3": 0.27202,
+          "p_top5": 0.49326,
+          "expected_position": 5.1884,
+          "position_distribution": {
+            "1": 0.0846,
+            "2": 0.08964,
+            "3": 0.09778,
+            "4": 0.10424,
+            "5": 0.117,
+            "6": 0.13072,
+            "7": 0.16322,
+            "8": 0.2128
+          }
+        },
+        "teofimo": {
+          "horse_id": "teofimo",
+          "name": "TEOFIMO",
+          "p_win": 0.10156,
+          "p_top3": 0.31622,
+          "p_top5": 0.55748,
+          "expected_position": 4.8538,
+          "position_distribution": {
+            "1": 0.10156,
+            "2": 0.10444,
+            "3": 0.11022,
+            "4": 0.11754,
+            "5": 0.12372,
+            "6": 0.13392,
+            "7": 0.14834,
+            "8": 0.16026
+          }
+        },
+        "jackpot-cree": {
+          "horse_id": "jackpot-cree",
+          "name": "JACKPOT CREE",
+          "p_win": 0.15452,
+          "p_top3": 0.45574,
+          "p_top5": 0.7241,
+          "expected_position": 3.9842,
+          "position_distribution": {
+            "1": 0.15452,
+            "2": 0.15376,
+            "3": 0.14746,
+            "4": 0.13788,
+            "5": 0.13048,
+            "6": 0.11872,
+            "7": 0.09394,
+            "8": 0.06324
+          }
+        },
+        "my-boy-stan": {
+          "horse_id": "my-boy-stan",
+          "name": "MY BOY STAN",
+          "p_win": 0.13906,
+          "p_top3": 0.41572,
+          "p_top5": 0.68086,
+          "expected_position": 4.2148,
+          "position_distribution": {
+            "1": 0.13906,
+            "2": 0.13788,
+            "3": 0.13878,
+            "4": 0.13578,
+            "5": 0.12936,
+            "6": 0.12404,
+            "7": 0.11136,
+            "8": 0.08374
+          }
+        },
+        "sunday-song": {
+          "horse_id": "sunday-song",
+          "name": "SUNDAY SONG",
+          "p_win": 0.0818,
+          "p_top3": 0.26828,
+          "p_top5": 0.4912,
+          "expected_position": 5.2018,
+          "position_distribution": {
+            "1": 0.0818,
+            "2": 0.09008,
+            "3": 0.0964,
+            "4": 0.1052,
+            "5": 0.11772,
+            "6": 0.13472,
+            "7": 0.15972,
+            "8": 0.21436
+          }
+        },
+        "mosai": {
+          "horse_id": "mosai",
+          "name": "MOSAI",
+          "p_win": 0.1204,
+          "p_top3": 0.35816,
+          "p_top5": 0.61562,
+          "expected_position": 4.5567,
+          "position_distribution": {
+            "1": 0.1204,
+            "2": 0.1169,
+            "3": 0.12086,
+            "4": 0.12658,
+            "5": 0.13088,
+            "6": 0.1321,
+            "7": 0.1316,
+            "8": 0.12068
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "mesopotamia",
+          "jackpot-cree",
+          "my-boy-stan"
+        ],
+        "23": [
+          "mesopotamia",
+          "jackpot-cree",
+          "my-boy-stan"
+        ],
+        "37": [
+          "mesopotamia",
+          "jackpot-cree",
+          "my-boy-stan"
+        ],
+        "51": [
+          "mesopotamia",
+          "jackpot-cree",
+          "my-boy-stan"
+        ],
+        "73": [
+          "mesopotamia",
+          "jackpot-cree",
+          "my-boy-stan"
+        ]
+      },
+      "reference_top": [
+        "jackpot-cree",
+        "mesopotamia",
+        "my-boy-stan"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "mesopotamia": 10.0,
+        "jackpot-cree": 5.0,
+        "my-boy-stan": 0.0
+      },
+      "order": [
+        "mesopotamia",
+        "jackpot-cree",
+        "my-boy-stan"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "mesopotamia": 7.0,
+        "jackpot-cree": 6.0,
+        "my-boy-stan": 5.0,
+        "to-joey": 4.0,
+        "mosai": 3.0,
+        "teofimo": 2.0,
+        "show-boat": 1.0,
+        "sunday-song": 0.0
+      },
+      "order": [
+        "mesopotamia",
+        "jackpot-cree",
+        "my-boy-stan",
+        "to-joey",
+        "mosai",
+        "teofimo",
+        "show-boat",
+        "sunday-song"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "mesopotamia",
+        "jackpot-cree",
+        "my-boy-stan",
+        "to-joey",
+        "mosai",
+        "teofimo",
+        "show-boat",
+        "sunday-song"
+      ],
+      "copeland": {
+        "mesopotamia": 7.0,
+        "jackpot-cree": 5.0,
+        "my-boy-stan": 3.0,
+        "to-joey": 1.0,
+        "mosai": -1.0,
+        "teofimo": -3.0,
+        "show-boat": -5.0,
+        "sunday-song": -7.0
+      },
+      "normalized": {
+        "mesopotamia": 1.0,
+        "jackpot-cree": 0.8571,
+        "my-boy-stan": 0.7143,
+        "to-joey": 0.5714,
+        "mosai": 0.4286,
+        "teofimo": 0.2857,
+        "show-boat": 0.1429,
+        "sunday-song": 0.0
+      },
+      "mean_rank": {
+        "mesopotamia": 0.0,
+        "jackpot-cree": 1.0,
+        "my-boy-stan": 2.0,
+        "to-joey": 3.0,
+        "mosai": 4.0,
+        "teofimo": 5.0,
+        "show-boat": 6.0,
+        "sunday-song": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "to-joey",
+        "name": "TO JOEY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mesopotamia",
+        "name": "MESOPOTAMIA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "show-boat",
+        "name": "SHOW BOAT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "teofimo",
+        "name": "TEOFIMO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jackpot-cree",
+        "name": "JACKPOT CREE",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-boy-stan",
+        "name": "MY BOY STAN",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sunday-song",
+        "name": "SUNDAY SONG",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mosai",
+        "name": "MOSAI",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "jackpot-cree",
+      "my-boy-stan"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "teofimo",
+          "my-boy-stan",
+          "mesopotamia",
+          "jackpot-cree",
+          "to-joey",
+          "show-boat",
+          "sunday-song",
+          "mosai"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:30:49.345954+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "mesopotamia",
+      "jackpot-cree",
+      "my-boy-stan",
+      "to-joey",
+      "mosai"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.672,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.2405,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · TO JOEY : odds",
+      "n°1 · TO JOEY : aptitude",
+      "n°2 · MESOPOTAMIA : odds",
+      "n°2 · MESOPOTAMIA : aptitude",
+      "n°3 · SHOW BOAT : odds",
+      "n°3 · SHOW BOAT : aptitude",
+      "n°4 · TEOFIMO : odds",
+      "n°4 · TEOFIMO : aptitude",
+      "n°5 · JACKPOT CREE : odds",
+      "n°5 · JACKPOT CREE : aptitude",
+      "n°6 · MY BOY STAN : odds",
+      "n°6 · MY BOY STAN : aptitude",
+      "n°7 · SUNDAY SONG : odds",
+      "n°7 · SUNDAY SONG : aptitude",
+      "n°8 · MOSAI : odds",
+      "n°8 · MOSAI : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.45 (saturé à 2.0) → 2.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-17T19:58:00+00:00",
+    "betting_close": "2026-12-17T19:48:00+00:00",
+    "race_started": false,
+    "now": "2026-12-17T19:33:15.376906+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 14.74,
+    "schedule": {
+      "start_ouagadougou": "2026-12-17T19:58:00+00:00",
+      "start_paris": "2026-12-17T20:58:00+01:00",
+      "close_lonab": "2026-12-17T19:48:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "MESOPOTAMIA",
+      "horse_id": "mesopotamia"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "JACKPOT CREE",
+      "horse_id": "jackpot-cree"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "MY BOY STAN",
+      "horse_id": "my-boy-stan"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "TO JOEY",
+      "horse_id": "to-joey"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "MOSAI",
+      "horse_id": "mosai"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "TEOFIMO",
+      "horse_id": "teofimo"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "SHOW BOAT",
+      "horse_id": "show-boat"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "SUNDAY SONG",
+      "horse_id": "sunday-song"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "MESOPOTAMIA",
+      "score": 7.5299
+    },
+    {
+      "numero": 5,
+      "cheval": "JACKPOT CREE",
+      "score": 7.0818
+    },
+    {
+      "numero": 6,
+      "cheval": "MY BOY STAN",
+      "score": 6.8395
+    },
+    {
+      "numero": 1,
+      "cheval": "TO JOEY",
+      "score": 6.6439
+    },
+    {
+      "numero": 8,
+      "cheval": "MOSAI",
+      "score": 6.4864
+    },
+    {
+      "numero": 4,
+      "cheval": "TEOFIMO",
+      "score": 6.1784
+    },
+    {
+      "numero": 3,
+      "cheval": "SHOW BOAT",
+      "score": 5.8564
+    },
+    {
+      "numero": 7,
+      "cheval": "SUNDAY SONG",
+      "score": 5.8457
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-17:R6C6",
+  "stored_at": "2026-12-17T19:33:15.378086+00:00"
+}
