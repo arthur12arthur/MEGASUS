@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261217-gulfstream-park-r6c9",
+  "date": "2026-12-17",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-17",
+    "start_time": "2026-12-17T21:28:00+00:00",
+    "race_number": 9,
+    "name": "CLAIMING 1000",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 23083.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/17122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-17T19:59:48.221702+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "maitre-d",
+        "name": "MAITRE D",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sky-s-not-falling",
+        "name": "SKY'S NOT FALLING",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "velociraptor",
+        "name": "VELOCIRAPTOR",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "uncaptured-moment",
+        "name": "UNCAPTURED MOMENT",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rachel-s-coach",
+        "name": "RACHEL'S COACH",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "swen",
+        "name": "SWEN",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "readier",
+        "name": "READIER",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bold-n-breezy",
+        "name": "BOLD N BREEZY",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "rachel-s-coach"
+    ],
+    "warnings": [
+      "MAITRE D (maitre-d) : aucune cote récente disponible",
+      "SKY'S NOT FALLING (sky-s-not-falling) : aucune cote récente disponible",
+      "VELOCIRAPTOR (velociraptor) : aucune cote récente disponible",
+      "UNCAPTURED MOMENT (uncaptured-moment) : aucune cote récente disponible",
+      "RACHEL'S COACH (rachel-s-coach) : aucune cote récente disponible",
+      "SWEN (swen) : aucune cote récente disponible",
+      "READIER (readier) : aucune cote récente disponible",
+      "BOLD N BREEZY (bold-n-breezy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "maitre-d",
+      "sky-s-not-falling",
+      "velociraptor",
+      "uncaptured-moment",
+      "swen",
+      "readier",
+      "bold-n-breezy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "maitre-d",
+        "name": "MAITRE D",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.472237963159484,
+          "forme": 6.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2597,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "readier",
+        "name": "READIER",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.379776665661598,
+          "forme": 6.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.7004,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sky-s-not-falling",
+        "name": "SKY'S NOT FALLING",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.26797385620915,
+          "forme": 6.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.2832,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "velociraptor",
+        "name": "VELOCIRAPTOR",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.473861392476227,
+          "forme": 6.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.1931,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "uncaptured-moment",
+        "name": "UNCAPTURED MOMENT",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.513345213601934,
+          "forme": 5.492537313432837,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0642,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "swen",
+        "name": "SWEN",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.601321083999004,
+          "forme": 4.985074626865671,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8902,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bold-n-breezy",
+        "name": "BOLD N BREEZY",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.651235906108548,
+          "forme": 1.7014925373134329,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4733,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "maitre-d",
+      "readier",
+      "sky-s-not-falling",
+      "velociraptor",
+      "uncaptured-moment",
+      "swen",
+      "bold-n-breezy"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "maitre-d": {
+          "horse_id": "maitre-d",
+          "name": "MAITRE D",
+          "p_win": 0.26544,
+          "p_top3": 0.68858,
+          "p_top5": 0.93364,
+          "expected_position": 2.7974,
+          "position_distribution": {
+            "1": 0.26544,
+            "2": 0.23112,
+            "3": 0.19202,
+            "4": 0.1451,
+            "5": 0.09996,
+            "6": 0.05108,
+            "7": 0.01528
+          }
+        },
+        "sky-s-not-falling": {
+          "horse_id": "sky-s-not-falling",
+          "name": "SKY'S NOT FALLING",
+          "p_win": 0.16466,
+          "p_top3": 0.50504,
+          "p_top5": 0.83194,
+          "expected_position": 3.5384,
+          "position_distribution": {
+            "1": 0.16466,
+            "2": 0.16936,
+            "3": 0.17102,
+            "4": 0.17156,
+            "5": 0.15534,
+            "6": 0.11744,
+            "7": 0.05062
+          }
+        },
+        "velociraptor": {
+          "horse_id": "velociraptor",
+          "name": "VELOCIRAPTOR",
+          "p_win": 0.15922,
+          "p_top3": 0.49222,
+          "p_top5": 0.81792,
+          "expected_position": 3.6033,
+          "position_distribution": {
+            "1": 0.15922,
+            "2": 0.16428,
+            "3": 0.16872,
+            "4": 0.16806,
+            "5": 0.15764,
+            "6": 0.12564,
+            "7": 0.05644
+          }
+        },
+        "uncaptured-moment": {
+          "horse_id": "uncaptured-moment",
+          "name": "UNCAPTURED MOMENT",
+          "p_win": 0.0888,
+          "p_top3": 0.30502,
+          "p_top5": 0.62054,
+          "expected_position": 4.5141,
+          "position_distribution": {
+            "1": 0.0888,
+            "2": 0.10058,
+            "3": 0.11564,
+            "4": 0.14136,
+            "5": 0.17416,
+            "6": 0.21528,
+            "7": 0.16418
+          }
+        },
+        "swen": {
+          "horse_id": "swen",
+          "name": "SWEN",
+          "p_win": 0.07978,
+          "p_top3": 0.28234,
+          "p_top5": 0.58262,
+          "expected_position": 4.6619,
+          "position_distribution": {
+            "1": 0.07978,
+            "2": 0.09146,
+            "3": 0.1111,
+            "4": 0.13188,
+            "5": 0.1684,
+            "6": 0.22526,
+            "7": 0.19212
+          }
+        },
+        "readier": {
+          "horse_id": "readier",
+          "name": "READIER",
+          "p_win": 0.20224,
+          "p_top3": 0.58198,
+          "p_top5": 0.88354,
+          "expected_position": 3.2174,
+          "position_distribution": {
+            "1": 0.20224,
+            "2": 0.1952,
+            "3": 0.18454,
+            "4": 0.16606,
+            "5": 0.1355,
+            "6": 0.0858,
+            "7": 0.03066
+          }
+        },
+        "bold-n-breezy": {
+          "horse_id": "bold-n-breezy",
+          "name": "BOLD N BREEZY",
+          "p_win": 0.03986,
+          "p_top3": 0.14482,
+          "p_top5": 0.3298,
+          "expected_position": 5.6676,
+          "position_distribution": {
+            "1": 0.03986,
+            "2": 0.048,
+            "3": 0.05696,
+            "4": 0.07598,
+            "5": 0.109,
+            "6": 0.1795,
+            "7": 0.4907
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "maitre-d",
+          "readier",
+          "sky-s-not-falling"
+        ],
+        "23": [
+          "maitre-d",
+          "readier",
+          "sky-s-not-falling"
+        ],
+        "37": [
+          "maitre-d",
+          "readier",
+          "sky-s-not-falling"
+        ],
+        "51": [
+          "maitre-d",
+          "readier",
+          "sky-s-not-falling"
+        ],
+        "73": [
+          "maitre-d",
+          "readier",
+          "sky-s-not-falling"
+        ]
+      },
+      "reference_top": [
+        "maitre-d",
+        "readier",
+        "sky-s-not-falling"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "maitre-d": 10.0,
+        "readier": 5.0,
+        "sky-s-not-falling": 0.0
+      },
+      "order": [
+        "maitre-d",
+        "readier",
+        "sky-s-not-falling"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "maitre-d": 6.0,
+        "readier": 5.0,
+        "sky-s-not-falling": 4.0,
+        "velociraptor": 3.0,
+        "uncaptured-moment": 2.0,
+        "swen": 1.0,
+        "bold-n-breezy": 0.0
+      },
+      "order": [
+        "maitre-d",
+        "readier",
+        "sky-s-not-falling",
+        "velociraptor",
+        "uncaptured-moment",
+        "swen",
+        "bold-n-breezy"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "maitre-d",
+        "readier",
+        "sky-s-not-falling",
+        "velociraptor",
+        "uncaptured-moment",
+        "swen",
+        "bold-n-breezy"
+      ],
+      "copeland": {
+        "maitre-d": 6.0,
+        "readier": 4.0,
+        "sky-s-not-falling": 2.0,
+        "velociraptor": 0.0,
+        "uncaptured-moment": -2.0,
+        "swen": -4.0,
+        "bold-n-breezy": -6.0
+      },
+      "normalized": {
+        "maitre-d": 1.0,
+        "readier": 0.8333,
+        "sky-s-not-falling": 0.6667,
+        "velociraptor": 0.5,
+        "uncaptured-moment": 0.3333,
+        "swen": 0.1667,
+        "bold-n-breezy": 0.0
+      },
+      "mean_rank": {
+        "maitre-d": 0.0,
+        "readier": 1.0,
+        "sky-s-not-falling": 2.0,
+        "velociraptor": 3.0,
+        "uncaptured-moment": 4.0,
+        "swen": 5.0,
+        "bold-n-breezy": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "maitre-d",
+        "name": "MAITRE D",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sky-s-not-falling",
+        "name": "SKY'S NOT FALLING",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "velociraptor",
+        "name": "VELOCIRAPTOR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "uncaptured-moment",
+        "name": "UNCAPTURED MOMENT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "swen",
+        "name": "SWEN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "readier",
+        "name": "READIER",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bold-n-breezy",
+        "name": "BOLD N BREEZY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "readier"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "sky-s-not-falling",
+          "readier",
+          "maitre-d",
+          "velociraptor",
+          "uncaptured-moment",
+          "swen",
+          "bold-n-breezy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-17T19:59:42.657430+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "maitre-d",
+      "readier",
+      "sky-s-not-falling",
+      "velociraptor",
+      "uncaptured-moment"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.839,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.7962,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · MAITRE D : odds",
+      "n°1 · MAITRE D : aptitude",
+      "n°2 · SKY'S NOT FALLING : odds",
+      "n°2 · SKY'S NOT FALLING : aptitude",
+      "n°3 · VELOCIRAPTOR : odds",
+      "n°3 · VELOCIRAPTOR : aptitude",
+      "n°4 · UNCAPTURED MOMENT : odds",
+      "n°4 · UNCAPTURED MOMENT : aptitude",
+      "n°6 · SWEN : odds",
+      "n°6 · SWEN : aptitude",
+      "n°7 · READIER : odds",
+      "n°7 · READIER : aptitude",
+      "n°8 · BOLD N BREEZY : odds",
+      "n°8 · BOLD N BREEZY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.56 (saturé à 2.0) → 2.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-17T21:28:00+00:00",
+    "betting_close": "2026-12-17T21:18:00+00:00",
+    "race_started": false,
+    "now": "2026-12-17T19:59:48.320965+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 78.19,
+    "schedule": {
+      "start_ouagadougou": "2026-12-17T21:28:00+00:00",
+      "start_paris": "2026-12-17T22:28:00+01:00",
+      "close_lonab": "2026-12-17T21:18:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "MAITRE D",
+      "horse_id": "maitre-d"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "READIER",
+      "horse_id": "readier"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "SKY'S NOT FALLING",
+      "horse_id": "sky-s-not-falling"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "VELOCIRAPTOR",
+      "horse_id": "velociraptor"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "UNCAPTURED MOMENT",
+      "horse_id": "uncaptured-moment"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "SWEN",
+      "horse_id": "swen"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "BOLD N BREEZY",
+      "horse_id": "bold-n-breezy"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "MAITRE D",
+      "score": 8.2597
+    },
+    {
+      "numero": 7,
+      "cheval": "READIER",
+      "score": 7.7004
+    },
+    {
+      "numero": 2,
+      "cheval": "SKY'S NOT FALLING",
+      "score": 7.2832
+    },
+    {
+      "numero": 3,
+      "cheval": "VELOCIRAPTOR",
+      "score": 7.1931
+    },
+    {
+      "numero": 4,
+      "cheval": "UNCAPTURED MOMENT",
+      "score": 6.0642
+    },
+    {
+      "numero": 6,
+      "cheval": "SWEN",
+      "score": 5.8902
+    },
+    {
+      "numero": 8,
+      "cheval": "BOLD N BREEZY",
+      "score": 4.4733
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-17:R6C9",
+  "stored_at": "2026-12-17T19:59:48.322397+00:00"
+}
