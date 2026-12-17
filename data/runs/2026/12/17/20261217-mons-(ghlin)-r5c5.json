@@ -1,0 +1,1512 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261217-mons-(ghlin)-r5c5",
+  "date": "2026-12-17",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-17",
+    "start_time": "2026-12-17T19:46:00+00:00",
+    "race_number": 5,
+    "name": "ESPRIT DE CORPS",
+    "distance_m": 950,
+    "terrain": null,
+    "prize": 5000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/17122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-17T19:30:38.130317+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sunny-time",
+        "name": "SUNNY TIME",
+        "number": 1,
+        "odds_pdf": 5.3,
+        "odds_latest": 4.9,
+        "delta": -0.07547169811320745,
+        "implied_shift": -0.01540238737004232,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nelson-gay",
+        "name": "NELSON GAY",
+        "number": 2,
+        "odds_pdf": 3.6,
+        "odds_latest": 3.8,
+        "delta": 0.05555555555555548,
+        "implied_shift": 0.0146198830409357,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pelusive",
+        "name": "PELUSIVE",
+        "number": 3,
+        "odds_pdf": 3.7,
+        "odds_latest": 3.9,
+        "delta": 0.05405405405405398,
+        "implied_shift": 0.013860013860013787,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "american-in-paris",
+        "name": "AMERICAN IN PARIS",
+        "number": 4,
+        "odds_pdf": 22.0,
+        "odds_latest": 23.0,
+        "delta": 0.045454545454545456,
+        "implied_shift": 0.0019762845849802396,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rajeteriat",
+        "name": "RAJETERIAT",
+        "number": 5,
+        "odds_pdf": 17.0,
+        "odds_latest": 13.0,
+        "delta": -0.23529411764705882,
+        "implied_shift": -0.018099547511312222,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "hy-dream",
+        "name": "HY DREAM",
+        "number": 6,
+        "odds_pdf": 8.6,
+        "odds_latest": 8.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "illuminating",
+        "name": "ILLUMINATING",
+        "number": 7,
+        "odds_pdf": 15.0,
+        "odds_latest": 15.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "comtesse-du-barry",
+        "name": "COMTESSE DU BARRY",
+        "number": 8,
+        "odds_pdf": 26.0,
+        "odds_latest": 26.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sixtus",
+        "name": "SIXTUS",
+        "number": 9,
+        "odds_pdf": 8.5,
+        "odds_latest": 8.7,
+        "delta": 0.0235294117647058,
+        "implied_shift": 0.002704530087897214,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "sunny-time",
+      "nelson-gay",
+      "pelusive",
+      "american-in-paris",
+      "rajeteriat",
+      "hy-dream",
+      "illuminating",
+      "comtesse-du-barry",
+      "sixtus"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "sunny-time",
+        "name": "SUNNY TIME",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.980224551786672,
+          "forme": 7.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5555,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pelusive",
+        "name": "PELUSIVE",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.5,
+          "forme": 5.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4263,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rajeteriat",
+        "name": "RAJETERIAT",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.560798179687567,
+          "forme": 4.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8609,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nelson-gay",
+        "name": "NELSON GAY",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.436326552903618,
+          "forme": 4.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6008,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "american-in-paris",
+        "name": "AMERICAN IN PARIS",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.5794280416545465,
+          "forme": 4.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4839,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hy-dream",
+        "name": "HY DREAM",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.212731241517404,
+          "forme": 2.5895522388059704,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1785,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sixtus",
+        "name": "SIXTUS",
+        "number": 9,
+        "dimensions": {
+          "historique": 5.62099447461894,
+          "forme": 3.5671641791044775,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7173,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "comtesse-du-barry",
+        "name": "COMTESSE DU BARRY",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.112132961583427,
+          "forme": 3.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.8428,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "illuminating",
+        "name": "ILLUMINATING",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.003589586124116,
+          "forme": 1.8507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6163,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "sunny-time",
+      "pelusive",
+      "rajeteriat",
+      "nelson-gay",
+      "american-in-paris",
+      "hy-dream",
+      "sixtus",
+      "comtesse-du-barry",
+      "illuminating"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sunny-time": {
+          "horse_id": "sunny-time",
+          "name": "SUNNY TIME",
+          "p_win": 0.27944,
+          "p_top3": 0.6826,
+          "p_top5": 0.89922,
+          "expected_position": 2.8813,
+          "position_distribution": {
+            "1": 0.27944,
+            "2": 0.22792,
+            "3": 0.17524,
+            "4": 0.12814,
+            "5": 0.08848,
+            "6": 0.05712,
+            "7": 0.0296,
+            "8": 0.01114,
+            "9": 0.00292
+          }
+        },
+        "nelson-gay": {
+          "horse_id": "nelson-gay",
+          "name": "NELSON GAY",
+          "p_win": 0.10744,
+          "p_top3": 0.34016,
+          "p_top5": 0.59808,
+          "expected_position": 4.7437,
+          "position_distribution": {
+            "1": 0.10744,
+            "2": 0.11404,
+            "3": 0.11868,
+            "4": 0.12722,
+            "5": 0.1307,
+            "6": 0.1295,
+            "7": 0.12074,
+            "8": 0.09758,
+            "9": 0.0541
+          }
+        },
+        "pelusive": {
+          "horse_id": "pelusive",
+          "name": "PELUSIVE",
+          "p_win": 0.15684,
+          "p_top3": 0.47168,
+          "p_top5": 0.74544,
+          "expected_position": 3.9307,
+          "position_distribution": {
+            "1": 0.15684,
+            "2": 0.1564,
+            "3": 0.15844,
+            "4": 0.14398,
+            "5": 0.12978,
+            "6": 0.10772,
+            "7": 0.07946,
+            "8": 0.04802,
+            "9": 0.01936
+          }
+        },
+        "american-in-paris": {
+          "horse_id": "american-in-paris",
+          "name": "AMERICAN IN PARIS",
+          "p_win": 0.0973,
+          "p_top3": 0.3208,
+          "p_top5": 0.57676,
+          "expected_position": 4.8735,
+          "position_distribution": {
+            "1": 0.0973,
+            "2": 0.10798,
+            "3": 0.11552,
+            "4": 0.12602,
+            "5": 0.12994,
+            "6": 0.1316,
+            "7": 0.12512,
+            "8": 0.10418,
+            "9": 0.06234
+          }
+        },
+        "rajeteriat": {
+          "horse_id": "rajeteriat",
+          "name": "RAJETERIAT",
+          "p_win": 0.11944,
+          "p_top3": 0.3825,
+          "p_top5": 0.64844,
+          "expected_position": 4.4724,
+          "position_distribution": {
+            "1": 0.11944,
+            "2": 0.12948,
+            "3": 0.13358,
+            "4": 0.134,
+            "5": 0.13194,
+            "6": 0.1229,
+            "7": 0.10856,
+            "8": 0.08066,
+            "9": 0.03944
+          }
+        },
+        "hy-dream": {
+          "horse_id": "hy-dream",
+          "name": "HY DREAM",
+          "p_win": 0.08748,
+          "p_top3": 0.2846,
+          "p_top5": 0.5204,
+          "expected_position": 5.1724,
+          "position_distribution": {
+            "1": 0.08748,
+            "2": 0.09448,
+            "3": 0.10264,
+            "4": 0.11126,
+            "5": 0.12454,
+            "6": 0.1311,
+            "7": 0.13852,
+            "8": 0.12574,
+            "9": 0.08424
+          }
+        },
+        "illuminating": {
+          "horse_id": "illuminating",
+          "name": "ILLUMINATING",
+          "p_win": 0.03914,
+          "p_top3": 0.13838,
+          "p_top5": 0.27504,
+          "expected_position": 6.73,
+          "position_distribution": {
+            "1": 0.03914,
+            "2": 0.04536,
+            "3": 0.05388,
+            "4": 0.06194,
+            "5": 0.07472,
+            "6": 0.09202,
+            "7": 0.12322,
+            "8": 0.18504,
+            "9": 0.32468
+          }
+        },
+        "comtesse-du-barry": {
+          "horse_id": "comtesse-du-barry",
+          "name": "COMTESSE DU BARRY",
+          "p_win": 0.04372,
+          "p_top3": 0.14918,
+          "p_top5": 0.30102,
+          "expected_position": 6.538,
+          "position_distribution": {
+            "1": 0.04372,
+            "2": 0.0483,
+            "3": 0.05716,
+            "4": 0.07014,
+            "5": 0.0817,
+            "6": 0.10038,
+            "7": 0.13102,
+            "8": 0.1905,
+            "9": 0.27708
+          }
+        },
+        "sixtus": {
+          "horse_id": "sixtus",
+          "name": "SIXTUS",
+          "p_win": 0.0692,
+          "p_top3": 0.2301,
+          "p_top5": 0.4356,
+          "expected_position": 5.658,
+          "position_distribution": {
+            "1": 0.0692,
+            "2": 0.07604,
+            "3": 0.08486,
+            "4": 0.0973,
+            "5": 0.1082,
+            "6": 0.12766,
+            "7": 0.14376,
+            "8": 0.15714,
+            "9": 0.13584
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "sunny-time",
+          "pelusive",
+          "rajeteriat"
+        ],
+        "23": [
+          "sunny-time",
+          "pelusive",
+          "rajeteriat"
+        ],
+        "37": [
+          "sunny-time",
+          "pelusive",
+          "rajeteriat"
+        ],
+        "51": [
+          "sunny-time",
+          "pelusive",
+          "rajeteriat"
+        ],
+        "73": [
+          "sunny-time",
+          "pelusive",
+          "rajeteriat"
+        ]
+      },
+      "reference_top": [
+        "pelusive",
+        "rajeteriat",
+        "sunny-time"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "sunny-time": 10.0,
+        "pelusive": 5.0,
+        "rajeteriat": 0.0
+      },
+      "order": [
+        "sunny-time",
+        "pelusive",
+        "rajeteriat"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "sunny-time": 8.0,
+        "pelusive": 7.0,
+        "rajeteriat": 6.0,
+        "nelson-gay": 5.0,
+        "american-in-paris": 4.0,
+        "hy-dream": 3.0,
+        "sixtus": 2.0,
+        "comtesse-du-barry": 1.0,
+        "illuminating": 0.0
+      },
+      "order": [
+        "sunny-time",
+        "pelusive",
+        "rajeteriat",
+        "nelson-gay",
+        "american-in-paris",
+        "hy-dream",
+        "sixtus",
+        "comtesse-du-barry",
+        "illuminating"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "sunny-time",
+        "pelusive",
+        "rajeteriat",
+        "nelson-gay",
+        "american-in-paris",
+        "hy-dream",
+        "sixtus",
+        "comtesse-du-barry",
+        "illuminating"
+      ],
+      "copeland": {
+        "sunny-time": 8.0,
+        "pelusive": 6.0,
+        "rajeteriat": 4.0,
+        "nelson-gay": 2.0,
+        "american-in-paris": 0.0,
+        "hy-dream": -2.0,
+        "sixtus": -4.0,
+        "comtesse-du-barry": -6.0,
+        "illuminating": -8.0
+      },
+      "normalized": {
+        "sunny-time": 1.0,
+        "pelusive": 0.875,
+        "rajeteriat": 0.75,
+        "nelson-gay": 0.625,
+        "american-in-paris": 0.5,
+        "hy-dream": 0.375,
+        "sixtus": 0.25,
+        "comtesse-du-barry": 0.125,
+        "illuminating": 0.0
+      },
+      "mean_rank": {
+        "sunny-time": 0.0,
+        "pelusive": 1.0,
+        "rajeteriat": 2.0,
+        "nelson-gay": 3.0,
+        "american-in-paris": 4.0,
+        "hy-dream": 5.0,
+        "sixtus": 6.0,
+        "comtesse-du-barry": 7.0,
+        "illuminating": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sunny-time",
+        "name": "SUNNY TIME",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nelson-gay",
+        "name": "NELSON GAY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pelusive",
+        "name": "PELUSIVE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "american-in-paris",
+        "name": "AMERICAN IN PARIS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rajeteriat",
+        "name": "RAJETERIAT",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hy-dream",
+        "name": "HY DREAM",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "illuminating",
+        "name": "ILLUMINATING",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "comtesse-du-barry",
+        "name": "COMTESSE DU BARRY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sixtus",
+        "name": "SIXTUS",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "rajeteriat"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nelson-gay",
+          "sunny-time",
+          "pelusive",
+          "hy-dream",
+          "american-in-paris",
+          "rajeteriat",
+          "illuminating",
+          "comtesse-du-barry",
+          "sixtus"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:28:13.127749+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "sunny-time": 0.172892,
+      "nelson-gay": 0.222939,
+      "pelusive": 0.217223,
+      "american-in-paris": 0.036833,
+      "rajeteriat": 0.065167,
+      "hy-dream": 0.098508,
+      "illuminating": 0.056478,
+      "comtesse-du-barry": 0.032583,
+      "sixtus": 0.097376
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "sunny-time",
+      "pelusive",
+      "rajeteriat",
+      "nelson-gay",
+      "american-in-paris"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.194,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 5.6461,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SUNNY TIME : aptitude",
+      "n°2 · NELSON GAY : aptitude",
+      "n°3 · PELUSIVE : aptitude",
+      "n°4 · AMERICAN IN PARIS : aptitude",
+      "n°5 · RAJETERIAT : aptitude",
+      "n°6 · HY DREAM : aptitude",
+      "n°7 · ILLUMINATING : aptitude",
+      "n°8 · COMTESSE DU BARRY : aptitude",
+      "n°9 · SIXTUS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.13 (saturé à 2.0) → 5.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-17T19:46:00+00:00",
+    "betting_close": "2026-12-17T19:36:00+00:00",
+    "race_started": false,
+    "now": "2026-12-17T19:30:38.160971+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 5.36,
+    "schedule": {
+      "start_ouagadougou": "2026-12-17T19:46:00+00:00",
+      "start_paris": "2026-12-17T20:46:00+01:00",
+      "close_lonab": "2026-12-17T19:36:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nelson-gay",
+          "number": 2,
+          "name": "NELSON GAY",
+          "odds": 3.8,
+          "p_win": 0.23220868169404085,
+          "p_top3": 0.52045,
+          "p_top5": 0.7593,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "pelusive",
+          "number": 3,
+          "name": "PELUSIVE",
+          "odds": 3.9,
+          "p_win": 0.22575971766844802,
+          "p_top3": 0.51205,
+          "p_top5": 0.75195,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nelson-gay",
+          "number": 2,
+          "name": "NELSON GAY",
+          "odds": 3.8,
+          "p_win": 0.23220868169404085,
+          "p_top3": 0.52045,
+          "p_top5": 0.7593,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "pelusive",
+          "number": 3,
+          "name": "PELUSIVE",
+          "odds": 3.9,
+          "p_win": 0.22575971766844802,
+          "p_top3": 0.51205,
+          "p_top5": 0.75195,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nelson-gay",
+        "number": 2,
+        "name": "NELSON GAY",
+        "odds": 3.8,
+        "p_win": 0.23220868169404085,
+        "p_top3": 0.52045,
+        "p_top5": 0.7593,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "pelusive",
+        "number": 3,
+        "name": "PELUSIVE",
+        "odds": 3.9,
+        "p_win": 0.22575971766844802,
+        "p_top3": 0.51205,
+        "p_top5": 0.75195,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "sunny-time",
+        "number": 1,
+        "name": "SUNNY TIME",
+        "odds": 4.9,
+        "p_win": 0.17626179847923518,
+        "p_top3": 0.45435,
+        "p_top5": 0.7052,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "hy-dream",
+        "number": 6,
+        "name": "HY DREAM",
+        "odds": 8.6,
+        "p_win": 0.0957769793549694,
+        "p_top3": 0.33435,
+        "p_top5": 0.57225,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "sixtus",
+        "number": 9,
+        "name": "SIXTUS",
+        "odds": 8.7,
+        "p_win": 0.09458387030664175,
+        "p_top3": 0.3259,
+        "p_top5": 0.56895,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nelson-gay",
+            "number": 2,
+            "name": "NELSON GAY",
+            "odds": 3.8,
+            "p_win": 0.23220868169404085,
+            "p_top3": 0.52045,
+            "p_top5": 0.7593,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "pelusive",
+            "number": 3,
+            "name": "PELUSIVE",
+            "odds": 3.9,
+            "p_win": 0.22575971766844802,
+            "p_top3": 0.51205,
+            "p_top5": 0.75195,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nelson-gay",
+            "number": 2,
+            "name": "NELSON GAY",
+            "odds": 3.8,
+            "p_win": 0.23220868169404085,
+            "p_top3": 0.52045,
+            "p_top5": 0.7593,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "pelusive",
+            "number": 3,
+            "name": "PELUSIVE",
+            "odds": 3.9,
+            "p_win": 0.22575971766844802,
+            "p_top3": 0.51205,
+            "p_top5": 0.75195,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "SUNNY TIME",
+      "horse_id": "sunny-time"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "PELUSIVE",
+      "horse_id": "pelusive"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "RAJETERIAT",
+      "horse_id": "rajeteriat"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "NELSON GAY",
+      "horse_id": "nelson-gay"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "AMERICAN IN PARIS",
+      "horse_id": "american-in-paris"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "HY DREAM",
+      "horse_id": "hy-dream"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "SIXTUS",
+      "horse_id": "sixtus"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "COMTESSE DU BARRY",
+      "horse_id": "comtesse-du-barry"
+    },
+    {
+      "rang": 9,
+      "numero": 7,
+      "cheval": "ILLUMINATING",
+      "horse_id": "illuminating"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "SUNNY TIME",
+      "score": 7.5555
+    },
+    {
+      "numero": 3,
+      "cheval": "PELUSIVE",
+      "score": 6.4263
+    },
+    {
+      "numero": 5,
+      "cheval": "RAJETERIAT",
+      "score": 5.8609
+    },
+    {
+      "numero": 2,
+      "cheval": "NELSON GAY",
+      "score": 5.6008
+    },
+    {
+      "numero": 4,
+      "cheval": "AMERICAN IN PARIS",
+      "score": 5.4839
+    },
+    {
+      "numero": 6,
+      "cheval": "HY DREAM",
+      "score": 5.1785
+    },
+    {
+      "numero": 9,
+      "cheval": "SIXTUS",
+      "score": 4.7173
+    },
+    {
+      "numero": 8,
+      "cheval": "COMTESSE DU BARRY",
+      "score": 3.8428
+    },
+    {
+      "numero": 7,
+      "cheval": "ILLUMINATING",
+      "score": 3.6163
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 6.1544,
+      "entropie_norm": 0.8961,
+      "p_favori": 0.2322,
+      "ratio_1_2": 1.0286
+    },
+    "p_gagnant_dans_selection": 0.826,
+    "nb_attendu_dans_top5": 3.358,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9955,
+      "3": 0.8834,
+      "4": 0.4307,
+      "5": 0.0481
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-17T19:27:52+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "88 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "NELSON GAY",
+        "cote": 3.8,
+        "p_gagne": 0.2322,
+        "p_top3": 0.5204,
+        "p_top5": 0.7593,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "PELUSIVE",
+        "cote": 3.9,
+        "p_gagne": 0.2258,
+        "p_top3": 0.5121,
+        "p_top5": 0.752,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "SUNNY TIME",
+        "cote": 4.9,
+        "p_gagne": 0.1763,
+        "p_top3": 0.4543,
+        "p_top5": 0.7052,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "HY DREAM",
+        "cote": 8.6,
+        "p_gagne": 0.0958,
+        "p_top3": 0.3343,
+        "p_top5": 0.5723,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 9,
+        "cheval": "SIXTUS",
+        "cote": 8.7,
+        "p_gagne": 0.0946,
+        "p_top3": 0.3259,
+        "p_top5": 0.5689,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-17:R5C5",
+  "stored_at": "2026-12-17T19:30:38.168031+00:00"
+}
