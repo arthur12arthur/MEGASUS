@@ -1,0 +1,1070 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261217-gulfstream-park-r6c7",
+  "date": "2026-12-17",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-17",
+    "start_time": "2026-12-17T20:28:00+00:00",
+    "race_number": 7,
+    "name": "CLAIMING 1600",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 30777.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/17122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-17T19:40:57.822903+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "judge-judith",
+        "name": "JUDGE JUDITH",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "storm-west",
+        "name": "STORM WEST",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "classy-lass",
+        "name": "CLASSY LASS",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gulfstream-mary-d",
+        "name": "GULFSTREAM MARY D",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "la-cantera",
+        "name": "LA CANTERA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ditched",
+        "name": "DITCHED",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lois-len",
+        "name": "LOIS LEN",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "JUDGE JUDITH (judge-judith) : aucune cote récente disponible",
+      "STORM WEST (storm-west) : aucune cote récente disponible",
+      "CLASSY LASS (classy-lass) : aucune cote récente disponible",
+      "GULFSTREAM MARY D (gulfstream-mary-d) : aucune cote récente disponible",
+      "LA CANTERA (la-cantera) : aucune cote récente disponible",
+      "DITCHED (ditched) : aucune cote récente disponible",
+      "LOIS LEN (lois-len) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "judge-judith",
+      "storm-west",
+      "classy-lass",
+      "gulfstream-mary-d",
+      "la-cantera",
+      "ditched",
+      "lois-len"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lois-len",
+        "name": "LOIS LEN",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.583333333333334,
+          "forme": 7.966101694915253,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.8718,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "storm-west",
+        "name": "STORM WEST",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.320719854242084,
+          "forme": 7.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2996,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ditched",
+        "name": "DITCHED",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.5730496958544,
+          "forme": 5.1268656716417915,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.6167,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-cantera",
+        "name": "LA CANTERA",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.606837818900209,
+          "forme": 4.865671641791045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4007,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gulfstream-mary-d",
+        "name": "GULFSTREAM MARY D",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.272399767856598,
+          "forme": 5.169491525423728,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3471,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "classy-lass",
+        "name": "CLASSY LASS",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.946408288416983,
+          "forme": 5.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2016,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "judge-judith",
+        "name": "JUDGE JUDITH",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.156729418039621,
+          "forme": 3.343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9188,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lois-len",
+      "storm-west",
+      "ditched",
+      "la-cantera",
+      "gulfstream-mary-d",
+      "classy-lass",
+      "judge-judith"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "judge-judith": {
+          "horse_id": "judge-judith",
+          "name": "JUDGE JUDITH",
+          "p_win": 0.04274,
+          "p_top3": 0.15898,
+          "p_top5": 0.36938,
+          "expected_position": 5.528,
+          "position_distribution": {
+            "1": 0.04274,
+            "2": 0.05004,
+            "3": 0.0662,
+            "4": 0.08708,
+            "5": 0.12332,
+            "6": 0.1927,
+            "7": 0.43792
+          }
+        },
+        "storm-west": {
+          "horse_id": "storm-west",
+          "name": "STORM WEST",
+          "p_win": 0.23132,
+          "p_top3": 0.64986,
+          "p_top5": 0.92266,
+          "expected_position": 2.9505,
+          "position_distribution": {
+            "1": 0.23132,
+            "2": 0.22136,
+            "3": 0.19718,
+            "4": 0.1615,
+            "5": 0.1113,
+            "6": 0.05898,
+            "7": 0.01836
+          }
+        },
+        "classy-lass": {
+          "horse_id": "classy-lass",
+          "name": "CLASSY LASS",
+          "p_win": 0.08122,
+          "p_top3": 0.29242,
+          "p_top5": 0.61306,
+          "expected_position": 4.5795,
+          "position_distribution": {
+            "1": 0.08122,
+            "2": 0.09524,
+            "3": 0.11596,
+            "4": 0.14414,
+            "5": 0.1765,
+            "6": 0.20776,
+            "7": 0.17918
+          }
+        },
+        "gulfstream-mary-d": {
+          "horse_id": "gulfstream-mary-d",
+          "name": "GULFSTREAM MARY D",
+          "p_win": 0.0862,
+          "p_top3": 0.31104,
+          "p_top5": 0.64176,
+          "expected_position": 4.4719,
+          "position_distribution": {
+            "1": 0.0862,
+            "2": 0.10212,
+            "3": 0.12272,
+            "4": 0.14816,
+            "5": 0.18256,
+            "6": 0.1998,
+            "7": 0.15844
+          }
+        },
+        "la-cantera": {
+          "horse_id": "la-cantera",
+          "name": "LA CANTERA",
+          "p_win": 0.0866,
+          "p_top3": 0.31958,
+          "p_top5": 0.64792,
+          "expected_position": 4.4371,
+          "position_distribution": {
+            "1": 0.0866,
+            "2": 0.10542,
+            "3": 0.12756,
+            "4": 0.15004,
+            "5": 0.1783,
+            "6": 0.19928,
+            "7": 0.1528
+          }
+        },
+        "ditched": {
+          "horse_id": "ditched",
+          "name": "DITCHED",
+          "p_win": 0.1622,
+          "p_top3": 0.52002,
+          "p_top5": 0.84798,
+          "expected_position": 3.4791,
+          "position_distribution": {
+            "1": 0.1622,
+            "2": 0.17624,
+            "3": 0.18158,
+            "4": 0.17738,
+            "5": 0.15058,
+            "6": 0.10684,
+            "7": 0.04518
+          }
+        },
+        "lois-len": {
+          "horse_id": "lois-len",
+          "name": "LOIS LEN",
+          "p_win": 0.30972,
+          "p_top3": 0.7481,
+          "p_top5": 0.95724,
+          "expected_position": 2.554,
+          "position_distribution": {
+            "1": 0.30972,
+            "2": 0.24958,
+            "3": 0.1888,
+            "4": 0.1317,
+            "5": 0.07744,
+            "6": 0.03464,
+            "7": 0.00812
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lois-len",
+          "storm-west",
+          "ditched"
+        ],
+        "23": [
+          "lois-len",
+          "storm-west",
+          "ditched"
+        ],
+        "37": [
+          "lois-len",
+          "storm-west",
+          "ditched"
+        ],
+        "51": [
+          "lois-len",
+          "storm-west",
+          "ditched"
+        ],
+        "73": [
+          "lois-len",
+          "storm-west",
+          "ditched"
+        ]
+      },
+      "reference_top": [
+        "ditched",
+        "lois-len",
+        "storm-west"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lois-len": 10.0,
+        "storm-west": 5.0,
+        "ditched": 0.0
+      },
+      "order": [
+        "lois-len",
+        "storm-west",
+        "ditched"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lois-len": 6.0,
+        "storm-west": 5.0,
+        "ditched": 4.0,
+        "la-cantera": 3.0,
+        "gulfstream-mary-d": 2.0,
+        "classy-lass": 1.0,
+        "judge-judith": 0.0
+      },
+      "order": [
+        "lois-len",
+        "storm-west",
+        "ditched",
+        "la-cantera",
+        "gulfstream-mary-d",
+        "classy-lass",
+        "judge-judith"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lois-len",
+        "storm-west",
+        "ditched",
+        "la-cantera",
+        "gulfstream-mary-d",
+        "classy-lass",
+        "judge-judith"
+      ],
+      "copeland": {
+        "lois-len": 6.0,
+        "storm-west": 4.0,
+        "ditched": 2.0,
+        "la-cantera": 0.0,
+        "gulfstream-mary-d": -2.0,
+        "classy-lass": -4.0,
+        "judge-judith": -6.0
+      },
+      "normalized": {
+        "lois-len": 1.0,
+        "storm-west": 0.8333,
+        "ditched": 0.6667,
+        "la-cantera": 0.5,
+        "gulfstream-mary-d": 0.3333,
+        "classy-lass": 0.1667,
+        "judge-judith": 0.0
+      },
+      "mean_rank": {
+        "lois-len": 0.0,
+        "storm-west": 1.0,
+        "ditched": 2.0,
+        "la-cantera": 3.0,
+        "gulfstream-mary-d": 4.0,
+        "classy-lass": 5.0,
+        "judge-judith": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "judge-judith",
+        "name": "JUDGE JUDITH",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "storm-west",
+        "name": "STORM WEST",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "classy-lass",
+        "name": "CLASSY LASS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gulfstream-mary-d",
+        "name": "GULFSTREAM MARY D",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-cantera",
+        "name": "LA CANTERA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ditched",
+        "name": "DITCHED",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lois-len",
+        "name": "LOIS LEN",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "ditched",
+      "lois-len"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "la-cantera",
+          "storm-west",
+          "classy-lass",
+          "lois-len",
+          "judge-judith",
+          "gulfstream-mary-d",
+          "ditched"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-17T19:38:32.996367+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lois-len",
+      "storm-west",
+      "ditched",
+      "la-cantera",
+      "gulfstream-mary-d"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.858,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.8607,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · JUDGE JUDITH : odds",
+      "n°1 · JUDGE JUDITH : aptitude",
+      "n°2 · STORM WEST : odds",
+      "n°2 · STORM WEST : aptitude",
+      "n°3 · CLASSY LASS : odds",
+      "n°3 · CLASSY LASS : aptitude",
+      "n°4 · GULFSTREAM MARY D : odds",
+      "n°4 · GULFSTREAM MARY D : aptitude",
+      "n°5 · LA CANTERA : odds",
+      "n°5 · LA CANTERA : aptitude",
+      "n°6 · DITCHED : odds",
+      "n°6 · DITCHED : aptitude",
+      "n°7 · LOIS LEN : odds",
+      "n°7 · LOIS LEN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.57 (saturé à 2.0) → 2.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-17T20:28:00+00:00",
+    "betting_close": "2026-12-17T20:18:00+00:00",
+    "race_started": false,
+    "now": "2026-12-17T19:40:57.846841+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 37.04,
+    "schedule": {
+      "start_ouagadougou": "2026-12-17T20:28:00+00:00",
+      "start_paris": "2026-12-17T21:28:00+01:00",
+      "close_lonab": "2026-12-17T20:18:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "LOIS LEN",
+      "horse_id": "lois-len"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "STORM WEST",
+      "horse_id": "storm-west"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "DITCHED",
+      "horse_id": "ditched"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "LA CANTERA",
+      "horse_id": "la-cantera"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "GULFSTREAM MARY D",
+      "horse_id": "gulfstream-mary-d"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "CLASSY LASS",
+      "horse_id": "classy-lass"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "JUDGE JUDITH",
+      "horse_id": "judge-judith"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "LOIS LEN",
+      "score": 8.8718
+    },
+    {
+      "numero": 2,
+      "cheval": "STORM WEST",
+      "score": 8.2996
+    },
+    {
+      "numero": 6,
+      "cheval": "DITCHED",
+      "score": 7.6167
+    },
+    {
+      "numero": 5,
+      "cheval": "LA CANTERA",
+      "score": 6.4007
+    },
+    {
+      "numero": 4,
+      "cheval": "GULFSTREAM MARY D",
+      "score": 6.3471
+    },
+    {
+      "numero": 3,
+      "cheval": "CLASSY LASS",
+      "score": 6.2016
+    },
+    {
+      "numero": 1,
+      "cheval": "JUDGE JUDITH",
+      "score": 4.9188
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-17:R6C7",
+  "stored_at": "2026-12-17T19:40:57.848083+00:00"
+}
