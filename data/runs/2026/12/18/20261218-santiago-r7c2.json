@@ -1,0 +1,1076 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-santiago-r7c2",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "SANTIAGO",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T19:30:00+00:00",
+    "race_number": 2,
+    "name": "UBICATE H.",
+    "distance_m": 1300,
+    "terrain": null,
+    "prize": 3091.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T18:23:49.544504+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "voy-saliendo",
+        "name": "VOY SALIENDO",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bravo-nino",
+        "name": "BRAVO NINO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cartman",
+        "name": "CARTMAN",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cinque-terre",
+        "name": "CINQUE TERRE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jerezano",
+        "name": "JEREZANO",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cochero-del-diablo",
+        "name": "COCHERO DEL DIABLO",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "my-great",
+        "name": "MY GREAT",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tap-lucky",
+        "name": "TAP LUCKY",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "tap-lucky"
+    ],
+    "warnings": [
+      "VOY SALIENDO (voy-saliendo) : aucune cote récente disponible",
+      "BRAVO NINO (bravo-nino) : aucune cote récente disponible",
+      "CARTMAN (cartman) : aucune cote récente disponible",
+      "CINQUE TERRE (cinque-terre) : aucune cote récente disponible",
+      "JEREZANO (jerezano) : aucune cote récente disponible",
+      "COCHERO DEL DIABLO (cochero-del-diablo) : aucune cote récente disponible",
+      "MY GREAT (my-great) : aucune cote récente disponible",
+      "TAP LUCKY (tap-lucky) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "voy-saliendo",
+      "bravo-nino",
+      "cartman",
+      "cinque-terre",
+      "jerezano",
+      "cochero-del-diablo",
+      "my-great"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "cinque-terre",
+        "name": "CINQUE TERRE",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.627798231847196,
+          "forme": 7.074626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5044,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cartman",
+        "name": "CARTMAN",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.457237477284272,
+          "forme": 7.119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.8686,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cochero-del-diablo",
+        "name": "COCHERO DEL DIABLO",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.659297534026436,
+          "forme": 3.485074626865672,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9426,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "voy-saliendo",
+        "name": "VOY SALIENDO",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.887031821952883,
+          "forme": 5.649253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9024,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jerezano",
+        "name": "JEREZANO",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.368159203980099,
+          "forme": 5.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.193,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bravo-nino",
+        "name": "BRAVO NINO",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.354692680078422,
+          "forme": 5.552238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0016,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-great",
+        "name": "MY GREAT",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.341228162077821,
+          "forme": 4.059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3374,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "cinque-terre",
+      "cartman",
+      "cochero-del-diablo",
+      "voy-saliendo",
+      "jerezano",
+      "bravo-nino",
+      "my-great"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "voy-saliendo": {
+          "horse_id": "voy-saliendo",
+          "name": "VOY SALIENDO",
+          "p_win": 0.12772,
+          "p_top3": 0.42316,
+          "p_top5": 0.75138,
+          "expected_position": 3.941,
+          "position_distribution": {
+            "1": 0.12772,
+            "2": 0.14188,
+            "3": 0.15356,
+            "4": 0.16448,
+            "5": 0.16374,
+            "6": 0.14808,
+            "7": 0.10054
+          }
+        },
+        "bravo-nino": {
+          "horse_id": "bravo-nino",
+          "name": "BRAVO NINO",
+          "p_win": 0.08298,
+          "p_top3": 0.2885,
+          "p_top5": 0.58478,
+          "expected_position": 4.662,
+          "position_distribution": {
+            "1": 0.08298,
+            "2": 0.09586,
+            "3": 0.10966,
+            "4": 0.13242,
+            "5": 0.16386,
+            "6": 0.19718,
+            "7": 0.21804
+          }
+        },
+        "cartman": {
+          "horse_id": "cartman",
+          "name": "CARTMAN",
+          "p_win": 0.21658,
+          "p_top3": 0.60672,
+          "p_top5": 0.88872,
+          "expected_position": 3.1357,
+          "position_distribution": {
+            "1": 0.21658,
+            "2": 0.20386,
+            "3": 0.18628,
+            "4": 0.15798,
+            "5": 0.12402,
+            "6": 0.07838,
+            "7": 0.0329
+          }
+        },
+        "cinque-terre": {
+          "horse_id": "cinque-terre",
+          "name": "CINQUE TERRE",
+          "p_win": 0.28924,
+          "p_top3": 0.72046,
+          "p_top5": 0.94246,
+          "expected_position": 2.6716,
+          "position_distribution": {
+            "1": 0.28924,
+            "2": 0.24474,
+            "3": 0.18648,
+            "4": 0.13604,
+            "5": 0.08596,
+            "6": 0.04326,
+            "7": 0.01428
+          }
+        },
+        "jerezano": {
+          "horse_id": "jerezano",
+          "name": "JEREZANO",
+          "p_win": 0.08988,
+          "p_top3": 0.3149,
+          "p_top5": 0.62216,
+          "expected_position": 4.5105,
+          "position_distribution": {
+            "1": 0.08988,
+            "2": 0.10284,
+            "3": 0.12218,
+            "4": 0.14292,
+            "5": 0.16434,
+            "6": 0.1899,
+            "7": 0.18794
+          }
+        },
+        "cochero-del-diablo": {
+          "horse_id": "cochero-del-diablo",
+          "name": "COCHERO DEL DIABLO",
+          "p_win": 0.134,
+          "p_top3": 0.43184,
+          "p_top5": 0.75652,
+          "expected_position": 3.9015,
+          "position_distribution": {
+            "1": 0.134,
+            "2": 0.14162,
+            "3": 0.15622,
+            "4": 0.1615,
+            "5": 0.16318,
+            "6": 0.15064,
+            "7": 0.09284
+          }
+        },
+        "my-great": {
+          "horse_id": "my-great",
+          "name": "MY GREAT",
+          "p_win": 0.0596,
+          "p_top3": 0.21442,
+          "p_top5": 0.45398,
+          "expected_position": 5.1776,
+          "position_distribution": {
+            "1": 0.0596,
+            "2": 0.0692,
+            "3": 0.08562,
+            "4": 0.10466,
+            "5": 0.1349,
+            "6": 0.19256,
+            "7": 0.35346
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "cinque-terre",
+          "cartman",
+          "cochero-del-diablo"
+        ],
+        "23": [
+          "cinque-terre",
+          "cartman",
+          "cochero-del-diablo"
+        ],
+        "37": [
+          "cinque-terre",
+          "cartman",
+          "cochero-del-diablo"
+        ],
+        "51": [
+          "cinque-terre",
+          "cartman",
+          "cochero-del-diablo"
+        ],
+        "73": [
+          "cinque-terre",
+          "cartman",
+          "cochero-del-diablo"
+        ]
+      },
+      "reference_top": [
+        "cartman",
+        "cinque-terre",
+        "cochero-del-diablo"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "cinque-terre": 10.0,
+        "cartman": 5.0,
+        "cochero-del-diablo": 0.0
+      },
+      "order": [
+        "cinque-terre",
+        "cartman",
+        "cochero-del-diablo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "cinque-terre": 6.0,
+        "cartman": 5.0,
+        "cochero-del-diablo": 4.0,
+        "voy-saliendo": 3.0,
+        "jerezano": 2.0,
+        "bravo-nino": 1.0,
+        "my-great": 0.0
+      },
+      "order": [
+        "cinque-terre",
+        "cartman",
+        "cochero-del-diablo",
+        "voy-saliendo",
+        "jerezano",
+        "bravo-nino",
+        "my-great"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "cinque-terre",
+        "cartman",
+        "cochero-del-diablo",
+        "voy-saliendo",
+        "jerezano",
+        "bravo-nino",
+        "my-great"
+      ],
+      "copeland": {
+        "cinque-terre": 6.0,
+        "cartman": 4.0,
+        "cochero-del-diablo": 2.0,
+        "voy-saliendo": 0.0,
+        "jerezano": -2.0,
+        "bravo-nino": -4.0,
+        "my-great": -6.0
+      },
+      "normalized": {
+        "cinque-terre": 1.0,
+        "cartman": 0.8333,
+        "cochero-del-diablo": 0.6667,
+        "voy-saliendo": 0.5,
+        "jerezano": 0.3333,
+        "bravo-nino": 0.1667,
+        "my-great": 0.0
+      },
+      "mean_rank": {
+        "cinque-terre": 0.0,
+        "cartman": 1.0,
+        "cochero-del-diablo": 2.0,
+        "voy-saliendo": 3.0,
+        "jerezano": 4.0,
+        "bravo-nino": 5.0,
+        "my-great": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "voy-saliendo",
+        "name": "VOY SALIENDO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bravo-nino",
+        "name": "BRAVO NINO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cartman",
+        "name": "CARTMAN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cinque-terre",
+        "name": "CINQUE TERRE",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jerezano",
+        "name": "JEREZANO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cochero-del-diablo",
+        "name": "COCHERO DEL DIABLO",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-great",
+        "name": "MY GREAT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "cinque-terre",
+      "cochero-del-diablo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:45.384133+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "cinque-terre",
+      "cartman",
+      "cochero-del-diablo",
+      "voy-saliendo",
+      "jerezano"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.954,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.1791,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · VOY SALIENDO : odds",
+      "n°1 · VOY SALIENDO : aptitude",
+      "n°2 · BRAVO NINO : odds",
+      "n°2 · BRAVO NINO : aptitude",
+      "n°3 · CARTMAN : odds",
+      "n°3 · CARTMAN : aptitude",
+      "n°4 · CINQUE TERRE : odds",
+      "n°4 · CINQUE TERRE : aptitude",
+      "n°5 · JEREZANO : odds",
+      "n°5 · JEREZANO : aptitude",
+      "n°6 · COCHERO DEL DIABLO : odds",
+      "n°6 · COCHERO DEL DIABLO : aptitude",
+      "n°7 · MY GREAT : odds",
+      "n°7 · MY GREAT : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.64 (saturé à 2.0) → 3.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-18T19:30:00+00:00",
+    "betting_close": "2026-12-18T19:20:00+00:00",
+    "race_started": false,
+    "now": "2026-12-18T18:23:49.563154+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 56.17,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T19:30:00+00:00",
+      "start_paris": "2026-12-18T20:30:00+01:00",
+      "close_lonab": "2026-12-18T19:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "CINQUE TERRE",
+      "horse_id": "cinque-terre"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "CARTMAN",
+      "horse_id": "cartman"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "COCHERO DEL DIABLO",
+      "horse_id": "cochero-del-diablo"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "VOY SALIENDO",
+      "horse_id": "voy-saliendo"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "JEREZANO",
+      "horse_id": "jerezano"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "BRAVO NINO",
+      "horse_id": "bravo-nino"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "MY GREAT",
+      "horse_id": "my-great"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "CINQUE TERRE",
+      "score": 8.5044
+    },
+    {
+      "numero": 3,
+      "cheval": "CARTMAN",
+      "score": 7.8686
+    },
+    {
+      "numero": 6,
+      "cheval": "COCHERO DEL DIABLO",
+      "score": 6.9426
+    },
+    {
+      "numero": 1,
+      "cheval": "VOY SALIENDO",
+      "score": 6.9024
+    },
+    {
+      "numero": 5,
+      "cheval": "JEREZANO",
+      "score": 6.193
+    },
+    {
+      "numero": 2,
+      "cheval": "BRAVO NINO",
+      "score": 6.0016
+    },
+    {
+      "numero": 7,
+      "cheval": "MY GREAT",
+      "score": 5.3374
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R7C2",
+  "stored_at": "2026-12-18T18:23:49.564237+00:00"
+}
