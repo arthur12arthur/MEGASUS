@@ -1,0 +1,1308 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-cagnes/mer-r2c3",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T11:52:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DU COMTE DE NICE",
+    "distance_m": 4200,
+    "terrain": null,
+    "prize": 79000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T14:42:26.386130+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "vol-d-argent",
+        "name": "VOL D'ARGENT",
+        "number": 1,
+        "odds_pdf": 5.8,
+        "odds_latest": 3.9,
+        "delta": -0.3275862068965517,
+        "implied_shift": -0.08399646330680816,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "style-d-emirs",
+        "name": "STYLE D'EMIRS",
+        "number": 2,
+        "odds_pdf": 9.2,
+        "odds_latest": 5.4,
+        "delta": -0.41304347826086946,
+        "implied_shift": -0.07648953301127212,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 3,
+        "odds_pdf": 6.7,
+        "odds_latest": 15.0,
+        "delta": 1.2388059701492538,
+        "implied_shift": 0.0825870646766169,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "nyiri",
+        "name": "NYIRI",
+        "number": 4,
+        "odds_pdf": 2.5,
+        "odds_latest": 2.9,
+        "delta": 0.15999999999999998,
+        "implied_shift": 0.05517241379310345,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "blekolina",
+        "name": "BLEKOLINA",
+        "number": 5,
+        "odds_pdf": 15.0,
+        "odds_latest": 19.0,
+        "delta": 0.26666666666666666,
+        "implied_shift": 0.014035087719298248,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "good-girl-de-faust",
+        "name": "GOOD GIRL DE FAUST",
+        "number": 6,
+        "odds_pdf": 8.3,
+        "odds_latest": 9.7,
+        "delta": 0.16867469879518054,
+        "implied_shift": 0.01738914420568871,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "quonstantine",
+        "name": "QUONSTANTINE",
+        "number": 7,
+        "odds_pdf": 6.1,
+        "odds_latest": 5.7,
+        "delta": -0.0655737704918032,
+        "implied_shift": -0.011504170261719848,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "vol-d-argent",
+      "style-d-emirs",
+      "reve-de-prince",
+      "nyiri",
+      "blekolina",
+      "good-girl-de-faust",
+      "quonstantine"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "vol-d-argent",
+        "name": "VOL D'ARGENT",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.829619751201701,
+          "forme": 6.119402985074626,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2765,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nyiri",
+        "name": "NYIRI",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.993560893147942,
+          "forme": 4.776119402985074,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8095,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "quonstantine",
+        "name": "QUONSTANTINE",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.7261236289581,
+          "forme": 5.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.2038,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "style-d-emirs",
+        "name": "STYLE D'EMIRS",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.966309652788635,
+          "forme": 3.1194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.5188,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "good-girl-de-faust",
+        "name": "GOOD GIRL DE FAUST",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.905046525751834,
+          "forme": 2.0597014925373136,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0396,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "blekolina",
+        "name": "BLEKOLINA",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.184831741605122,
+          "forme": 4.358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0016,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.980392156862745,
+          "forme": 3.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.789,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "vol-d-argent",
+      "nyiri",
+      "quonstantine",
+      "style-d-emirs",
+      "good-girl-de-faust",
+      "blekolina",
+      "reve-de-prince"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "vol-d-argent": {
+          "horse_id": "vol-d-argent",
+          "name": "VOL D'ARGENT",
+          "p_win": 0.27314,
+          "p_top3": 0.7032,
+          "p_top5": 0.93648,
+          "expected_position": 2.7434,
+          "position_distribution": {
+            "1": 0.27314,
+            "2": 0.2399,
+            "3": 0.19016,
+            "4": 0.14176,
+            "5": 0.09152,
+            "6": 0.0493,
+            "7": 0.01422
+          }
+        },
+        "style-d-emirs": {
+          "horse_id": "style-d-emirs",
+          "name": "STYLE D'EMIRS",
+          "p_win": 0.11634,
+          "p_top3": 0.38148,
+          "p_top5": 0.71568,
+          "expected_position": 4.1172,
+          "position_distribution": {
+            "1": 0.11634,
+            "2": 0.12654,
+            "3": 0.1386,
+            "4": 0.15902,
+            "5": 0.17518,
+            "6": 0.17024,
+            "7": 0.11408
+          }
+        },
+        "reve-de-prince": {
+          "horse_id": "reve-de-prince",
+          "name": "REVE DE PRINCE",
+          "p_win": 0.04894,
+          "p_top3": 0.17644,
+          "p_top5": 0.3886,
+          "expected_position": 5.4367,
+          "position_distribution": {
+            "1": 0.04894,
+            "2": 0.0577,
+            "3": 0.0698,
+            "4": 0.0902,
+            "5": 0.12196,
+            "6": 0.18742,
+            "7": 0.42398
+          }
+        },
+        "nyiri": {
+          "horse_id": "nyiri",
+          "name": "NYIRI",
+          "p_win": 0.2193,
+          "p_top3": 0.61976,
+          "p_top5": 0.89964,
+          "expected_position": 3.0806,
+          "position_distribution": {
+            "1": 0.2193,
+            "2": 0.20878,
+            "3": 0.19168,
+            "4": 0.16076,
+            "5": 0.11912,
+            "6": 0.07244,
+            "7": 0.02792
+          }
+        },
+        "blekolina": {
+          "horse_id": "blekolina",
+          "name": "BLEKOLINA",
+          "p_win": 0.08576,
+          "p_top3": 0.30572,
+          "p_top5": 0.61458,
+          "expected_position": 4.5408,
+          "position_distribution": {
+            "1": 0.08576,
+            "2": 0.10204,
+            "3": 0.11792,
+            "4": 0.14168,
+            "5": 0.16718,
+            "6": 0.20334,
+            "7": 0.18208
+          }
+        },
+        "good-girl-de-faust": {
+          "horse_id": "good-girl-de-faust",
+          "name": "GOOD GIRL DE FAUST",
+          "p_win": 0.0916,
+          "p_top3": 0.31032,
+          "p_top5": 0.6203,
+          "expected_position": 4.5135,
+          "position_distribution": {
+            "1": 0.0916,
+            "2": 0.10122,
+            "3": 0.1175,
+            "4": 0.14016,
+            "5": 0.16982,
+            "6": 0.20072,
+            "7": 0.17898
+          }
+        },
+        "quonstantine": {
+          "horse_id": "quonstantine",
+          "name": "QUONSTANTINE",
+          "p_win": 0.16492,
+          "p_top3": 0.50308,
+          "p_top5": 0.82472,
+          "expected_position": 3.5678,
+          "position_distribution": {
+            "1": 0.16492,
+            "2": 0.16382,
+            "3": 0.17434,
+            "4": 0.16642,
+            "5": 0.15522,
+            "6": 0.11654,
+            "7": 0.05874
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "vol-d-argent",
+          "nyiri",
+          "quonstantine"
+        ],
+        "23": [
+          "vol-d-argent",
+          "nyiri",
+          "quonstantine"
+        ],
+        "37": [
+          "vol-d-argent",
+          "nyiri",
+          "quonstantine"
+        ],
+        "51": [
+          "vol-d-argent",
+          "nyiri",
+          "quonstantine"
+        ],
+        "73": [
+          "vol-d-argent",
+          "nyiri",
+          "quonstantine"
+        ]
+      },
+      "reference_top": [
+        "nyiri",
+        "quonstantine",
+        "vol-d-argent"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "vol-d-argent": 10.0,
+        "nyiri": 5.0,
+        "quonstantine": 0.0
+      },
+      "order": [
+        "vol-d-argent",
+        "nyiri",
+        "quonstantine"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "vol-d-argent": 6.0,
+        "nyiri": 5.0,
+        "quonstantine": 4.0,
+        "style-d-emirs": 3.0,
+        "good-girl-de-faust": 2.0,
+        "blekolina": 1.0,
+        "reve-de-prince": 0.0
+      },
+      "order": [
+        "vol-d-argent",
+        "nyiri",
+        "quonstantine",
+        "style-d-emirs",
+        "good-girl-de-faust",
+        "blekolina",
+        "reve-de-prince"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "vol-d-argent",
+        "nyiri",
+        "quonstantine",
+        "style-d-emirs",
+        "good-girl-de-faust",
+        "blekolina",
+        "reve-de-prince"
+      ],
+      "copeland": {
+        "vol-d-argent": 6.0,
+        "nyiri": 4.0,
+        "quonstantine": 2.0,
+        "style-d-emirs": 0.0,
+        "good-girl-de-faust": -2.0,
+        "blekolina": -4.0,
+        "reve-de-prince": -6.0
+      },
+      "normalized": {
+        "vol-d-argent": 1.0,
+        "nyiri": 0.8333,
+        "quonstantine": 0.6667,
+        "style-d-emirs": 0.5,
+        "good-girl-de-faust": 0.3333,
+        "blekolina": 0.1667,
+        "reve-de-prince": 0.0
+      },
+      "mean_rank": {
+        "vol-d-argent": 0.0,
+        "nyiri": 1.0,
+        "quonstantine": 2.0,
+        "style-d-emirs": 3.0,
+        "good-girl-de-faust": 4.0,
+        "blekolina": 5.0,
+        "reve-de-prince": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "vol-d-argent",
+        "name": "VOL D'ARGENT",
+        "number": 1,
+        "signals": [
+          "cote fondue de -33% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "style-d-emirs",
+        "name": "STYLE D'EMIRS",
+        "number": 2,
+        "signals": [
+          "cote fondue de -41% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nyiri",
+        "name": "NYIRI",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "blekolina",
+        "name": "BLEKOLINA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "good-girl-de-faust",
+        "name": "GOOD GIRL DE FAUST",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "quonstantine",
+        "name": "QUONSTANTINE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "vol-d-argent",
+      "style-d-emirs"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nyiri",
+          "style-d-emirs",
+          "reve-de-prince",
+          "vol-d-argent",
+          "good-girl-de-faust",
+          "quonstantine",
+          "blekolina"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:42:21.700604+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "vol-d-argent": 0.216517,
+      "style-d-emirs": 0.156373,
+      "reve-de-prince": 0.056294,
+      "nyiri": 0.291177,
+      "blekolina": 0.044443,
+      "good-girl-de-faust": 0.087053,
+      "quonstantine": 0.148143
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "vol-d-argent",
+      "nyiri",
+      "quonstantine",
+      "style-d-emirs",
+      "good-girl-de-faust"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.335,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · VOL D'ARGENT : aptitude",
+      "n°2 · STYLE D'EMIRS : aptitude",
+      "n°3 · REVE DE PRINCE : aptitude",
+      "n°4 · NYIRI : aptitude",
+      "n°5 · BLEKOLINA : aptitude",
+      "n°6 · GOOD GIRL DE FAUST : aptitude",
+      "n°7 · QUONSTANTINE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.47 (saturé à 2.0) → 2.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-18T11:52:00+00:00",
+    "betting_close": "2026-12-18T11:42:00+00:00",
+    "race_started": true,
+    "now": "2026-12-18T14:42:26.404649+00:00",
+    "minutes_late": 180.44,
+    "minutes_to_close": -180.44,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T11:52:00+00:00",
+      "start_paris": "2026-12-18T12:52:00+01:00",
+      "close_lonab": "2026-12-18T11:42:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nyiri",
+          "number": 4,
+          "name": "NYIRI",
+          "odds": 2.9,
+          "p_win": 0.30449861904720626,
+          "p_top3": 0.6463,
+          "p_top5": 0.8885,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "vol-d-argent",
+          "number": 1,
+          "name": "VOL D'ARGENT",
+          "odds": 3.9,
+          "p_win": 0.22083714458619774,
+          "p_top3": 0.5639,
+          "p_top5": 0.84645,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nyiri",
+          "number": 4,
+          "name": "NYIRI",
+          "odds": 2.9,
+          "p_win": 0.30449861904720626,
+          "p_top3": 0.6463,
+          "p_top5": 0.8885,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "vol-d-argent",
+          "number": 1,
+          "name": "VOL D'ARGENT",
+          "odds": 3.9,
+          "p_win": 0.22083714458619774,
+          "p_top3": 0.5639,
+          "p_top5": 0.84645,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nyiri",
+        "number": 4,
+        "name": "NYIRI",
+        "odds": 2.9,
+        "p_win": 0.30449861904720626,
+        "p_top3": 0.6463,
+        "p_top5": 0.8885,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "vol-d-argent",
+        "number": 1,
+        "name": "VOL D'ARGENT",
+        "odds": 3.9,
+        "p_win": 0.22083714458619774,
+        "p_top3": 0.5639,
+        "p_top5": 0.84645,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "style-d-emirs",
+        "number": 2,
+        "name": "STYLE D'EMIRS",
+        "odds": 5.4,
+        "p_win": 0.1551775614104333,
+        "p_top3": 0.4748,
+        "p_top5": 0.7732,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "quonstantine",
+        "number": 7,
+        "name": "QUONSTANTINE",
+        "odds": 5.7,
+        "p_win": 0.14634179257008237,
+        "p_top3": 0.4641,
+        "p_top5": 0.77675,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "good-girl-de-faust",
+        "number": 6,
+        "name": "GOOD GIRL DE FAUST",
+        "odds": 9.7,
+        "p_win": 0.08222556853677182,
+        "p_top3": 0.34365,
+        "p_top5": 0.65405,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nyiri",
+            "number": 4,
+            "name": "NYIRI",
+            "odds": 2.9,
+            "p_win": 0.30449861904720626,
+            "p_top3": 0.6463,
+            "p_top5": 0.8885,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "vol-d-argent",
+            "number": 1,
+            "name": "VOL D'ARGENT",
+            "odds": 3.9,
+            "p_win": 0.22083714458619774,
+            "p_top3": 0.5639,
+            "p_top5": 0.84645,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nyiri",
+            "number": 4,
+            "name": "NYIRI",
+            "odds": 2.9,
+            "p_win": 0.30449861904720626,
+            "p_top3": 0.6463,
+            "p_top5": 0.8885,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "vol-d-argent",
+            "number": 1,
+            "name": "VOL D'ARGENT",
+            "odds": 3.9,
+            "p_win": 0.22083714458619774,
+            "p_top3": 0.5639,
+            "p_top5": 0.84645,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "VOL D'ARGENT",
+      "horse_id": "vol-d-argent"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "NYIRI",
+      "horse_id": "nyiri"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "QUONSTANTINE",
+      "horse_id": "quonstantine"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "STYLE D'EMIRS",
+      "horse_id": "style-d-emirs"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "GOOD GIRL DE FAUST",
+      "horse_id": "good-girl-de-faust"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "BLEKOLINA",
+      "horse_id": "blekolina"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "REVE DE PRINCE",
+      "horse_id": "reve-de-prince"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "VOL D'ARGENT",
+      "score": 8.2765
+    },
+    {
+      "numero": 4,
+      "cheval": "NYIRI",
+      "score": 7.8095
+    },
+    {
+      "numero": 7,
+      "cheval": "QUONSTANTINE",
+      "score": 7.2038
+    },
+    {
+      "numero": 2,
+      "cheval": "STYLE D'EMIRS",
+      "score": 6.5188
+    },
+    {
+      "numero": 6,
+      "cheval": "GOOD GIRL DE FAUST",
+      "score": 6.0396
+    },
+    {
+      "numero": 5,
+      "cheval": "BLEKOLINA",
+      "score": 6.0016
+    },
+    {
+      "numero": 3,
+      "cheval": "REVE DE PRINCE",
+      "score": 4.789
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.0519,
+      "entropie_norm": 0.9002,
+      "p_favori": 0.3045,
+      "ratio_1_2": 1.3788
+    },
+    "p_gagnant_dans_selection": 0.9112,
+    "nb_attendu_dans_top5": 3.939,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7782,
+      "5": 0.1608
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-18T11:52:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "NYIRI",
+        "cote": 2.9,
+        "p_gagne": 0.3045,
+        "p_top3": 0.6463,
+        "p_top5": 0.8885,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "VOL D'ARGENT",
+        "cote": 3.9,
+        "p_gagne": 0.2208,
+        "p_top3": 0.5639,
+        "p_top5": 0.8465,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "STYLE D'EMIRS",
+        "cote": 5.4,
+        "p_gagne": 0.1552,
+        "p_top3": 0.4748,
+        "p_top5": 0.7732,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 7,
+        "cheval": "QUONSTANTINE",
+        "cote": 5.7,
+        "p_gagne": 0.1463,
+        "p_top3": 0.4641,
+        "p_top5": 0.7768,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "GOOD GIRL DE FAUST",
+        "cote": 9.7,
+        "p_gagne": 0.0822,
+        "p_top3": 0.3437,
+        "p_top5": 0.6541,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-18T14:42:26.410710+00:00"
+}
