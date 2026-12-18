@@ -1,0 +1,1335 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-deauville-r1c2",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "DEAUVILLE",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T15:38:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DU MERLERAULT",
+    "distance_m": 1300,
+    "terrain": null,
+    "prize": 27400.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T14:56:52.633875+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "lamego",
+        "name": "LAMEGO",
+        "number": 1,
+        "odds_pdf": 12.0,
+        "odds_latest": 12.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "caraman",
+        "name": "CARAMAN",
+        "number": 2,
+        "odds_pdf": 4.8,
+        "odds_latest": 4.8,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "storm-run",
+        "name": "STORM RUN",
+        "number": 3,
+        "odds_pdf": 6.7,
+        "odds_latest": 5.3,
+        "delta": -0.20895522388059706,
+        "implied_shift": -0.03942551393973531,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "tolomeih",
+        "name": "TOLOMEIH",
+        "number": 4,
+        "odds_pdf": 15.0,
+        "odds_latest": 15.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hombre-vertical",
+        "name": "HOMBRE VERTICAL",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 11.0,
+        "delta": -0.15384615384615385,
+        "implied_shift": -0.013986013986013984,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "foreign-minister",
+        "name": "FOREIGN MINISTER",
+        "number": 6,
+        "odds_pdf": 2.9,
+        "odds_latest": 3.1,
+        "delta": 0.06896551724137938,
+        "implied_shift": 0.02224694104560626,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dryas",
+        "name": "DRYAS",
+        "number": 7,
+        "odds_pdf": 4.3,
+        "odds_latest": 4.8,
+        "delta": 0.11627906976744186,
+        "implied_shift": 0.024224806201550375,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vlaty-lez",
+        "name": "VLATY'LEZ",
+        "number": 8,
+        "odds_pdf": 43.0,
+        "odds_latest": 55.0,
+        "delta": 0.27906976744186046,
+        "implied_shift": 0.005073995771670191,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "lamego",
+      "caraman",
+      "storm-run",
+      "tolomeih",
+      "hombre-vertical",
+      "foreign-minister",
+      "dryas"
+    ],
+    "excluded": [
+      {
+        "horse_id": "vlaty-lez",
+        "name": "VLATY'LEZ",
+        "number": 8,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lamego",
+        "name": "LAMEGO",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.03030303030303,
+          "forme": 6.253731343283581,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.2486,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "storm-run",
+        "name": "STORM RUN",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.766266166194101,
+          "forme": 6.754237288135593,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.641,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dryas",
+        "name": "DRYAS",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.492819154622917,
+          "forme": 6.183673469387754,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2368,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "caraman",
+        "name": "CARAMAN",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.079117131956693,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4843,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "foreign-minister",
+        "name": "FOREIGN MINISTER",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.255179506667678,
+          "forme": 4.061224489795918,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1698,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tolomeih",
+        "name": "TOLOMEIH",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.922206680813466,
+          "forme": 4.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.152,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hombre-vertical",
+        "name": "HOMBRE VERTICAL",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.03826302826676,
+          "forme": 4.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.0214,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lamego",
+      "storm-run",
+      "dryas",
+      "caraman",
+      "foreign-minister",
+      "tolomeih",
+      "hombre-vertical"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "lamego": {
+          "horse_id": "lamego",
+          "name": "LAMEGO",
+          "p_win": 0.3703,
+          "p_top3": 0.8128,
+          "p_top5": 0.972,
+          "expected_position": 2.2964,
+          "position_distribution": {
+            "1": 0.3703,
+            "2": 0.26546,
+            "3": 0.17704,
+            "4": 0.10532,
+            "5": 0.05388,
+            "6": 0.0226,
+            "7": 0.0054
+          }
+        },
+        "caraman": {
+          "horse_id": "caraman",
+          "name": "CARAMAN",
+          "p_win": 0.09342,
+          "p_top3": 0.33676,
+          "p_top5": 0.65246,
+          "expected_position": 4.3937,
+          "position_distribution": {
+            "1": 0.09342,
+            "2": 0.1132,
+            "3": 0.13014,
+            "4": 0.14908,
+            "5": 0.16662,
+            "6": 0.1787,
+            "7": 0.16884
+          }
+        },
+        "storm-run": {
+          "horse_id": "storm-run",
+          "name": "STORM RUN",
+          "p_win": 0.16908,
+          "p_top3": 0.5365,
+          "p_top5": 0.84748,
+          "expected_position": 3.4434,
+          "position_distribution": {
+            "1": 0.16908,
+            "2": 0.1828,
+            "3": 0.18462,
+            "4": 0.16876,
+            "5": 0.14222,
+            "6": 0.09892,
+            "7": 0.0536
+          }
+        },
+        "tolomeih": {
+          "horse_id": "tolomeih",
+          "name": "TOLOMEIH",
+          "p_win": 0.0787,
+          "p_top3": 0.28908,
+          "p_top5": 0.58936,
+          "expected_position": 4.6606,
+          "position_distribution": {
+            "1": 0.0787,
+            "2": 0.09682,
+            "3": 0.11356,
+            "4": 0.137,
+            "5": 0.16328,
+            "6": 0.19128,
+            "7": 0.21936
+          }
+        },
+        "hombre-vertical": {
+          "horse_id": "hombre-vertical",
+          "name": "HOMBRE VERTICAL",
+          "p_win": 0.07098,
+          "p_top3": 0.27312,
+          "p_top5": 0.56216,
+          "expected_position": 4.7721,
+          "position_distribution": {
+            "1": 0.07098,
+            "2": 0.09122,
+            "3": 0.11092,
+            "4": 0.13434,
+            "5": 0.1547,
+            "6": 0.1898,
+            "7": 0.24804
+          }
+        },
+        "foreign-minister": {
+          "horse_id": "foreign-minister",
+          "name": "FOREIGN MINISTER",
+          "p_win": 0.07966,
+          "p_top3": 0.29152,
+          "p_top5": 0.5907,
+          "expected_position": 4.6536,
+          "position_distribution": {
+            "1": 0.07966,
+            "2": 0.09828,
+            "3": 0.11358,
+            "4": 0.13706,
+            "5": 0.16212,
+            "6": 0.1873,
+            "7": 0.222
+          }
+        },
+        "dryas": {
+          "horse_id": "dryas",
+          "name": "DRYAS",
+          "p_win": 0.13786,
+          "p_top3": 0.46022,
+          "p_top5": 0.78584,
+          "expected_position": 3.7801,
+          "position_distribution": {
+            "1": 0.13786,
+            "2": 0.15222,
+            "3": 0.17014,
+            "4": 0.16844,
+            "5": 0.15718,
+            "6": 0.1314,
+            "7": 0.08276
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lamego",
+          "storm-run",
+          "dryas"
+        ],
+        "23": [
+          "lamego",
+          "storm-run",
+          "dryas"
+        ],
+        "37": [
+          "lamego",
+          "storm-run",
+          "dryas"
+        ],
+        "51": [
+          "lamego",
+          "storm-run",
+          "dryas"
+        ],
+        "73": [
+          "lamego",
+          "storm-run",
+          "dryas"
+        ]
+      },
+      "reference_top": [
+        "dryas",
+        "lamego",
+        "storm-run"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lamego": 10.0,
+        "storm-run": 5.0,
+        "dryas": 0.0
+      },
+      "order": [
+        "lamego",
+        "storm-run",
+        "dryas"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lamego": 6.0,
+        "storm-run": 5.0,
+        "dryas": 4.0,
+        "caraman": 3.0,
+        "foreign-minister": 2.0,
+        "tolomeih": 1.0,
+        "hombre-vertical": 0.0
+      },
+      "order": [
+        "lamego",
+        "storm-run",
+        "dryas",
+        "caraman",
+        "foreign-minister",
+        "tolomeih",
+        "hombre-vertical"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lamego",
+        "storm-run",
+        "dryas",
+        "caraman",
+        "foreign-minister",
+        "tolomeih",
+        "hombre-vertical"
+      ],
+      "copeland": {
+        "lamego": 6.0,
+        "storm-run": 4.0,
+        "dryas": 2.0,
+        "caraman": 0.0,
+        "foreign-minister": -2.0,
+        "tolomeih": -4.0,
+        "hombre-vertical": -6.0
+      },
+      "normalized": {
+        "lamego": 1.0,
+        "storm-run": 0.8333,
+        "dryas": 0.6667,
+        "caraman": 0.5,
+        "foreign-minister": 0.3333,
+        "tolomeih": 0.1667,
+        "hombre-vertical": 0.0
+      },
+      "mean_rank": {
+        "lamego": 0.0,
+        "storm-run": 1.0,
+        "dryas": 2.0,
+        "caraman": 3.0,
+        "foreign-minister": 4.0,
+        "tolomeih": 5.0,
+        "hombre-vertical": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "lamego",
+        "name": "LAMEGO",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "caraman",
+        "name": "CARAMAN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "storm-run",
+        "name": "STORM RUN",
+        "number": 3,
+        "signals": [
+          "cote fondue de -21% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tolomeih",
+        "name": "TOLOMEIH",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hombre-vertical",
+        "name": "HOMBRE VERTICAL",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "foreign-minister",
+        "name": "FOREIGN MINISTER",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dryas",
+        "name": "DRYAS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vlaty-lez",
+        "name": "VLATY'LEZ",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "lamego",
+      "storm-run"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "storm-run",
+          "foreign-minister",
+          "lamego",
+          "dryas",
+          "caraman",
+          "tolomeih",
+          "hombre-vertical",
+          "vlaty-lez"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:56:49.516268+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "lamego": 0.070204,
+      "caraman": 0.17551,
+      "storm-run": 0.158952,
+      "tolomeih": 0.056163,
+      "hombre-vertical": 0.076586,
+      "foreign-minister": 0.271757,
+      "dryas": 0.17551,
+      "vlaty-lez": 0.015317
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lamego",
+      "storm-run",
+      "dryas",
+      "caraman",
+      "foreign-minister"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.911,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 8.0382,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · LAMEGO : aptitude",
+      "n°2 · CARAMAN : aptitude",
+      "n°3 · STORM RUN : aptitude",
+      "n°4 · TOLOMEIH : aptitude",
+      "n°5 · HOMBRE VERTICAL : aptitude",
+      "n°6 · FOREIGN MINISTER : aptitude",
+      "n°7 · DRYAS : aptitude",
+      "n°8 · VLATY'LEZ : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.61 (saturé à 2.0) → 8.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-18T15:38:00+00:00",
+    "betting_close": "2026-12-18T15:28:00+00:00",
+    "race_started": false,
+    "now": "2026-12-18T14:56:52.648715+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 31.12,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T15:38:00+00:00",
+      "start_paris": "2026-12-18T16:38:00+01:00",
+      "close_lonab": "2026-12-18T15:28:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "foreign-minister",
+          "number": 6,
+          "name": "FOREIGN MINISTER",
+          "odds": 3.1,
+          "p_win": 0.28466439821959183,
+          "p_top3": 0.601,
+          "p_top5": 0.8436,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "caraman",
+          "number": 2,
+          "name": "CARAMAN",
+          "odds": 4.8,
+          "p_win": 0.17719308363444156,
+          "p_top3": 0.4825,
+          "p_top5": 0.75815,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "foreign-minister",
+          "number": 6,
+          "name": "FOREIGN MINISTER",
+          "odds": 3.1,
+          "p_win": 0.28466439821959183,
+          "p_top3": 0.601,
+          "p_top5": 0.8436,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "caraman",
+          "number": 2,
+          "name": "CARAMAN",
+          "odds": 4.8,
+          "p_win": 0.17719308363444156,
+          "p_top3": 0.4825,
+          "p_top5": 0.75815,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "foreign-minister",
+        "number": 6,
+        "name": "FOREIGN MINISTER",
+        "odds": 3.1,
+        "p_win": 0.28466439821959183,
+        "p_top3": 0.601,
+        "p_top5": 0.8436,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "caraman",
+        "number": 2,
+        "name": "CARAMAN",
+        "odds": 4.8,
+        "p_win": 0.17719308363444156,
+        "p_top3": 0.4825,
+        "p_top5": 0.75815,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "dryas",
+        "number": 7,
+        "name": "DRYAS",
+        "odds": 4.8,
+        "p_win": 0.17719308363444156,
+        "p_top3": 0.48595,
+        "p_top5": 0.7572,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "storm-run",
+        "number": 3,
+        "name": "STORM RUN",
+        "odds": 5.3,
+        "p_win": 0.1591418177574893,
+        "p_top3": 0.45855,
+        "p_top5": 0.73955,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "hombre-vertical",
+        "number": 5,
+        "name": "HOMBRE VERTICAL",
+        "odds": 11.0,
+        "p_win": 0.07209988155484441,
+        "p_top3": 0.30555,
+        "p_top5": 0.5698,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "foreign-minister",
+            "number": 6,
+            "name": "FOREIGN MINISTER",
+            "odds": 3.1,
+            "p_win": 0.28466439821959183,
+            "p_top3": 0.601,
+            "p_top5": 0.8436,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "caraman",
+            "number": 2,
+            "name": "CARAMAN",
+            "odds": 4.8,
+            "p_win": 0.17719308363444156,
+            "p_top3": 0.4825,
+            "p_top5": 0.75815,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "foreign-minister",
+            "number": 6,
+            "name": "FOREIGN MINISTER",
+            "odds": 3.1,
+            "p_win": 0.28466439821959183,
+            "p_top3": 0.601,
+            "p_top5": 0.8436,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "caraman",
+            "number": 2,
+            "name": "CARAMAN",
+            "odds": 4.8,
+            "p_win": 0.17719308363444156,
+            "p_top3": 0.4825,
+            "p_top5": 0.75815,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "LAMEGO",
+      "horse_id": "lamego"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "STORM RUN",
+      "horse_id": "storm-run"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "DRYAS",
+      "horse_id": "dryas"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "CARAMAN",
+      "horse_id": "caraman"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "FOREIGN MINISTER",
+      "horse_id": "foreign-minister"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "TOLOMEIH",
+      "horse_id": "tolomeih"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "HOMBRE VERTICAL",
+      "horse_id": "hombre-vertical"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "LAMEGO",
+      "score": 7.2486
+    },
+    {
+      "numero": 3,
+      "cheval": "STORM RUN",
+      "score": 5.641
+    },
+    {
+      "numero": 7,
+      "cheval": "DRYAS",
+      "score": 5.2368
+    },
+    {
+      "numero": 2,
+      "cheval": "CARAMAN",
+      "score": 4.4843
+    },
+    {
+      "numero": 6,
+      "cheval": "FOREIGN MINISTER",
+      "score": 4.1698
+    },
+    {
+      "numero": 4,
+      "cheval": "TOLOMEIH",
+      "score": 4.152
+    },
+    {
+      "numero": 5,
+      "cheval": "HOMBRE VERTICAL",
+      "score": 4.0214
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.5106,
+      "entropie_norm": 0.8847,
+      "p_favori": 0.2847,
+      "ratio_1_2": 1.6065
+    },
+    "p_gagnant_dans_selection": 0.8717,
+    "nb_attendu_dans_top5": 3.668,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9664,
+      "4": 0.6116,
+      "5": 0.0903
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-18T14:45:37+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "FOREIGN MINISTER",
+        "cote": 3.1,
+        "p_gagne": 0.2847,
+        "p_top3": 0.601,
+        "p_top5": 0.8436,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "CARAMAN",
+        "cote": 4.8,
+        "p_gagne": 0.1772,
+        "p_top3": 0.4825,
+        "p_top5": 0.7581,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 7,
+        "cheval": "DRYAS",
+        "cote": 4.8,
+        "p_gagne": 0.1772,
+        "p_top3": 0.4859,
+        "p_top5": 0.7572,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "STORM RUN",
+        "cote": 5.3,
+        "p_gagne": 0.1591,
+        "p_top3": 0.4586,
+        "p_top5": 0.7396,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "HOMBRE VERTICAL",
+        "cote": 11.0,
+        "p_gagne": 0.0721,
+        "p_top3": 0.3055,
+        "p_top5": 0.5698,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R1C2",
+  "stored_at": "2026-12-18T14:56:52.653922+00:00"
+}
