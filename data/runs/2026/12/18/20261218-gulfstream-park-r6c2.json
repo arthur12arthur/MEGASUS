@@ -1,0 +1,1066 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-gulfstream-park-r6c2",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T17:52:00+00:00",
+    "race_number": 2,
+    "name": "CLAIMING 1400",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 22121.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T18:04:38.455637+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mario-s-sweet-girl",
+        "name": "MARIO'S SWEET GIRL",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sonny-s-goldenlady",
+        "name": "SONNY'S GOLDENLADY",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cuddle-the-kitten",
+        "name": "CUDDLE THE KITTEN",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lady-chance",
+        "name": "LADY CHANCE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sweet-dream-lady",
+        "name": "SWEET DREAM LADY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "somerset-mia",
+        "name": "SOMERSET MIA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bella-jak",
+        "name": "BELLA JAK",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "MARIO'S SWEET GIRL (mario-s-sweet-girl) : aucune cote récente disponible",
+      "SONNY'S GOLDENLADY (sonny-s-goldenlady) : aucune cote récente disponible",
+      "CUDDLE THE KITTEN (cuddle-the-kitten) : aucune cote récente disponible",
+      "LADY CHANCE (lady-chance) : aucune cote récente disponible",
+      "SWEET DREAM LADY (sweet-dream-lady) : aucune cote récente disponible",
+      "SOMERSET MIA (somerset-mia) : aucune cote récente disponible",
+      "BELLA JAK (bella-jak) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "mario-s-sweet-girl",
+      "sonny-s-goldenlady",
+      "cuddle-the-kitten",
+      "lady-chance",
+      "sweet-dream-lady",
+      "somerset-mia",
+      "bella-jak"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "somerset-mia",
+        "name": "SOMERSET MIA",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.910214990434039,
+          "forme": 7.7611940298507465,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.2846,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cuddle-the-kitten",
+        "name": "CUDDLE THE KITTEN",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.5246673996115305,
+          "forme": 6.111940298507463,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9031,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lady-chance",
+        "name": "LADY CHANCE",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.9411764705882355,
+          "forme": 5.313432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.785,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sweet-dream-lady",
+        "name": "SWEET DREAM LADY",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.385161985236941,
+          "forme": 4.313432835820895,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0336,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bella-jak",
+        "name": "BELLA JAK",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.237685775458016,
+          "forme": 4.671641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5486,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sonny-s-goldenlady",
+        "name": "SONNY'S GOLDENLADY",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.990084863301735,
+          "forme": 3.343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3855,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mario-s-sweet-girl",
+        "name": "MARIO'S SWEET GIRL",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.399832854215557,
+          "forme": 3.373134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0681,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "somerset-mia",
+      "cuddle-the-kitten",
+      "lady-chance",
+      "sweet-dream-lady",
+      "bella-jak",
+      "sonny-s-goldenlady",
+      "mario-s-sweet-girl"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mario-s-sweet-girl": {
+          "horse_id": "mario-s-sweet-girl",
+          "name": "MARIO'S SWEET GIRL",
+          "p_win": 0.07712,
+          "p_top3": 0.25924,
+          "p_top5": 0.5204,
+          "expected_position": 4.8955,
+          "position_distribution": {
+            "1": 0.07712,
+            "2": 0.0853,
+            "3": 0.09682,
+            "4": 0.1163,
+            "5": 0.14486,
+            "6": 0.18942,
+            "7": 0.29018
+          }
+        },
+        "sonny-s-goldenlady": {
+          "horse_id": "sonny-s-goldenlady",
+          "name": "SONNY'S GOLDENLADY",
+          "p_win": 0.0911,
+          "p_top3": 0.30304,
+          "p_top5": 0.5846,
+          "expected_position": 4.6265,
+          "position_distribution": {
+            "1": 0.0911,
+            "2": 0.1001,
+            "3": 0.11184,
+            "4": 0.12714,
+            "5": 0.15442,
+            "6": 0.18876,
+            "7": 0.22664
+          }
+        },
+        "cuddle-the-kitten": {
+          "horse_id": "cuddle-the-kitten",
+          "name": "CUDDLE THE KITTEN",
+          "p_win": 0.19694,
+          "p_top3": 0.55708,
+          "p_top5": 0.84746,
+          "expected_position": 3.3508,
+          "position_distribution": {
+            "1": 0.19694,
+            "2": 0.1884,
+            "3": 0.17174,
+            "4": 0.15858,
+            "5": 0.1318,
+            "6": 0.09928,
+            "7": 0.05326
+          }
+        },
+        "lady-chance": {
+          "horse_id": "lady-chance",
+          "name": "LADY CHANCE",
+          "p_win": 0.18234,
+          "p_top3": 0.53356,
+          "p_top5": 0.83414,
+          "expected_position": 3.4581,
+          "position_distribution": {
+            "1": 0.18234,
+            "2": 0.17626,
+            "3": 0.17496,
+            "4": 0.16124,
+            "5": 0.13934,
+            "6": 0.10432,
+            "7": 0.06154
+          }
+        },
+        "sweet-dream-lady": {
+          "horse_id": "sweet-dream-lady",
+          "name": "SWEET DREAM LADY",
+          "p_win": 0.12316,
+          "p_top3": 0.39802,
+          "p_top5": 0.70734,
+          "expected_position": 4.0993,
+          "position_distribution": {
+            "1": 0.12316,
+            "2": 0.13276,
+            "3": 0.1421,
+            "4": 0.15144,
+            "5": 0.15788,
+            "6": 0.15944,
+            "7": 0.13322
+          }
+        },
+        "somerset-mia": {
+          "horse_id": "somerset-mia",
+          "name": "SOMERSET MIA",
+          "p_win": 0.23128,
+          "p_top3": 0.62516,
+          "p_top5": 0.89116,
+          "expected_position": 3.0701,
+          "position_distribution": {
+            "1": 0.23128,
+            "2": 0.21016,
+            "3": 0.18372,
+            "4": 0.14824,
+            "5": 0.11776,
+            "6": 0.07634,
+            "7": 0.0325
+          }
+        },
+        "bella-jak": {
+          "horse_id": "bella-jak",
+          "name": "BELLA JAK",
+          "p_win": 0.09806,
+          "p_top3": 0.3239,
+          "p_top5": 0.6149,
+          "expected_position": 4.4998,
+          "position_distribution": {
+            "1": 0.09806,
+            "2": 0.10702,
+            "3": 0.11882,
+            "4": 0.13706,
+            "5": 0.15394,
+            "6": 0.18244,
+            "7": 0.20266
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "somerset-mia",
+          "cuddle-the-kitten",
+          "lady-chance"
+        ],
+        "23": [
+          "somerset-mia",
+          "cuddle-the-kitten",
+          "lady-chance"
+        ],
+        "37": [
+          "somerset-mia",
+          "cuddle-the-kitten",
+          "lady-chance"
+        ],
+        "51": [
+          "somerset-mia",
+          "cuddle-the-kitten",
+          "lady-chance"
+        ],
+        "73": [
+          "somerset-mia",
+          "cuddle-the-kitten",
+          "lady-chance"
+        ]
+      },
+      "reference_top": [
+        "cuddle-the-kitten",
+        "lady-chance",
+        "somerset-mia"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "somerset-mia": 10.0,
+        "cuddle-the-kitten": 5.0,
+        "lady-chance": 0.0
+      },
+      "order": [
+        "somerset-mia",
+        "cuddle-the-kitten",
+        "lady-chance"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "somerset-mia": 6.0,
+        "cuddle-the-kitten": 5.0,
+        "lady-chance": 4.0,
+        "sweet-dream-lady": 3.0,
+        "bella-jak": 2.0,
+        "sonny-s-goldenlady": 1.0,
+        "mario-s-sweet-girl": 0.0
+      },
+      "order": [
+        "somerset-mia",
+        "cuddle-the-kitten",
+        "lady-chance",
+        "sweet-dream-lady",
+        "bella-jak",
+        "sonny-s-goldenlady",
+        "mario-s-sweet-girl"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "somerset-mia",
+        "cuddle-the-kitten",
+        "lady-chance",
+        "sweet-dream-lady",
+        "bella-jak",
+        "sonny-s-goldenlady",
+        "mario-s-sweet-girl"
+      ],
+      "copeland": {
+        "somerset-mia": 6.0,
+        "cuddle-the-kitten": 4.0,
+        "lady-chance": 2.0,
+        "sweet-dream-lady": 0.0,
+        "bella-jak": -2.0,
+        "sonny-s-goldenlady": -4.0,
+        "mario-s-sweet-girl": -6.0
+      },
+      "normalized": {
+        "somerset-mia": 1.0,
+        "cuddle-the-kitten": 0.8333,
+        "lady-chance": 0.6667,
+        "sweet-dream-lady": 0.5,
+        "bella-jak": 0.3333,
+        "sonny-s-goldenlady": 0.1667,
+        "mario-s-sweet-girl": 0.0
+      },
+      "mean_rank": {
+        "somerset-mia": 0.0,
+        "cuddle-the-kitten": 1.0,
+        "lady-chance": 2.0,
+        "sweet-dream-lady": 3.0,
+        "bella-jak": 4.0,
+        "sonny-s-goldenlady": 5.0,
+        "mario-s-sweet-girl": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mario-s-sweet-girl",
+        "name": "MARIO'S SWEET GIRL",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sonny-s-goldenlady",
+        "name": "SONNY'S GOLDENLADY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cuddle-the-kitten",
+        "name": "CUDDLE THE KITTEN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lady-chance",
+        "name": "LADY CHANCE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sweet-dream-lady",
+        "name": "SWEET DREAM LADY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "somerset-mia",
+        "name": "SOMERSET MIA",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bella-jak",
+        "name": "BELLA JAK",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "somerset-mia"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "somerset-mia",
+          "sweet-dream-lady",
+          "cuddle-the-kitten",
+          "bella-jak",
+          "lady-chance"
+        ],
+        "coverage": 0.714,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-18T18:02:13.064293+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "somerset-mia",
+      "cuddle-the-kitten",
+      "lady-chance",
+      "sweet-dream-lady",
+      "bella-jak"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.572,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9079,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · MARIO'S SWEET GIRL : odds",
+      "n°1 · MARIO'S SWEET GIRL : aptitude",
+      "n°2 · SONNY'S GOLDENLADY : odds",
+      "n°2 · SONNY'S GOLDENLADY : aptitude",
+      "n°3 · CUDDLE THE KITTEN : odds",
+      "n°3 · CUDDLE THE KITTEN : aptitude",
+      "n°4 · LADY CHANCE : odds",
+      "n°4 · LADY CHANCE : aptitude",
+      "n°5 · SWEET DREAM LADY : odds",
+      "n°5 · SWEET DREAM LADY : aptitude",
+      "n°6 · SOMERSET MIA : odds",
+      "n°6 · SOMERSET MIA : aptitude",
+      "n°7 · BELLA JAK : odds",
+      "n°7 · BELLA JAK : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.38 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-18T17:52:00+00:00",
+    "betting_close": "2026-12-18T17:42:00+00:00",
+    "race_started": true,
+    "now": "2026-12-18T18:04:38.474725+00:00",
+    "minutes_late": 22.64,
+    "minutes_to_close": -22.64,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T17:52:00+00:00",
+      "start_paris": "2026-12-18T18:52:00+01:00",
+      "close_lonab": "2026-12-18T17:42:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "SOMERSET MIA",
+      "horse_id": "somerset-mia"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "CUDDLE THE KITTEN",
+      "horse_id": "cuddle-the-kitten"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "LADY CHANCE",
+      "horse_id": "lady-chance"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "SWEET DREAM LADY",
+      "horse_id": "sweet-dream-lady"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "BELLA JAK",
+      "horse_id": "bella-jak"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "SONNY'S GOLDENLADY",
+      "horse_id": "sonny-s-goldenlady"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "MARIO'S SWEET GIRL",
+      "horse_id": "mario-s-sweet-girl"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "SOMERSET MIA",
+      "score": 7.2846
+    },
+    {
+      "numero": 3,
+      "cheval": "CUDDLE THE KITTEN",
+      "score": 6.9031
+    },
+    {
+      "numero": 4,
+      "cheval": "LADY CHANCE",
+      "score": 6.785
+    },
+    {
+      "numero": 5,
+      "cheval": "SWEET DREAM LADY",
+      "score": 6.0336
+    },
+    {
+      "numero": 7,
+      "cheval": "BELLA JAK",
+      "score": 5.5486
+    },
+    {
+      "numero": 2,
+      "cheval": "SONNY'S GOLDENLADY",
+      "score": 5.3855
+    },
+    {
+      "numero": 1,
+      "cheval": "MARIO'S SWEET GIRL",
+      "score": 5.0681
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R6C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-18T18:04:38.475843+00:00"
+}
