@@ -1,0 +1,1064 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-gulfstream-park-r6c8",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T20:52:00+00:00",
+    "race_number": 8,
+    "name": "STARTER OPTIONAL CLAIMING 1670",
+    "distance_m": 1670,
+    "terrain": null,
+    "prize": 28854.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T22:55:22.055969+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "oshala",
+        "name": "OSHALA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "calathea",
+        "name": "CALATHEA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "motown-diva",
+        "name": "MOTOWN DIVA",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "show-off",
+        "name": "SHOW OFF",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "altamira-sur",
+        "name": "ALTAMIRA SUR",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "world-builder",
+        "name": "WORLD BUILDER",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "world-traveler",
+        "name": "WORLD TRAVELER",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "OSHALA (oshala) : aucune cote récente disponible",
+      "CALATHEA (calathea) : aucune cote récente disponible",
+      "MOTOWN DIVA (motown-diva) : aucune cote récente disponible",
+      "SHOW OFF (show-off) : aucune cote récente disponible",
+      "ALTAMIRA SUR (altamira-sur) : aucune cote récente disponible",
+      "WORLD BUILDER (world-builder) : aucune cote récente disponible",
+      "WORLD TRAVELER (world-traveler) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "oshala",
+      "calathea",
+      "motown-diva",
+      "show-off",
+      "altamira-sur",
+      "world-builder",
+      "world-traveler"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "world-traveler",
+        "name": "WORLD TRAVELER",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.166666666666668,
+          "forme": 9.313432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.2312,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "calathea",
+        "name": "CALATHEA",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.69846838524052,
+          "forme": 8.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.1679,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "world-builder",
+        "name": "WORLD BUILDER",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.465994427920883,
+          "forme": 8.574626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.0738,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "show-off",
+        "name": "SHOW OFF",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.164905002574073,
+          "forme": 8.007462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.6556,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "motown-diva",
+        "name": "MOTOWN DIVA",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.608131813685272,
+          "forme": 6.970149253731344,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.4474,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oshala",
+        "name": "OSHALA",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.694867960087594,
+          "forme": 6.477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2793,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "altamira-sur",
+        "name": "ALTAMIRA SUR",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.716302542185604,
+          "forme": 4.358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3587,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "world-traveler",
+      "calathea",
+      "world-builder",
+      "show-off",
+      "motown-diva",
+      "oshala",
+      "altamira-sur"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "oshala": {
+          "horse_id": "oshala",
+          "name": "OSHALA",
+          "p_win": 0.11588,
+          "p_top3": 0.36596,
+          "p_top5": 0.6581,
+          "expected_position": 4.2894,
+          "position_distribution": {
+            "1": 0.11588,
+            "2": 0.1224,
+            "3": 0.12768,
+            "4": 0.13974,
+            "5": 0.1524,
+            "6": 0.16856,
+            "7": 0.17334
+          }
+        },
+        "calathea": {
+          "horse_id": "calathea",
+          "name": "CALATHEA",
+          "p_win": 0.18256,
+          "p_top3": 0.5222,
+          "p_top5": 0.81378,
+          "expected_position": 3.5184,
+          "position_distribution": {
+            "1": 0.18256,
+            "2": 0.17342,
+            "3": 0.16622,
+            "4": 0.15598,
+            "5": 0.1356,
+            "6": 0.11514,
+            "7": 0.07108
+          }
+        },
+        "motown-diva": {
+          "horse_id": "motown-diva",
+          "name": "MOTOWN DIVA",
+          "p_win": 0.12664,
+          "p_top3": 0.39864,
+          "p_top5": 0.69292,
+          "expected_position": 4.1235,
+          "position_distribution": {
+            "1": 0.12664,
+            "2": 0.13548,
+            "3": 0.13652,
+            "4": 0.14274,
+            "5": 0.15154,
+            "6": 0.16192,
+            "7": 0.14516
+          }
+        },
+        "show-off": {
+          "horse_id": "show-off",
+          "name": "SHOW OFF",
+          "p_win": 0.14016,
+          "p_top3": 0.42996,
+          "p_top5": 0.73186,
+          "expected_position": 3.9555,
+          "position_distribution": {
+            "1": 0.14016,
+            "2": 0.14204,
+            "3": 0.14776,
+            "4": 0.15038,
+            "5": 0.15152,
+            "6": 0.14814,
+            "7": 0.12
+          }
+        },
+        "altamira-sur": {
+          "horse_id": "altamira-sur",
+          "name": "ALTAMIRA SUR",
+          "p_win": 0.07156,
+          "p_top3": 0.24368,
+          "p_top5": 0.48122,
+          "expected_position": 5.0442,
+          "position_distribution": {
+            "1": 0.07156,
+            "2": 0.07962,
+            "3": 0.0925,
+            "4": 0.10832,
+            "5": 0.12922,
+            "6": 0.17496,
+            "7": 0.34382
+          }
+        },
+        "world-builder": {
+          "horse_id": "world-builder",
+          "name": "WORLD BUILDER",
+          "p_win": 0.17294,
+          "p_top3": 0.5064,
+          "p_top5": 0.79774,
+          "expected_position": 3.6028,
+          "position_distribution": {
+            "1": 0.17294,
+            "2": 0.16908,
+            "3": 0.16438,
+            "4": 0.15026,
+            "5": 0.14108,
+            "6": 0.12366,
+            "7": 0.0786
+          }
+        },
+        "world-traveler": {
+          "horse_id": "world-traveler",
+          "name": "WORLD TRAVELER",
+          "p_win": 0.19026,
+          "p_top3": 0.53316,
+          "p_top5": 0.82438,
+          "expected_position": 3.4662,
+          "position_distribution": {
+            "1": 0.19026,
+            "2": 0.17796,
+            "3": 0.16494,
+            "4": 0.15258,
+            "5": 0.13864,
+            "6": 0.10762,
+            "7": 0.068
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "world-traveler",
+          "calathea",
+          "world-builder"
+        ],
+        "23": [
+          "world-traveler",
+          "calathea",
+          "world-builder"
+        ],
+        "37": [
+          "world-traveler",
+          "calathea",
+          "world-builder"
+        ],
+        "51": [
+          "world-traveler",
+          "calathea",
+          "world-builder"
+        ],
+        "73": [
+          "world-traveler",
+          "calathea",
+          "world-builder"
+        ]
+      },
+      "reference_top": [
+        "calathea",
+        "world-builder",
+        "world-traveler"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "world-traveler": 10.0,
+        "calathea": 5.0,
+        "world-builder": 0.0
+      },
+      "order": [
+        "world-traveler",
+        "calathea",
+        "world-builder"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "world-traveler": 6.0,
+        "calathea": 5.0,
+        "world-builder": 4.0,
+        "show-off": 3.0,
+        "motown-diva": 2.0,
+        "oshala": 1.0,
+        "altamira-sur": 0.0
+      },
+      "order": [
+        "world-traveler",
+        "calathea",
+        "world-builder",
+        "show-off",
+        "motown-diva",
+        "oshala",
+        "altamira-sur"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "world-traveler",
+        "calathea",
+        "world-builder",
+        "show-off",
+        "motown-diva",
+        "oshala",
+        "altamira-sur"
+      ],
+      "copeland": {
+        "world-traveler": 6.0,
+        "calathea": 4.0,
+        "world-builder": 2.0,
+        "show-off": 0.0,
+        "motown-diva": -2.0,
+        "oshala": -4.0,
+        "altamira-sur": -6.0
+      },
+      "normalized": {
+        "world-traveler": 1.0,
+        "calathea": 0.8333,
+        "world-builder": 0.6667,
+        "show-off": 0.5,
+        "motown-diva": 0.3333,
+        "oshala": 0.1667,
+        "altamira-sur": 0.0
+      },
+      "mean_rank": {
+        "world-traveler": 0.0,
+        "calathea": 1.0,
+        "world-builder": 2.0,
+        "show-off": 3.0,
+        "motown-diva": 4.0,
+        "oshala": 5.0,
+        "altamira-sur": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "oshala",
+        "name": "OSHALA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "calathea",
+        "name": "CALATHEA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "motown-diva",
+        "name": "MOTOWN DIVA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "show-off",
+        "name": "SHOW OFF",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "altamira-sur",
+        "name": "ALTAMIRA SUR",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "world-builder",
+        "name": "WORLD BUILDER",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "world-traveler",
+        "name": "WORLD TRAVELER",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "world-builder",
+      "world-traveler"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T22:55:15.413544+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "world-traveler",
+      "calathea",
+      "world-builder",
+      "show-off",
+      "motown-diva"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.095,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.3169,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · OSHALA : odds",
+      "n°1 · OSHALA : aptitude",
+      "n°2 · CALATHEA : odds",
+      "n°2 · CALATHEA : aptitude",
+      "n°3 · MOTOWN DIVA : odds",
+      "n°3 · MOTOWN DIVA : aptitude",
+      "n°4 · SHOW OFF : odds",
+      "n°4 · SHOW OFF : aptitude",
+      "n°5 · ALTAMIRA SUR : odds",
+      "n°5 · ALTAMIRA SUR : aptitude",
+      "n°6 · WORLD BUILDER : odds",
+      "n°6 · WORLD BUILDER : aptitude",
+      "n°7 · WORLD TRAVELER : odds",
+      "n°7 · WORLD TRAVELER : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.06 (saturé à 2.0) → 0.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-18T20:52:00+00:00",
+    "betting_close": "2026-12-18T20:42:00+00:00",
+    "race_started": true,
+    "now": "2026-12-18T22:55:22.169138+00:00",
+    "minutes_late": 133.37,
+    "minutes_to_close": -133.37,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T20:52:00+00:00",
+      "start_paris": "2026-12-18T21:52:00+01:00",
+      "close_lonab": "2026-12-18T20:42:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "WORLD TRAVELER",
+      "horse_id": "world-traveler"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "CALATHEA",
+      "horse_id": "calathea"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "WORLD BUILDER",
+      "horse_id": "world-builder"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "SHOW OFF",
+      "horse_id": "show-off"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "MOTOWN DIVA",
+      "horse_id": "motown-diva"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "OSHALA",
+      "horse_id": "oshala"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "ALTAMIRA SUR",
+      "horse_id": "altamira-sur"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "WORLD TRAVELER",
+      "score": 9.2312
+    },
+    {
+      "numero": 2,
+      "cheval": "CALATHEA",
+      "score": 9.1679
+    },
+    {
+      "numero": 6,
+      "cheval": "WORLD BUILDER",
+      "score": 9.0738
+    },
+    {
+      "numero": 4,
+      "cheval": "SHOW OFF",
+      "score": 8.6556
+    },
+    {
+      "numero": 3,
+      "cheval": "MOTOWN DIVA",
+      "score": 8.4474
+    },
+    {
+      "numero": 1,
+      "cheval": "OSHALA",
+      "score": 8.2793
+    },
+    {
+      "numero": 5,
+      "cheval": "ALTAMIRA SUR",
+      "score": 7.3587
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R6C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-18T22:55:22.170922+00:00"
+}
