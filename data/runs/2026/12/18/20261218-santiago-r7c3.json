@@ -1,0 +1,1061 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-santiago-r7c3",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "SANTIAGO",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T20:00:00+00:00",
+    "race_number": 3,
+    "name": "BREEDER'S CUP S.",
+    "distance_m": 1800,
+    "terrain": null,
+    "prize": 7054.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T19:19:26.965631+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nevva",
+        "name": "NEVVA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "velatri",
+        "name": "VELATRI",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sonrie",
+        "name": "SONRIE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "astra-nova",
+        "name": "ASTRA NOVA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vinicia",
+        "name": "VINICIA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "muira",
+        "name": "MUIRA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tampa-silver",
+        "name": "TAMPA SILVER",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "NEVVA (nevva) : aucune cote récente disponible",
+      "VELATRI (velatri) : aucune cote récente disponible",
+      "SONRIE (sonrie) : aucune cote récente disponible",
+      "ASTRA NOVA (astra-nova) : aucune cote récente disponible",
+      "VINICIA (vinicia) : aucune cote récente disponible",
+      "MUIRA (muira) : aucune cote récente disponible",
+      "TAMPA SILVER (tampa-silver) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "nevva",
+      "velatri",
+      "sonrie",
+      "astra-nova",
+      "vinicia",
+      "muira",
+      "tampa-silver"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nevva",
+        "name": "NEVVA",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.705219549068918,
+          "forme": 9.183673469387754,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.4757,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vinicia",
+        "name": "VINICIA",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.111875584737021,
+          "forme": 5.552238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5456,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sonrie",
+        "name": "SONRIE",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.756930173911876,
+          "forme": 4.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3928,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tampa-silver",
+        "name": "TAMPA SILVER",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.119962889485924,
+          "forme": 5.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3185,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "velatri",
+        "name": "VELATRI",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.666666666666668,
+          "forme": 5.529850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1665,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "astra-nova",
+        "name": "ASTRA NOVA",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.054793330562039,
+          "forme": 4.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8223,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "muira",
+        "name": "MUIRA",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.017247798337227,
+          "forme": 3.940298507462687,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1034,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nevva",
+      "vinicia",
+      "sonrie",
+      "tampa-silver",
+      "velatri",
+      "astra-nova",
+      "muira"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nevva": {
+          "horse_id": "nevva",
+          "name": "NEVVA",
+          "p_win": 0.44196,
+          "p_top3": 0.8749,
+          "p_top5": 0.98868,
+          "expected_position": 2.0216,
+          "position_distribution": {
+            "1": 0.44196,
+            "2": 0.27728,
+            "3": 0.15566,
+            "4": 0.08024,
+            "5": 0.03354,
+            "6": 0.00978,
+            "7": 0.00154
+          }
+        },
+        "velatri": {
+          "horse_id": "velatri",
+          "name": "VELATRI",
+          "p_win": 0.08346,
+          "p_top3": 0.33536,
+          "p_top5": 0.6692,
+          "expected_position": 4.3769,
+          "position_distribution": {
+            "1": 0.08346,
+            "2": 0.1127,
+            "3": 0.1392,
+            "4": 0.1572,
+            "5": 0.17664,
+            "6": 0.17716,
+            "7": 0.15364
+          }
+        },
+        "sonrie": {
+          "horse_id": "sonrie",
+          "name": "SONRIE",
+          "p_win": 0.09724,
+          "p_top3": 0.37054,
+          "p_top5": 0.71026,
+          "expected_position": 4.1894,
+          "position_distribution": {
+            "1": 0.09724,
+            "2": 0.1223,
+            "3": 0.151,
+            "4": 0.16754,
+            "5": 0.17218,
+            "6": 0.16466,
+            "7": 0.12508
+          }
+        },
+        "astra-nova": {
+          "horse_id": "astra-nova",
+          "name": "ASTRA NOVA",
+          "p_win": 0.06938,
+          "p_top3": 0.28406,
+          "p_top5": 0.59954,
+          "expected_position": 4.6541,
+          "position_distribution": {
+            "1": 0.06938,
+            "2": 0.09718,
+            "3": 0.1175,
+            "4": 0.1444,
+            "5": 0.17108,
+            "6": 0.19832,
+            "7": 0.20214
+          }
+        },
+        "vinicia": {
+          "horse_id": "vinicia",
+          "name": "VINICIA",
+          "p_win": 0.16704,
+          "p_top3": 0.57308,
+          "p_top5": 0.87992,
+          "expected_position": 3.2972,
+          "position_distribution": {
+            "1": 0.16704,
+            "2": 0.20448,
+            "3": 0.20156,
+            "4": 0.1743,
+            "5": 0.13254,
+            "6": 0.08398,
+            "7": 0.0361
+          }
+        },
+        "muira": {
+          "horse_id": "muira",
+          "name": "MUIRA",
+          "p_win": 0.05004,
+          "p_top3": 0.20472,
+          "p_top5": 0.4589,
+          "expected_position": 5.1982,
+          "position_distribution": {
+            "1": 0.05004,
+            "2": 0.06634,
+            "3": 0.08834,
+            "4": 0.1138,
+            "5": 0.14038,
+            "6": 0.19438,
+            "7": 0.34672
+          }
+        },
+        "tampa-silver": {
+          "horse_id": "tampa-silver",
+          "name": "TAMPA SILVER",
+          "p_win": 0.09088,
+          "p_top3": 0.35734,
+          "p_top5": 0.6935,
+          "expected_position": 4.2626,
+          "position_distribution": {
+            "1": 0.09088,
+            "2": 0.11972,
+            "3": 0.14674,
+            "4": 0.16252,
+            "5": 0.17364,
+            "6": 0.17172,
+            "7": 0.13478
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nevva",
+          "vinicia",
+          "sonrie"
+        ],
+        "23": [
+          "nevva",
+          "vinicia",
+          "sonrie"
+        ],
+        "37": [
+          "nevva",
+          "vinicia",
+          "sonrie"
+        ],
+        "51": [
+          "nevva",
+          "vinicia",
+          "sonrie"
+        ],
+        "73": [
+          "nevva",
+          "vinicia",
+          "sonrie"
+        ]
+      },
+      "reference_top": [
+        "nevva",
+        "sonrie",
+        "vinicia"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nevva": 10.0,
+        "vinicia": 5.0,
+        "sonrie": 0.0
+      },
+      "order": [
+        "nevva",
+        "vinicia",
+        "sonrie"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nevva": 6.0,
+        "vinicia": 5.0,
+        "sonrie": 4.0,
+        "tampa-silver": 3.0,
+        "velatri": 2.0,
+        "astra-nova": 1.0,
+        "muira": 0.0
+      },
+      "order": [
+        "nevva",
+        "vinicia",
+        "sonrie",
+        "tampa-silver",
+        "velatri",
+        "astra-nova",
+        "muira"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nevva",
+        "vinicia",
+        "sonrie",
+        "tampa-silver",
+        "velatri",
+        "astra-nova",
+        "muira"
+      ],
+      "copeland": {
+        "nevva": 6.0,
+        "vinicia": 4.0,
+        "sonrie": 2.0,
+        "tampa-silver": 0.0,
+        "velatri": -2.0,
+        "astra-nova": -4.0,
+        "muira": -6.0
+      },
+      "normalized": {
+        "nevva": 1.0,
+        "vinicia": 0.8333,
+        "sonrie": 0.6667,
+        "tampa-silver": 0.5,
+        "velatri": 0.3333,
+        "astra-nova": 0.1667,
+        "muira": 0.0
+      },
+      "mean_rank": {
+        "nevva": 0.0,
+        "vinicia": 1.0,
+        "sonrie": 2.0,
+        "tampa-silver": 3.0,
+        "velatri": 4.0,
+        "astra-nova": 5.0,
+        "muira": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nevva",
+        "name": "NEVVA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "velatri",
+        "name": "VELATRI",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sonrie",
+        "name": "SONRIE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "astra-nova",
+        "name": "ASTRA NOVA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vinicia",
+        "name": "VINICIA",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "muira",
+        "name": "MUIRA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tampa-silver",
+        "name": "TAMPA SILVER",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "vinicia",
+      "tampa-silver"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T19:19:22.742065+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nevva",
+      "vinicia",
+      "sonrie",
+      "tampa-silver",
+      "velatri"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.895,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 9.6505,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · NEVVA : odds",
+      "n°1 · NEVVA : aptitude",
+      "n°2 · VELATRI : odds",
+      "n°2 · VELATRI : aptitude",
+      "n°3 · SONRIE : odds",
+      "n°3 · SONRIE : aptitude",
+      "n°4 · ASTRA NOVA : odds",
+      "n°4 · ASTRA NOVA : aptitude",
+      "n°5 · VINICIA : odds",
+      "n°5 · VINICIA : aptitude",
+      "n°6 · MUIRA : odds",
+      "n°6 · MUIRA : aptitude",
+      "n°7 · TAMPA SILVER : odds",
+      "n°7 · TAMPA SILVER : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.93 (saturé à 2.0) → 9.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-18T20:00:00+00:00",
+    "betting_close": "2026-12-18T19:50:00+00:00",
+    "race_started": false,
+    "now": "2026-12-18T19:19:26.994524+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 30.55,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T20:00:00+00:00",
+      "start_paris": "2026-12-18T21:00:00+01:00",
+      "close_lonab": "2026-12-18T19:50:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "NEVVA",
+      "horse_id": "nevva"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "VINICIA",
+      "horse_id": "vinicia"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "SONRIE",
+      "horse_id": "sonrie"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "TAMPA SILVER",
+      "horse_id": "tampa-silver"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "VELATRI",
+      "horse_id": "velatri"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "ASTRA NOVA",
+      "horse_id": "astra-nova"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "MUIRA",
+      "horse_id": "muira"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "NEVVA",
+      "score": 9.4757
+    },
+    {
+      "numero": 5,
+      "cheval": "VINICIA",
+      "score": 7.5456
+    },
+    {
+      "numero": 3,
+      "cheval": "SONRIE",
+      "score": 6.3928
+    },
+    {
+      "numero": 7,
+      "cheval": "TAMPA SILVER",
+      "score": 6.3185
+    },
+    {
+      "numero": 2,
+      "cheval": "VELATRI",
+      "score": 6.1665
+    },
+    {
+      "numero": 4,
+      "cheval": "ASTRA NOVA",
+      "score": 5.8223
+    },
+    {
+      "numero": 6,
+      "cheval": "MUIRA",
+      "score": 5.1034
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R7C3",
+  "stored_at": "2026-12-18T19:19:26.996066+00:00"
+}
