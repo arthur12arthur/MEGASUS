@@ -1,0 +1,959 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-gulfstream-park-r6c6",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T19:50:00+00:00",
+    "race_number": 6,
+    "name": "ALLOWANCE OPTIONAL CLAIMING 1200",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 55784.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T18:24:01.726301+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "twizzle",
+        "name": "TWIZZLE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "militia",
+        "name": "MILITIA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "miss-t-bobo",
+        "name": "MISS T BOBO",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "love-like-lucy",
+        "name": "LOVE LIKE LUCY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "isla-grande",
+        "name": "ISLA GRANDE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fletch-s-rockette",
+        "name": "FLETCH'S ROCKETTE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "TWIZZLE (twizzle) : aucune cote récente disponible",
+      "MILITIA (militia) : aucune cote récente disponible",
+      "MISS T BOBO (miss-t-bobo) : aucune cote récente disponible",
+      "LOVE LIKE LUCY (love-like-lucy) : aucune cote récente disponible",
+      "ISLA GRANDE (isla-grande) : aucune cote récente disponible",
+      "FLETCH'S ROCKETTE (fletch-s-rockette) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "twizzle",
+      "militia",
+      "miss-t-bobo",
+      "love-like-lucy",
+      "isla-grande",
+      "fletch-s-rockette"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "love-like-lucy",
+        "name": "LOVE LIKE LUCY",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.03030303030303,
+          "forme": 8.119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.0695,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fletch-s-rockette",
+        "name": "FLETCH'S ROCKETTE",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.208252951820731,
+          "forme": 7.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.353,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "militia",
+        "name": "MILITIA",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.342956341902223,
+          "forme": 5.977611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3022,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "isla-grande",
+        "name": "ISLA GRANDE",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.4510431632685,
+          "forme": 5.555555555555555,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.177,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "twizzle",
+        "name": "TWIZZLE",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.866967588097513,
+          "forme": 5.7164179104477615,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9207,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-t-bobo",
+        "name": "MISS T BOBO",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.480031755108219,
+          "forme": 4.074626865671642,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4217,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "love-like-lucy",
+      "fletch-s-rockette",
+      "militia",
+      "isla-grande",
+      "twizzle",
+      "miss-t-bobo"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "twizzle": {
+          "horse_id": "twizzle",
+          "name": "TWIZZLE",
+          "p_win": 0.14572,
+          "p_top3": 0.46612,
+          "p_top5": 0.8453,
+          "expected_position": 3.5949,
+          "position_distribution": {
+            "1": 0.14572,
+            "2": 0.15544,
+            "3": 0.16496,
+            "4": 0.18072,
+            "5": 0.19846,
+            "6": 0.1547
+          }
+        },
+        "militia": {
+          "horse_id": "militia",
+          "name": "MILITIA",
+          "p_win": 0.17676,
+          "p_top3": 0.54246,
+          "p_top5": 0.88808,
+          "expected_position": 3.3159,
+          "position_distribution": {
+            "1": 0.17676,
+            "2": 0.1824,
+            "3": 0.1833,
+            "4": 0.17514,
+            "5": 0.17048,
+            "6": 0.11192
+          }
+        },
+        "miss-t-bobo": {
+          "horse_id": "miss-t-bobo",
+          "name": "MISS T BOBO",
+          "p_win": 0.0694,
+          "p_top3": 0.24356,
+          "p_top5": 0.5462,
+          "expected_position": 4.6277,
+          "position_distribution": {
+            "1": 0.0694,
+            "2": 0.0773,
+            "3": 0.09686,
+            "4": 0.1229,
+            "5": 0.17974,
+            "6": 0.4538
+          }
+        },
+        "love-like-lucy": {
+          "horse_id": "love-like-lucy",
+          "name": "LOVE LIKE LUCY",
+          "p_win": 0.25958,
+          "p_top3": 0.68408,
+          "p_top5": 0.95016,
+          "expected_position": 2.7769,
+          "position_distribution": {
+            "1": 0.25958,
+            "2": 0.22956,
+            "3": 0.19494,
+            "4": 0.15604,
+            "5": 0.11004,
+            "6": 0.04984
+          }
+        },
+        "isla-grande": {
+          "horse_id": "isla-grande",
+          "name": "ISLA GRANDE",
+          "p_win": 0.1646,
+          "p_top3": 0.5144,
+          "p_top5": 0.87642,
+          "expected_position": 3.4052,
+          "position_distribution": {
+            "1": 0.1646,
+            "2": 0.17474,
+            "3": 0.17506,
+            "4": 0.18564,
+            "5": 0.17638,
+            "6": 0.12358
+          }
+        },
+        "fletch-s-rockette": {
+          "horse_id": "fletch-s-rockette",
+          "name": "FLETCH'S ROCKETTE",
+          "p_win": 0.18394,
+          "p_top3": 0.54938,
+          "p_top5": 0.89384,
+          "expected_position": 3.2794,
+          "position_distribution": {
+            "1": 0.18394,
+            "2": 0.18056,
+            "3": 0.18488,
+            "4": 0.17956,
+            "5": 0.1649,
+            "6": 0.10616
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "love-like-lucy",
+          "fletch-s-rockette",
+          "militia"
+        ],
+        "23": [
+          "love-like-lucy",
+          "fletch-s-rockette",
+          "militia"
+        ],
+        "37": [
+          "love-like-lucy",
+          "fletch-s-rockette",
+          "militia"
+        ],
+        "51": [
+          "love-like-lucy",
+          "fletch-s-rockette",
+          "militia"
+        ],
+        "73": [
+          "love-like-lucy",
+          "fletch-s-rockette",
+          "militia"
+        ]
+      },
+      "reference_top": [
+        "fletch-s-rockette",
+        "love-like-lucy",
+        "militia"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "love-like-lucy": 10.0,
+        "fletch-s-rockette": 5.0,
+        "militia": 0.0
+      },
+      "order": [
+        "love-like-lucy",
+        "fletch-s-rockette",
+        "militia"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "love-like-lucy": 5.0,
+        "fletch-s-rockette": 4.0,
+        "militia": 3.0,
+        "isla-grande": 2.0,
+        "twizzle": 1.0,
+        "miss-t-bobo": 0.0
+      },
+      "order": [
+        "love-like-lucy",
+        "fletch-s-rockette",
+        "militia",
+        "isla-grande",
+        "twizzle",
+        "miss-t-bobo"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "love-like-lucy",
+        "fletch-s-rockette",
+        "militia",
+        "isla-grande",
+        "twizzle",
+        "miss-t-bobo"
+      ],
+      "copeland": {
+        "love-like-lucy": 5.0,
+        "fletch-s-rockette": 3.0,
+        "militia": 1.0,
+        "isla-grande": -1.0,
+        "twizzle": -3.0,
+        "miss-t-bobo": -5.0
+      },
+      "normalized": {
+        "love-like-lucy": 1.0,
+        "fletch-s-rockette": 0.8,
+        "militia": 0.6,
+        "isla-grande": 0.4,
+        "twizzle": 0.2,
+        "miss-t-bobo": 0.0
+      },
+      "mean_rank": {
+        "love-like-lucy": 0.0,
+        "fletch-s-rockette": 1.0,
+        "militia": 2.0,
+        "isla-grande": 3.0,
+        "twizzle": 4.0,
+        "miss-t-bobo": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "twizzle",
+        "name": "TWIZZLE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "militia",
+        "name": "MILITIA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miss-t-bobo",
+        "name": "MISS T BOBO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "love-like-lucy",
+        "name": "LOVE LIKE LUCY",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "isla-grande",
+        "name": "ISLA GRANDE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fletch-s-rockette",
+        "name": "FLETCH'S ROCKETTE",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "love-like-lucy",
+      "fletch-s-rockette"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:23:58.165917+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "love-like-lucy",
+      "fletch-s-rockette",
+      "militia",
+      "isla-grande",
+      "twizzle"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.075,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 3.5823,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · TWIZZLE : odds",
+      "n°1 · TWIZZLE : aptitude",
+      "n°2 · MILITIA : odds",
+      "n°2 · MILITIA : aptitude",
+      "n°3 · MISS T BOBO : odds",
+      "n°3 · MISS T BOBO : aptitude",
+      "n°4 · LOVE LIKE LUCY : odds",
+      "n°4 · LOVE LIKE LUCY : aptitude",
+      "n°5 · ISLA GRANDE : odds",
+      "n°5 · ISLA GRANDE : aptitude",
+      "n°6 · FLETCH'S ROCKETTE : odds",
+      "n°6 · FLETCH'S ROCKETTE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.72 (saturé à 2.0) → 3.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-18T19:50:00+00:00",
+    "betting_close": "2026-12-18T19:40:00+00:00",
+    "race_started": false,
+    "now": "2026-12-18T18:24:01.743447+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 75.97,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T19:50:00+00:00",
+      "start_paris": "2026-12-18T20:50:00+01:00",
+      "close_lonab": "2026-12-18T19:40:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "LOVE LIKE LUCY",
+      "horse_id": "love-like-lucy"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "FLETCH'S ROCKETTE",
+      "horse_id": "fletch-s-rockette"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "MILITIA",
+      "horse_id": "militia"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "ISLA GRANDE",
+      "horse_id": "isla-grande"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "TWIZZLE",
+      "horse_id": "twizzle"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "MISS T BOBO",
+      "horse_id": "miss-t-bobo"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "LOVE LIKE LUCY",
+      "score": 8.0695
+    },
+    {
+      "numero": 6,
+      "cheval": "FLETCH'S ROCKETTE",
+      "score": 7.353
+    },
+    {
+      "numero": 2,
+      "cheval": "MILITIA",
+      "score": 7.3022
+    },
+    {
+      "numero": 5,
+      "cheval": "ISLA GRANDE",
+      "score": 7.177
+    },
+    {
+      "numero": 1,
+      "cheval": "TWIZZLE",
+      "score": 6.9207
+    },
+    {
+      "numero": 3,
+      "cheval": "MISS T BOBO",
+      "score": 5.4217
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R6C6",
+  "stored_at": "2026-12-18T18:24:01.744529+00:00"
+}
