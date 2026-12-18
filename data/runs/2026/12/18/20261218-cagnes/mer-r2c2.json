@@ -1,0 +1,1207 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-cagnes/mer-r2c2",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T11:21:00+00:00",
+    "race_number": 2,
+    "name": "PRIX ANDRE ADELE",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 45000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T14:41:55.693104+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "crystal-tone",
+        "name": "CRYSTAL TONE",
+        "number": 1,
+        "odds_pdf": 15.0,
+        "odds_latest": 18.0,
+        "delta": 0.2,
+        "implied_shift": 0.011111111111111113,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "panama-lux",
+        "name": "PANAMA LUX",
+        "number": 2,
+        "odds_pdf": 1.7,
+        "odds_latest": 1.7,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 3,
+        "odds_pdf": 10.0,
+        "odds_latest": 13.0,
+        "delta": 0.3,
+        "implied_shift": 0.023076923076923078,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "novafigura-has",
+        "name": "NOVAFIGURA HAS",
+        "number": 4,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.8,
+        "delta": -0.01694915254237297,
+        "implied_shift": -0.0029222676797194813,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "roi-danaos",
+        "name": "ROI DANAOS",
+        "number": 5,
+        "odds_pdf": 4.6,
+        "odds_latest": 3.8,
+        "delta": -0.17391304347826084,
+        "implied_shift": -0.04576659038901598,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "aneto",
+        "name": "ANETO",
+        "number": 6,
+        "odds_pdf": 18.0,
+        "odds_latest": 37.0,
+        "delta": 1.0555555555555556,
+        "implied_shift": 0.028528528528528524,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "crystal-tone",
+      "panama-lux",
+      "ardagan",
+      "novafigura-has",
+      "roi-danaos",
+      "aneto"
+    ],
+    "excluded": [
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 3,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": [
+      "ARDAGAN réintégré : favori aux cotes les plus basses (maintien forcé)"
+    ]
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "roi-danaos",
+        "name": "ROI DANAOS",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.166666666666668,
+          "forme": 4.985074626865671,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4162,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "panama-lux",
+        "name": "PANAMA LUX",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.094861901974777,
+          "forme": 6.052238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.2398,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "novafigura-has",
+        "name": "NOVAFIGURA HAS",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.6911387109247435,
+          "forme": 4.447761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.3334,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "aneto",
+        "name": "ANETO",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.9162229858720687,
+          "forme": 3.343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.6764,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.3767353278834444,
+          "forme": 3.222222222222222,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.3121,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "crystal-tone",
+        "name": "CRYSTAL TONE",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "roi-danaos",
+      "panama-lux",
+      "novafigura-has",
+      "aneto",
+      "ardagan",
+      "crystal-tone"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "crystal-tone": {
+          "horse_id": "crystal-tone",
+          "name": "CRYSTAL TONE",
+          "p_win": 0.00862,
+          "p_top3": 0.04246,
+          "p_top5": 0.22202,
+          "expected_position": 5.6091,
+          "position_distribution": {
+            "1": 0.00862,
+            "2": 0.0126,
+            "3": 0.02124,
+            "4": 0.05408,
+            "5": 0.12548,
+            "6": 0.77798
+          }
+        },
+        "panama-lux": {
+          "horse_id": "panama-lux",
+          "name": "PANAMA LUX",
+          "p_win": 0.32946,
+          "p_top3": 0.86882,
+          "p_top5": 0.99802,
+          "expected_position": 2.2005,
+          "position_distribution": {
+            "1": 0.32946,
+            "2": 0.3007,
+            "3": 0.23866,
+            "4": 0.10426,
+            "5": 0.02494,
+            "6": 0.00198
+          }
+        },
+        "ardagan": {
+          "horse_id": "ardagan",
+          "name": "ARDAGAN",
+          "p_win": 0.04492,
+          "p_top3": 0.20748,
+          "p_top5": 0.87838,
+          "expected_position": 4.2967,
+          "position_distribution": {
+            "1": 0.04492,
+            "2": 0.0619,
+            "3": 0.10066,
+            "4": 0.2582,
+            "5": 0.4127,
+            "6": 0.12162
+          }
+        },
+        "novafigura-has": {
+          "horse_id": "novafigura-has",
+          "name": "NOVAFIGURA HAS",
+          "p_win": 0.20582,
+          "p_top3": 0.7454,
+          "p_top5": 0.99438,
+          "expected_position": 2.6756,
+          "position_distribution": {
+            "1": 0.20582,
+            "2": 0.24106,
+            "3": 0.29852,
+            "4": 0.18648,
+            "5": 0.0625,
+            "6": 0.00562
+          }
+        },
+        "roi-danaos": {
+          "horse_id": "roi-danaos",
+          "name": "ROI DANAOS",
+          "p_win": 0.35684,
+          "p_top3": 0.88572,
+          "p_top5": 0.99858,
+          "expected_position": 2.1147,
+          "position_distribution": {
+            "1": 0.35684,
+            "2": 0.30864,
+            "3": 0.22024,
+            "4": 0.09294,
+            "5": 0.01992,
+            "6": 0.00142
+          }
+        },
+        "aneto": {
+          "horse_id": "aneto",
+          "name": "ANETO",
+          "p_win": 0.05434,
+          "p_top3": 0.25012,
+          "p_top5": 0.90862,
+          "expected_position": 4.1033,
+          "position_distribution": {
+            "1": 0.05434,
+            "2": 0.0751,
+            "3": 0.12068,
+            "4": 0.30404,
+            "5": 0.35446,
+            "6": 0.09138
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "roi-danaos",
+          "panama-lux",
+          "novafigura-has"
+        ],
+        "23": [
+          "roi-danaos",
+          "panama-lux",
+          "novafigura-has"
+        ],
+        "37": [
+          "roi-danaos",
+          "panama-lux",
+          "novafigura-has"
+        ],
+        "51": [
+          "roi-danaos",
+          "panama-lux",
+          "novafigura-has"
+        ],
+        "73": [
+          "roi-danaos",
+          "panama-lux",
+          "novafigura-has"
+        ]
+      },
+      "reference_top": [
+        "novafigura-has",
+        "panama-lux",
+        "roi-danaos"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "roi-danaos": 10.0,
+        "panama-lux": 5.0,
+        "novafigura-has": 0.0
+      },
+      "order": [
+        "roi-danaos",
+        "panama-lux",
+        "novafigura-has"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "roi-danaos": 5.0,
+        "panama-lux": 4.0,
+        "novafigura-has": 3.0,
+        "aneto": 2.0,
+        "ardagan": 1.0,
+        "crystal-tone": 0.0
+      },
+      "order": [
+        "roi-danaos",
+        "panama-lux",
+        "novafigura-has",
+        "aneto",
+        "ardagan",
+        "crystal-tone"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "roi-danaos",
+        "panama-lux",
+        "novafigura-has",
+        "aneto",
+        "ardagan",
+        "crystal-tone"
+      ],
+      "copeland": {
+        "roi-danaos": 5.0,
+        "panama-lux": 3.0,
+        "novafigura-has": 1.0,
+        "aneto": -1.0,
+        "ardagan": -3.0,
+        "crystal-tone": -5.0
+      },
+      "normalized": {
+        "roi-danaos": 1.0,
+        "panama-lux": 0.8,
+        "novafigura-has": 0.6,
+        "aneto": 0.4,
+        "ardagan": 0.2,
+        "crystal-tone": 0.0
+      },
+      "mean_rank": {
+        "roi-danaos": 0.0,
+        "panama-lux": 1.0,
+        "novafigura-has": 2.0,
+        "aneto": 3.0,
+        "ardagan": 4.0,
+        "crystal-tone": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "crystal-tone",
+        "name": "CRYSTAL TONE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "panama-lux",
+        "name": "PANAMA LUX",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ardagan",
+        "name": "ARDAGAN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "novafigura-has",
+        "name": "NOVAFIGURA HAS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "roi-danaos",
+        "name": "ROI DANAOS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "aneto",
+        "name": "ANETO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "panama-lux",
+          "aneto",
+          "ardagan",
+          "novafigura-has",
+          "roi-danaos",
+          "crystal-tone"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T14:41:50.710911+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "crystal-tone": 0.046949,
+      "panama-lux": 0.497109,
+      "ardagan": 0.065007,
+      "novafigura-has": 0.145704,
+      "roi-danaos": 0.222391,
+      "aneto": 0.02284
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "roi-danaos",
+      "panama-lux",
+      "novafigura-has",
+      "aneto",
+      "ardagan"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.765,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8821,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · CRYSTAL TONE : aptitude",
+      "n°2 · PANAMA LUX : aptitude",
+      "n°3 · ARDAGAN : aptitude",
+      "n°4 · NOVAFIGURA HAS : aptitude",
+      "n°5 · ROI DANAOS : aptitude",
+      "n°6 · ANETO : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.18 (saturé à 2.0) → 0.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-18T11:21:00+00:00",
+    "betting_close": "2026-12-18T11:11:00+00:00",
+    "race_started": true,
+    "now": "2026-12-18T14:41:55.710367+00:00",
+    "minutes_late": 210.93,
+    "minutes_to_close": -210.93,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T11:21:00+00:00",
+      "start_paris": "2026-12-18T12:21:00+01:00",
+      "close_lonab": "2026-12-18T11:11:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "panama-lux",
+          "number": 2,
+          "name": "PANAMA LUX",
+          "odds": 1.7,
+          "p_win": 0.5248402696669509,
+          "p_top3": 0.86135,
+          "p_top5": 0.9896,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "roi-danaos",
+          "number": 5,
+          "name": "ROI DANAOS",
+          "odds": 3.8,
+          "p_win": 0.21940350520035856,
+          "p_top3": 0.67235,
+          "p_top5": 0.95515,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "panama-lux",
+          "number": 2,
+          "name": "PANAMA LUX",
+          "odds": 1.7,
+          "p_win": 0.5248402696669509,
+          "p_top3": 0.86135,
+          "p_top5": 0.9896,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "roi-danaos",
+          "number": 5,
+          "name": "ROI DANAOS",
+          "odds": 3.8,
+          "p_win": 0.21940350520035856,
+          "p_top3": 0.67235,
+          "p_top5": 0.95515,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "panama-lux",
+        "number": 2,
+        "name": "PANAMA LUX",
+        "odds": 1.7,
+        "p_win": 0.5248402696669509,
+        "p_top3": 0.86135,
+        "p_top5": 0.9896,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "roi-danaos",
+        "number": 5,
+        "name": "ROI DANAOS",
+        "odds": 3.8,
+        "p_win": 0.21940350520035856,
+        "p_top3": 0.67235,
+        "p_top5": 0.95515,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "novafigura-has",
+        "number": 4,
+        "name": "NOVAFIGURA HAS",
+        "odds": 5.8,
+        "p_win": 0.13871324833421947,
+        "p_top3": 0.56105,
+        "p_top5": 0.9132,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "ardagan",
+        "number": 3,
+        "name": "ARDAGAN",
+        "odds": 13.0,
+        "p_win": 0.057816811649588344,
+        "p_top3": 0.3751,
+        "p_top5": 0.8141,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "crystal-tone",
+        "number": 1,
+        "name": "CRYSTAL TONE",
+        "odds": 18.0,
+        "p_win": 0.04062664302747098,
+        "p_top3": 0.31275,
+        "p_top5": 0.74415,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "panama-lux",
+            "number": 2,
+            "name": "PANAMA LUX",
+            "odds": 1.7,
+            "p_win": 0.5248402696669509,
+            "p_top3": 0.86135,
+            "p_top5": 0.9896,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "roi-danaos",
+            "number": 5,
+            "name": "ROI DANAOS",
+            "odds": 3.8,
+            "p_win": 0.21940350520035856,
+            "p_top3": 0.67235,
+            "p_top5": 0.95515,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "panama-lux",
+            "number": 2,
+            "name": "PANAMA LUX",
+            "odds": 1.7,
+            "p_win": 0.5248402696669509,
+            "p_top3": 0.86135,
+            "p_top5": 0.9896,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "roi-danaos",
+            "number": 5,
+            "name": "ROI DANAOS",
+            "odds": 3.8,
+            "p_win": 0.21940350520035856,
+            "p_top3": 0.67235,
+            "p_top5": 0.95515,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "ROI DANAOS",
+      "horse_id": "roi-danaos"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "PANAMA LUX",
+      "horse_id": "panama-lux"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "NOVAFIGURA HAS",
+      "horse_id": "novafigura-has"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "ANETO",
+      "horse_id": "aneto"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "ARDAGAN",
+      "horse_id": "ardagan"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "CRYSTAL TONE",
+      "horse_id": "crystal-tone"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "ROI DANAOS",
+      "score": 7.4162
+    },
+    {
+      "numero": 2,
+      "cheval": "PANAMA LUX",
+      "score": 7.2398
+    },
+    {
+      "numero": 4,
+      "cheval": "NOVAFIGURA HAS",
+      "score": 6.3334
+    },
+    {
+      "numero": 6,
+      "cheval": "ANETO",
+      "score": 3.6764
+    },
+    {
+      "numero": 3,
+      "cheval": "ARDAGAN",
+      "score": 3.3121
+    },
+    {
+      "numero": 1,
+      "cheval": "CRYSTAL TONE",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.8721,
+      "entropie_norm": 0.7335,
+      "p_favori": 0.5248,
+      "ratio_1_2": 2.3921
+    },
+    "p_gagnant_dans_selection": 0.9811,
+    "nb_attendu_dans_top5": 4.416,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.4162
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-18T11:21:40+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "PANAMA LUX",
+        "cote": 1.7,
+        "p_gagne": 0.5248,
+        "p_top3": 0.8613,
+        "p_top5": 0.9896,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "ROI DANAOS",
+        "cote": 3.8,
+        "p_gagne": 0.2194,
+        "p_top3": 0.6724,
+        "p_top5": 0.9552,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "NOVAFIGURA HAS",
+        "cote": 5.8,
+        "p_gagne": 0.1387,
+        "p_top3": 0.5611,
+        "p_top5": 0.9132,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "ARDAGAN",
+        "cote": 13.0,
+        "p_gagne": 0.0578,
+        "p_top3": 0.3751,
+        "p_top5": 0.8141,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 1,
+        "cheval": "CRYSTAL TONE",
+        "cote": 18.0,
+        "p_gagne": 0.0406,
+        "p_top3": 0.3127,
+        "p_top5": 0.7441,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R2C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-18T14:41:55.716376+00:00"
+}
