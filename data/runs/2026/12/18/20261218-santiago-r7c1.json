@@ -1,0 +1,1376 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261218-santiago-r7c1",
+  "date": "2026-12-18",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "SANTIAGO",
+    "date": "2026-12-18",
+    "start_time": "2026-12-18T19:00:00+00:00",
+    "race_number": 1,
+    "name": "URANITO",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 3848.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-18T18:23:22.251582+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "fractallino",
+        "name": "FRACTALLINO",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "seneca",
+        "name": "SENECA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "major-tom",
+        "name": "MAJOR TOM",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "celeris",
+        "name": "CELERIS",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "porteno-galan",
+        "name": "PORTENO GALAN",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kaeltor",
+        "name": "KAELTOR",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "painkiller",
+        "name": "PAINKILLER",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "beirut",
+        "name": "BEIRUT",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gran-luciano",
+        "name": "GRAN LUCIANO",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cometa-atlas",
+        "name": "COMETA ATLAS",
+        "number": 10,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "FRACTALLINO (fractallino) : aucune cote récente disponible",
+      "SENECA (seneca) : aucune cote récente disponible",
+      "MAJOR TOM (major-tom) : aucune cote récente disponible",
+      "CELERIS (celeris) : aucune cote récente disponible",
+      "PORTENO GALAN (porteno-galan) : aucune cote récente disponible",
+      "KAELTOR (kaeltor) : aucune cote récente disponible",
+      "PAINKILLER (painkiller) : aucune cote récente disponible",
+      "BEIRUT (beirut) : aucune cote récente disponible",
+      "GRAN LUCIANO (gran-luciano) : aucune cote récente disponible",
+      "COMETA ATLAS (cometa-atlas) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "fractallino",
+      "seneca",
+      "major-tom",
+      "celeris",
+      "porteno-galan",
+      "kaeltor",
+      "painkiller",
+      "beirut",
+      "gran-luciano",
+      "cometa-atlas"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "seneca",
+        "name": "SENECA",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.253170069651793,
+          "forme": 5.833333333333333,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9484,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "major-tom",
+        "name": "MAJOR TOM",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.611940298507462,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8293,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "celeris",
+        "name": "CELERIS",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.9997741121223953,
+          "forme": 4.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.2626,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gran-luciano",
+        "name": "GRAN LUCIANO",
+        "number": 9,
+        "dimensions": {
+          "historique": 3.9997741121223953,
+          "forme": 3.417910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.7438,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fractallino",
+        "name": "FRACTALLINO",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 2.5671641791044775,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 1.1296,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kaeltor",
+        "name": "KAELTOR",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.2537313432835822,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.5516,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cometa-atlas",
+        "name": "COMETA ATLAS",
+        "number": 10,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.2089552238805972,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.5319,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "painkiller",
+        "name": "PAINKILLER",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.1111111111111112,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.4889,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "beirut",
+        "name": "BEIRUT",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.0746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.4728,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "porteno-galan",
+        "name": "PORTENO GALAN",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "seneca",
+      "major-tom",
+      "celeris",
+      "gran-luciano",
+      "fractallino",
+      "kaeltor",
+      "cometa-atlas",
+      "painkiller",
+      "beirut",
+      "porteno-galan"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "fractallino": {
+          "horse_id": "fractallino",
+          "name": "FRACTALLINO",
+          "p_win": 0.03752,
+          "p_top3": 0.13956,
+          "p_top5": 0.3251,
+          "expected_position": 6.4198,
+          "position_distribution": {
+            "1": 0.03752,
+            "2": 0.04564,
+            "3": 0.0564,
+            "4": 0.07468,
+            "5": 0.11086,
+            "6": 0.14362,
+            "7": 0.15788,
+            "8": 0.15142,
+            "9": 0.12924,
+            "10": 0.09274
+          }
+        },
+        "seneca": {
+          "horse_id": "seneca",
+          "name": "SENECA",
+          "p_win": 0.25928,
+          "p_top3": 0.68392,
+          "p_top5": 0.92358,
+          "expected_position": 2.85,
+          "position_distribution": {
+            "1": 0.25928,
+            "2": 0.2309,
+            "3": 0.19374,
+            "4": 0.14792,
+            "5": 0.09174,
+            "6": 0.04724,
+            "7": 0.02134,
+            "8": 0.00624,
+            "9": 0.0014,
+            "10": 0.0002
+          }
+        },
+        "major-tom": {
+          "horse_id": "major-tom",
+          "name": "MAJOR TOM",
+          "p_win": 0.24312,
+          "p_top3": 0.66174,
+          "p_top5": 0.91464,
+          "expected_position": 2.9478,
+          "position_distribution": {
+            "1": 0.24312,
+            "2": 0.2227,
+            "3": 0.19592,
+            "4": 0.15022,
+            "5": 0.10268,
+            "6": 0.05264,
+            "7": 0.0229,
+            "8": 0.0076,
+            "9": 0.00194,
+            "10": 0.00028
+          }
+        },
+        "celeris": {
+          "horse_id": "celeris",
+          "name": "CELERIS",
+          "p_win": 0.18282,
+          "p_top3": 0.55678,
+          "p_top5": 0.85782,
+          "expected_position": 3.3976,
+          "position_distribution": {
+            "1": 0.18282,
+            "2": 0.1867,
+            "3": 0.18726,
+            "4": 0.17036,
+            "5": 0.13068,
+            "6": 0.07962,
+            "7": 0.04002,
+            "8": 0.01658,
+            "9": 0.00532,
+            "10": 0.00064
+          }
+        },
+        "porteno-galan": {
+          "horse_id": "porteno-galan",
+          "name": "PORTENO GALAN",
+          "p_win": 0.02214,
+          "p_top3": 0.08192,
+          "p_top5": 0.19726,
+          "expected_position": 7.4878,
+          "position_distribution": {
+            "1": 0.02214,
+            "2": 0.0261,
+            "3": 0.03368,
+            "4": 0.04548,
+            "5": 0.06986,
+            "6": 0.09642,
+            "7": 0.12446,
+            "8": 0.1505,
+            "9": 0.1861,
+            "10": 0.24526
+          }
+        },
+        "kaeltor": {
+          "horse_id": "kaeltor",
+          "name": "KAELTOR",
+          "p_win": 0.02962,
+          "p_top3": 0.10816,
+          "p_top5": 0.25456,
+          "expected_position": 6.965,
+          "position_distribution": {
+            "1": 0.02962,
+            "2": 0.03476,
+            "3": 0.04378,
+            "4": 0.06168,
+            "5": 0.08472,
+            "6": 0.11924,
+            "7": 0.14402,
+            "8": 0.15722,
+            "9": 0.16678,
+            "10": 0.15818
+          }
+        },
+        "painkiller": {
+          "horse_id": "painkiller",
+          "name": "PAINKILLER",
+          "p_win": 0.02786,
+          "p_top3": 0.10338,
+          "p_top5": 0.24644,
+          "expected_position": 7.032,
+          "position_distribution": {
+            "1": 0.02786,
+            "2": 0.03374,
+            "3": 0.04178,
+            "4": 0.05846,
+            "5": 0.0846,
+            "6": 0.11748,
+            "7": 0.14174,
+            "8": 0.15938,
+            "9": 0.16722,
+            "10": 0.16774
+          }
+        },
+        "beirut": {
+          "horse_id": "beirut",
+          "name": "BEIRUT",
+          "p_win": 0.0276,
+          "p_top3": 0.10204,
+          "p_top5": 0.24352,
+          "expected_position": 7.055,
+          "position_distribution": {
+            "1": 0.0276,
+            "2": 0.03314,
+            "3": 0.0413,
+            "4": 0.05634,
+            "5": 0.08514,
+            "6": 0.11598,
+            "7": 0.14128,
+            "8": 0.16026,
+            "9": 0.17032,
+            "10": 0.16864
+          }
+        },
+        "gran-luciano": {
+          "horse_id": "gran-luciano",
+          "name": "GRAN LUCIANO",
+          "p_win": 0.1413,
+          "p_top3": 0.45634,
+          "p_top5": 0.78526,
+          "expected_position": 3.8552,
+          "position_distribution": {
+            "1": 0.1413,
+            "2": 0.15192,
+            "3": 0.16312,
+            "4": 0.1764,
+            "5": 0.15252,
+            "6": 0.1085,
+            "7": 0.06338,
+            "8": 0.0302,
+            "9": 0.01032,
+            "10": 0.00234
+          }
+        },
+        "cometa-atlas": {
+          "horse_id": "cometa-atlas",
+          "name": "COMETA ATLAS",
+          "p_win": 0.02874,
+          "p_top3": 0.10616,
+          "p_top5": 0.25182,
+          "expected_position": 6.9897,
+          "position_distribution": {
+            "1": 0.02874,
+            "2": 0.0344,
+            "3": 0.04302,
+            "4": 0.05846,
+            "5": 0.0872,
+            "6": 0.11926,
+            "7": 0.14298,
+            "8": 0.1606,
+            "9": 0.16136,
+            "10": 0.16398
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "seneca",
+          "major-tom",
+          "celeris"
+        ],
+        "23": [
+          "seneca",
+          "major-tom",
+          "celeris"
+        ],
+        "37": [
+          "seneca",
+          "major-tom",
+          "celeris"
+        ],
+        "51": [
+          "seneca",
+          "major-tom",
+          "celeris"
+        ],
+        "73": [
+          "seneca",
+          "major-tom",
+          "celeris"
+        ]
+      },
+      "reference_top": [
+        "celeris",
+        "major-tom",
+        "seneca"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "seneca": 10.0,
+        "major-tom": 5.0,
+        "celeris": 0.0
+      },
+      "order": [
+        "seneca",
+        "major-tom",
+        "celeris"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "seneca": 9.0,
+        "major-tom": 8.0,
+        "celeris": 7.0,
+        "gran-luciano": 6.0,
+        "fractallino": 5.0,
+        "kaeltor": 4.0,
+        "cometa-atlas": 3.0,
+        "painkiller": 2.0,
+        "beirut": 1.0,
+        "porteno-galan": 0.0
+      },
+      "order": [
+        "seneca",
+        "major-tom",
+        "celeris",
+        "gran-luciano",
+        "fractallino",
+        "kaeltor",
+        "cometa-atlas",
+        "painkiller",
+        "beirut",
+        "porteno-galan"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "seneca",
+        "major-tom",
+        "celeris",
+        "gran-luciano",
+        "fractallino",
+        "kaeltor",
+        "cometa-atlas",
+        "painkiller",
+        "beirut",
+        "porteno-galan"
+      ],
+      "copeland": {
+        "seneca": 9.0,
+        "major-tom": 7.0,
+        "celeris": 5.0,
+        "gran-luciano": 3.0,
+        "fractallino": 1.0,
+        "kaeltor": -1.0,
+        "cometa-atlas": -3.0,
+        "painkiller": -5.0,
+        "beirut": -7.0,
+        "porteno-galan": -9.0
+      },
+      "normalized": {
+        "seneca": 1.0,
+        "major-tom": 0.8889,
+        "celeris": 0.7778,
+        "gran-luciano": 0.6667,
+        "fractallino": 0.5556,
+        "kaeltor": 0.4444,
+        "cometa-atlas": 0.3333,
+        "painkiller": 0.2222,
+        "beirut": 0.1111,
+        "porteno-galan": 0.0
+      },
+      "mean_rank": {
+        "seneca": 0.0,
+        "major-tom": 1.0,
+        "celeris": 2.0,
+        "gran-luciano": 3.0,
+        "fractallino": 4.0,
+        "kaeltor": 5.0,
+        "cometa-atlas": 6.0,
+        "painkiller": 7.0,
+        "beirut": 8.0,
+        "porteno-galan": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "fractallino",
+        "name": "FRACTALLINO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "seneca",
+        "name": "SENECA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "major-tom",
+        "name": "MAJOR TOM",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "celeris",
+        "name": "CELERIS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "porteno-galan",
+        "name": "PORTENO GALAN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kaeltor",
+        "name": "KAELTOR",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "painkiller",
+        "name": "PAINKILLER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "beirut",
+        "name": "BEIRUT",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gran-luciano",
+        "name": "GRAN LUCIANO",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 4 vs marché 9)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cometa-atlas",
+        "name": "COMETA ATLAS",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "gran-luciano"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-18T18:22:48.897744+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "seneca",
+      "major-tom",
+      "celeris",
+      "gran-luciano",
+      "fractallino"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.129,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.5959,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.8
+    },
+    "missing_data": [
+      "n°1 · FRACTALLINO : odds",
+      "n°1 · FRACTALLINO : aptitude",
+      "n°2 · SENECA : odds",
+      "n°2 · SENECA : aptitude",
+      "n°3 · MAJOR TOM : odds",
+      "n°3 · MAJOR TOM : aptitude",
+      "n°4 · CELERIS : odds",
+      "n°4 · CELERIS : aptitude",
+      "n°5 · PORTENO GALAN : odds",
+      "n°5 · PORTENO GALAN : recent_places",
+      "n°5 · PORTENO GALAN : aptitude",
+      "n°6 · KAELTOR : odds",
+      "n°6 · KAELTOR : aptitude",
+      "n°7 · PAINKILLER : odds",
+      "n°7 · PAINKILLER : aptitude",
+      "n°8 · BEIRUT : odds",
+      "n°8 · BEIRUT : aptitude",
+      "n°9 · GRAN LUCIANO : odds",
+      "n°9 · GRAN LUCIANO : aptitude",
+      "n°10 · COMETA ATLAS : odds",
+      "n°10 · COMETA ATLAS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.12 (saturé à 2.0) → 0.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 58% (21 champ(s) manquant(s)) → 5.8/10",
+      "couverture du score = 48% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-18T19:00:00+00:00",
+    "betting_close": "2026-12-18T18:50:00+00:00",
+    "race_started": false,
+    "now": "2026-12-18T18:23:22.275347+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 26.63,
+    "schedule": {
+      "start_ouagadougou": "2026-12-18T19:00:00+00:00",
+      "start_paris": "2026-12-18T20:00:00+01:00",
+      "close_lonab": "2026-12-18T18:50:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "SENECA",
+      "horse_id": "seneca"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "MAJOR TOM",
+      "horse_id": "major-tom"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "CELERIS",
+      "horse_id": "celeris"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "GRAN LUCIANO",
+      "horse_id": "gran-luciano"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "FRACTALLINO",
+      "horse_id": "fractallino"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "KAELTOR",
+      "horse_id": "kaeltor"
+    },
+    {
+      "rang": 7,
+      "numero": 10,
+      "cheval": "COMETA ATLAS",
+      "horse_id": "cometa-atlas"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "PAINKILLER",
+      "horse_id": "painkiller"
+    },
+    {
+      "rang": 9,
+      "numero": 8,
+      "cheval": "BEIRUT",
+      "horse_id": "beirut"
+    },
+    {
+      "rang": 10,
+      "numero": 5,
+      "cheval": "PORTENO GALAN",
+      "horse_id": "porteno-galan"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "SENECA",
+      "score": 4.9484
+    },
+    {
+      "numero": 3,
+      "cheval": "MAJOR TOM",
+      "score": 4.8293
+    },
+    {
+      "numero": 4,
+      "cheval": "CELERIS",
+      "score": 4.2626
+    },
+    {
+      "numero": 9,
+      "cheval": "GRAN LUCIANO",
+      "score": 3.7438
+    },
+    {
+      "numero": 1,
+      "cheval": "FRACTALLINO",
+      "score": 1.1296
+    },
+    {
+      "numero": 6,
+      "cheval": "KAELTOR",
+      "score": 0.5516
+    },
+    {
+      "numero": 10,
+      "cheval": "COMETA ATLAS",
+      "score": 0.5319
+    },
+    {
+      "numero": 7,
+      "cheval": "PAINKILLER",
+      "score": 0.4889
+    },
+    {
+      "numero": 8,
+      "cheval": "BEIRUT",
+      "score": 0.4728
+    },
+    {
+      "numero": 5,
+      "cheval": "PORTENO GALAN",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-18:R7C1",
+  "stored_at": "2026-12-18T18:23:22.276515+00:00"
+}
