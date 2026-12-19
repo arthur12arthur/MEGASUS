@@ -1,0 +1,1093 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-munich-daglfing-r5c2",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "MUNICH-DAGLFING",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T16:40:00+00:00",
+    "race_number": 2,
+    "name": "PREIS VON TROTTO.DE                     ALLEMAGNE",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 1600.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T17:50:19.115929+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ivory-green",
+        "name": "IVORY GREEN",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ma-jolie",
+        "name": "MA JOLIE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hottotrot-s",
+        "name": "HOTTOTROT S",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ophelia",
+        "name": "OPHELIA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mountain-affair",
+        "name": "MOUNTAIN AFFAIR",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "favara-star",
+        "name": "FAVARA STAR",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "the-trooper",
+        "name": "THE TROOPER",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "IVORY GREEN (ivory-green) : aucune cote récente disponible",
+      "MA JOLIE (ma-jolie) : aucune cote récente disponible",
+      "HOTTOTROT S (hottotrot-s) : aucune cote récente disponible",
+      "OPHELIA (ophelia) : aucune cote récente disponible",
+      "MOUNTAIN AFFAIR (mountain-affair) : aucune cote récente disponible",
+      "FAVARA STAR (favara-star) : aucune cote récente disponible",
+      "THE TROOPER (the-trooper) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "ivory-green",
+      "ma-jolie",
+      "hottotrot-s",
+      "ophelia",
+      "mountain-affair",
+      "favara-star",
+      "the-trooper"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "favara-star",
+        "name": "FAVARA STAR",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.868418235938924,
+          "forme": 5.470149253731344,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.9136,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "the-trooper",
+        "name": "THE TROOPER",
+        "number": 7,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.6584,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mountain-affair",
+        "name": "MOUNTAIN AFFAIR",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.638301786911914,
+          "forme": 3.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.8936,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hottotrot-s",
+        "name": "HOTTOTROT S",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.361515442828242,
+          "forme": 2.5373134328358207,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.3285,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ma-jolie",
+        "name": "MA JOLIE",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.527774262064542,
+          "forme": 2.925373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0378,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ophelia",
+        "name": "OPHELIA",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.546304653463814,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.8342,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ivory-green",
+        "name": "IVORY GREEN",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.885718166956412,
+          "forme": 1.9253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.7922,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "favara-star",
+      "the-trooper",
+      "mountain-affair",
+      "hottotrot-s",
+      "ma-jolie",
+      "ophelia",
+      "ivory-green"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ivory-green": {
+          "horse_id": "ivory-green",
+          "name": "IVORY GREEN",
+          "p_win": 0.08596,
+          "p_top3": 0.28854,
+          "p_top5": 0.56938,
+          "expected_position": 4.703,
+          "position_distribution": {
+            "1": 0.08596,
+            "2": 0.09512,
+            "3": 0.10746,
+            "4": 0.12918,
+            "5": 0.15166,
+            "6": 0.18496,
+            "7": 0.24566
+          }
+        },
+        "ma-jolie": {
+          "horse_id": "ma-jolie",
+          "name": "MA JOLIE",
+          "p_win": 0.09834,
+          "p_top3": 0.32584,
+          "p_top5": 0.61918,
+          "expected_position": 4.4882,
+          "position_distribution": {
+            "1": 0.09834,
+            "2": 0.10836,
+            "3": 0.11914,
+            "4": 0.13632,
+            "5": 0.15702,
+            "6": 0.1804,
+            "7": 0.20042
+          }
+        },
+        "hottotrot-s": {
+          "horse_id": "hottotrot-s",
+          "name": "HOTTOTROT S",
+          "p_win": 0.1123,
+          "p_top3": 0.37046,
+          "p_top5": 0.67502,
+          "expected_position": 4.2493,
+          "position_distribution": {
+            "1": 0.1123,
+            "2": 0.1225,
+            "3": 0.13566,
+            "4": 0.14588,
+            "5": 0.15868,
+            "6": 0.16674,
+            "7": 0.15824
+          }
+        },
+        "ophelia": {
+          "horse_id": "ophelia",
+          "name": "OPHELIA",
+          "p_win": 0.08878,
+          "p_top3": 0.2966,
+          "p_top5": 0.57822,
+          "expected_position": 4.6617,
+          "position_distribution": {
+            "1": 0.08878,
+            "2": 0.09714,
+            "3": 0.11068,
+            "4": 0.12802,
+            "5": 0.1536,
+            "6": 0.18594,
+            "7": 0.23584
+          }
+        },
+        "mountain-affair": {
+          "horse_id": "mountain-affair",
+          "name": "MOUNTAIN AFFAIR",
+          "p_win": 0.1482,
+          "p_top3": 0.46334,
+          "p_top5": 0.774,
+          "expected_position": 3.78,
+          "position_distribution": {
+            "1": 0.1482,
+            "2": 0.15554,
+            "3": 0.1596,
+            "4": 0.15916,
+            "5": 0.1515,
+            "6": 0.13426,
+            "7": 0.09174
+          }
+        },
+        "favara-star": {
+          "horse_id": "favara-star",
+          "name": "FAVARA STAR",
+          "p_win": 0.2463,
+          "p_top3": 0.65058,
+          "p_top5": 0.90566,
+          "expected_position": 2.9619,
+          "position_distribution": {
+            "1": 0.2463,
+            "2": 0.21904,
+            "3": 0.18524,
+            "4": 0.14718,
+            "5": 0.1079,
+            "6": 0.0668,
+            "7": 0.02754
+          }
+        },
+        "the-trooper": {
+          "horse_id": "the-trooper",
+          "name": "THE TROOPER",
+          "p_win": 0.22012,
+          "p_top3": 0.60464,
+          "p_top5": 0.87854,
+          "expected_position": 3.1559,
+          "position_distribution": {
+            "1": 0.22012,
+            "2": 0.2023,
+            "3": 0.18222,
+            "4": 0.15426,
+            "5": 0.11964,
+            "6": 0.0809,
+            "7": 0.04056
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "favara-star",
+          "the-trooper",
+          "mountain-affair"
+        ],
+        "23": [
+          "favara-star",
+          "the-trooper",
+          "mountain-affair"
+        ],
+        "37": [
+          "favara-star",
+          "the-trooper",
+          "mountain-affair"
+        ],
+        "51": [
+          "favara-star",
+          "the-trooper",
+          "mountain-affair"
+        ],
+        "73": [
+          "favara-star",
+          "the-trooper",
+          "mountain-affair"
+        ]
+      },
+      "reference_top": [
+        "favara-star",
+        "mountain-affair",
+        "the-trooper"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "favara-star": 10.0,
+        "the-trooper": 5.0,
+        "mountain-affair": 0.0
+      },
+      "order": [
+        "favara-star",
+        "the-trooper",
+        "mountain-affair"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "favara-star": 6.0,
+        "the-trooper": 5.0,
+        "mountain-affair": 4.0,
+        "hottotrot-s": 3.0,
+        "ma-jolie": 2.0,
+        "ophelia": 1.0,
+        "ivory-green": 0.0
+      },
+      "order": [
+        "favara-star",
+        "the-trooper",
+        "mountain-affair",
+        "hottotrot-s",
+        "ma-jolie",
+        "ophelia",
+        "ivory-green"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "favara-star",
+        "the-trooper",
+        "mountain-affair",
+        "hottotrot-s",
+        "ma-jolie",
+        "ophelia",
+        "ivory-green"
+      ],
+      "copeland": {
+        "favara-star": 6.0,
+        "the-trooper": 4.0,
+        "mountain-affair": 2.0,
+        "hottotrot-s": 0.0,
+        "ma-jolie": -2.0,
+        "ophelia": -4.0,
+        "ivory-green": -6.0
+      },
+      "normalized": {
+        "favara-star": 1.0,
+        "the-trooper": 0.8333,
+        "mountain-affair": 0.6667,
+        "hottotrot-s": 0.5,
+        "ma-jolie": 0.3333,
+        "ophelia": 0.1667,
+        "ivory-green": 0.0
+      },
+      "mean_rank": {
+        "favara-star": 0.0,
+        "the-trooper": 1.0,
+        "mountain-affair": 2.0,
+        "hottotrot-s": 3.0,
+        "ma-jolie": 4.0,
+        "ophelia": 5.0,
+        "ivory-green": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ivory-green",
+        "name": "IVORY GREEN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ma-jolie",
+        "name": "MA JOLIE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hottotrot-s",
+        "name": "HOTTOTROT S",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ophelia",
+        "name": "OPHELIA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mountain-affair",
+        "name": "MOUNTAIN AFFAIR",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "favara-star",
+        "name": "FAVARA STAR",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "the-trooper",
+        "name": "THE TROOPER",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "favara-star",
+      "the-trooper"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "the-trooper",
+          "mountain-affair",
+          "favara-star",
+          "ivory-green",
+          "ma-jolie",
+          "ophelia",
+          "hottotrot-s"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:16.171479+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "favara-star",
+      "the-trooper",
+      "mountain-affair",
+      "hottotrot-s",
+      "ma-jolie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.133,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.2763,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · IVORY GREEN : odds",
+      "n°1 · IVORY GREEN : aptitude",
+      "n°1 · IVORY GREEN : shoeing",
+      "n°2 · MA JOLIE : odds",
+      "n°2 · MA JOLIE : aptitude",
+      "n°2 · MA JOLIE : shoeing",
+      "n°3 · HOTTOTROT S : odds",
+      "n°3 · HOTTOTROT S : aptitude",
+      "n°3 · HOTTOTROT S : shoeing",
+      "n°4 · OPHELIA : odds",
+      "n°4 · OPHELIA : aptitude",
+      "n°4 · OPHELIA : shoeing",
+      "n°5 · MOUNTAIN AFFAIR : odds",
+      "n°5 · MOUNTAIN AFFAIR : aptitude",
+      "n°5 · MOUNTAIN AFFAIR : shoeing",
+      "n°6 · FAVARA STAR : odds",
+      "n°6 · FAVARA STAR : aptitude",
+      "n°6 · FAVARA STAR : shoeing",
+      "n°7 · THE TROOPER : odds",
+      "n°7 · THE TROOPER : aptitude",
+      "n°7 · THE TROOPER : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.26 (saturé à 2.0) → 1.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (21 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-19T16:40:00+00:00",
+    "betting_close": "2026-12-19T16:30:00+00:00",
+    "race_started": true,
+    "now": "2026-12-19T17:50:19.136683+00:00",
+    "minutes_late": 80.32,
+    "minutes_to_close": -80.32,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T16:40:00+00:00",
+      "start_paris": "2026-12-19T17:40:00+01:00",
+      "close_lonab": "2026-12-19T16:30:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "FAVARA STAR",
+      "horse_id": "favara-star"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "THE TROOPER",
+      "horse_id": "the-trooper"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "MOUNTAIN AFFAIR",
+      "horse_id": "mountain-affair"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "HOTTOTROT S",
+      "horse_id": "hottotrot-s"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "MA JOLIE",
+      "horse_id": "ma-jolie"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "OPHELIA",
+      "horse_id": "ophelia"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "IVORY GREEN",
+      "horse_id": "ivory-green"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "FAVARA STAR",
+      "score": 7.9136
+    },
+    {
+      "numero": 7,
+      "cheval": "THE TROOPER",
+      "score": 7.6584
+    },
+    {
+      "numero": 5,
+      "cheval": "MOUNTAIN AFFAIR",
+      "score": 6.8936
+    },
+    {
+      "numero": 3,
+      "cheval": "HOTTOTROT S",
+      "score": 6.3285
+    },
+    {
+      "numero": 2,
+      "cheval": "MA JOLIE",
+      "score": 6.0378
+    },
+    {
+      "numero": 4,
+      "cheval": "OPHELIA",
+      "score": 5.8342
+    },
+    {
+      "numero": 1,
+      "cheval": "IVORY GREEN",
+      "score": 5.7922
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R5C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-19T17:50:19.137953+00:00"
+}
