@@ -1,0 +1,1066 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-gulfstream-park-r8c9",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T21:22:00+00:00",
+    "race_number": 9,
+    "name": "CLAIMING (3 YO & UP - AWT)",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 26930.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T20:37:58.555032+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "operatnthunderbolt",
+        "name": "OPERATNTHUNDERBOLT",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "one-bid",
+        "name": "ONE BID",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "science-rockets",
+        "name": "SCIENCE ROCKETS",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "derz-smart",
+        "name": "DERZ SMART",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rockingham-joe",
+        "name": "ROCKINGHAM JOE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "star-of-the-gun",
+        "name": "STAR OF THE GUN",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "project",
+        "name": "PROJECT",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "OPERATNTHUNDERBOLT (operatnthunderbolt) : aucune cote récente disponible",
+      "ONE BID (one-bid) : aucune cote récente disponible",
+      "SCIENCE ROCKETS (science-rockets) : aucune cote récente disponible",
+      "DERZ SMART (derz-smart) : aucune cote récente disponible",
+      "ROCKINGHAM JOE (rockingham-joe) : aucune cote récente disponible",
+      "STAR OF THE GUN (star-of-the-gun) : aucune cote récente disponible",
+      "PROJECT (project) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "operatnthunderbolt",
+      "one-bid",
+      "science-rockets",
+      "derz-smart",
+      "rockingham-joe",
+      "star-of-the-gun",
+      "project"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "science-rockets",
+        "name": "SCIENCE ROCKETS",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.891773156745784,
+          "forme": 6.156716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.5683,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "project",
+        "name": "PROJECT",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.340447141883928,
+          "forme": 4.067796610169491,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4605,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rockingham-joe",
+        "name": "ROCKINGHAM JOE",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.574712643678161,
+          "forme": 6.41044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9424,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "star-of-the-gun",
+        "name": "STAR OF THE GUN",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.771871934552195,
+          "forme": 5.701492537313432,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7409,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "derz-smart",
+        "name": "DERZ SMART",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.8273580300304095,
+          "forme": 5.6268656716417915,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7391,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "operatnthunderbolt",
+        "name": "OPERATNTHUNDERBOLT",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.774553193094805,
+          "forme": 5.044776119402984,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4535,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "one-bid",
+        "name": "ONE BID",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.33822251224302,
+          "forme": 5.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2157,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "science-rockets",
+      "project",
+      "rockingham-joe",
+      "derz-smart",
+      "star-of-the-gun",
+      "operatnthunderbolt",
+      "one-bid"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "operatnthunderbolt": {
+          "horse_id": "operatnthunderbolt",
+          "name": "OPERATNTHUNDERBOLT",
+          "p_win": 0.11092,
+          "p_top3": 0.35314,
+          "p_top5": 0.6402,
+          "expected_position": 4.3724,
+          "position_distribution": {
+            "1": 0.11092,
+            "2": 0.1175,
+            "3": 0.12472,
+            "4": 0.13806,
+            "5": 0.149,
+            "6": 0.16352,
+            "7": 0.19628
+          }
+        },
+        "one-bid": {
+          "horse_id": "one-bid",
+          "name": "ONE BID",
+          "p_win": 0.1012,
+          "p_top3": 0.32334,
+          "p_top5": 0.59436,
+          "expected_position": 4.5567,
+          "position_distribution": {
+            "1": 0.1012,
+            "2": 0.1072,
+            "3": 0.11494,
+            "4": 0.12622,
+            "5": 0.1448,
+            "6": 0.1721,
+            "7": 0.23354
+          }
+        },
+        "science-rockets": {
+          "horse_id": "science-rockets",
+          "name": "SCIENCE ROCKETS",
+          "p_win": 0.1994,
+          "p_top3": 0.55064,
+          "p_top5": 0.83156,
+          "expected_position": 3.3937,
+          "position_distribution": {
+            "1": 0.1994,
+            "2": 0.18674,
+            "3": 0.1645,
+            "4": 0.15268,
+            "5": 0.12824,
+            "6": 0.10364,
+            "7": 0.0648
+          }
+        },
+        "derz-smart": {
+          "horse_id": "derz-smart",
+          "name": "DERZ SMART",
+          "p_win": 0.12934,
+          "p_top3": 0.40232,
+          "p_top5": 0.69802,
+          "expected_position": 4.1132,
+          "position_distribution": {
+            "1": 0.12934,
+            "2": 0.13226,
+            "3": 0.14072,
+            "4": 0.14382,
+            "5": 0.15188,
+            "6": 0.15136,
+            "7": 0.15062
+          }
+        },
+        "rockingham-joe": {
+          "horse_id": "rockingham-joe",
+          "name": "ROCKINGHAM JOE",
+          "p_win": 0.14176,
+          "p_top3": 0.43836,
+          "p_top5": 0.72844,
+          "expected_position": 3.9452,
+          "position_distribution": {
+            "1": 0.14176,
+            "2": 0.14662,
+            "3": 0.14998,
+            "4": 0.14616,
+            "5": 0.14392,
+            "6": 0.14492,
+            "7": 0.12664
+          }
+        },
+        "star-of-the-gun": {
+          "horse_id": "star-of-the-gun",
+          "name": "STAR OF THE GUN",
+          "p_win": 0.12982,
+          "p_top3": 0.4024,
+          "p_top5": 0.69164,
+          "expected_position": 4.1223,
+          "position_distribution": {
+            "1": 0.12982,
+            "2": 0.13282,
+            "3": 0.13976,
+            "4": 0.14192,
+            "5": 0.14732,
+            "6": 0.15526,
+            "7": 0.1531
+          }
+        },
+        "project": {
+          "horse_id": "project",
+          "name": "PROJECT",
+          "p_win": 0.18756,
+          "p_top3": 0.5298,
+          "p_top5": 0.81578,
+          "expected_position": 3.4965,
+          "position_distribution": {
+            "1": 0.18756,
+            "2": 0.17686,
+            "3": 0.16538,
+            "4": 0.15114,
+            "5": 0.13484,
+            "6": 0.1092,
+            "7": 0.07502
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "science-rockets",
+          "project",
+          "rockingham-joe"
+        ],
+        "23": [
+          "science-rockets",
+          "project",
+          "rockingham-joe"
+        ],
+        "37": [
+          "science-rockets",
+          "project",
+          "rockingham-joe"
+        ],
+        "51": [
+          "science-rockets",
+          "project",
+          "rockingham-joe"
+        ],
+        "73": [
+          "science-rockets",
+          "project",
+          "rockingham-joe"
+        ]
+      },
+      "reference_top": [
+        "project",
+        "rockingham-joe",
+        "science-rockets"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "science-rockets": 10.0,
+        "project": 5.0,
+        "rockingham-joe": 0.0
+      },
+      "order": [
+        "science-rockets",
+        "project",
+        "rockingham-joe"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "science-rockets": 6.0,
+        "project": 5.0,
+        "rockingham-joe": 4.0,
+        "star-of-the-gun": 3.0,
+        "derz-smart": 2.0,
+        "operatnthunderbolt": 1.0,
+        "one-bid": 0.0
+      },
+      "order": [
+        "science-rockets",
+        "project",
+        "rockingham-joe",
+        "star-of-the-gun",
+        "derz-smart",
+        "operatnthunderbolt",
+        "one-bid"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "science-rockets",
+        "project",
+        "rockingham-joe",
+        "derz-smart",
+        "star-of-the-gun",
+        "operatnthunderbolt",
+        "one-bid"
+      ],
+      "copeland": {
+        "science-rockets": 6.0,
+        "project": 4.0,
+        "rockingham-joe": 2.0,
+        "derz-smart": -0.5,
+        "star-of-the-gun": -0.5,
+        "operatnthunderbolt": -4.0,
+        "one-bid": -6.0
+      },
+      "normalized": {
+        "science-rockets": 1.0,
+        "project": 0.8333,
+        "rockingham-joe": 0.6667,
+        "derz-smart": 0.4583,
+        "star-of-the-gun": 0.4583,
+        "operatnthunderbolt": 0.1667,
+        "one-bid": 0.0
+      },
+      "mean_rank": {
+        "science-rockets": 0.0,
+        "project": 1.0,
+        "rockingham-joe": 2.0,
+        "derz-smart": 3.5,
+        "star-of-the-gun": 3.5,
+        "operatnthunderbolt": 5.0,
+        "one-bid": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "operatnthunderbolt",
+        "name": "OPERATNTHUNDERBOLT",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "one-bid",
+        "name": "ONE BID",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "science-rockets",
+        "name": "SCIENCE ROCKETS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "derz-smart",
+        "name": "DERZ SMART",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rockingham-joe",
+        "name": "ROCKINGHAM JOE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "star-of-the-gun",
+        "name": "STAR OF THE GUN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "project",
+        "name": "PROJECT",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "project"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "science-rockets",
+          "rockingham-joe",
+          "derz-smart",
+          "project",
+          "operatnthunderbolt",
+          "one-bid",
+          "star-of-the-gun"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:37:54.694334+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "science-rockets",
+      "project",
+      "rockingham-joe",
+      "derz-smart",
+      "star-of-the-gun"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.162,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.5393,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · OPERATNTHUNDERBOLT : odds",
+      "n°1 · OPERATNTHUNDERBOLT : aptitude",
+      "n°2 · ONE BID : odds",
+      "n°2 · ONE BID : aptitude",
+      "n°3 · SCIENCE ROCKETS : odds",
+      "n°3 · SCIENCE ROCKETS : aptitude",
+      "n°4 · DERZ SMART : odds",
+      "n°4 · DERZ SMART : aptitude",
+      "n°5 · ROCKINGHAM JOE : odds",
+      "n°5 · ROCKINGHAM JOE : aptitude",
+      "n°6 · STAR OF THE GUN : odds",
+      "n°6 · STAR OF THE GUN : aptitude",
+      "n°7 · PROJECT : odds",
+      "n°7 · PROJECT : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.11 (saturé à 2.0) → 0.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T21:22:00+00:00",
+    "betting_close": "2026-12-19T21:12:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T20:37:58.574307+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 34.02,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T21:22:00+00:00",
+      "start_paris": "2026-12-19T22:22:00+01:00",
+      "close_lonab": "2026-12-19T21:12:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "SCIENCE ROCKETS",
+      "horse_id": "science-rockets"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "PROJECT",
+      "horse_id": "project"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "ROCKINGHAM JOE",
+      "horse_id": "rockingham-joe"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "DERZ SMART",
+      "horse_id": "derz-smart"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "STAR OF THE GUN",
+      "horse_id": "star-of-the-gun"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "OPERATNTHUNDERBOLT",
+      "horse_id": "operatnthunderbolt"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "ONE BID",
+      "horse_id": "one-bid"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "SCIENCE ROCKETS",
+      "score": 6.5683
+    },
+    {
+      "numero": 7,
+      "cheval": "PROJECT",
+      "score": 6.4605
+    },
+    {
+      "numero": 5,
+      "cheval": "ROCKINGHAM JOE",
+      "score": 5.9424
+    },
+    {
+      "numero": 6,
+      "cheval": "STAR OF THE GUN",
+      "score": 5.7409
+    },
+    {
+      "numero": 4,
+      "cheval": "DERZ SMART",
+      "score": 5.7391
+    },
+    {
+      "numero": 1,
+      "cheval": "OPERATNTHUNDERBOLT",
+      "score": 5.4535
+    },
+    {
+      "numero": 2,
+      "cheval": "ONE BID",
+      "score": 5.2157
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R8C9",
+  "stored_at": "2026-12-19T20:37:58.575464+00:00"
+}
