@@ -1,0 +1,1238 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-lyon-la-soie-r4c5",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "LYON LA SOIE",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T17:30:00+00:00",
+    "race_number": 5,
+    "name": "PRIX ALAIN NEBON CARLE - CRITERIUM DE VILLEURBANNE",
+    "distance_m": 1800,
+    "terrain": null,
+    "prize": 24700.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T17:51:15.999205+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "watchman",
+        "name": "WATCHMAN",
+        "number": 1,
+        "odds_pdf": 9.7,
+        "odds_latest": 4.0,
+        "delta": -0.5876288659793815,
+        "implied_shift": -0.14690721649484534,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "corbusier",
+        "name": "CORBUSIER",
+        "number": 2,
+        "odds_pdf": 5.2,
+        "odds_latest": 3.6,
+        "delta": -0.3076923076923077,
+        "implied_shift": -0.0854700854700855,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jemaa-el-fna",
+        "name": "JEMAA EL FNA",
+        "number": 3,
+        "odds_pdf": 6.8,
+        "odds_latest": 7.3,
+        "delta": 0.07352941176470588,
+        "implied_shift": 0.010072522159548764,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "asima",
+        "name": "ASIMA",
+        "number": 4,
+        "odds_pdf": 5.8,
+        "odds_latest": 12.0,
+        "delta": 1.0689655172413794,
+        "implied_shift": 0.08908045977011496,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "baila-nak",
+        "name": "BAILA NAK",
+        "number": 5,
+        "odds_pdf": 2.8,
+        "odds_latest": 3.3,
+        "delta": 0.17857142857142858,
+        "implied_shift": 0.05411255411255411,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "breizh-story",
+        "name": "BREIZH STORY",
+        "number": 6,
+        "odds_pdf": 5.8,
+        "odds_latest": 9.4,
+        "delta": 0.6206896551724139,
+        "implied_shift": 0.06603081438004403,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "teckabreath",
+        "name": "TECKABREATH",
+        "number": 7,
+        "odds_pdf": 34.0,
+        "odds_latest": 44.0,
+        "delta": 0.29411764705882354,
+        "implied_shift": 0.006684491978609625,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "watchman",
+      "corbusier",
+      "jemaa-el-fna",
+      "asima",
+      "baila-nak",
+      "breizh-story"
+    ],
+    "excluded": [
+      {
+        "horse_id": "teckabreath",
+        "name": "TECKABREATH",
+        "number": 7,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "corbusier",
+        "name": "CORBUSIER",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.545454545454547,
+          "forme": 9.462686567164178,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.509,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "breizh-story",
+        "name": "BREIZH STORY",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.120553469055421,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.5075,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "watchman",
+        "name": "WATCHMAN",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.662654004073838,
+          "forme": 7.877551020408163,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.8772,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jemaa-el-fna",
+        "name": "JEMAA EL FNA",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.902336113657578,
+          "forme": 7.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.842,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "baila-nak",
+        "name": "BAILA NAK",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.46798643538569,
+          "forme": 7.510204081632652,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.6066,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "asima",
+        "name": "ASIMA",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.69099900645504,
+          "forme": 6.17910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1458,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "corbusier",
+      "breizh-story",
+      "watchman",
+      "jemaa-el-fna",
+      "baila-nak",
+      "asima"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "watchman": {
+          "horse_id": "watchman",
+          "name": "WATCHMAN",
+          "p_win": 0.15894,
+          "p_top3": 0.49046,
+          "p_top5": 0.8382,
+          "expected_position": 3.5269,
+          "position_distribution": {
+            "1": 0.15894,
+            "2": 0.163,
+            "3": 0.16852,
+            "4": 0.17312,
+            "5": 0.17462,
+            "6": 0.1618
+          }
+        },
+        "corbusier": {
+          "horse_id": "corbusier",
+          "name": "CORBUSIER",
+          "p_win": 0.21916,
+          "p_top3": 0.61268,
+          "p_top5": 0.90994,
+          "expected_position": 3.0577,
+          "position_distribution": {
+            "1": 0.21916,
+            "2": 0.20654,
+            "3": 0.18698,
+            "4": 0.16216,
+            "5": 0.1351,
+            "6": 0.09006
+          }
+        },
+        "jemaa-el-fna": {
+          "horse_id": "jemaa-el-fna",
+          "name": "JEMAA EL FNA",
+          "p_win": 0.15566,
+          "p_top3": 0.48132,
+          "p_top5": 0.83198,
+          "expected_position": 3.5589,
+          "position_distribution": {
+            "1": 0.15566,
+            "2": 0.16082,
+            "3": 0.16484,
+            "4": 0.1743,
+            "5": 0.17636,
+            "6": 0.16802
+          }
+        },
+        "asima": {
+          "horse_id": "asima",
+          "name": "ASIMA",
+          "p_win": 0.11016,
+          "p_top3": 0.36524,
+          "p_top5": 0.71224,
+          "expected_position": 4.0633,
+          "position_distribution": {
+            "1": 0.11016,
+            "2": 0.11856,
+            "3": 0.13652,
+            "4": 0.1551,
+            "5": 0.1919,
+            "6": 0.28776
+          }
+        },
+        "baila-nak": {
+          "horse_id": "baila-nak",
+          "name": "BAILA NAK",
+          "p_win": 0.13576,
+          "p_top3": 0.44044,
+          "p_top5": 0.79748,
+          "expected_position": 3.7315,
+          "position_distribution": {
+            "1": 0.13576,
+            "2": 0.14856,
+            "3": 0.15612,
+            "4": 0.17006,
+            "5": 0.18698,
+            "6": 0.20252
+          }
+        },
+        "breizh-story": {
+          "horse_id": "breizh-story",
+          "name": "BREIZH STORY",
+          "p_win": 0.22032,
+          "p_top3": 0.60986,
+          "p_top5": 0.91016,
+          "expected_position": 3.0617,
+          "position_distribution": {
+            "1": 0.22032,
+            "2": 0.20252,
+            "3": 0.18702,
+            "4": 0.16526,
+            "5": 0.13504,
+            "6": 0.08984
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "corbusier",
+          "breizh-story",
+          "watchman"
+        ],
+        "23": [
+          "corbusier",
+          "breizh-story",
+          "watchman"
+        ],
+        "37": [
+          "breizh-story",
+          "corbusier",
+          "watchman"
+        ],
+        "51": [
+          "corbusier",
+          "breizh-story",
+          "watchman"
+        ],
+        "73": [
+          "breizh-story",
+          "corbusier",
+          "watchman"
+        ]
+      },
+      "reference_top": [
+        "breizh-story",
+        "corbusier",
+        "watchman"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "corbusier": 8.0,
+        "breizh-story": 7.0,
+        "watchman": 0.0
+      },
+      "order": [
+        "corbusier",
+        "breizh-story",
+        "watchman"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "corbusier": 5.0,
+        "breizh-story": 4.0,
+        "watchman": 3.0,
+        "jemaa-el-fna": 2.0,
+        "baila-nak": 1.0,
+        "asima": 0.0
+      },
+      "order": [
+        "corbusier",
+        "breizh-story",
+        "watchman",
+        "jemaa-el-fna",
+        "baila-nak",
+        "asima"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "corbusier",
+        "breizh-story",
+        "watchman",
+        "jemaa-el-fna",
+        "baila-nak",
+        "asima"
+      ],
+      "copeland": {
+        "corbusier": 5.0,
+        "breizh-story": 3.0,
+        "watchman": 1.0,
+        "jemaa-el-fna": -1.0,
+        "baila-nak": -3.0,
+        "asima": -5.0
+      },
+      "normalized": {
+        "corbusier": 1.0,
+        "breizh-story": 0.8,
+        "watchman": 0.6,
+        "jemaa-el-fna": 0.4,
+        "baila-nak": 0.2,
+        "asima": 0.0
+      },
+      "mean_rank": {
+        "corbusier": 0.0,
+        "breizh-story": 1.0,
+        "watchman": 2.0,
+        "jemaa-el-fna": 3.0,
+        "baila-nak": 4.0,
+        "asima": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "watchman",
+        "name": "WATCHMAN",
+        "number": 1,
+        "signals": [
+          "cote fondue de -59% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "corbusier",
+        "name": "CORBUSIER",
+        "number": 2,
+        "signals": [
+          "cote fondue de -31% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jemaa-el-fna",
+        "name": "JEMAA EL FNA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "asima",
+        "name": "ASIMA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "baila-nak",
+        "name": "BAILA NAK",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "breizh-story",
+        "name": "BREIZH STORY",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "teckabreath",
+        "name": "TECKABREATH",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "watchman",
+      "corbusier",
+      "breizh-story"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "baila-nak",
+          "watchman",
+          "corbusier",
+          "asima",
+          "jemaa-el-fna",
+          "breizh-story",
+          "teckabreath"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-19T17:51:09.356410+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "watchman": 0.211822,
+      "corbusier": 0.235357,
+      "jemaa-el-fna": 0.116067,
+      "asima": 0.070607,
+      "baila-nak": 0.256754,
+      "breizh-story": 0.090137,
+      "teckabreath": 0.019257
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "corbusier",
+      "breizh-story",
+      "watchman",
+      "jemaa-el-fna",
+      "baila-nak"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.502,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.0076,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · WATCHMAN : aptitude",
+      "n°2 · CORBUSIER : aptitude",
+      "n°3 · JEMAA EL FNA : aptitude",
+      "n°4 · ASIMA : aptitude",
+      "n°5 · BAILA NAK : aptitude",
+      "n°6 · BREIZH STORY : aptitude",
+      "n°7 · TECKABREATH : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-19T17:30:00+00:00",
+    "betting_close": "2026-12-19T17:20:00+00:00",
+    "race_started": true,
+    "now": "2026-12-19T17:51:16.016196+00:00",
+    "minutes_late": 31.27,
+    "minutes_to_close": -31.27,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T17:30:00+00:00",
+      "start_paris": "2026-12-19T18:30:00+01:00",
+      "close_lonab": "2026-12-19T17:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "baila-nak",
+          "number": 5,
+          "name": "BAILA NAK",
+          "odds": 3.3,
+          "p_win": 0.26505316805252954,
+          "p_top3": 0.6166,
+          "p_top5": 0.8809,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "corbusier",
+          "number": 2,
+          "name": "CORBUSIER",
+          "odds": 3.6,
+          "p_win": 0.2411897586482255,
+          "p_top3": 0.5879,
+          "p_top5": 0.86235,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "baila-nak",
+          "number": 5,
+          "name": "BAILA NAK",
+          "odds": 3.3,
+          "p_win": 0.26505316805252954,
+          "p_top3": 0.6166,
+          "p_top5": 0.8809,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "corbusier",
+          "number": 2,
+          "name": "CORBUSIER",
+          "odds": 3.6,
+          "p_win": 0.2411897586482255,
+          "p_top3": 0.5879,
+          "p_top5": 0.86235,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "baila-nak",
+        "number": 5,
+        "name": "BAILA NAK",
+        "odds": 3.3,
+        "p_win": 0.26505316805252954,
+        "p_top3": 0.6166,
+        "p_top5": 0.8809,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "corbusier",
+        "number": 2,
+        "name": "CORBUSIER",
+        "odds": 3.6,
+        "p_win": 0.2411897586482255,
+        "p_top3": 0.5879,
+        "p_top5": 0.86235,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "watchman",
+        "number": 1,
+        "name": "WATCHMAN",
+        "odds": 4.0,
+        "p_win": 0.21515132049581004,
+        "p_top3": 0.5664,
+        "p_top5": 0.85335,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "jemaa-el-fna",
+        "number": 3,
+        "name": "JEMAA EL FNA",
+        "odds": 7.3,
+        "p_win": 0.11206156602099425,
+        "p_top3": 0.4176,
+        "p_top5": 0.74255,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "breizh-story",
+        "number": 6,
+        "name": "BREIZH STORY",
+        "odds": 9.4,
+        "p_win": 0.08519127789795064,
+        "p_top3": 0.35385,
+        "p_top5": 0.6821,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "baila-nak",
+            "number": 5,
+            "name": "BAILA NAK",
+            "odds": 3.3,
+            "p_win": 0.26505316805252954,
+            "p_top3": 0.6166,
+            "p_top5": 0.8809,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "corbusier",
+            "number": 2,
+            "name": "CORBUSIER",
+            "odds": 3.6,
+            "p_win": 0.2411897586482255,
+            "p_top3": 0.5879,
+            "p_top5": 0.86235,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "baila-nak",
+            "number": 5,
+            "name": "BAILA NAK",
+            "odds": 3.3,
+            "p_win": 0.26505316805252954,
+            "p_top3": 0.6166,
+            "p_top5": 0.8809,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "corbusier",
+            "number": 2,
+            "name": "CORBUSIER",
+            "odds": 3.6,
+            "p_win": 0.2411897586482255,
+            "p_top3": 0.5879,
+            "p_top5": 0.86235,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "CORBUSIER",
+      "horse_id": "corbusier"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "BREIZH STORY",
+      "horse_id": "breizh-story"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "WATCHMAN",
+      "horse_id": "watchman"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "JEMAA EL FNA",
+      "horse_id": "jemaa-el-fna"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "BAILA NAK",
+      "horse_id": "baila-nak"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "ASIMA",
+      "horse_id": "asima"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "CORBUSIER",
+      "score": 9.509
+    },
+    {
+      "numero": 6,
+      "cheval": "BREIZH STORY",
+      "score": 9.5075
+    },
+    {
+      "numero": 1,
+      "cheval": "WATCHMAN",
+      "score": 8.8772
+    },
+    {
+      "numero": 3,
+      "cheval": "JEMAA EL FNA",
+      "score": 8.842
+    },
+    {
+      "numero": 5,
+      "cheval": "BAILA NAK",
+      "score": 8.6066
+    },
+    {
+      "numero": 4,
+      "cheval": "ASIMA",
+      "score": 8.1458
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.0236,
+      "entropie_norm": 0.8865,
+      "p_favori": 0.2651,
+      "ratio_1_2": 1.0989
+    },
+    "p_gagnant_dans_selection": 0.9208,
+    "nb_attendu_dans_top5": 4.021,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.8313,
+      "5": 0.19
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-19T17:34:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "BAILA NAK",
+        "cote": 3.3,
+        "p_gagne": 0.2651,
+        "p_top3": 0.6166,
+        "p_top5": 0.8809,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "CORBUSIER",
+        "cote": 3.6,
+        "p_gagne": 0.2412,
+        "p_top3": 0.5879,
+        "p_top5": 0.8623,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "WATCHMAN",
+        "cote": 4.0,
+        "p_gagne": 0.2152,
+        "p_top3": 0.5664,
+        "p_top5": 0.8534,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "JEMAA EL FNA",
+        "cote": 7.3,
+        "p_gagne": 0.1121,
+        "p_top3": 0.4176,
+        "p_top5": 0.7426,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "BREIZH STORY",
+        "cote": 9.4,
+        "p_gagne": 0.0852,
+        "p_top3": 0.3538,
+        "p_top5": 0.6821,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R4C5",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-19T17:51:16.022557+00:00"
+}
