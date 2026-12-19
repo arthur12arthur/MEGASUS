@@ -1,0 +1,1534 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-cagnes/mer-r2c1",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T09:41:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DE LA VALLEE DE LA ROYA",
+    "distance_m": 2925,
+    "terrain": null,
+    "prize": 26000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T08:38:31.507449+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "lilly-de-gouye",
+        "name": "LILLY DE GOUYE",
+        "number": 1,
+        "odds_pdf": 23.0,
+        "odds_latest": 26.0,
+        "delta": 0.13043478260869565,
+        "implied_shift": 0.0050167224080267525,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lili-du-cherisay",
+        "name": "LILI DU CHERISAY",
+        "number": 2,
+        "odds_pdf": 5.3,
+        "odds_latest": 4.7,
+        "delta": -0.11320754716981125,
+        "implied_shift": -0.02408671216378963,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "laska-du-livier",
+        "name": "LASKA DU LIVIER",
+        "number": 3,
+        "odds_pdf": 30.0,
+        "odds_latest": 34.0,
+        "delta": 0.13333333333333333,
+        "implied_shift": 0.00392156862745098,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ligne-blanche",
+        "name": "LIGNE BLANCHE",
+        "number": 4,
+        "odds_pdf": 13.0,
+        "odds_latest": 13.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "luna-mag",
+        "name": "LUNA MAG",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 13.0,
+        "delta": 0.3,
+        "implied_shift": 0.023076923076923078,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "legende-games",
+        "name": "LEGENDE GAMES",
+        "number": 6,
+        "odds_pdf": 13.0,
+        "odds_latest": 14.0,
+        "delta": 0.07692307692307693,
+        "implied_shift": 0.005494505494505503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lena-d-heripre",
+        "name": "LENA D'HERIPRE",
+        "number": 7,
+        "odds_pdf": 9.0,
+        "odds_latest": 7.5,
+        "delta": -0.16666666666666666,
+        "implied_shift": -0.022222222222222227,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "lady-de-mongochy",
+        "name": "LADY DE MONGOCHY",
+        "number": 8,
+        "odds_pdf": 5.7,
+        "odds_latest": 6.5,
+        "delta": 0.14035087719298242,
+        "implied_shift": 0.021592442645074206,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lavama",
+        "name": "LAVAMA",
+        "number": 9,
+        "odds_pdf": 2.6,
+        "odds_latest": 2.5,
+        "delta": -0.03846153846153849,
+        "implied_shift": -0.015384615384615441,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "lilly-de-gouye",
+      "lili-du-cherisay",
+      "laska-du-livier",
+      "ligne-blanche",
+      "luna-mag",
+      "legende-games",
+      "lena-d-heripre",
+      "lady-de-mongochy",
+      "lavama"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lili-du-cherisay",
+        "name": "LILI DU CHERISAY",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.540016002172438,
+          "forme": 7.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5222,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lady-de-mongochy",
+        "name": "LADY DE MONGOCHY",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.67739113736844,
+          "forme": 7.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.1723,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lena-d-heripre",
+        "name": "LENA D'HERIPRE",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.472498513466023,
+          "forme": 5.432835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.566,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ligne-blanche",
+        "name": "LIGNE BLANCHE",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.3268757102115,
+          "forme": 3.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.8217,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "luna-mag",
+        "name": "LUNA MAG",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.316945100109395,
+          "forme": 5.402985074626865,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3552,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lavama",
+        "name": "LAVAMA",
+        "number": 9,
+        "dimensions": {
+          "historique": 8.086419753086421,
+          "forme": 1.8208955223880596,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3017,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "legende-games",
+        "name": "LEGENDE GAMES",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.6370783585489015,
+          "forme": 2.328358208955224,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2776,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "laska-du-livier",
+        "name": "LASKA DU LIVIER",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.540192087731601,
+          "forme": 2.417910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.7081,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lilly-de-gouye",
+        "name": "LILLY DE GOUYE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.829692620798604,
+          "forme": 2.208955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.2205,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lili-du-cherisay",
+      "lady-de-mongochy",
+      "lena-d-heripre",
+      "ligne-blanche",
+      "luna-mag",
+      "lavama",
+      "legende-games",
+      "laska-du-livier",
+      "lilly-de-gouye"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "lilly-de-gouye": {
+          "horse_id": "lilly-de-gouye",
+          "name": "LILLY DE GOUYE",
+          "p_win": 0.04482,
+          "p_top3": 0.15068,
+          "p_top5": 0.29888,
+          "expected_position": 6.5711,
+          "position_distribution": {
+            "1": 0.04482,
+            "2": 0.04978,
+            "3": 0.05608,
+            "4": 0.06604,
+            "5": 0.08216,
+            "6": 0.10036,
+            "7": 0.1273,
+            "8": 0.17092,
+            "9": 0.30254
+          }
+        },
+        "lili-du-cherisay": {
+          "horse_id": "lili-du-cherisay",
+          "name": "LILI DU CHERISAY",
+          "p_win": 0.23154,
+          "p_top3": 0.60732,
+          "p_top5": 0.85222,
+          "expected_position": 3.2386,
+          "position_distribution": {
+            "1": 0.23154,
+            "2": 0.20286,
+            "3": 0.17292,
+            "4": 0.13964,
+            "5": 0.10526,
+            "6": 0.07342,
+            "7": 0.04456,
+            "8": 0.02294,
+            "9": 0.00686
+          }
+        },
+        "laska-du-livier": {
+          "horse_id": "laska-du-livier",
+          "name": "LASKA DU LIVIER",
+          "p_win": 0.05676,
+          "p_top3": 0.19068,
+          "p_top5": 0.36522,
+          "expected_position": 6.1169,
+          "position_distribution": {
+            "1": 0.05676,
+            "2": 0.06282,
+            "3": 0.0711,
+            "4": 0.08028,
+            "5": 0.09426,
+            "6": 0.11174,
+            "7": 0.13804,
+            "8": 0.17296,
+            "9": 0.21204
+          }
+        },
+        "ligne-blanche": {
+          "horse_id": "ligne-blanche",
+          "name": "LIGNE BLANCHE",
+          "p_win": 0.09738,
+          "p_top3": 0.316,
+          "p_top5": 0.56438,
+          "expected_position": 4.9415,
+          "position_distribution": {
+            "1": 0.09738,
+            "2": 0.10512,
+            "3": 0.1135,
+            "4": 0.12268,
+            "5": 0.1257,
+            "6": 0.12928,
+            "7": 0.12424,
+            "8": 0.11006,
+            "9": 0.07204
+          }
+        },
+        "luna-mag": {
+          "horse_id": "luna-mag",
+          "name": "LUNA MAG",
+          "p_win": 0.0775,
+          "p_top3": 0.25818,
+          "p_top5": 0.4793,
+          "expected_position": 5.4216,
+          "position_distribution": {
+            "1": 0.0775,
+            "2": 0.08548,
+            "3": 0.0952,
+            "4": 0.1051,
+            "5": 0.11602,
+            "6": 0.12896,
+            "7": 0.13716,
+            "8": 0.13802,
+            "9": 0.11656
+          }
+        },
+        "legende-games": {
+          "horse_id": "legende-games",
+          "name": "LEGENDE GAMES",
+          "p_win": 0.07678,
+          "p_top3": 0.25114,
+          "p_top5": 0.46426,
+          "expected_position": 5.5016,
+          "position_distribution": {
+            "1": 0.07678,
+            "2": 0.0825,
+            "3": 0.09186,
+            "4": 0.10086,
+            "5": 0.11226,
+            "6": 0.1261,
+            "7": 0.1393,
+            "8": 0.14524,
+            "9": 0.1251
+          }
+        },
+        "lena-d-heripre": {
+          "horse_id": "lena-d-heripre",
+          "name": "LENA D'HERIPRE",
+          "p_win": 0.14428,
+          "p_top3": 0.43232,
+          "p_top5": 0.70168,
+          "expected_position": 4.1613,
+          "position_distribution": {
+            "1": 0.14428,
+            "2": 0.14618,
+            "3": 0.14186,
+            "4": 0.13964,
+            "5": 0.12972,
+            "6": 0.11596,
+            "7": 0.0915,
+            "8": 0.06206,
+            "9": 0.0288
+          }
+        },
+        "lady-de-mongochy": {
+          "horse_id": "lady-de-mongochy",
+          "name": "LADY DE MONGOCHY",
+          "p_win": 0.19432,
+          "p_top3": 0.5423,
+          "p_top5": 0.80574,
+          "expected_position": 3.5598,
+          "position_distribution": {
+            "1": 0.19432,
+            "2": 0.18204,
+            "3": 0.16594,
+            "4": 0.14398,
+            "5": 0.11946,
+            "6": 0.08752,
+            "7": 0.06062,
+            "8": 0.03418,
+            "9": 0.01194
+          }
+        },
+        "lavama": {
+          "horse_id": "lavama",
+          "name": "LAVAMA",
+          "p_win": 0.07662,
+          "p_top3": 0.25138,
+          "p_top5": 0.46832,
+          "expected_position": 5.4876,
+          "position_distribution": {
+            "1": 0.07662,
+            "2": 0.08322,
+            "3": 0.09154,
+            "4": 0.10178,
+            "5": 0.11516,
+            "6": 0.12666,
+            "7": 0.13728,
+            "8": 0.14362,
+            "9": 0.12412
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lili-du-cherisay",
+          "lady-de-mongochy",
+          "lena-d-heripre"
+        ],
+        "23": [
+          "lili-du-cherisay",
+          "lady-de-mongochy",
+          "lena-d-heripre"
+        ],
+        "37": [
+          "lili-du-cherisay",
+          "lady-de-mongochy",
+          "lena-d-heripre"
+        ],
+        "51": [
+          "lili-du-cherisay",
+          "lady-de-mongochy",
+          "lena-d-heripre"
+        ],
+        "73": [
+          "lili-du-cherisay",
+          "lady-de-mongochy",
+          "lena-d-heripre"
+        ]
+      },
+      "reference_top": [
+        "lady-de-mongochy",
+        "lena-d-heripre",
+        "lili-du-cherisay"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lili-du-cherisay": 10.0,
+        "lady-de-mongochy": 5.0,
+        "lena-d-heripre": 0.0
+      },
+      "order": [
+        "lili-du-cherisay",
+        "lady-de-mongochy",
+        "lena-d-heripre"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lili-du-cherisay": 8.0,
+        "lady-de-mongochy": 7.0,
+        "lena-d-heripre": 6.0,
+        "ligne-blanche": 5.0,
+        "luna-mag": 4.0,
+        "lavama": 3.0,
+        "legende-games": 2.0,
+        "laska-du-livier": 1.0,
+        "lilly-de-gouye": 0.0
+      },
+      "order": [
+        "lili-du-cherisay",
+        "lady-de-mongochy",
+        "lena-d-heripre",
+        "ligne-blanche",
+        "luna-mag",
+        "lavama",
+        "legende-games",
+        "laska-du-livier",
+        "lilly-de-gouye"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lili-du-cherisay",
+        "lady-de-mongochy",
+        "lena-d-heripre",
+        "ligne-blanche",
+        "luna-mag",
+        "lavama",
+        "legende-games",
+        "laska-du-livier",
+        "lilly-de-gouye"
+      ],
+      "copeland": {
+        "lili-du-cherisay": 8.0,
+        "lady-de-mongochy": 6.0,
+        "lena-d-heripre": 4.0,
+        "ligne-blanche": 2.0,
+        "luna-mag": 0.0,
+        "lavama": -2.0,
+        "legende-games": -4.0,
+        "laska-du-livier": -6.0,
+        "lilly-de-gouye": -8.0
+      },
+      "normalized": {
+        "lili-du-cherisay": 1.0,
+        "lady-de-mongochy": 0.875,
+        "lena-d-heripre": 0.75,
+        "ligne-blanche": 0.625,
+        "luna-mag": 0.5,
+        "lavama": 0.375,
+        "legende-games": 0.25,
+        "laska-du-livier": 0.125,
+        "lilly-de-gouye": 0.0
+      },
+      "mean_rank": {
+        "lili-du-cherisay": 0.0,
+        "lady-de-mongochy": 1.0,
+        "lena-d-heripre": 2.0,
+        "ligne-blanche": 3.0,
+        "luna-mag": 4.0,
+        "lavama": 5.0,
+        "legende-games": 6.0,
+        "laska-du-livier": 7.0,
+        "lilly-de-gouye": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "lilly-de-gouye",
+        "name": "LILLY DE GOUYE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lili-du-cherisay",
+        "name": "LILI DU CHERISAY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "laska-du-livier",
+        "name": "LASKA DU LIVIER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ligne-blanche",
+        "name": "LIGNE BLANCHE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "luna-mag",
+        "name": "LUNA MAG",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "legende-games",
+        "name": "LEGENDE GAMES",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lena-d-heripre",
+        "name": "LENA D'HERIPRE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lady-de-mongochy",
+        "name": "LADY DE MONGOCHY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lavama",
+        "name": "LAVAMA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lavama",
+          "ligne-blanche",
+          "lili-du-cherisay",
+          "lady-de-mongochy",
+          "lena-d-heripre",
+          "lilly-de-gouye",
+          "laska-du-livier",
+          "luna-mag",
+          "legende-games"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T08:38:23.463950+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "lilly-de-gouye": 0.032237,
+      "lili-du-cherisay": 0.178331,
+      "laska-du-livier": 0.024652,
+      "ligne-blanche": 0.064474,
+      "luna-mag": 0.064474,
+      "legende-games": 0.059868,
+      "lena-d-heripre": 0.111754,
+      "lady-de-mongochy": 0.128947,
+      "lavama": 0.335263
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lili-du-cherisay",
+      "lady-de-mongochy",
+      "lena-d-heripre",
+      "ligne-blanche",
+      "luna-mag"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.691,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.7494,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · LILLY DE GOUYE : aptitude",
+      "n°1 · LILLY DE GOUYE : shoeing",
+      "n°2 · LILI DU CHERISAY : aptitude",
+      "n°2 · LILI DU CHERISAY : shoeing",
+      "n°3 · LASKA DU LIVIER : aptitude",
+      "n°3 · LASKA DU LIVIER : shoeing",
+      "n°4 · LIGNE BLANCHE : aptitude",
+      "n°4 · LIGNE BLANCHE : shoeing",
+      "n°5 · LUNA MAG : aptitude",
+      "n°5 · LUNA MAG : shoeing",
+      "n°6 · LEGENDE GAMES : aptitude",
+      "n°6 · LEGENDE GAMES : shoeing",
+      "n°7 · LENA D'HERIPRE : aptitude",
+      "n°7 · LENA D'HERIPRE : shoeing",
+      "n°8 · LADY DE MONGOCHY : aptitude",
+      "n°8 · LADY DE MONGOCHY : shoeing",
+      "n°9 · LAVAMA : aptitude",
+      "n°9 · LAVAMA : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.35 (saturé à 2.0) → 1.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T09:41:00+00:00",
+    "betting_close": "2026-12-19T09:31:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T08:38:31.637329+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 52.47,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T09:41:00+00:00",
+      "start_paris": "2026-12-19T10:41:00+01:00",
+      "close_lonab": "2026-12-19T09:31:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "lavama",
+          "number": 9,
+          "name": "LAVAMA",
+          "odds": 2.5,
+          "p_win": 0.3584070409386702,
+          "p_top3": 0.65565,
+          "p_top5": 0.85685,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "lili-du-cherisay",
+          "number": 2,
+          "name": "LILI DU CHERISAY",
+          "odds": 4.7,
+          "p_win": 0.18076201624647947,
+          "p_top3": 0.47365,
+          "p_top5": 0.72595,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "lavama",
+          "number": 9,
+          "name": "LAVAMA",
+          "odds": 2.5,
+          "p_win": 0.3584070409386702,
+          "p_top3": 0.65565,
+          "p_top5": 0.85685,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "lili-du-cherisay",
+          "number": 2,
+          "name": "LILI DU CHERISAY",
+          "odds": 4.7,
+          "p_win": 0.18076201624647947,
+          "p_top3": 0.47365,
+          "p_top5": 0.72595,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "lavama",
+        "number": 9,
+        "name": "LAVAMA",
+        "odds": 2.5,
+        "p_win": 0.3584070409386702,
+        "p_top3": 0.65565,
+        "p_top5": 0.85685,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "lili-du-cherisay",
+        "number": 2,
+        "name": "LILI DU CHERISAY",
+        "odds": 4.7,
+        "p_win": 0.18076201624647947,
+        "p_top3": 0.47365,
+        "p_top5": 0.72595,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "lady-de-mongochy",
+        "number": 8,
+        "name": "LADY DE MONGOCHY",
+        "odds": 6.5,
+        "p_win": 0.1271806181855185,
+        "p_top3": 0.39525,
+        "p_top5": 0.6572,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "lena-d-heripre",
+        "number": 7,
+        "name": "LENA D'HERIPRE",
+        "odds": 7.5,
+        "p_win": 0.10890152372228191,
+        "p_top3": 0.369,
+        "p_top5": 0.62535,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "luna-mag",
+        "number": 5,
+        "name": "LUNA MAG",
+        "odds": 13.0,
+        "p_win": 0.05998105597751331,
+        "p_top3": 0.26265,
+        "p_top5": 0.4889,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "lavama",
+            "number": 9,
+            "name": "LAVAMA",
+            "odds": 2.5,
+            "p_win": 0.3584070409386702,
+            "p_top3": 0.65565,
+            "p_top5": 0.85685,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "lili-du-cherisay",
+            "number": 2,
+            "name": "LILI DU CHERISAY",
+            "odds": 4.7,
+            "p_win": 0.18076201624647947,
+            "p_top3": 0.47365,
+            "p_top5": 0.72595,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "lavama",
+            "number": 9,
+            "name": "LAVAMA",
+            "odds": 2.5,
+            "p_win": 0.3584070409386702,
+            "p_top3": 0.65565,
+            "p_top5": 0.85685,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "lili-du-cherisay",
+            "number": 2,
+            "name": "LILI DU CHERISAY",
+            "odds": 4.7,
+            "p_win": 0.18076201624647947,
+            "p_top3": 0.47365,
+            "p_top5": 0.72595,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "LILI DU CHERISAY",
+      "horse_id": "lili-du-cherisay"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "LADY DE MONGOCHY",
+      "horse_id": "lady-de-mongochy"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "LENA D'HERIPRE",
+      "horse_id": "lena-d-heripre"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "LIGNE BLANCHE",
+      "horse_id": "ligne-blanche"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "LUNA MAG",
+      "horse_id": "luna-mag"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "LAVAMA",
+      "horse_id": "lavama"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "LEGENDE GAMES",
+      "horse_id": "legende-games"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "LASKA DU LIVIER",
+      "horse_id": "laska-du-livier"
+    },
+    {
+      "rang": 9,
+      "numero": 1,
+      "cheval": "LILLY DE GOUYE",
+      "horse_id": "lilly-de-gouye"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "LILI DU CHERISAY",
+      "score": 7.5222
+    },
+    {
+      "numero": 8,
+      "cheval": "LADY DE MONGOCHY",
+      "score": 7.1723
+    },
+    {
+      "numero": 7,
+      "cheval": "LENA D'HERIPRE",
+      "score": 6.566
+    },
+    {
+      "numero": 4,
+      "cheval": "LIGNE BLANCHE",
+      "score": 5.8217
+    },
+    {
+      "numero": 5,
+      "cheval": "LUNA MAG",
+      "score": 5.3552
+    },
+    {
+      "numero": 9,
+      "cheval": "LAVAMA",
+      "score": 5.3017
+    },
+    {
+      "numero": 6,
+      "cheval": "LEGENDE GAMES",
+      "score": 5.2776
+    },
+    {
+      "numero": 3,
+      "cheval": "LASKA DU LIVIER",
+      "score": 4.7081
+    },
+    {
+      "numero": 1,
+      "cheval": "LILLY DE GOUYE",
+      "score": 4.2205
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 4.9833,
+      "entropie_norm": 0.8469,
+      "p_favori": 0.3584,
+      "ratio_1_2": 1.9828
+    },
+    "p_gagnant_dans_selection": 0.8379,
+    "nb_attendu_dans_top5": 3.354,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9959,
+      "3": 0.8869,
+      "4": 0.428,
+      "5": 0.0434
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-19T08:30:13+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "89 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "LAVAMA",
+        "cote": 2.5,
+        "p_gagne": 0.3584,
+        "p_top3": 0.6556,
+        "p_top5": 0.8569,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 2,
+        "cheval": "LILI DU CHERISAY",
+        "cote": 4.7,
+        "p_gagne": 0.1808,
+        "p_top3": 0.4737,
+        "p_top5": 0.7259,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "LADY DE MONGOCHY",
+        "cote": 6.5,
+        "p_gagne": 0.1272,
+        "p_top3": 0.3952,
+        "p_top5": 0.6572,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "LENA D'HERIPRE",
+        "cote": 7.5,
+        "p_gagne": 0.1089,
+        "p_top3": 0.369,
+        "p_top5": 0.6253,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "LUNA MAG",
+        "cote": 13.0,
+        "p_gagne": 0.06,
+        "p_top3": 0.2626,
+        "p_top5": 0.4889,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R2C1",
+  "stored_at": "2026-12-19T08:38:31.754076+00:00"
+}
