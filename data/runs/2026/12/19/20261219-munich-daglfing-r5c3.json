@@ -1,0 +1,993 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-munich-daglfing-r5c3",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "MUNICH-DAGLFING",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T17:10:00+00:00",
+    "race_number": 3,
+    "name": "PRIX D'HIESVILLE                        ALLEMAGNE",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 2000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T17:50:47.872890+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nevada-ov",
+        "name": "NEVADA OV",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "luke-danes",
+        "name": "LUKE DANES",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lasbeker",
+        "name": "LASBEKER",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ahoi-diamant",
+        "name": "AHOI DIAMANT",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "crazy-gaagaa-rl",
+        "name": "CRAZY GAAGAA RL",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "massimo-venus",
+        "name": "MASSIMO VENUS",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "tyrolean-hero",
+        "name": "TYROLEAN HERO",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "massimo-venus"
+    ],
+    "warnings": [
+      "NEVADA OV (nevada-ov) : aucune cote récente disponible",
+      "LUKE DANES (luke-danes) : aucune cote récente disponible",
+      "LASBEKER (lasbeker) : aucune cote récente disponible",
+      "AHOI DIAMANT (ahoi-diamant) : aucune cote récente disponible",
+      "CRAZY GAAGAA RL (crazy-gaagaa-rl) : aucune cote récente disponible",
+      "MASSIMO VENUS (massimo-venus) : aucune cote récente disponible",
+      "TYROLEAN HERO (tyrolean-hero) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "nevada-ov",
+      "luke-danes",
+      "lasbeker",
+      "ahoi-diamant",
+      "crazy-gaagaa-rl",
+      "tyrolean-hero"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "luke-danes",
+        "name": "LUKE DANES",
+        "number": 2,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.895522388059701,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.6202,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lasbeker",
+        "name": "LASBEKER",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.657454334139402,
+          "forme": 6.179104477611941,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.1115,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ahoi-diamant",
+        "name": "AHOI DIAMANT",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.450983094653116,
+          "forme": 6.186567164179105,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.0001,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nevada-ov",
+        "name": "NEVADA OV",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.831748015700995,
+          "forme": 4.776119402985074,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5848,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tyrolean-hero",
+        "name": "TYROLEAN HERO",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.950952469847113,
+          "forme": 4.597014925373133,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.5714,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "crazy-gaagaa-rl",
+        "name": "CRAZY GAAGAA RL",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.835894512294246,
+          "forme": 2.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.3931,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "luke-danes",
+      "lasbeker",
+      "ahoi-diamant",
+      "nevada-ov",
+      "tyrolean-hero",
+      "crazy-gaagaa-rl"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nevada-ov": {
+          "horse_id": "nevada-ov",
+          "name": "NEVADA OV",
+          "p_win": 0.14874,
+          "p_top3": 0.46778,
+          "p_top5": 0.83362,
+          "expected_position": 3.6005,
+          "position_distribution": {
+            "1": 0.14874,
+            "2": 0.15478,
+            "3": 0.16426,
+            "4": 0.17804,
+            "5": 0.1878,
+            "6": 0.16638
+          }
+        },
+        "luke-danes": {
+          "horse_id": "luke-danes",
+          "name": "LUKE DANES",
+          "p_win": 0.24864,
+          "p_top3": 0.66652,
+          "p_top5": 0.93976,
+          "expected_position": 2.8472,
+          "position_distribution": {
+            "1": 0.24864,
+            "2": 0.22582,
+            "3": 0.19206,
+            "4": 0.1569,
+            "5": 0.11634,
+            "6": 0.06024
+          }
+        },
+        "lasbeker": {
+          "horse_id": "lasbeker",
+          "name": "LASBEKER",
+          "p_win": 0.19092,
+          "p_top3": 0.56764,
+          "p_top5": 0.89948,
+          "expected_position": 3.2158,
+          "position_distribution": {
+            "1": 0.19092,
+            "2": 0.19132,
+            "3": 0.1854,
+            "4": 0.17632,
+            "5": 0.15552,
+            "6": 0.10052
+          }
+        },
+        "ahoi-diamant": {
+          "horse_id": "ahoi-diamant",
+          "name": "AHOI DIAMANT",
+          "p_win": 0.18086,
+          "p_top3": 0.5469,
+          "p_top5": 0.8863,
+          "expected_position": 3.2988,
+          "position_distribution": {
+            "1": 0.18086,
+            "2": 0.18302,
+            "3": 0.18302,
+            "4": 0.17634,
+            "5": 0.16306,
+            "6": 0.1137
+          }
+        },
+        "crazy-gaagaa-rl": {
+          "horse_id": "crazy-gaagaa-rl",
+          "name": "CRAZY GAAGAA RL",
+          "p_win": 0.08076,
+          "p_top3": 0.28384,
+          "p_top5": 0.6083,
+          "expected_position": 4.4349,
+          "position_distribution": {
+            "1": 0.08076,
+            "2": 0.09116,
+            "3": 0.11192,
+            "4": 0.13642,
+            "5": 0.18804,
+            "6": 0.3917
+          }
+        },
+        "tyrolean-hero": {
+          "horse_id": "tyrolean-hero",
+          "name": "TYROLEAN HERO",
+          "p_win": 0.15008,
+          "p_top3": 0.46732,
+          "p_top5": 0.83254,
+          "expected_position": 3.6028,
+          "position_distribution": {
+            "1": 0.15008,
+            "2": 0.1539,
+            "3": 0.16334,
+            "4": 0.17598,
+            "5": 0.18924,
+            "6": 0.16746
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "luke-danes",
+          "lasbeker",
+          "ahoi-diamant"
+        ],
+        "23": [
+          "luke-danes",
+          "lasbeker",
+          "ahoi-diamant"
+        ],
+        "37": [
+          "luke-danes",
+          "lasbeker",
+          "ahoi-diamant"
+        ],
+        "51": [
+          "luke-danes",
+          "lasbeker",
+          "ahoi-diamant"
+        ],
+        "73": [
+          "luke-danes",
+          "lasbeker",
+          "ahoi-diamant"
+        ]
+      },
+      "reference_top": [
+        "ahoi-diamant",
+        "lasbeker",
+        "luke-danes"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "luke-danes": 10.0,
+        "lasbeker": 5.0,
+        "ahoi-diamant": 0.0
+      },
+      "order": [
+        "luke-danes",
+        "lasbeker",
+        "ahoi-diamant"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "luke-danes": 5.0,
+        "lasbeker": 4.0,
+        "ahoi-diamant": 3.0,
+        "nevada-ov": 2.0,
+        "tyrolean-hero": 1.0,
+        "crazy-gaagaa-rl": 0.0
+      },
+      "order": [
+        "luke-danes",
+        "lasbeker",
+        "ahoi-diamant",
+        "nevada-ov",
+        "tyrolean-hero",
+        "crazy-gaagaa-rl"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "luke-danes",
+        "lasbeker",
+        "ahoi-diamant",
+        "nevada-ov",
+        "tyrolean-hero",
+        "crazy-gaagaa-rl"
+      ],
+      "copeland": {
+        "luke-danes": 5.0,
+        "lasbeker": 3.0,
+        "ahoi-diamant": 1.0,
+        "nevada-ov": -1.0,
+        "tyrolean-hero": -3.0,
+        "crazy-gaagaa-rl": -5.0
+      },
+      "normalized": {
+        "luke-danes": 1.0,
+        "lasbeker": 0.8,
+        "ahoi-diamant": 0.6,
+        "nevada-ov": 0.4,
+        "tyrolean-hero": 0.2,
+        "crazy-gaagaa-rl": 0.0
+      },
+      "mean_rank": {
+        "luke-danes": 0.0,
+        "lasbeker": 1.0,
+        "ahoi-diamant": 2.0,
+        "nevada-ov": 3.0,
+        "tyrolean-hero": 4.0,
+        "crazy-gaagaa-rl": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nevada-ov",
+        "name": "NEVADA OV",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "luke-danes",
+        "name": "LUKE DANES",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lasbeker",
+        "name": "LASBEKER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ahoi-diamant",
+        "name": "AHOI DIAMANT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "crazy-gaagaa-rl",
+        "name": "CRAZY GAAGAA RL",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tyrolean-hero",
+        "name": "TYROLEAN HERO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "luke-danes",
+          "lasbeker",
+          "tyrolean-hero",
+          "crazy-gaagaa-rl",
+          "ahoi-diamant",
+          "nevada-ov"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T17:50:45.026989+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "luke-danes",
+      "lasbeker",
+      "ahoi-diamant",
+      "nevada-ov",
+      "tyrolean-hero"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.513,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.5436,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · NEVADA OV : odds",
+      "n°1 · NEVADA OV : aptitude",
+      "n°1 · NEVADA OV : shoeing",
+      "n°2 · LUKE DANES : odds",
+      "n°2 · LUKE DANES : aptitude",
+      "n°2 · LUKE DANES : shoeing",
+      "n°3 · LASBEKER : odds",
+      "n°3 · LASBEKER : aptitude",
+      "n°3 · LASBEKER : shoeing",
+      "n°4 · AHOI DIAMANT : odds",
+      "n°4 · AHOI DIAMANT : aptitude",
+      "n°4 · AHOI DIAMANT : shoeing",
+      "n°5 · CRAZY GAAGAA RL : odds",
+      "n°5 · CRAZY GAAGAA RL : aptitude",
+      "n°5 · CRAZY GAAGAA RL : shoeing",
+      "n°7 · TYROLEAN HERO : odds",
+      "n°7 · TYROLEAN HERO : aptitude",
+      "n°7 · TYROLEAN HERO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.51 (saturé à 2.0) → 2.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (18 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-19T17:10:00+00:00",
+    "betting_close": "2026-12-19T17:00:00+00:00",
+    "race_started": true,
+    "now": "2026-12-19T17:50:47.889890+00:00",
+    "minutes_late": 50.8,
+    "minutes_to_close": -50.8,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T17:10:00+00:00",
+      "start_paris": "2026-12-19T18:10:00+01:00",
+      "close_lonab": "2026-12-19T17:00:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "LUKE DANES",
+      "horse_id": "luke-danes"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "LASBEKER",
+      "horse_id": "lasbeker"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "AHOI DIAMANT",
+      "horse_id": "ahoi-diamant"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "NEVADA OV",
+      "horse_id": "nevada-ov"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "TYROLEAN HERO",
+      "horse_id": "tyrolean-hero"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "CRAZY GAAGAA RL",
+      "horse_id": "crazy-gaagaa-rl"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "LUKE DANES",
+      "score": 8.6202
+    },
+    {
+      "numero": 3,
+      "cheval": "LASBEKER",
+      "score": 8.1115
+    },
+    {
+      "numero": 4,
+      "cheval": "AHOI DIAMANT",
+      "score": 8.0001
+    },
+    {
+      "numero": 1,
+      "cheval": "NEVADA OV",
+      "score": 7.5848
+    },
+    {
+      "numero": 7,
+      "cheval": "TYROLEAN HERO",
+      "score": 7.5714
+    },
+    {
+      "numero": 5,
+      "cheval": "CRAZY GAAGAA RL",
+      "score": 6.3931
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R5C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-19T17:50:47.890980+00:00"
+}
