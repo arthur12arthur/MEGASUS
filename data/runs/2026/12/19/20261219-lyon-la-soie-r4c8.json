@@ -1,0 +1,1206 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-lyon-la-soie-r4c8",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "LYON LA SOIE",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T19:06:00+00:00",
+    "race_number": 8,
+    "name": "PRIX YVECRIQUE",
+    "distance_m": 2400,
+    "terrain": null,
+    "prize": 14600.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T18:10:18.142759+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "lily-des-roses",
+        "name": "LILY DES ROSES",
+        "number": 1,
+        "odds_pdf": 8.7,
+        "odds_latest": 5.4,
+        "delta": -0.37931034482758613,
+        "implied_shift": -0.07024265644955298,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "mapaquita",
+        "name": "MAPAQUITA",
+        "number": 2,
+        "odds_pdf": 9.3,
+        "odds_latest": 9.8,
+        "delta": 0.05376344086021505,
+        "implied_shift": 0.005486065393899495,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hottot",
+        "name": "HOTTOT",
+        "number": 3,
+        "odds_pdf": 5.8,
+        "odds_latest": 7.0,
+        "delta": 0.20689655172413796,
+        "implied_shift": 0.029556650246305438,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "modele-absolu",
+        "name": "MODELE ABSOLU",
+        "number": 4,
+        "odds_pdf": 5.4,
+        "odds_latest": 12.0,
+        "delta": 1.222222222222222,
+        "implied_shift": 0.10185185185185185,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "exxpert",
+        "name": "EXXPERT",
+        "number": 5,
+        "odds_pdf": 5.1,
+        "odds_latest": 5.9,
+        "delta": 0.15686274509803935,
+        "implied_shift": 0.02658690594882024,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "astral-dream",
+        "name": "ASTRAL DREAM",
+        "number": 6,
+        "odds_pdf": 2.5,
+        "odds_latest": 2.0,
+        "delta": -0.2,
+        "implied_shift": -0.09999999999999998,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "lily-des-roses",
+      "mapaquita",
+      "hottot",
+      "modele-absolu",
+      "exxpert",
+      "astral-dream"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lily-des-roses",
+        "name": "LILY DES ROSES",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.291796212193706,
+          "forme": 7.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5921,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hottot",
+        "name": "HOTTOT",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.811565167771819,
+          "forme": 5.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.5876,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "modele-absolu",
+        "name": "MODELE ABSOLU",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.166666666666668,
+          "forme": 2.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3286,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mapaquita",
+        "name": "MAPAQUITA",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.579066182590694,
+          "forme": 3.350746268656717,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2786,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "astral-dream",
+        "name": "ASTRAL DREAM",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.947671657364981,
+          "forme": 5.428571428571429,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5993,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "exxpert",
+        "name": "EXXPERT",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.9398166070618346,
+          "forme": 2.4552238805970155,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.2866,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lily-des-roses",
+      "hottot",
+      "modele-absolu",
+      "mapaquita",
+      "astral-dream",
+      "exxpert"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "lily-des-roses": {
+          "horse_id": "lily-des-roses",
+          "name": "LILY DES ROSES",
+          "p_win": 0.45362,
+          "p_top3": 0.89894,
+          "p_top5": 0.99702,
+          "expected_position": 1.9363,
+          "position_distribution": {
+            "1": 0.45362,
+            "2": 0.28676,
+            "3": 0.15856,
+            "4": 0.07484,
+            "5": 0.02324,
+            "6": 0.00298
+          }
+        },
+        "mapaquita": {
+          "horse_id": "mapaquita",
+          "name": "MAPAQUITA",
+          "p_win": 0.14146,
+          "p_top3": 0.5435,
+          "p_top5": 0.93624,
+          "expected_position": 3.2835,
+          "position_distribution": {
+            "1": 0.14146,
+            "2": 0.18792,
+            "3": 0.21412,
+            "4": 0.2224,
+            "5": 0.17034,
+            "6": 0.06376
+          }
+        },
+        "hottot": {
+          "horse_id": "hottot",
+          "name": "HOTTOT",
+          "p_win": 0.16588,
+          "p_top3": 0.60026,
+          "p_top5": 0.95304,
+          "expected_position": 3.0954,
+          "position_distribution": {
+            "1": 0.16588,
+            "2": 0.20744,
+            "3": 0.22694,
+            "4": 0.2118,
+            "5": 0.14098,
+            "6": 0.04696
+          }
+        },
+        "modele-absolu": {
+          "horse_id": "modele-absolu",
+          "name": "MODELE ABSOLU",
+          "p_win": 0.14508,
+          "p_top3": 0.55068,
+          "p_top5": 0.93858,
+          "expected_position": 3.2609,
+          "position_distribution": {
+            "1": 0.14508,
+            "2": 0.18716,
+            "3": 0.21844,
+            "4": 0.22186,
+            "5": 0.16604,
+            "6": 0.06142
+          }
+        },
+        "exxpert": {
+          "horse_id": "exxpert",
+          "name": "EXXPERT",
+          "p_win": 0.0316,
+          "p_top3": 0.14038,
+          "p_top5": 0.43692,
+          "expected_position": 5.0719,
+          "position_distribution": {
+            "1": 0.0316,
+            "2": 0.04538,
+            "3": 0.0634,
+            "4": 0.10188,
+            "5": 0.19466,
+            "6": 0.56308
+          }
+        },
+        "astral-dream": {
+          "horse_id": "astral-dream",
+          "name": "ASTRAL DREAM",
+          "p_win": 0.06236,
+          "p_top3": 0.26624,
+          "p_top5": 0.7382,
+          "expected_position": 4.352,
+          "position_distribution": {
+            "1": 0.06236,
+            "2": 0.08534,
+            "3": 0.11854,
+            "4": 0.16722,
+            "5": 0.30474,
+            "6": 0.2618
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lily-des-roses",
+          "hottot",
+          "modele-absolu"
+        ],
+        "23": [
+          "lily-des-roses",
+          "hottot",
+          "modele-absolu"
+        ],
+        "37": [
+          "lily-des-roses",
+          "hottot",
+          "modele-absolu"
+        ],
+        "51": [
+          "lily-des-roses",
+          "hottot",
+          "modele-absolu"
+        ],
+        "73": [
+          "lily-des-roses",
+          "hottot",
+          "modele-absolu"
+        ]
+      },
+      "reference_top": [
+        "hottot",
+        "lily-des-roses",
+        "modele-absolu"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lily-des-roses": 10.0,
+        "hottot": 5.0,
+        "modele-absolu": 0.0
+      },
+      "order": [
+        "lily-des-roses",
+        "hottot",
+        "modele-absolu"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lily-des-roses": 5.0,
+        "hottot": 4.0,
+        "modele-absolu": 3.0,
+        "mapaquita": 2.0,
+        "astral-dream": 1.0,
+        "exxpert": 0.0
+      },
+      "order": [
+        "lily-des-roses",
+        "hottot",
+        "modele-absolu",
+        "mapaquita",
+        "astral-dream",
+        "exxpert"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lily-des-roses",
+        "hottot",
+        "modele-absolu",
+        "mapaquita",
+        "astral-dream",
+        "exxpert"
+      ],
+      "copeland": {
+        "lily-des-roses": 5.0,
+        "hottot": 3.0,
+        "modele-absolu": 1.0,
+        "mapaquita": -1.0,
+        "astral-dream": -3.0,
+        "exxpert": -5.0
+      },
+      "normalized": {
+        "lily-des-roses": 1.0,
+        "hottot": 0.8,
+        "modele-absolu": 0.6,
+        "mapaquita": 0.4,
+        "astral-dream": 0.2,
+        "exxpert": 0.0
+      },
+      "mean_rank": {
+        "lily-des-roses": 0.0,
+        "hottot": 1.0,
+        "modele-absolu": 2.0,
+        "mapaquita": 3.0,
+        "astral-dream": 4.0,
+        "exxpert": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "lily-des-roses",
+        "name": "LILY DES ROSES",
+        "number": 1,
+        "signals": [
+          "cote fondue de -38% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mapaquita",
+        "name": "MAPAQUITA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hottot",
+        "name": "HOTTOT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "modele-absolu",
+        "name": "MODELE ABSOLU",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "exxpert",
+        "name": "EXXPERT",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "astral-dream",
+        "name": "ASTRAL DREAM",
+        "number": 6,
+        "signals": [
+          "cote fondue de -20% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "lily-des-roses",
+      "modele-absolu",
+      "astral-dream"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "hottot",
+          "astral-dream",
+          "lily-des-roses",
+          "exxpert",
+          "mapaquita",
+          "modele-absolu"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:07:54.607446+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "lily-des-roses": 0.156551,
+      "mapaquita": 0.086263,
+      "hottot": 0.120768,
+      "modele-absolu": 0.070448,
+      "exxpert": 0.143284,
+      "astral-dream": 0.422687
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lily-des-roses",
+      "hottot",
+      "modele-absolu",
+      "mapaquita",
+      "astral-dream"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 7.5,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · LILY DES ROSES : aptitude",
+      "n°2 · MAPAQUITA : aptitude",
+      "n°3 · HOTTOT : aptitude",
+      "n°4 · MODELE ABSOLU : aptitude",
+      "n°5 · EXXPERT : aptitude",
+      "n°6 · ASTRAL DREAM : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.00 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T19:06:00+00:00",
+    "betting_close": "2026-12-19T18:56:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T18:10:18.160158+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 45.7,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T19:06:00+00:00",
+      "start_paris": "2026-12-19T20:06:00+01:00",
+      "close_lonab": "2026-12-19T18:56:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "astral-dream",
+          "number": 6,
+          "name": "ASTRAL DREAM",
+          "odds": 2.0,
+          "p_win": 0.4486453883280871,
+          "p_top3": 0.79005,
+          "p_top5": 0.96835,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "lily-des-roses",
+          "number": 1,
+          "name": "LILY DES ROSES",
+          "odds": 5.4,
+          "p_win": 0.15281834023098875,
+          "p_top3": 0.5232,
+          "p_top5": 0.8686,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "astral-dream",
+          "number": 6,
+          "name": "ASTRAL DREAM",
+          "odds": 2.0,
+          "p_win": 0.4486453883280871,
+          "p_top3": 0.79005,
+          "p_top5": 0.96835,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "lily-des-roses",
+          "number": 1,
+          "name": "LILY DES ROSES",
+          "odds": 5.4,
+          "p_win": 0.15281834023098875,
+          "p_top3": 0.5232,
+          "p_top5": 0.8686,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "astral-dream",
+        "number": 6,
+        "name": "ASTRAL DREAM",
+        "odds": 2.0,
+        "p_win": 0.4486453883280871,
+        "p_top3": 0.79005,
+        "p_top5": 0.96835,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "lily-des-roses",
+        "number": 1,
+        "name": "LILY DES ROSES",
+        "odds": 5.4,
+        "p_win": 0.15281834023098875,
+        "p_top3": 0.5232,
+        "p_top5": 0.8686,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "exxpert",
+        "number": 5,
+        "name": "EXXPERT",
+        "odds": 5.9,
+        "p_win": 0.1388274018813011,
+        "p_top3": 0.49845,
+        "p_top5": 0.8562,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "hottot",
+        "number": 3,
+        "name": "HOTTOT",
+        "odds": 7.0,
+        "p_win": 0.11533741869288558,
+        "p_top3": 0.46165,
+        "p_top5": 0.82755,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "mapaquita",
+        "number": 2,
+        "name": "MAPAQUITA",
+        "odds": 9.8,
+        "p_win": 0.0800799140565538,
+        "p_top3": 0.38865,
+        "p_top5": 0.76405,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "astral-dream",
+            "number": 6,
+            "name": "ASTRAL DREAM",
+            "odds": 2.0,
+            "p_win": 0.4486453883280871,
+            "p_top3": 0.79005,
+            "p_top5": 0.96835,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "lily-des-roses",
+            "number": 1,
+            "name": "LILY DES ROSES",
+            "odds": 5.4,
+            "p_win": 0.15281834023098875,
+            "p_top3": 0.5232,
+            "p_top5": 0.8686,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "astral-dream",
+            "number": 6,
+            "name": "ASTRAL DREAM",
+            "odds": 2.0,
+            "p_win": 0.4486453883280871,
+            "p_top3": 0.79005,
+            "p_top5": 0.96835,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "lily-des-roses",
+            "number": 1,
+            "name": "LILY DES ROSES",
+            "odds": 5.4,
+            "p_win": 0.15281834023098875,
+            "p_top3": 0.5232,
+            "p_top5": 0.8686,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "LILY DES ROSES",
+      "horse_id": "lily-des-roses"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "HOTTOT",
+      "horse_id": "hottot"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "MODELE ABSOLU",
+      "horse_id": "modele-absolu"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "MAPAQUITA",
+      "horse_id": "mapaquita"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "ASTRAL DREAM",
+      "horse_id": "astral-dream"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "EXXPERT",
+      "horse_id": "exxpert"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "LILY DES ROSES",
+      "score": 8.5921
+    },
+    {
+      "numero": 3,
+      "cheval": "HOTTOT",
+      "score": 6.5876
+    },
+    {
+      "numero": 4,
+      "cheval": "MODELE ABSOLU",
+      "score": 6.3286
+    },
+    {
+      "numero": 2,
+      "cheval": "MAPAQUITA",
+      "score": 6.2786
+    },
+    {
+      "numero": 6,
+      "cheval": "ASTRAL DREAM",
+      "score": 4.5993
+    },
+    {
+      "numero": 5,
+      "cheval": "EXXPERT",
+      "score": 3.2866
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.7347,
+      "entropie_norm": 0.8642,
+      "p_favori": 0.4486,
+      "ratio_1_2": 2.9358
+    },
+    "p_gagnant_dans_selection": 0.937,
+    "nb_attendu_dans_top5": 4.285,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.2848
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-19T18:00:59+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "ASTRAL DREAM",
+        "cote": 2.0,
+        "p_gagne": 0.4486,
+        "p_top3": 0.7901,
+        "p_top5": 0.9684,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 1,
+        "cheval": "LILY DES ROSES",
+        "cote": 5.4,
+        "p_gagne": 0.1528,
+        "p_top3": 0.5232,
+        "p_top5": 0.8686,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "EXXPERT",
+        "cote": 5.9,
+        "p_gagne": 0.1388,
+        "p_top3": 0.4985,
+        "p_top5": 0.8562,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 3,
+        "cheval": "HOTTOT",
+        "cote": 7.0,
+        "p_gagne": 0.1153,
+        "p_top3": 0.4617,
+        "p_top5": 0.8276,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "MAPAQUITA",
+        "cote": 9.8,
+        "p_gagne": 0.0801,
+        "p_top3": 0.3886,
+        "p_top5": 0.7641,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R4C8",
+  "stored_at": "2026-12-19T18:10:18.166053+00:00"
+}
