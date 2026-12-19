@@ -1,0 +1,958 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-gulfstream-park-r8c7",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T20:21:00+00:00",
+    "race_number": 7,
+    "name": "CLAIMING (3 YO & UP - FILLIES & MARES - AWT)",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 23083.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T18:54:06.871611+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "pretty-geisha",
+        "name": "PRETTY GEISHA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "geaux-amy",
+        "name": "GEAUX AMY",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "oxar",
+        "name": "OXAR",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "das-ist-alles-ally",
+        "name": "DAS IST ALLES ALLY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tongue-twister",
+        "name": "TONGUE TWISTER",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "birdie-rose",
+        "name": "BIRDIE ROSE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "PRETTY GEISHA (pretty-geisha) : aucune cote récente disponible",
+      "GEAUX AMY (geaux-amy) : aucune cote récente disponible",
+      "OXAR (oxar) : aucune cote récente disponible",
+      "DAS IST ALLES ALLY (das-ist-alles-ally) : aucune cote récente disponible",
+      "TONGUE TWISTER (tongue-twister) : aucune cote récente disponible",
+      "BIRDIE ROSE (birdie-rose) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "pretty-geisha",
+      "geaux-amy",
+      "oxar",
+      "das-ist-alles-ally",
+      "tongue-twister",
+      "birdie-rose"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "geaux-amy",
+        "name": "GEAUX AMY",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.469350761454642,
+          "forme": 9.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.5715,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "oxar",
+        "name": "OXAR",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.202433497675475,
+          "forme": 7.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4746,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "das-ist-alles-ally",
+        "name": "DAS IST ALLES ALLY",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.693884296475881,
+          "forme": 6.485074626865672,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.162,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pretty-geisha",
+        "name": "PRETTY GEISHA",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.3981748230820905,
+          "forme": 7.611940298507463,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9322,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "birdie-rose",
+        "name": "BIRDIE ROSE",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.9524918147495995,
+          "forme": 5.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4152,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tongue-twister",
+        "name": "TONGUE TWISTER",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.083333333333334,
+          "forme": 3.9850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7201,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "geaux-amy",
+      "oxar",
+      "das-ist-alles-ally",
+      "pretty-geisha",
+      "birdie-rose",
+      "tongue-twister"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "pretty-geisha": {
+          "horse_id": "pretty-geisha",
+          "name": "PRETTY GEISHA",
+          "p_win": 0.11802,
+          "p_top3": 0.44848,
+          "p_top5": 0.84388,
+          "expected_position": 3.6723,
+          "position_distribution": {
+            "1": 0.11802,
+            "2": 0.15334,
+            "3": 0.17712,
+            "4": 0.19752,
+            "5": 0.19788,
+            "6": 0.15612
+          }
+        },
+        "geaux-amy": {
+          "horse_id": "geaux-amy",
+          "name": "GEAUX AMY",
+          "p_win": 0.4427,
+          "p_top3": 0.8829,
+          "p_top5": 0.99296,
+          "expected_position": 1.9973,
+          "position_distribution": {
+            "1": 0.4427,
+            "2": 0.27888,
+            "3": 0.16132,
+            "4": 0.0797,
+            "5": 0.03036,
+            "6": 0.00704
+          }
+        },
+        "oxar": {
+          "horse_id": "oxar",
+          "name": "OXAR",
+          "p_win": 0.15312,
+          "p_top3": 0.54894,
+          "p_top5": 0.9059,
+          "expected_position": 3.3003,
+          "position_distribution": {
+            "1": 0.15312,
+            "2": 0.19248,
+            "3": 0.20334,
+            "4": 0.19718,
+            "5": 0.15978,
+            "6": 0.0941
+          }
+        },
+        "das-ist-alles-ally": {
+          "horse_id": "das-ist-alles-ally",
+          "name": "DAS IST ALLES ALLY",
+          "p_win": 0.13114,
+          "p_top3": 0.4909,
+          "p_top5": 0.87158,
+          "expected_position": 3.5188,
+          "position_distribution": {
+            "1": 0.13114,
+            "2": 0.16736,
+            "3": 0.1924,
+            "4": 0.19814,
+            "5": 0.18254,
+            "6": 0.12842
+          }
+        },
+        "tongue-twister": {
+          "horse_id": "tongue-twister",
+          "name": "TONGUE TWISTER",
+          "p_win": 0.06358,
+          "p_top3": 0.26558,
+          "p_top5": 0.6208,
+          "expected_position": 4.4855,
+          "position_distribution": {
+            "1": 0.06358,
+            "2": 0.0863,
+            "3": 0.1157,
+            "4": 0.1491,
+            "5": 0.20612,
+            "6": 0.3792
+          }
+        },
+        "birdie-rose": {
+          "horse_id": "birdie-rose",
+          "name": "BIRDIE ROSE",
+          "p_win": 0.09144,
+          "p_top3": 0.3632,
+          "p_top5": 0.76488,
+          "expected_position": 4.0258,
+          "position_distribution": {
+            "1": 0.09144,
+            "2": 0.12164,
+            "3": 0.15012,
+            "4": 0.17836,
+            "5": 0.22332,
+            "6": 0.23512
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "geaux-amy",
+          "oxar",
+          "das-ist-alles-ally"
+        ],
+        "23": [
+          "geaux-amy",
+          "oxar",
+          "das-ist-alles-ally"
+        ],
+        "37": [
+          "geaux-amy",
+          "oxar",
+          "das-ist-alles-ally"
+        ],
+        "51": [
+          "geaux-amy",
+          "oxar",
+          "das-ist-alles-ally"
+        ],
+        "73": [
+          "geaux-amy",
+          "oxar",
+          "das-ist-alles-ally"
+        ]
+      },
+      "reference_top": [
+        "das-ist-alles-ally",
+        "geaux-amy",
+        "oxar"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "geaux-amy": 10.0,
+        "oxar": 5.0,
+        "das-ist-alles-ally": 0.0
+      },
+      "order": [
+        "geaux-amy",
+        "oxar",
+        "das-ist-alles-ally"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "geaux-amy": 5.0,
+        "oxar": 4.0,
+        "das-ist-alles-ally": 3.0,
+        "pretty-geisha": 2.0,
+        "birdie-rose": 1.0,
+        "tongue-twister": 0.0
+      },
+      "order": [
+        "geaux-amy",
+        "oxar",
+        "das-ist-alles-ally",
+        "pretty-geisha",
+        "birdie-rose",
+        "tongue-twister"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "geaux-amy",
+        "oxar",
+        "das-ist-alles-ally",
+        "pretty-geisha",
+        "birdie-rose",
+        "tongue-twister"
+      ],
+      "copeland": {
+        "geaux-amy": 5.0,
+        "oxar": 3.0,
+        "das-ist-alles-ally": 1.0,
+        "pretty-geisha": -1.0,
+        "birdie-rose": -3.0,
+        "tongue-twister": -5.0
+      },
+      "normalized": {
+        "geaux-amy": 1.0,
+        "oxar": 0.8,
+        "das-ist-alles-ally": 0.6,
+        "pretty-geisha": 0.4,
+        "birdie-rose": 0.2,
+        "tongue-twister": 0.0
+      },
+      "mean_rank": {
+        "geaux-amy": 0.0,
+        "oxar": 1.0,
+        "das-ist-alles-ally": 2.0,
+        "pretty-geisha": 3.0,
+        "birdie-rose": 4.0,
+        "tongue-twister": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "pretty-geisha",
+        "name": "PRETTY GEISHA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "geaux-amy",
+        "name": "GEAUX AMY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "oxar",
+        "name": "OXAR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "das-ist-alles-ally",
+        "name": "DAS IST ALLES ALLY",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tongue-twister",
+        "name": "TONGUE TWISTER",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "birdie-rose",
+        "name": "BIRDIE ROSE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "geaux-amy",
+          "das-ist-alles-ally",
+          "birdie-rose",
+          "oxar",
+          "pretty-geisha",
+          "tongue-twister"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:54:02.242812+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "geaux-amy",
+      "oxar",
+      "das-ist-alles-ally",
+      "pretty-geisha",
+      "birdie-rose"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 7.0,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · PRETTY GEISHA : odds",
+      "n°1 · PRETTY GEISHA : aptitude",
+      "n°2 · GEAUX AMY : odds",
+      "n°2 · GEAUX AMY : aptitude",
+      "n°3 · OXAR : odds",
+      "n°3 · OXAR : aptitude",
+      "n°4 · DAS IST ALLES ALLY : odds",
+      "n°4 · DAS IST ALLES ALLY : aptitude",
+      "n°5 · TONGUE TWISTER : odds",
+      "n°5 · TONGUE TWISTER : aptitude",
+      "n°6 · BIRDIE ROSE : odds",
+      "n°6 · BIRDIE ROSE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.10 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T20:21:00+00:00",
+    "betting_close": "2026-12-19T20:11:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T18:54:06.895787+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 76.89,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T20:21:00+00:00",
+      "start_paris": "2026-12-19T21:21:00+01:00",
+      "close_lonab": "2026-12-19T20:11:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "GEAUX AMY",
+      "horse_id": "geaux-amy"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "OXAR",
+      "horse_id": "oxar"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "DAS IST ALLES ALLY",
+      "horse_id": "das-ist-alles-ally"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "PRETTY GEISHA",
+      "horse_id": "pretty-geisha"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "BIRDIE ROSE",
+      "horse_id": "birdie-rose"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "TONGUE TWISTER",
+      "horse_id": "tongue-twister"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "GEAUX AMY",
+      "score": 9.5715
+    },
+    {
+      "numero": 3,
+      "cheval": "OXAR",
+      "score": 7.4746
+    },
+    {
+      "numero": 4,
+      "cheval": "DAS IST ALLES ALLY",
+      "score": 7.162
+    },
+    {
+      "numero": 1,
+      "cheval": "PRETTY GEISHA",
+      "score": 6.9322
+    },
+    {
+      "numero": 6,
+      "cheval": "BIRDIE ROSE",
+      "score": 6.4152
+    },
+    {
+      "numero": 5,
+      "cheval": "TONGUE TWISTER",
+      "score": 5.7201
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R8C7",
+  "stored_at": "2026-12-19T18:54:06.897203+00:00"
+}
