@@ -1,0 +1,1186 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-gulfstream-park-r8c10",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T21:51:00+00:00",
+    "race_number": 10,
+    "name": "VIA BORGHESE S.",
+    "distance_m": 2200,
+    "terrain": null,
+    "prize": 120224.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T20:38:28.315534+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ghosts-lil-secret",
+        "name": "GHOSTS LIL SECRET",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "snipsnippitysnip",
+        "name": "SNIPSNIPPITYSNIP",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "unwavering-monarch",
+        "name": "UNWAVERING MONARCH",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "amie-s-symphony",
+        "name": "AMIE'S SYMPHONY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "stellify",
+        "name": "STELLIFY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "competitive-market",
+        "name": "COMPETITIVE MARKET",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fantasy-performer",
+        "name": "FANTASY PERFORMER",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "storm-miami",
+        "name": "STORM MIAMI",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "malibu-smart",
+        "name": "MALIBU SMART",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      }
+    ],
+    "late_non_runners": [
+      "malibu-smart"
+    ],
+    "warnings": [
+      "GHOSTS LIL SECRET (ghosts-lil-secret) : aucune cote récente disponible",
+      "SNIPSNIPPITYSNIP (snipsnippitysnip) : aucune cote récente disponible",
+      "UNWAVERING MONARCH (unwavering-monarch) : aucune cote récente disponible",
+      "AMIE'S SYMPHONY (amie-s-symphony) : aucune cote récente disponible",
+      "STELLIFY (stellify) : aucune cote récente disponible",
+      "COMPETITIVE MARKET (competitive-market) : aucune cote récente disponible",
+      "FANTASY PERFORMER (fantasy-performer) : aucune cote récente disponible",
+      "STORM MIAMI (storm-miami) : aucune cote récente disponible",
+      "MALIBU SMART (malibu-smart) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "ghosts-lil-secret",
+      "snipsnippitysnip",
+      "unwavering-monarch",
+      "amie-s-symphony",
+      "stellify",
+      "competitive-market",
+      "fantasy-performer",
+      "storm-miami"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "competitive-market",
+        "name": "COMPETITIVE MARKET",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.199435075123938,
+          "forme": 7.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.6585,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "amie-s-symphony",
+        "name": "AMIE'S SYMPHONY",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.500299881124448,
+          "forme": 7.350746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4345,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "stellify",
+        "name": "STELLIFY",
+        "number": 5,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.1525423728813555,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4271,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "unwavering-monarch",
+        "name": "UNWAVERING MONARCH",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.608522923900274,
+          "forme": 4.677966101694915,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8791,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fantasy-performer",
+        "name": "FANTASY PERFORMER",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.689485761108555,
+          "forme": 7.104477611940299,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8721,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "snipsnippitysnip",
+        "name": "SNIPSNIPPITYSNIP",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.283010072661247,
+          "forme": 4.940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2522,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "storm-miami",
+        "name": "STORM MIAMI",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.601792671804655,
+          "forme": 4.7164179104477615,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2122,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ghosts-lil-secret",
+        "name": "GHOSTS LIL SECRET",
+        "number": 1,
+        "dimensions": {
+          "historique": 3.369856979876153,
+          "forme": 5.7164179104477615,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4023,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "competitive-market",
+      "amie-s-symphony",
+      "stellify",
+      "unwavering-monarch",
+      "fantasy-performer",
+      "snipsnippitysnip",
+      "storm-miami",
+      "ghosts-lil-secret"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ghosts-lil-secret": {
+          "horse_id": "ghosts-lil-secret",
+          "name": "GHOSTS LIL SECRET",
+          "p_win": 0.03418,
+          "p_top3": 0.12254,
+          "p_top5": 0.25804,
+          "expected_position": 6.4036,
+          "position_distribution": {
+            "1": 0.03418,
+            "2": 0.04022,
+            "3": 0.04814,
+            "4": 0.05982,
+            "5": 0.07568,
+            "6": 0.1102,
+            "7": 0.1884,
+            "8": 0.44336
+          }
+        },
+        "snipsnippitysnip": {
+          "horse_id": "snipsnippitysnip",
+          "name": "SNIPSNIPPITYSNIP",
+          "p_win": 0.08348,
+          "p_top3": 0.28554,
+          "p_top5": 0.5517,
+          "expected_position": 4.8897,
+          "position_distribution": {
+            "1": 0.08348,
+            "2": 0.09462,
+            "3": 0.10744,
+            "4": 0.12154,
+            "5": 0.14462,
+            "6": 0.16554,
+            "7": 0.16994,
+            "8": 0.11282
+          }
+        },
+        "unwavering-monarch": {
+          "horse_id": "unwavering-monarch",
+          "name": "UNWAVERING MONARCH",
+          "p_win": 0.11746,
+          "p_top3": 0.3777,
+          "p_top5": 0.67332,
+          "expected_position": 4.3005,
+          "position_distribution": {
+            "1": 0.11746,
+            "2": 0.1277,
+            "3": 0.13254,
+            "4": 0.14624,
+            "5": 0.14938,
+            "6": 0.14648,
+            "7": 0.12232,
+            "8": 0.05788
+          }
+        },
+        "amie-s-symphony": {
+          "horse_id": "amie-s-symphony",
+          "name": "AMIE'S SYMPHONY",
+          "p_win": 0.15728,
+          "p_top3": 0.47914,
+          "p_top5": 0.77454,
+          "expected_position": 3.775,
+          "position_distribution": {
+            "1": 0.15728,
+            "2": 0.1607,
+            "3": 0.16116,
+            "4": 0.15446,
+            "5": 0.14094,
+            "6": 0.11876,
+            "7": 0.07588,
+            "8": 0.03082
+          }
+        },
+        "stellify": {
+          "horse_id": "stellify",
+          "name": "STELLIFY",
+          "p_win": 0.1527,
+          "p_top3": 0.47438,
+          "p_top5": 0.7724,
+          "expected_position": 3.7972,
+          "position_distribution": {
+            "1": 0.1527,
+            "2": 0.15986,
+            "3": 0.16182,
+            "4": 0.15634,
+            "5": 0.14168,
+            "6": 0.1183,
+            "7": 0.0786,
+            "8": 0.0307
+          }
+        },
+        "competitive-market": {
+          "horse_id": "competitive-market",
+          "name": "COMPETITIVE MARKET",
+          "p_win": 0.28752,
+          "p_top3": 0.70054,
+          "p_top5": 0.92208,
+          "expected_position": 2.769,
+          "position_distribution": {
+            "1": 0.28752,
+            "2": 0.23172,
+            "3": 0.1813,
+            "4": 0.13234,
+            "5": 0.0892,
+            "6": 0.05112,
+            "7": 0.0223,
+            "8": 0.0045
+          }
+        },
+        "fantasy-performer": {
+          "horse_id": "fantasy-performer",
+          "name": "FANTASY PERFORMER",
+          "p_win": 0.11504,
+          "p_top3": 0.37906,
+          "p_top5": 0.675,
+          "expected_position": 4.304,
+          "position_distribution": {
+            "1": 0.11504,
+            "2": 0.1252,
+            "3": 0.13882,
+            "4": 0.14468,
+            "5": 0.15126,
+            "6": 0.14722,
+            "7": 0.11846,
+            "8": 0.05932
+          }
+        },
+        "storm-miami": {
+          "horse_id": "storm-miami",
+          "name": "STORM MIAMI",
+          "p_win": 0.05234,
+          "p_top3": 0.1811,
+          "p_top5": 0.37292,
+          "expected_position": 5.7609,
+          "position_distribution": {
+            "1": 0.05234,
+            "2": 0.05998,
+            "3": 0.06878,
+            "4": 0.08458,
+            "5": 0.10724,
+            "6": 0.14238,
+            "7": 0.2241,
+            "8": 0.2606
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "competitive-market",
+          "amie-s-symphony",
+          "stellify"
+        ],
+        "23": [
+          "competitive-market",
+          "amie-s-symphony",
+          "stellify"
+        ],
+        "37": [
+          "competitive-market",
+          "stellify",
+          "amie-s-symphony"
+        ],
+        "51": [
+          "competitive-market",
+          "amie-s-symphony",
+          "stellify"
+        ],
+        "73": [
+          "competitive-market",
+          "amie-s-symphony",
+          "stellify"
+        ]
+      },
+      "reference_top": [
+        "amie-s-symphony",
+        "competitive-market",
+        "stellify"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "competitive-market": 10.0,
+        "amie-s-symphony": 4.0,
+        "stellify": 1.0
+      },
+      "order": [
+        "competitive-market",
+        "amie-s-symphony",
+        "stellify"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "competitive-market": 7.0,
+        "amie-s-symphony": 6.0,
+        "stellify": 5.0,
+        "unwavering-monarch": 4.0,
+        "fantasy-performer": 3.0,
+        "snipsnippitysnip": 2.0,
+        "storm-miami": 1.0,
+        "ghosts-lil-secret": 0.0
+      },
+      "order": [
+        "competitive-market",
+        "amie-s-symphony",
+        "stellify",
+        "unwavering-monarch",
+        "fantasy-performer",
+        "snipsnippitysnip",
+        "storm-miami",
+        "ghosts-lil-secret"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "competitive-market",
+        "amie-s-symphony",
+        "stellify",
+        "unwavering-monarch",
+        "fantasy-performer",
+        "snipsnippitysnip",
+        "storm-miami",
+        "ghosts-lil-secret"
+      ],
+      "copeland": {
+        "competitive-market": 7.0,
+        "amie-s-symphony": 5.0,
+        "stellify": 3.0,
+        "unwavering-monarch": 1.0,
+        "fantasy-performer": -1.0,
+        "snipsnippitysnip": -3.0,
+        "storm-miami": -5.0,
+        "ghosts-lil-secret": -7.0
+      },
+      "normalized": {
+        "competitive-market": 1.0,
+        "amie-s-symphony": 0.8571,
+        "stellify": 0.7143,
+        "unwavering-monarch": 0.5714,
+        "fantasy-performer": 0.4286,
+        "snipsnippitysnip": 0.2857,
+        "storm-miami": 0.1429,
+        "ghosts-lil-secret": 0.0
+      },
+      "mean_rank": {
+        "competitive-market": 0.0,
+        "amie-s-symphony": 1.0,
+        "stellify": 2.0,
+        "unwavering-monarch": 3.0,
+        "fantasy-performer": 4.0,
+        "snipsnippitysnip": 5.0,
+        "storm-miami": 6.0,
+        "ghosts-lil-secret": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ghosts-lil-secret",
+        "name": "GHOSTS LIL SECRET",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "snipsnippitysnip",
+        "name": "SNIPSNIPPITYSNIP",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "unwavering-monarch",
+        "name": "UNWAVERING MONARCH",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "amie-s-symphony",
+        "name": "AMIE'S SYMPHONY",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "stellify",
+        "name": "STELLIFY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "competitive-market",
+        "name": "COMPETITIVE MARKET",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fantasy-performer",
+        "name": "FANTASY PERFORMER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "storm-miami",
+        "name": "STORM MIAMI",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "competitive-market"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "stellify",
+          "storm-miami",
+          "snipsnippitysnip",
+          "ghosts-lil-secret",
+          "unwavering-monarch",
+          "amie-s-symphony",
+          "competitive-market",
+          "fantasy-performer"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T20:38:25.193777+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "competitive-market",
+      "amie-s-symphony",
+      "stellify",
+      "unwavering-monarch",
+      "fantasy-performer"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.836,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 6.1203,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · GHOSTS LIL SECRET : odds",
+      "n°1 · GHOSTS LIL SECRET : aptitude",
+      "n°2 · SNIPSNIPPITYSNIP : odds",
+      "n°2 · SNIPSNIPPITYSNIP : aptitude",
+      "n°3 · UNWAVERING MONARCH : odds",
+      "n°3 · UNWAVERING MONARCH : aptitude",
+      "n°4 · AMIE'S SYMPHONY : odds",
+      "n°4 · AMIE'S SYMPHONY : aptitude",
+      "n°5 · STELLIFY : odds",
+      "n°5 · STELLIFY : aptitude",
+      "n°6 · COMPETITIVE MARKET : odds",
+      "n°6 · COMPETITIVE MARKET : aptitude",
+      "n°7 · FANTASY PERFORMER : odds",
+      "n°7 · FANTASY PERFORMER : aptitude",
+      "n°8 · STORM MIAMI : odds",
+      "n°8 · STORM MIAMI : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.22 (saturé à 2.0) → 6.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T21:51:00+00:00",
+    "betting_close": "2026-12-19T21:41:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T20:38:28.335929+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 62.53,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T21:51:00+00:00",
+      "start_paris": "2026-12-19T22:51:00+01:00",
+      "close_lonab": "2026-12-19T21:41:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "COMPETITIVE MARKET",
+      "horse_id": "competitive-market"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "AMIE'S SYMPHONY",
+      "horse_id": "amie-s-symphony"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "STELLIFY",
+      "horse_id": "stellify"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "UNWAVERING MONARCH",
+      "horse_id": "unwavering-monarch"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "FANTASY PERFORMER",
+      "horse_id": "fantasy-performer"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "SNIPSNIPPITYSNIP",
+      "horse_id": "snipsnippitysnip"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "STORM MIAMI",
+      "horse_id": "storm-miami"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "GHOSTS LIL SECRET",
+      "horse_id": "ghosts-lil-secret"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "COMPETITIVE MARKET",
+      "score": 8.6585
+    },
+    {
+      "numero": 4,
+      "cheval": "AMIE'S SYMPHONY",
+      "score": 7.4345
+    },
+    {
+      "numero": 5,
+      "cheval": "STELLIFY",
+      "score": 7.4271
+    },
+    {
+      "numero": 3,
+      "cheval": "UNWAVERING MONARCH",
+      "score": 6.8791
+    },
+    {
+      "numero": 7,
+      "cheval": "FANTASY PERFORMER",
+      "score": 6.8721
+    },
+    {
+      "numero": 2,
+      "cheval": "SNIPSNIPPITYSNIP",
+      "score": 6.2522
+    },
+    {
+      "numero": 8,
+      "cheval": "STORM MIAMI",
+      "score": 5.2122
+    },
+    {
+      "numero": 1,
+      "cheval": "GHOSTS LIL SECRET",
+      "score": 4.4023
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R8C10",
+  "stored_at": "2026-12-19T20:38:28.337058+00:00"
+}
