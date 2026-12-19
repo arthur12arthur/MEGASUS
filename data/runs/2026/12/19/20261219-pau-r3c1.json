@@ -1,0 +1,1521 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-pau-r3c1",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "PAU",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T10:27:00+00:00",
+    "race_number": 1,
+    "name": "PRIX ALFRED TORRANCE",
+    "distance_m": 3500,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T09:01:22.828976+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "night-ranger",
+        "name": "NIGHT RANGER",
+        "number": 1,
+        "odds_pdf": 28.0,
+        "odds_latest": 25.0,
+        "delta": -0.10714285714285714,
+        "implied_shift": -0.0042857142857142885,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "navire-amiral",
+        "name": "NAVIRE AMIRAL",
+        "number": 2,
+        "odds_pdf": 16.0,
+        "odds_latest": 13.0,
+        "delta": -0.1875,
+        "implied_shift": -0.014423076923076927,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "noel-des-obeaux",
+        "name": "NOEL DES OBEAUX",
+        "number": 3,
+        "odds_pdf": 7.4,
+        "odds_latest": 9.0,
+        "delta": 0.21621621621621614,
+        "implied_shift": 0.02402402402402401,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "newman-du-gouet",
+        "name": "NEWMAN DU GOUET",
+        "number": 4,
+        "odds_pdf": 11.0,
+        "odds_latest": 6.7,
+        "delta": -0.3909090909090909,
+        "implied_shift": -0.05834464043419266,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "nectar-de-mirande",
+        "name": "NECTAR DE MIRANDE",
+        "number": 5,
+        "odds_pdf": 2.1,
+        "odds_latest": 2.9,
+        "delta": 0.3809523809523809,
+        "implied_shift": 0.1313628899835796,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "ninja-bleu",
+        "name": "NINJA BLEU",
+        "number": 6,
+        "odds_pdf": 7.9,
+        "odds_latest": 7.2,
+        "delta": -0.08860759493670887,
+        "implied_shift": -0.012306610407876256,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "niko",
+        "name": "NIKO",
+        "number": 7,
+        "odds_pdf": 29.0,
+        "odds_latest": 29.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "normalien",
+        "name": "NORMALIEN",
+        "number": 8,
+        "odds_pdf": 5.2,
+        "odds_latest": 3.8,
+        "delta": -0.2692307692307693,
+        "implied_shift": -0.0708502024291498,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "new-will",
+        "name": "NEW WILL",
+        "number": 9,
+        "odds_pdf": 44.0,
+        "odds_latest": 49.0,
+        "delta": 0.11363636363636363,
+        "implied_shift": 0.002319109461966607,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "night-ranger",
+      "navire-amiral",
+      "noel-des-obeaux",
+      "newman-du-gouet",
+      "nectar-de-mirande",
+      "ninja-bleu",
+      "niko",
+      "normalien",
+      "new-will"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nectar-de-mirande",
+        "name": "NECTAR DE MIRANDE",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 7.932203389830508,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.3205,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noel-des-obeaux",
+        "name": "NOEL DES OBEAUX",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 6.775510204081633,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.8363,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "normalien",
+        "name": "NORMALIEN",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 6.444444444444444,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.6977,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ninja-bleu",
+        "name": "NINJA BLEU",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 5.466101694915254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.2881,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "navire-amiral",
+        "name": "NAVIRE AMIRAL",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 2.9183673469387754,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 1.2216,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "night-ranger",
+        "name": "NIGHT RANGER",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.4186,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "niko",
+        "name": "NIKO",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.4186,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "newman-du-gouet",
+        "name": "NEWMAN DU GOUET",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "new-will",
+        "name": "NEW WILL",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nectar-de-mirande",
+      "noel-des-obeaux",
+      "normalien",
+      "ninja-bleu",
+      "navire-amiral",
+      "night-ranger",
+      "niko",
+      "new-will",
+      "newman-du-gouet"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "night-ranger": {
+          "horse_id": "night-ranger",
+          "name": "NIGHT RANGER",
+          "p_win": 0.05446,
+          "p_top3": 0.1849,
+          "p_top5": 0.36804,
+          "expected_position": 6.0509,
+          "position_distribution": {
+            "1": 0.05446,
+            "2": 0.06104,
+            "3": 0.0694,
+            "4": 0.08262,
+            "5": 0.10052,
+            "6": 0.12586,
+            "7": 0.15156,
+            "8": 0.17386,
+            "9": 0.18068
+          }
+        },
+        "navire-amiral": {
+          "horse_id": "navire-amiral",
+          "name": "NAVIRE AMIRAL",
+          "p_win": 0.0818,
+          "p_top3": 0.2693,
+          "p_top5": 0.5054,
+          "expected_position": 5.2406,
+          "position_distribution": {
+            "1": 0.0818,
+            "2": 0.08952,
+            "3": 0.09798,
+            "4": 0.11198,
+            "5": 0.12412,
+            "6": 0.14042,
+            "7": 0.14178,
+            "8": 0.12924,
+            "9": 0.08316
+          }
+        },
+        "noel-des-obeaux": {
+          "horse_id": "noel-des-obeaux",
+          "name": "NOEL DES OBEAUX",
+          "p_win": 0.18092,
+          "p_top3": 0.51634,
+          "p_top5": 0.79516,
+          "expected_position": 3.6499,
+          "position_distribution": {
+            "1": 0.18092,
+            "2": 0.17222,
+            "3": 0.1632,
+            "4": 0.15068,
+            "5": 0.12814,
+            "6": 0.09652,
+            "7": 0.06466,
+            "8": 0.0332,
+            "9": 0.01046
+          }
+        },
+        "newman-du-gouet": {
+          "horse_id": "newman-du-gouet",
+          "name": "NEWMAN DU GOUET",
+          "p_win": 0.04256,
+          "p_top3": 0.15012,
+          "p_top5": 0.30542,
+          "expected_position": 6.4636,
+          "position_distribution": {
+            "1": 0.04256,
+            "2": 0.04834,
+            "3": 0.05922,
+            "4": 0.07014,
+            "5": 0.08516,
+            "6": 0.11138,
+            "7": 0.1446,
+            "8": 0.18752,
+            "9": 0.25108
+          }
+        },
+        "nectar-de-mirande": {
+          "horse_id": "nectar-de-mirande",
+          "name": "NECTAR DE MIRANDE",
+          "p_win": 0.2314,
+          "p_top3": 0.61242,
+          "p_top5": 0.86436,
+          "expected_position": 3.1892,
+          "position_distribution": {
+            "1": 0.2314,
+            "2": 0.20756,
+            "3": 0.17346,
+            "4": 0.14384,
+            "5": 0.1081,
+            "6": 0.0708,
+            "7": 0.04184,
+            "8": 0.0182,
+            "9": 0.0048
+          }
+        },
+        "ninja-bleu": {
+          "horse_id": "ninja-bleu",
+          "name": "NINJA BLEU",
+          "p_win": 0.13926,
+          "p_top3": 0.42616,
+          "p_top5": 0.70776,
+          "expected_position": 4.1494,
+          "position_distribution": {
+            "1": 0.13926,
+            "2": 0.14358,
+            "3": 0.14332,
+            "4": 0.14384,
+            "5": 0.13776,
+            "6": 0.11986,
+            "7": 0.0922,
+            "8": 0.05732,
+            "9": 0.02286
+          }
+        },
+        "niko": {
+          "horse_id": "niko",
+          "name": "NIKO",
+          "p_win": 0.05462,
+          "p_top3": 0.18862,
+          "p_top5": 0.3703,
+          "expected_position": 6.0445,
+          "position_distribution": {
+            "1": 0.05462,
+            "2": 0.06074,
+            "3": 0.07326,
+            "4": 0.08246,
+            "5": 0.09922,
+            "6": 0.12284,
+            "7": 0.15042,
+            "8": 0.17524,
+            "9": 0.1812
+          }
+        },
+        "normalien": {
+          "horse_id": "normalien",
+          "name": "NORMALIEN",
+          "p_win": 0.1714,
+          "p_top3": 0.49916,
+          "p_top5": 0.77596,
+          "expected_position": 3.7558,
+          "position_distribution": {
+            "1": 0.1714,
+            "2": 0.16576,
+            "3": 0.162,
+            "4": 0.14606,
+            "5": 0.13074,
+            "6": 0.10304,
+            "7": 0.07082,
+            "8": 0.03666,
+            "9": 0.01352
+          }
+        },
+        "new-will": {
+          "horse_id": "new-will",
+          "name": "NEW WILL",
+          "p_win": 0.04358,
+          "p_top3": 0.15298,
+          "p_top5": 0.3076,
+          "expected_position": 6.456,
+          "position_distribution": {
+            "1": 0.04358,
+            "2": 0.05124,
+            "3": 0.05816,
+            "4": 0.06838,
+            "5": 0.08624,
+            "6": 0.10928,
+            "7": 0.14212,
+            "8": 0.18876,
+            "9": 0.25224
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nectar-de-mirande",
+          "noel-des-obeaux",
+          "normalien"
+        ],
+        "23": [
+          "nectar-de-mirande",
+          "noel-des-obeaux",
+          "normalien"
+        ],
+        "37": [
+          "nectar-de-mirande",
+          "noel-des-obeaux",
+          "normalien"
+        ],
+        "51": [
+          "nectar-de-mirande",
+          "noel-des-obeaux",
+          "normalien"
+        ],
+        "73": [
+          "nectar-de-mirande",
+          "noel-des-obeaux",
+          "normalien"
+        ]
+      },
+      "reference_top": [
+        "nectar-de-mirande",
+        "noel-des-obeaux",
+        "normalien"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nectar-de-mirande": 10.0,
+        "noel-des-obeaux": 5.0,
+        "normalien": 0.0
+      },
+      "order": [
+        "nectar-de-mirande",
+        "noel-des-obeaux",
+        "normalien"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nectar-de-mirande": 8.0,
+        "noel-des-obeaux": 7.0,
+        "normalien": 6.0,
+        "ninja-bleu": 5.0,
+        "navire-amiral": 4.0,
+        "night-ranger": 3.0,
+        "niko": 2.0,
+        "newman-du-gouet": 1.0,
+        "new-will": 0.0
+      },
+      "order": [
+        "nectar-de-mirande",
+        "noel-des-obeaux",
+        "normalien",
+        "ninja-bleu",
+        "navire-amiral",
+        "night-ranger",
+        "niko",
+        "newman-du-gouet",
+        "new-will"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nectar-de-mirande",
+        "noel-des-obeaux",
+        "normalien",
+        "ninja-bleu",
+        "navire-amiral",
+        "night-ranger",
+        "niko",
+        "new-will",
+        "newman-du-gouet"
+      ],
+      "copeland": {
+        "nectar-de-mirande": 8.0,
+        "noel-des-obeaux": 6.0,
+        "normalien": 4.0,
+        "ninja-bleu": 2.0,
+        "navire-amiral": 0.0,
+        "niko": -2.5,
+        "night-ranger": -2.5,
+        "new-will": -6.5,
+        "newman-du-gouet": -6.5
+      },
+      "normalized": {
+        "nectar-de-mirande": 1.0,
+        "noel-des-obeaux": 0.875,
+        "normalien": 0.75,
+        "ninja-bleu": 0.625,
+        "navire-amiral": 0.5,
+        "niko": 0.3438,
+        "night-ranger": 0.3438,
+        "new-will": 0.0938,
+        "newman-du-gouet": 0.0938
+      },
+      "mean_rank": {
+        "nectar-de-mirande": 0.0,
+        "noel-des-obeaux": 1.0,
+        "normalien": 2.0,
+        "ninja-bleu": 3.0,
+        "navire-amiral": 4.0,
+        "niko": 5.5,
+        "night-ranger": 5.5,
+        "new-will": 7.5,
+        "newman-du-gouet": 7.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "night-ranger",
+        "name": "NIGHT RANGER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "navire-amiral",
+        "name": "NAVIRE AMIRAL",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noel-des-obeaux",
+        "name": "NOEL DES OBEAUX",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "newman-du-gouet",
+        "name": "NEWMAN DU GOUET",
+        "number": 4,
+        "signals": [
+          "cote fondue de -39% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nectar-de-mirande",
+        "name": "NECTAR DE MIRANDE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ninja-bleu",
+        "name": "NINJA BLEU",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "niko",
+        "name": "NIKO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "normalien",
+        "name": "NORMALIEN",
+        "number": 8,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "new-will",
+        "name": "NEW WILL",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "noel-des-obeaux",
+      "newman-du-gouet",
+      "normalien"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "normalien",
+          "navire-amiral",
+          "nectar-de-mirande",
+          "noel-des-obeaux",
+          "newman-du-gouet",
+          "ninja-bleu",
+          "night-ranger",
+          "niko",
+          "new-will"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T09:01:19.532725+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "night-ranger": 0.033926,
+      "navire-amiral": 0.065241,
+      "noel-des-obeaux": 0.094238,
+      "newman-du-gouet": 0.126588,
+      "nectar-de-mirande": 0.292461,
+      "ninja-bleu": 0.117797,
+      "niko": 0.029246,
+      "normalien": 0.223194,
+      "new-will": 0.017309
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nectar-de-mirande",
+      "noel-des-obeaux",
+      "normalien",
+      "ninja-bleu",
+      "navire-amiral"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.421,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.7778
+    },
+    "missing_data": [
+      "n°1 · NIGHT RANGER : aptitude",
+      "n°2 · NAVIRE AMIRAL : aptitude",
+      "n°3 · NOEL DES OBEAUX : aptitude",
+      "n°4 · NEWMAN DU GOUET : recent_places",
+      "n°4 · NEWMAN DU GOUET : aptitude",
+      "n°5 · NECTAR DE MIRANDE : aptitude",
+      "n°6 · NINJA BLEU : aptitude",
+      "n°7 · NIKO : aptitude",
+      "n°8 · NORMALIEN : aptitude",
+      "n°9 · NEW WILL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.48 (saturé à 2.0) → 2.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 78% (10 champ(s) manquant(s)) → 7.8/10",
+      "couverture du score = 41% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 41% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T10:27:00+00:00",
+    "betting_close": "2026-12-19T10:17:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T09:01:22.863153+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 75.62,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T10:27:00+00:00",
+      "start_paris": "2026-12-19T11:27:00+01:00",
+      "close_lonab": "2026-12-19T10:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nectar-de-mirande",
+          "number": 5,
+          "name": "NECTAR DE MIRANDE",
+          "odds": 2.9,
+          "p_win": 0.3088765254388525,
+          "p_top3": 0.61295,
+          "p_top5": 0.83465,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "normalien",
+          "number": 8,
+          "name": "NORMALIEN",
+          "odds": 3.8,
+          "p_win": 0.23041125983811794,
+          "p_top3": 0.5342,
+          "p_top5": 0.7843,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nectar-de-mirande",
+          "number": 5,
+          "name": "NECTAR DE MIRANDE",
+          "odds": 2.9,
+          "p_win": 0.3088765254388525,
+          "p_top3": 0.61295,
+          "p_top5": 0.83465,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "normalien",
+          "number": 8,
+          "name": "NORMALIEN",
+          "odds": 3.8,
+          "p_win": 0.23041125983811794,
+          "p_top3": 0.5342,
+          "p_top5": 0.7843,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nectar-de-mirande",
+        "number": 5,
+        "name": "NECTAR DE MIRANDE",
+        "odds": 2.9,
+        "p_win": 0.3088765254388525,
+        "p_top3": 0.61295,
+        "p_top5": 0.83465,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "normalien",
+        "number": 8,
+        "name": "NORMALIEN",
+        "odds": 3.8,
+        "p_win": 0.23041125983811794,
+        "p_top3": 0.5342,
+        "p_top5": 0.7843,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "newman-du-gouet",
+        "number": 4,
+        "name": "NEWMAN DU GOUET",
+        "odds": 6.7,
+        "p_win": 0.12458052129519458,
+        "p_top3": 0.3942,
+        "p_top5": 0.65515,
+        "system_rank": 9
+      },
+      {
+        "horse_id": "ninja-bleu",
+        "number": 6,
+        "name": "NINJA BLEU",
+        "odds": 7.2,
+        "p_win": 0.11522784148219876,
+        "p_top3": 0.3853,
+        "p_top5": 0.63775,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "noel-des-obeaux",
+        "number": 3,
+        "name": "NOEL DES OBEAUX",
+        "odds": 9.0,
+        "p_win": 0.09046444005359056,
+        "p_top3": 0.32995,
+        "p_top5": 0.5832,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nectar-de-mirande",
+            "number": 5,
+            "name": "NECTAR DE MIRANDE",
+            "odds": 2.9,
+            "p_win": 0.3088765254388525,
+            "p_top3": 0.61295,
+            "p_top5": 0.83465,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "normalien",
+            "number": 8,
+            "name": "NORMALIEN",
+            "odds": 3.8,
+            "p_win": 0.23041125983811794,
+            "p_top3": 0.5342,
+            "p_top5": 0.7843,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nectar-de-mirande",
+            "number": 5,
+            "name": "NECTAR DE MIRANDE",
+            "odds": 2.9,
+            "p_win": 0.3088765254388525,
+            "p_top3": 0.61295,
+            "p_top5": 0.83465,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "normalien",
+            "number": 8,
+            "name": "NORMALIEN",
+            "odds": 3.8,
+            "p_win": 0.23041125983811794,
+            "p_top3": 0.5342,
+            "p_top5": 0.7843,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "NECTAR DE MIRANDE",
+      "horse_id": "nectar-de-mirande"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "NOEL DES OBEAUX",
+      "horse_id": "noel-des-obeaux"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "NORMALIEN",
+      "horse_id": "normalien"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "NINJA BLEU",
+      "horse_id": "ninja-bleu"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "NAVIRE AMIRAL",
+      "horse_id": "navire-amiral"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "NIGHT RANGER",
+      "horse_id": "night-ranger"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "NIKO",
+      "horse_id": "niko"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "NEW WILL",
+      "horse_id": "new-will"
+    },
+    {
+      "rang": 9,
+      "numero": 4,
+      "cheval": "NEWMAN DU GOUET",
+      "horse_id": "newman-du-gouet"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "NECTAR DE MIRANDE",
+      "score": 3.3205
+    },
+    {
+      "numero": 3,
+      "cheval": "NOEL DES OBEAUX",
+      "score": 2.8363
+    },
+    {
+      "numero": 8,
+      "cheval": "NORMALIEN",
+      "score": 2.6977
+    },
+    {
+      "numero": 6,
+      "cheval": "NINJA BLEU",
+      "score": 2.2881
+    },
+    {
+      "numero": 2,
+      "cheval": "NAVIRE AMIRAL",
+      "score": 1.2216
+    },
+    {
+      "numero": 1,
+      "cheval": "NIGHT RANGER",
+      "score": 0.4186
+    },
+    {
+      "numero": 7,
+      "cheval": "NIKO",
+      "score": 0.4186
+    },
+    {
+      "numero": 4,
+      "cheval": "NEWMAN DU GOUET",
+      "score": 0.0
+    },
+    {
+      "numero": 9,
+      "cheval": "NEW WILL",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.2381,
+      "entropie_norm": 0.8449,
+      "p_favori": 0.3089,
+      "ratio_1_2": 1.3405
+    },
+    "p_gagnant_dans_selection": 0.8685,
+    "nb_attendu_dans_top5": 3.495,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9976,
+      "3": 0.9204,
+      "4": 0.5101,
+      "5": 0.067
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-19T09:00:32+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "92 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "NECTAR DE MIRANDE",
+        "cote": 2.9,
+        "p_gagne": 0.3089,
+        "p_top3": 0.6129,
+        "p_top5": 0.8347,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "NORMALIEN",
+        "cote": 3.8,
+        "p_gagne": 0.2304,
+        "p_top3": 0.5342,
+        "p_top5": 0.7843,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "NEWMAN DU GOUET",
+        "cote": 6.7,
+        "p_gagne": 0.1246,
+        "p_top3": 0.3942,
+        "p_top5": 0.6552,
+        "rang_systeme": 9
+      },
+      {
+        "numero": 6,
+        "cheval": "NINJA BLEU",
+        "cote": 7.2,
+        "p_gagne": 0.1152,
+        "p_top3": 0.3853,
+        "p_top5": 0.6378,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "NOEL DES OBEAUX",
+        "cote": 9.0,
+        "p_gagne": 0.0905,
+        "p_top3": 0.33,
+        "p_top5": 0.5832,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R3C1",
+  "stored_at": "2026-12-19T09:01:22.875877+00:00"
+}
