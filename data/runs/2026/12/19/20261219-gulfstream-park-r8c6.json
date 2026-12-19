@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-gulfstream-park-r8c6",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R8",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T19:51:00+00:00",
+    "race_number": 6,
+    "name": "ALLOWANCE OPTIONAL CLAIMING (3 YO & UP - FILLIES & MARES - TURF)",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 55784.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T18:53:39.544162+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "neodera",
+        "name": "NEODERA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ifyousaidso",
+        "name": "IFYOUSAIDSO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "epic-lady-luck",
+        "name": "EPIC LADY LUCK",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "noquestionaboutit",
+        "name": "NOQUESTIONABOUTIT",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ms.-jay-dee-em",
+        "name": "MS. JAY DEE EM",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "blossoming-erudite",
+        "name": "BLOSSOMING ERUDITE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "black-cherry",
+        "name": "BLACK CHERRY",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "my-perfect-lady",
+        "name": "MY PERFECT LADY",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "ifyousaidso"
+    ],
+    "warnings": [
+      "NEODERA (neodera) : aucune cote récente disponible",
+      "IFYOUSAIDSO (ifyousaidso) : aucune cote récente disponible",
+      "EPIC LADY LUCK (epic-lady-luck) : aucune cote récente disponible",
+      "NOQUESTIONABOUTIT (noquestionaboutit) : aucune cote récente disponible",
+      "MS. JAY DEE EM (ms.-jay-dee-em) : aucune cote récente disponible",
+      "BLOSSOMING ERUDITE (blossoming-erudite) : aucune cote récente disponible",
+      "BLACK CHERRY (black-cherry) : aucune cote récente disponible",
+      "MY PERFECT LADY (my-perfect-lady) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "neodera",
+      "epic-lady-luck",
+      "noquestionaboutit",
+      "ms.-jay-dee-em",
+      "blossoming-erudite",
+      "black-cherry",
+      "my-perfect-lady"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "neodera",
+        "name": "NEODERA",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.784068778936284,
+          "forme": 8.328358208955223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.1436,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-perfect-lady",
+        "name": "MY PERFECT LADY",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.481768380894993,
+          "forme": 8.656716417910447,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.1187,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "blossoming-erudite",
+        "name": "BLOSSOMING ERUDITE",
+        "number": 6,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.610169491525423,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5085,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noquestionaboutit",
+        "name": "NOQUESTIONABOUTIT",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.561845265159436,
+          "forme": 6.992537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.8713,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ms.-jay-dee-em",
+        "name": "MS. JAY DEE EM",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.598169348061074,
+          "forme": 5.1525423728813555,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0821,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "black-cherry",
+        "name": "BLACK CHERRY",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.53104018840865,
+          "forme": 4.483050847457627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.7499,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "epic-lady-luck",
+        "name": "EPIC LADY LUCK",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.825583089699528,
+          "forme": 3.6779661016949157,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4406,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "neodera",
+      "my-perfect-lady",
+      "blossoming-erudite",
+      "noquestionaboutit",
+      "ms.-jay-dee-em",
+      "black-cherry",
+      "epic-lady-luck"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "neodera": {
+          "horse_id": "neodera",
+          "name": "NEODERA",
+          "p_win": 0.24406,
+          "p_top3": 0.66332,
+          "p_top5": 0.92492,
+          "expected_position": 2.8978,
+          "position_distribution": {
+            "1": 0.24406,
+            "2": 0.22406,
+            "3": 0.1952,
+            "4": 0.15454,
+            "5": 0.10706,
+            "6": 0.059,
+            "7": 0.01608
+          }
+        },
+        "epic-lady-luck": {
+          "horse_id": "epic-lady-luck",
+          "name": "EPIC LADY LUCK",
+          "p_win": 0.03758,
+          "p_top3": 0.1403,
+          "p_top5": 0.32856,
+          "expected_position": 5.6757,
+          "position_distribution": {
+            "1": 0.03758,
+            "2": 0.0467,
+            "3": 0.05602,
+            "4": 0.07806,
+            "5": 0.1102,
+            "6": 0.18668,
+            "7": 0.48476
+          }
+        },
+        "noquestionaboutit": {
+          "horse_id": "noquestionaboutit",
+          "name": "NOQUESTIONABOUTIT",
+          "p_win": 0.13164,
+          "p_top3": 0.42902,
+          "p_top5": 0.77386,
+          "expected_position": 3.8712,
+          "position_distribution": {
+            "1": 0.13164,
+            "2": 0.14158,
+            "3": 0.1558,
+            "4": 0.16842,
+            "5": 0.17642,
+            "6": 0.14974,
+            "7": 0.0764
+          }
+        },
+        "ms.-jay-dee-em": {
+          "horse_id": "ms.-jay-dee-em",
+          "name": "MS. JAY DEE EM",
+          "p_win": 0.08764,
+          "p_top3": 0.30338,
+          "p_top5": 0.62936,
+          "expected_position": 4.5032,
+          "position_distribution": {
+            "1": 0.08764,
+            "2": 0.09976,
+            "3": 0.11598,
+            "4": 0.14412,
+            "5": 0.18186,
+            "6": 0.21214,
+            "7": 0.1585
+          }
+        },
+        "blossoming-erudite": {
+          "horse_id": "blossoming-erudite",
+          "name": "BLOSSOMING ERUDITE",
+          "p_win": 0.17822,
+          "p_top3": 0.54254,
+          "p_top5": 0.86384,
+          "expected_position": 3.3751,
+          "position_distribution": {
+            "1": 0.17822,
+            "2": 0.18348,
+            "3": 0.18084,
+            "4": 0.1737,
+            "5": 0.1476,
+            "6": 0.09848,
+            "7": 0.03768
+          }
+        },
+        "black-cherry": {
+          "horse_id": "black-cherry",
+          "name": "BLACK CHERRY",
+          "p_win": 0.07468,
+          "p_top3": 0.2625,
+          "p_top5": 0.55744,
+          "expected_position": 4.7648,
+          "position_distribution": {
+            "1": 0.07468,
+            "2": 0.08554,
+            "3": 0.10228,
+            "4": 0.12604,
+            "5": 0.1689,
+            "6": 0.2344,
+            "7": 0.20816
+          }
+        },
+        "my-perfect-lady": {
+          "horse_id": "my-perfect-lady",
+          "name": "MY PERFECT LADY",
+          "p_win": 0.24618,
+          "p_top3": 0.65894,
+          "p_top5": 0.92202,
+          "expected_position": 2.9122,
+          "position_distribution": {
+            "1": 0.24618,
+            "2": 0.21888,
+            "3": 0.19388,
+            "4": 0.15512,
+            "5": 0.10796,
+            "6": 0.05956,
+            "7": 0.01842
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "neodera",
+          "my-perfect-lady",
+          "blossoming-erudite"
+        ],
+        "23": [
+          "neodera",
+          "my-perfect-lady",
+          "blossoming-erudite"
+        ],
+        "37": [
+          "neodera",
+          "my-perfect-lady",
+          "blossoming-erudite"
+        ],
+        "51": [
+          "neodera",
+          "my-perfect-lady",
+          "blossoming-erudite"
+        ],
+        "73": [
+          "neodera",
+          "my-perfect-lady",
+          "blossoming-erudite"
+        ]
+      },
+      "reference_top": [
+        "blossoming-erudite",
+        "my-perfect-lady",
+        "neodera"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "neodera": 10.0,
+        "my-perfect-lady": 5.0,
+        "blossoming-erudite": 0.0
+      },
+      "order": [
+        "neodera",
+        "my-perfect-lady",
+        "blossoming-erudite"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "neodera": 6.0,
+        "my-perfect-lady": 5.0,
+        "blossoming-erudite": 4.0,
+        "noquestionaboutit": 3.0,
+        "ms.-jay-dee-em": 2.0,
+        "black-cherry": 1.0,
+        "epic-lady-luck": 0.0
+      },
+      "order": [
+        "neodera",
+        "my-perfect-lady",
+        "blossoming-erudite",
+        "noquestionaboutit",
+        "ms.-jay-dee-em",
+        "black-cherry",
+        "epic-lady-luck"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "neodera",
+        "my-perfect-lady",
+        "blossoming-erudite",
+        "noquestionaboutit",
+        "ms.-jay-dee-em",
+        "black-cherry",
+        "epic-lady-luck"
+      ],
+      "copeland": {
+        "neodera": 6.0,
+        "my-perfect-lady": 4.0,
+        "blossoming-erudite": 2.0,
+        "noquestionaboutit": 0.0,
+        "ms.-jay-dee-em": -2.0,
+        "black-cherry": -4.0,
+        "epic-lady-luck": -6.0
+      },
+      "normalized": {
+        "neodera": 1.0,
+        "my-perfect-lady": 0.8333,
+        "blossoming-erudite": 0.6667,
+        "noquestionaboutit": 0.5,
+        "ms.-jay-dee-em": 0.3333,
+        "black-cherry": 0.1667,
+        "epic-lady-luck": 0.0
+      },
+      "mean_rank": {
+        "neodera": 0.0,
+        "my-perfect-lady": 1.0,
+        "blossoming-erudite": 2.0,
+        "noquestionaboutit": 3.0,
+        "ms.-jay-dee-em": 4.0,
+        "black-cherry": 5.0,
+        "epic-lady-luck": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "neodera",
+        "name": "NEODERA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "epic-lady-luck",
+        "name": "EPIC LADY LUCK",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noquestionaboutit",
+        "name": "NOQUESTIONABOUTIT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ms.-jay-dee-em",
+        "name": "MS. JAY DEE EM",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "blossoming-erudite",
+        "name": "BLOSSOMING ERUDITE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "black-cherry",
+        "name": "BLACK CHERRY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-perfect-lady",
+        "name": "MY PERFECT LADY",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "my-perfect-lady"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ms.-jay-dee-em",
+          "noquestionaboutit",
+          "neodera",
+          "epic-lady-luck",
+          "blossoming-erudite",
+          "black-cherry",
+          "my-perfect-lady"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-19T18:53:31.619759+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "neodera",
+      "my-perfect-lady",
+      "blossoming-erudite",
+      "noquestionaboutit",
+      "ms.-jay-dee-em"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.037,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.1241,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · NEODERA : odds",
+      "n°1 · NEODERA : aptitude",
+      "n°3 · EPIC LADY LUCK : odds",
+      "n°3 · EPIC LADY LUCK : aptitude",
+      "n°4 · NOQUESTIONABOUTIT : odds",
+      "n°4 · NOQUESTIONABOUTIT : aptitude",
+      "n°5 · MS. JAY DEE EM : odds",
+      "n°5 · MS. JAY DEE EM : aptitude",
+      "n°6 · BLOSSOMING ERUDITE : odds",
+      "n°6 · BLOSSOMING ERUDITE : aptitude",
+      "n°7 · BLACK CHERRY : odds",
+      "n°7 · BLACK CHERRY : aptitude",
+      "n°8 · MY PERFECT LADY : odds",
+      "n°8 · MY PERFECT LADY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.02 (saturé à 2.0) → 0.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T19:51:00+00:00",
+    "betting_close": "2026-12-19T19:41:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T18:53:39.579503+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 47.34,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T19:51:00+00:00",
+      "start_paris": "2026-12-19T20:51:00+01:00",
+      "close_lonab": "2026-12-19T19:41:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "NEODERA",
+      "horse_id": "neodera"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "MY PERFECT LADY",
+      "horse_id": "my-perfect-lady"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "BLOSSOMING ERUDITE",
+      "horse_id": "blossoming-erudite"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "NOQUESTIONABOUTIT",
+      "horse_id": "noquestionaboutit"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "MS. JAY DEE EM",
+      "horse_id": "ms.-jay-dee-em"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "BLACK CHERRY",
+      "horse_id": "black-cherry"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "EPIC LADY LUCK",
+      "horse_id": "epic-lady-luck"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "NEODERA",
+      "score": 9.1436
+    },
+    {
+      "numero": 8,
+      "cheval": "MY PERFECT LADY",
+      "score": 9.1187
+    },
+    {
+      "numero": 6,
+      "cheval": "BLOSSOMING ERUDITE",
+      "score": 8.5085
+    },
+    {
+      "numero": 4,
+      "cheval": "NOQUESTIONABOUTIT",
+      "score": 7.8713
+    },
+    {
+      "numero": 5,
+      "cheval": "MS. JAY DEE EM",
+      "score": 7.0821
+    },
+    {
+      "numero": 7,
+      "cheval": "BLACK CHERRY",
+      "score": 6.7499
+    },
+    {
+      "numero": 3,
+      "cheval": "EPIC LADY LUCK",
+      "score": 5.4406
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R8C6",
+  "stored_at": "2026-12-19T18:53:39.581445+00:00"
+}
