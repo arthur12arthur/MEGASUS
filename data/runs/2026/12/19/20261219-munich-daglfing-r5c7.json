@@ -1,0 +1,1435 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-munich-daglfing-r5c7",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "MUNICH-DAGLFING",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T19:22:00+00:00",
+    "race_number": 7,
+    "name": "AUF WIEDERSEHEN AM 25.12.2026           ALLEMAGNE",
+    "distance_m": 2625,
+    "terrain": null,
+    "prize": 4000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T18:12:51.587110+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ocean-eyes",
+        "name": "OCEAN EYES",
+        "number": 1,
+        "odds_pdf": 27.0,
+        "odds_latest": 37.0,
+        "delta": 0.37037037037037035,
+        "implied_shift": 0.010010010010010006,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "miramax-br",
+        "name": "MIRAMAX BR",
+        "number": 2,
+        "odds_pdf": 9.0,
+        "odds_latest": 23.0,
+        "delta": 1.5555555555555556,
+        "implied_shift": 0.06763285024154589,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "uccellone",
+        "name": "UCCELLONE",
+        "number": 3,
+        "odds_pdf": 2.2,
+        "odds_latest": 2.2,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hyper-fast",
+        "name": "HYPER FAST",
+        "number": 4,
+        "odds_pdf": 41.0,
+        "odds_latest": 19.0,
+        "delta": -0.5365853658536586,
+        "implied_shift": -0.028241335044929393,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "king-des-ves",
+        "name": "KING DES VES",
+        "number": 5,
+        "odds_pdf": 5.0,
+        "odds_latest": 6.3,
+        "delta": 0.25999999999999995,
+        "implied_shift": 0.04126984126984129,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "billy-kimber",
+        "name": "BILLY KIMBER",
+        "number": 6,
+        "odds_pdf": 6.4,
+        "odds_latest": 3.4,
+        "delta": -0.46875000000000006,
+        "implied_shift": -0.13786764705882354,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "alvena-matteus",
+        "name": "ALVENA MATTEUS",
+        "number": 7,
+        "odds_pdf": 16.0,
+        "odds_latest": 13.0,
+        "delta": -0.1875,
+        "implied_shift": -0.014423076923076927,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "teatox",
+        "name": "TEATOX",
+        "number": 8,
+        "odds_pdf": 7.5,
+        "odds_latest": 11.0,
+        "delta": 0.4666666666666667,
+        "implied_shift": 0.04242424242424242,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "ocean-eyes",
+      "miramax-br",
+      "uccellone",
+      "hyper-fast",
+      "king-des-ves",
+      "billy-kimber",
+      "alvena-matteus",
+      "teatox"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "king-des-ves",
+        "name": "KING DES VES",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.203573073750901,
+          "forme": 8.723880597014926,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.9904,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "billy-kimber",
+        "name": "BILLY KIMBER",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.690305270663481,
+          "forme": 8.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.6024,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "alvena-matteus",
+        "name": "ALVENA MATTEUS",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.738901188188855,
+          "forme": 6.970149253731344,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.9528,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miramax-br",
+        "name": "MIRAMAX BR",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.151787178797605,
+          "forme": 4.44776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.0611,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ocean-eyes",
+        "name": "OCEAN EYES",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.70613290231076,
+          "forme": 4.2164179104477615,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.7107,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "teatox",
+        "name": "TEATOX",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.139061396407557,
+          "forme": 3.7388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.6278,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hyper-fast",
+        "name": "HYPER FAST",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.694915254237288,
+          "forme": 3.4776119402985075,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.265,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "uccellone",
+        "name": "UCCELLONE",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.8052781946399765,
+          "forme": 2.6865671641791042,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.8636,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "king-des-ves",
+      "billy-kimber",
+      "alvena-matteus",
+      "miramax-br",
+      "ocean-eyes",
+      "teatox",
+      "hyper-fast",
+      "uccellone"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ocean-eyes": {
+          "horse_id": "ocean-eyes",
+          "name": "OCEAN EYES",
+          "p_win": 0.0911,
+          "p_top3": 0.31186,
+          "p_top5": 0.62796,
+          "expected_position": 4.5688,
+          "position_distribution": {
+            "1": 0.0911,
+            "2": 0.1022,
+            "3": 0.11856,
+            "4": 0.14538,
+            "5": 0.17072,
+            "6": 0.17824,
+            "7": 0.1373,
+            "8": 0.0565
+          }
+        },
+        "miramax-br": {
+          "horse_id": "miramax-br",
+          "name": "MIRAMAX BR",
+          "p_win": 0.1049,
+          "p_top3": 0.36186,
+          "p_top5": 0.69442,
+          "expected_position": 4.2816,
+          "position_distribution": {
+            "1": 0.1049,
+            "2": 0.1202,
+            "3": 0.13676,
+            "4": 0.15962,
+            "5": 0.17294,
+            "6": 0.15658,
+            "7": 0.10868,
+            "8": 0.04032
+          }
+        },
+        "uccellone": {
+          "horse_id": "uccellone",
+          "name": "UCCELLONE",
+          "p_win": 0.02144,
+          "p_top3": 0.0817,
+          "p_top5": 0.1919,
+          "expected_position": 6.7513,
+          "position_distribution": {
+            "1": 0.02144,
+            "2": 0.0264,
+            "3": 0.03386,
+            "4": 0.0446,
+            "5": 0.0656,
+            "6": 0.10368,
+            "7": 0.18832,
+            "8": 0.5161
+          }
+        },
+        "hyper-fast": {
+          "horse_id": "hyper-fast",
+          "name": "HYPER FAST",
+          "p_win": 0.04406,
+          "p_top3": 0.1622,
+          "p_top5": 0.36738,
+          "expected_position": 5.7485,
+          "position_distribution": {
+            "1": 0.04406,
+            "2": 0.05222,
+            "3": 0.06592,
+            "4": 0.08832,
+            "5": 0.11686,
+            "6": 0.17282,
+            "7": 0.25068,
+            "8": 0.20912
+          }
+        },
+        "king-des-ves": {
+          "horse_id": "king-des-ves",
+          "name": "KING DES VES",
+          "p_win": 0.28352,
+          "p_top3": 0.71724,
+          "p_top5": 0.94134,
+          "expected_position": 2.7013,
+          "position_distribution": {
+            "1": 0.28352,
+            "2": 0.2388,
+            "3": 0.19492,
+            "4": 0.13626,
+            "5": 0.08784,
+            "6": 0.04216,
+            "7": 0.01376,
+            "8": 0.00274
+          }
+        },
+        "billy-kimber": {
+          "horse_id": "billy-kimber",
+          "name": "BILLY KIMBER",
+          "p_win": 0.23354,
+          "p_top3": 0.64626,
+          "p_top5": 0.9099,
+          "expected_position": 2.9876,
+          "position_distribution": {
+            "1": 0.23354,
+            "2": 0.22074,
+            "3": 0.19198,
+            "4": 0.15488,
+            "5": 0.10876,
+            "6": 0.06166,
+            "7": 0.02418,
+            "8": 0.00426
+          }
+        },
+        "alvena-matteus": {
+          "horse_id": "alvena-matteus",
+          "name": "ALVENA MATTEUS",
+          "p_win": 0.16798,
+          "p_top3": 0.52506,
+          "p_top5": 0.84082,
+          "expected_position": 3.4994,
+          "position_distribution": {
+            "1": 0.16798,
+            "2": 0.17482,
+            "3": 0.18226,
+            "4": 0.17218,
+            "5": 0.14358,
+            "6": 0.09786,
+            "7": 0.04934,
+            "8": 0.01198
+          }
+        },
+        "teatox": {
+          "horse_id": "teatox",
+          "name": "TEATOX",
+          "p_win": 0.05346,
+          "p_top3": 0.19382,
+          "p_top5": 0.42628,
+          "expected_position": 5.4615,
+          "position_distribution": {
+            "1": 0.05346,
+            "2": 0.06462,
+            "3": 0.07574,
+            "4": 0.09876,
+            "5": 0.1337,
+            "6": 0.187,
+            "7": 0.22774,
+            "8": 0.15898
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "king-des-ves",
+          "billy-kimber",
+          "alvena-matteus"
+        ],
+        "23": [
+          "king-des-ves",
+          "billy-kimber",
+          "alvena-matteus"
+        ],
+        "37": [
+          "king-des-ves",
+          "billy-kimber",
+          "alvena-matteus"
+        ],
+        "51": [
+          "king-des-ves",
+          "billy-kimber",
+          "alvena-matteus"
+        ],
+        "73": [
+          "king-des-ves",
+          "billy-kimber",
+          "alvena-matteus"
+        ]
+      },
+      "reference_top": [
+        "alvena-matteus",
+        "billy-kimber",
+        "king-des-ves"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "king-des-ves": 10.0,
+        "billy-kimber": 5.0,
+        "alvena-matteus": 0.0
+      },
+      "order": [
+        "king-des-ves",
+        "billy-kimber",
+        "alvena-matteus"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "king-des-ves": 7.0,
+        "billy-kimber": 6.0,
+        "alvena-matteus": 5.0,
+        "miramax-br": 4.0,
+        "ocean-eyes": 3.0,
+        "teatox": 2.0,
+        "hyper-fast": 1.0,
+        "uccellone": 0.0
+      },
+      "order": [
+        "king-des-ves",
+        "billy-kimber",
+        "alvena-matteus",
+        "miramax-br",
+        "ocean-eyes",
+        "teatox",
+        "hyper-fast",
+        "uccellone"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "king-des-ves",
+        "billy-kimber",
+        "alvena-matteus",
+        "miramax-br",
+        "ocean-eyes",
+        "teatox",
+        "hyper-fast",
+        "uccellone"
+      ],
+      "copeland": {
+        "king-des-ves": 7.0,
+        "billy-kimber": 5.0,
+        "alvena-matteus": 3.0,
+        "miramax-br": 1.0,
+        "ocean-eyes": -1.0,
+        "teatox": -3.0,
+        "hyper-fast": -5.0,
+        "uccellone": -7.0
+      },
+      "normalized": {
+        "king-des-ves": 1.0,
+        "billy-kimber": 0.8571,
+        "alvena-matteus": 0.7143,
+        "miramax-br": 0.5714,
+        "ocean-eyes": 0.4286,
+        "teatox": 0.2857,
+        "hyper-fast": 0.1429,
+        "uccellone": 0.0
+      },
+      "mean_rank": {
+        "king-des-ves": 0.0,
+        "billy-kimber": 1.0,
+        "alvena-matteus": 2.0,
+        "miramax-br": 3.0,
+        "ocean-eyes": 4.0,
+        "teatox": 5.0,
+        "hyper-fast": 6.0,
+        "uccellone": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ocean-eyes",
+        "name": "OCEAN EYES",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miramax-br",
+        "name": "MIRAMAX BR",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "uccellone",
+        "name": "UCCELLONE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hyper-fast",
+        "name": "HYPER FAST",
+        "number": 4,
+        "signals": [
+          "cote fondue de -54% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "king-des-ves",
+        "name": "KING DES VES",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "billy-kimber",
+        "name": "BILLY KIMBER",
+        "number": 6,
+        "signals": [
+          "cote fondue de -47% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "alvena-matteus",
+        "name": "ALVENA MATTEUS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "teatox",
+        "name": "TEATOX",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "miramax-br",
+      "hyper-fast",
+      "billy-kimber"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "king-des-ves",
+          "billy-kimber",
+          "uccellone",
+          "teatox",
+          "ocean-eyes",
+          "miramax-br",
+          "hyper-fast",
+          "alvena-matteus"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T18:10:27.464417+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ocean-eyes": 0.022553,
+      "miramax-br": 0.036281,
+      "uccellone": 0.379306,
+      "hyper-fast": 0.04392,
+      "king-des-ves": 0.132456,
+      "billy-kimber": 0.245433,
+      "alvena-matteus": 0.06419,
+      "teatox": 0.075861
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "king-des-ves",
+      "billy-kimber",
+      "alvena-matteus",
+      "miramax-br",
+      "ocean-eyes"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.749,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9398,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · OCEAN EYES : aptitude",
+      "n°1 · OCEAN EYES : shoeing",
+      "n°2 · MIRAMAX BR : aptitude",
+      "n°2 · MIRAMAX BR : shoeing",
+      "n°3 · UCCELLONE : aptitude",
+      "n°3 · UCCELLONE : shoeing",
+      "n°4 · HYPER FAST : aptitude",
+      "n°4 · HYPER FAST : shoeing",
+      "n°5 · KING DES VES : aptitude",
+      "n°5 · KING DES VES : shoeing",
+      "n°6 · BILLY KIMBER : aptitude",
+      "n°6 · BILLY KIMBER : shoeing",
+      "n°7 · ALVENA MATTEUS : aptitude",
+      "n°7 · ALVENA MATTEUS : shoeing",
+      "n°8 · TEATOX : aptitude",
+      "n°8 · TEATOX : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.39 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (16 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T19:22:00+00:00",
+    "betting_close": "2026-12-19T19:12:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T18:12:51.607504+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 59.14,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T19:22:00+00:00",
+      "start_paris": "2026-12-19T20:22:00+01:00",
+      "close_lonab": "2026-12-19T19:12:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "uccellone",
+          "number": 3,
+          "name": "UCCELLONE",
+          "odds": 2.2,
+          "p_win": 0.402328957682608,
+          "p_top3": 0.7236,
+          "p_top5": 0.9173,
+          "system_rank": 8
+        },
+        {
+          "horse_id": "billy-kimber",
+          "number": 6,
+          "name": "BILLY KIMBER",
+          "odds": 3.4,
+          "p_win": 0.2509502398880231,
+          "p_top3": 0.5979,
+          "p_top5": 0.8519,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "uccellone",
+          "number": 3,
+          "name": "UCCELLONE",
+          "odds": 2.2,
+          "p_win": 0.402328957682608,
+          "p_top3": 0.7236,
+          "p_top5": 0.9173,
+          "system_rank": 8
+        },
+        {
+          "horse_id": "billy-kimber",
+          "number": 6,
+          "name": "BILLY KIMBER",
+          "odds": 3.4,
+          "p_win": 0.2509502398880231,
+          "p_top3": 0.5979,
+          "p_top5": 0.8519,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "uccellone",
+        "number": 3,
+        "name": "UCCELLONE",
+        "odds": 2.2,
+        "p_win": 0.402328957682608,
+        "p_top3": 0.7236,
+        "p_top5": 0.9173,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "billy-kimber",
+        "number": 6,
+        "name": "BILLY KIMBER",
+        "odds": 3.4,
+        "p_win": 0.2509502398880231,
+        "p_top3": 0.5979,
+        "p_top5": 0.8519,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "king-des-ves",
+        "number": 5,
+        "name": "KING DES VES",
+        "odds": 6.3,
+        "p_win": 0.12857165881298419,
+        "p_top3": 0.43945,
+        "p_top5": 0.7296,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "teatox",
+        "number": 8,
+        "name": "TEATOX",
+        "odds": 11.0,
+        "p_win": 0.07025675978152972,
+        "p_top3": 0.32815,
+        "p_top5": 0.614,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "alvena-matteus",
+        "number": 7,
+        "name": "ALVENA MATTEUS",
+        "odds": 13.0,
+        "p_win": 0.05861670851783963,
+        "p_top3": 0.2969,
+        "p_top5": 0.57565,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "uccellone",
+            "number": 3,
+            "name": "UCCELLONE",
+            "odds": 2.2,
+            "p_win": 0.402328957682608,
+            "p_top3": 0.7236,
+            "p_top5": 0.9173,
+            "system_rank": 8
+          },
+          {
+            "horse_id": "billy-kimber",
+            "number": 6,
+            "name": "BILLY KIMBER",
+            "odds": 3.4,
+            "p_win": 0.2509502398880231,
+            "p_top3": 0.5979,
+            "p_top5": 0.8519,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "uccellone",
+            "number": 3,
+            "name": "UCCELLONE",
+            "odds": 2.2,
+            "p_win": 0.402328957682608,
+            "p_top3": 0.7236,
+            "p_top5": 0.9173,
+            "system_rank": 8
+          },
+          {
+            "horse_id": "billy-kimber",
+            "number": 6,
+            "name": "BILLY KIMBER",
+            "odds": 3.4,
+            "p_win": 0.2509502398880231,
+            "p_top3": 0.5979,
+            "p_top5": 0.8519,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "KING DES VES",
+      "horse_id": "king-des-ves"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "BILLY KIMBER",
+      "horse_id": "billy-kimber"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "ALVENA MATTEUS",
+      "horse_id": "alvena-matteus"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "MIRAMAX BR",
+      "horse_id": "miramax-br"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "OCEAN EYES",
+      "horse_id": "ocean-eyes"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "TEATOX",
+      "horse_id": "teatox"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "HYPER FAST",
+      "horse_id": "hyper-fast"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "UCCELLONE",
+      "horse_id": "uccellone"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "KING DES VES",
+      "score": 8.9904
+    },
+    {
+      "numero": 6,
+      "cheval": "BILLY KIMBER",
+      "score": 8.6024
+    },
+    {
+      "numero": 7,
+      "cheval": "ALVENA MATTEUS",
+      "score": 7.9528
+    },
+    {
+      "numero": 2,
+      "cheval": "MIRAMAX BR",
+      "score": 7.0611
+    },
+    {
+      "numero": 1,
+      "cheval": "OCEAN EYES",
+      "score": 6.7107
+    },
+    {
+      "numero": 8,
+      "cheval": "TEATOX",
+      "score": 5.6278
+    },
+    {
+      "numero": 4,
+      "cheval": "HYPER FAST",
+      "score": 5.265
+    },
+    {
+      "numero": 3,
+      "cheval": "UCCELLONE",
+      "score": 3.8636
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.9587,
+      "entropie_norm": 0.7887,
+      "p_favori": 0.4023,
+      "ratio_1_2": 1.6032
+    },
+    "p_gagnant_dans_selection": 0.9104,
+    "nb_attendu_dans_top5": 3.688,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9668,
+      "4": 0.6233,
+      "5": 0.0984
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-19T18:00:13+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "UCCELLONE",
+        "cote": 2.2,
+        "p_gagne": 0.4023,
+        "p_top3": 0.7236,
+        "p_top5": 0.9173,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 6,
+        "cheval": "BILLY KIMBER",
+        "cote": 3.4,
+        "p_gagne": 0.251,
+        "p_top3": 0.5979,
+        "p_top5": 0.8519,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "KING DES VES",
+        "cote": 6.3,
+        "p_gagne": 0.1286,
+        "p_top3": 0.4395,
+        "p_top5": 0.7296,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "TEATOX",
+        "cote": 11.0,
+        "p_gagne": 0.0703,
+        "p_top3": 0.3281,
+        "p_top5": 0.614,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 7,
+        "cheval": "ALVENA MATTEUS",
+        "cote": 13.0,
+        "p_gagne": 0.0586,
+        "p_top3": 0.2969,
+        "p_top5": 0.5756,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R5C7",
+  "stored_at": "2026-12-19T18:12:51.614127+00:00"
+}
