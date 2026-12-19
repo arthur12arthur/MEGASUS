@@ -1,0 +1,790 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-ascot-r7c3",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "ASCOT",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T13:45:00+00:00",
+    "race_number": 3,
+    "name": "HOWDEN NOEL NOVICES' CHASE (CLASS 1) (GRADE 2) (GBB RACE)",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 90359.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T13:51:59.390567+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "fiercely-proud",
+        "name": "FIERCELY PROUD",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fountains-blenhein",
+        "name": "FOUNTAINS BLENHEIN",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "royal-infantry",
+        "name": "ROYAL INFANTRY",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sober-glory",
+        "name": "SOBER GLORY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "callisto-du-nord",
+        "name": "CALLISTO DU NORD",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "folie-golith",
+        "name": "FOLIE GOLITH",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "fountains-blenhein",
+      "sober-glory"
+    ],
+    "warnings": [
+      "FIERCELY PROUD (fiercely-proud) : aucune cote récente disponible",
+      "FOUNTAINS BLENHEIN (fountains-blenhein) : aucune cote récente disponible",
+      "ROYAL INFANTRY (royal-infantry) : aucune cote récente disponible",
+      "SOBER GLORY (sober-glory) : aucune cote récente disponible",
+      "CALLISTO DU NORD (callisto-du-nord) : aucune cote récente disponible",
+      "FOLIE GOLITH (folie-golith) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "fiercely-proud",
+      "royal-infantry",
+      "callisto-du-nord",
+      "folie-golith"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "callisto-du-nord",
+        "name": "CALLISTO DU NORD",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.987688164058495,
+          "forme": 9.104477611940299,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.618,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "royal-infantry",
+        "name": "ROYAL INFANTRY",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.925607727008757,
+          "forme": 7.313432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.8321,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fiercely-proud",
+        "name": "FIERCELY PROUD",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 3.8983050847457625,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4458,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "folie-golith",
+        "name": "FOLIE GOLITH",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.321432939808419,
+          "forme": 7.2835820895522385,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.3056,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "callisto-du-nord",
+      "royal-infantry",
+      "fiercely-proud",
+      "folie-golith"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "fiercely-proud": {
+          "horse_id": "fiercely-proud",
+          "name": "FIERCELY PROUD",
+          "p_win": 0.14518,
+          "p_top3": 0.62166,
+          "p_top5": 1.0,
+          "expected_position": 2.8942,
+          "position_distribution": {
+            "1": 0.14518,
+            "2": 0.19378,
+            "3": 0.2827,
+            "4": 0.37834
+          }
+        },
+        "royal-infantry": {
+          "horse_id": "royal-infantry",
+          "name": "ROYAL INFANTRY",
+          "p_win": 0.29144,
+          "p_top3": 0.8568,
+          "p_top5": 1.0,
+          "expected_position": 2.2509,
+          "position_distribution": {
+            "1": 0.29144,
+            "2": 0.3094,
+            "3": 0.25596,
+            "4": 0.1432
+          }
+        },
+        "callisto-du-nord": {
+          "horse_id": "callisto-du-nord",
+          "name": "CALLISTO DU NORD",
+          "p_win": 0.42644,
+          "p_top3": 0.93128,
+          "p_top5": 1.0,
+          "expected_position": 1.8991,
+          "position_distribution": {
+            "1": 0.42644,
+            "2": 0.3167,
+            "3": 0.18814,
+            "4": 0.06872
+          }
+        },
+        "folie-golith": {
+          "horse_id": "folie-golith",
+          "name": "FOLIE GOLITH",
+          "p_win": 0.13694,
+          "p_top3": 0.59026,
+          "p_top5": 1.0,
+          "expected_position": 2.9557,
+          "position_distribution": {
+            "1": 0.13694,
+            "2": 0.18012,
+            "3": 0.2732,
+            "4": 0.40974
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "callisto-du-nord",
+          "royal-infantry",
+          "fiercely-proud"
+        ],
+        "23": [
+          "callisto-du-nord",
+          "royal-infantry",
+          "fiercely-proud"
+        ],
+        "37": [
+          "callisto-du-nord",
+          "royal-infantry",
+          "fiercely-proud"
+        ],
+        "51": [
+          "callisto-du-nord",
+          "royal-infantry",
+          "fiercely-proud"
+        ],
+        "73": [
+          "callisto-du-nord",
+          "royal-infantry",
+          "fiercely-proud"
+        ]
+      },
+      "reference_top": [
+        "callisto-du-nord",
+        "fiercely-proud",
+        "royal-infantry"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "callisto-du-nord": 10.0,
+        "royal-infantry": 5.0,
+        "fiercely-proud": 0.0
+      },
+      "order": [
+        "callisto-du-nord",
+        "royal-infantry",
+        "fiercely-proud"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "callisto-du-nord": 3.0,
+        "royal-infantry": 2.0,
+        "fiercely-proud": 1.0,
+        "folie-golith": 0.0
+      },
+      "order": [
+        "callisto-du-nord",
+        "royal-infantry",
+        "fiercely-proud",
+        "folie-golith"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "callisto-du-nord",
+        "royal-infantry",
+        "fiercely-proud",
+        "folie-golith"
+      ],
+      "copeland": {
+        "callisto-du-nord": 3.0,
+        "royal-infantry": 1.0,
+        "fiercely-proud": -1.0,
+        "folie-golith": -3.0
+      },
+      "normalized": {
+        "callisto-du-nord": 1.0,
+        "royal-infantry": 0.6667,
+        "fiercely-proud": 0.3333,
+        "folie-golith": 0.0
+      },
+      "mean_rank": {
+        "callisto-du-nord": 0.0,
+        "royal-infantry": 1.0,
+        "fiercely-proud": 2.0,
+        "folie-golith": 3.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "fiercely-proud",
+        "name": "FIERCELY PROUD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "royal-infantry",
+        "name": "ROYAL INFANTRY",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "callisto-du-nord",
+        "name": "CALLISTO DU NORD",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "folie-golith",
+        "name": "FOLIE GOLITH",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "royal-infantry",
+          "fiercely-proud",
+          "callisto-du-nord",
+          "folie-golith"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:49:34.383917+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "callisto-du-nord",
+      "royal-infantry",
+      "fiercely-proud",
+      "folie-golith"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.9292,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · FIERCELY PROUD : odds",
+      "n°1 · FIERCELY PROUD : aptitude",
+      "n°3 · ROYAL INFANTRY : odds",
+      "n°3 · ROYAL INFANTRY : aptitude",
+      "n°5 · CALLISTO DU NORD : odds",
+      "n°5 · CALLISTO DU NORD : aptitude",
+      "n°6 · FOLIE GOLITH : odds",
+      "n°6 · FOLIE GOLITH : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.79 (saturé à 2.0) → 3.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (8 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-19T13:45:00+00:00",
+    "betting_close": "2026-12-19T13:35:00+00:00",
+    "race_started": true,
+    "now": "2026-12-19T13:51:59.408520+00:00",
+    "minutes_late": 16.99,
+    "minutes_to_close": -16.99,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T13:45:00+00:00",
+      "start_paris": "2026-12-19T14:45:00+01:00",
+      "close_lonab": "2026-12-19T13:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "CALLISTO DU NORD",
+      "horse_id": "callisto-du-nord"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "ROYAL INFANTRY",
+      "horse_id": "royal-infantry"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "FIERCELY PROUD",
+      "horse_id": "fiercely-proud"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "FOLIE GOLITH",
+      "horse_id": "folie-golith"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "CALLISTO DU NORD",
+      "score": 9.618
+    },
+    {
+      "numero": 3,
+      "cheval": "ROYAL INFANTRY",
+      "score": 8.8321
+    },
+    {
+      "numero": 1,
+      "cheval": "FIERCELY PROUD",
+      "score": 7.4458
+    },
+    {
+      "numero": 6,
+      "cheval": "FOLIE GOLITH",
+      "score": 7.3056
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R7C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-19T13:51:59.409763+00:00"
+}
