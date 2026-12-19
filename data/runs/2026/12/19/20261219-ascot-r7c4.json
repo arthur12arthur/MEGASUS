@@ -1,0 +1,1084 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261219-ascot-r7c4",
+  "date": "2026-12-19",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "ASCOT",
+    "date": "2026-12-19",
+    "start_time": "2026-12-19T14:20:00+00:00",
+    "race_number": 4,
+    "name": "HOWDEN LONG WALK HURDLE (CLASS 1) (GRADE 1) (GBB RACE)",
+    "distance_m": 4900,
+    "terrain": null,
+    "prize": 150598.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-19T13:59:44.800160+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "honesty-policy",
+        "name": "HONESTY POLICY",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "impose-toi",
+        "name": "IMPOSE TOI",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ma-shantou",
+        "name": "MA SHANTOU",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "matty-s-getaway",
+        "name": "MATTY'S GETAWAY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "soldier-reeves",
+        "name": "SOLDIER REEVES",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "strong-leader",
+        "name": "STRONG LEADER",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "wade-out",
+        "name": "WADE OUT",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "feet-of-a-dancer",
+        "name": "FEET OF A DANCER",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "soldier-reeves"
+    ],
+    "warnings": [
+      "HONESTY POLICY (honesty-policy) : aucune cote récente disponible",
+      "IMPOSE TOI (impose-toi) : aucune cote récente disponible",
+      "MA SHANTOU (ma-shantou) : aucune cote récente disponible",
+      "MATTY'S GETAWAY (matty-s-getaway) : aucune cote récente disponible",
+      "SOLDIER REEVES (soldier-reeves) : aucune cote récente disponible",
+      "STRONG LEADER (strong-leader) : aucune cote récente disponible",
+      "WADE OUT (wade-out) : aucune cote récente disponible",
+      "FEET OF A DANCER (feet-of-a-dancer) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "honesty-policy",
+      "impose-toi",
+      "ma-shantou",
+      "matty-s-getaway",
+      "strong-leader",
+      "wade-out",
+      "feet-of-a-dancer"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "matty-s-getaway",
+        "name": "MATTY'S GETAWAY",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.436849806544616,
+          "forme": 9.661016949152541,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.5307,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "feet-of-a-dancer",
+        "name": "FEET OF A DANCER",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.600260633432129,
+          "forme": 8.711864406779661,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.2284,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "strong-leader",
+        "name": "STRONG LEADER",
+        "number": 6,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.932203389830508,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2972,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ma-shantou",
+        "name": "MA SHANTOU",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.447574592933956,
+          "forme": 5.864406779661016,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.9476,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "wade-out",
+        "name": "WADE OUT",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.434076507682821,
+          "forme": 4.5593220338983045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.3935,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "impose-toi",
+        "name": "IMPOSE TOI",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.848699527439365,
+          "forme": 3.559322033898305,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.2159,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "honesty-policy",
+        "name": "HONESTY POLICY",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.566271313819195,
+          "forme": 3.745762711864407,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.1298,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "matty-s-getaway",
+      "feet-of-a-dancer",
+      "strong-leader",
+      "ma-shantou",
+      "wade-out",
+      "impose-toi",
+      "honesty-policy"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "honesty-policy": {
+          "horse_id": "honesty-policy",
+          "name": "HONESTY POLICY",
+          "p_win": 0.07782,
+          "p_top3": 0.26936,
+          "p_top5": 0.54672,
+          "expected_position": 4.8066,
+          "position_distribution": {
+            "1": 0.07782,
+            "2": 0.08888,
+            "3": 0.10266,
+            "4": 0.1257,
+            "5": 0.15166,
+            "6": 0.19106,
+            "7": 0.26222
+          }
+        },
+        "impose-toi": {
+          "horse_id": "impose-toi",
+          "name": "IMPOSE TOI",
+          "p_win": 0.0828,
+          "p_top3": 0.28438,
+          "p_top5": 0.56528,
+          "expected_position": 4.7226,
+          "position_distribution": {
+            "1": 0.0828,
+            "2": 0.09322,
+            "3": 0.10836,
+            "4": 0.12688,
+            "5": 0.15402,
+            "6": 0.1924,
+            "7": 0.24232
+          }
+        },
+        "ma-shantou": {
+          "horse_id": "ma-shantou",
+          "name": "MA SHANTOU",
+          "p_win": 0.1187,
+          "p_top3": 0.39028,
+          "p_top5": 0.70798,
+          "expected_position": 4.1199,
+          "position_distribution": {
+            "1": 0.1187,
+            "2": 0.1304,
+            "3": 0.14118,
+            "4": 0.15416,
+            "5": 0.16354,
+            "6": 0.16158,
+            "7": 0.13044
+          }
+        },
+        "matty-s-getaway": {
+          "horse_id": "matty-s-getaway",
+          "name": "MATTY'S GETAWAY",
+          "p_win": 0.26216,
+          "p_top3": 0.68,
+          "p_top5": 0.92366,
+          "expected_position": 2.8388,
+          "position_distribution": {
+            "1": 0.26216,
+            "2": 0.2303,
+            "3": 0.18754,
+            "4": 0.1444,
+            "5": 0.09926,
+            "6": 0.05488,
+            "7": 0.02146
+          }
+        },
+        "strong-leader": {
+          "horse_id": "strong-leader",
+          "name": "STRONG LEADER",
+          "p_win": 0.13962,
+          "p_top3": 0.44778,
+          "p_top5": 0.7652,
+          "expected_position": 3.8398,
+          "position_distribution": {
+            "1": 0.13962,
+            "2": 0.15152,
+            "3": 0.15664,
+            "4": 0.16324,
+            "5": 0.15418,
+            "6": 0.14024,
+            "7": 0.09456
+          }
+        },
+        "wade-out": {
+          "horse_id": "wade-out",
+          "name": "WADE OUT",
+          "p_win": 0.09102,
+          "p_top3": 0.30606,
+          "p_top5": 0.59972,
+          "expected_position": 4.5901,
+          "position_distribution": {
+            "1": 0.09102,
+            "2": 0.09822,
+            "3": 0.11682,
+            "4": 0.13326,
+            "5": 0.1604,
+            "6": 0.18482,
+            "7": 0.21546
+          }
+        },
+        "feet-of-a-dancer": {
+          "horse_id": "feet-of-a-dancer",
+          "name": "FEET OF A DANCER",
+          "p_win": 0.22788,
+          "p_top3": 0.62214,
+          "p_top5": 0.89144,
+          "expected_position": 3.0822,
+          "position_distribution": {
+            "1": 0.22788,
+            "2": 0.20746,
+            "3": 0.1868,
+            "4": 0.15236,
+            "5": 0.11694,
+            "6": 0.07502,
+            "7": 0.03354
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "matty-s-getaway",
+          "feet-of-a-dancer",
+          "strong-leader"
+        ],
+        "23": [
+          "matty-s-getaway",
+          "feet-of-a-dancer",
+          "strong-leader"
+        ],
+        "37": [
+          "matty-s-getaway",
+          "feet-of-a-dancer",
+          "strong-leader"
+        ],
+        "51": [
+          "matty-s-getaway",
+          "feet-of-a-dancer",
+          "strong-leader"
+        ],
+        "73": [
+          "matty-s-getaway",
+          "feet-of-a-dancer",
+          "strong-leader"
+        ]
+      },
+      "reference_top": [
+        "feet-of-a-dancer",
+        "matty-s-getaway",
+        "strong-leader"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "matty-s-getaway": 10.0,
+        "feet-of-a-dancer": 5.0,
+        "strong-leader": 0.0
+      },
+      "order": [
+        "matty-s-getaway",
+        "feet-of-a-dancer",
+        "strong-leader"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "matty-s-getaway": 6.0,
+        "feet-of-a-dancer": 5.0,
+        "strong-leader": 4.0,
+        "ma-shantou": 3.0,
+        "wade-out": 2.0,
+        "impose-toi": 1.0,
+        "honesty-policy": 0.0
+      },
+      "order": [
+        "matty-s-getaway",
+        "feet-of-a-dancer",
+        "strong-leader",
+        "ma-shantou",
+        "wade-out",
+        "impose-toi",
+        "honesty-policy"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "matty-s-getaway",
+        "feet-of-a-dancer",
+        "strong-leader",
+        "ma-shantou",
+        "wade-out",
+        "impose-toi",
+        "honesty-policy"
+      ],
+      "copeland": {
+        "matty-s-getaway": 6.0,
+        "feet-of-a-dancer": 4.0,
+        "strong-leader": 2.0,
+        "ma-shantou": 0.0,
+        "wade-out": -2.0,
+        "impose-toi": -4.0,
+        "honesty-policy": -6.0
+      },
+      "normalized": {
+        "matty-s-getaway": 1.0,
+        "feet-of-a-dancer": 0.8333,
+        "strong-leader": 0.6667,
+        "ma-shantou": 0.5,
+        "wade-out": 0.3333,
+        "impose-toi": 0.1667,
+        "honesty-policy": 0.0
+      },
+      "mean_rank": {
+        "matty-s-getaway": 0.0,
+        "feet-of-a-dancer": 1.0,
+        "strong-leader": 2.0,
+        "ma-shantou": 3.0,
+        "wade-out": 4.0,
+        "impose-toi": 5.0,
+        "honesty-policy": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "honesty-policy",
+        "name": "HONESTY POLICY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "impose-toi",
+        "name": "IMPOSE TOI",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ma-shantou",
+        "name": "MA SHANTOU",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "matty-s-getaway",
+        "name": "MATTY'S GETAWAY",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "strong-leader",
+        "name": "STRONG LEADER",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "wade-out",
+        "name": "WADE OUT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "feet-of-a-dancer",
+        "name": "FEET OF A DANCER",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "matty-s-getaway",
+      "feet-of-a-dancer"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "impose-toi",
+          "feet-of-a-dancer",
+          "honesty-policy",
+          "ma-shantou",
+          "matty-s-getaway",
+          "strong-leader",
+          "wade-out"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-19T13:57:19.656516+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "matty-s-getaway",
+      "feet-of-a-dancer",
+      "strong-leader",
+      "ma-shantou",
+      "wade-out"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.453,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.5116,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · HONESTY POLICY : odds",
+      "n°1 · HONESTY POLICY : aptitude",
+      "n°2 · IMPOSE TOI : odds",
+      "n°2 · IMPOSE TOI : aptitude",
+      "n°3 · MA SHANTOU : odds",
+      "n°3 · MA SHANTOU : aptitude",
+      "n°4 · MATTY'S GETAWAY : odds",
+      "n°4 · MATTY'S GETAWAY : aptitude",
+      "n°6 · STRONG LEADER : odds",
+      "n°6 · STRONG LEADER : aptitude",
+      "n°7 · WADE OUT : odds",
+      "n°7 · WADE OUT : aptitude",
+      "n°8 · FEET OF A DANCER : odds",
+      "n°8 · FEET OF A DANCER : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.30 (saturé à 2.0) → 1.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-19T14:20:00+00:00",
+    "betting_close": "2026-12-19T14:10:00+00:00",
+    "race_started": false,
+    "now": "2026-12-19T13:59:44.829200+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 10.25,
+    "schedule": {
+      "start_ouagadougou": "2026-12-19T14:20:00+00:00",
+      "start_paris": "2026-12-19T15:20:00+01:00",
+      "close_lonab": "2026-12-19T14:10:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "MATTY'S GETAWAY",
+      "horse_id": "matty-s-getaway"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "FEET OF A DANCER",
+      "horse_id": "feet-of-a-dancer"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "STRONG LEADER",
+      "horse_id": "strong-leader"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "MA SHANTOU",
+      "horse_id": "ma-shantou"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "WADE OUT",
+      "horse_id": "wade-out"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "IMPOSE TOI",
+      "horse_id": "impose-toi"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "HONESTY POLICY",
+      "horse_id": "honesty-policy"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "MATTY'S GETAWAY",
+      "score": 9.5307
+    },
+    {
+      "numero": 8,
+      "cheval": "FEET OF A DANCER",
+      "score": 9.2284
+    },
+    {
+      "numero": 6,
+      "cheval": "STRONG LEADER",
+      "score": 8.2972
+    },
+    {
+      "numero": 3,
+      "cheval": "MA SHANTOU",
+      "score": 7.9476
+    },
+    {
+      "numero": 7,
+      "cheval": "WADE OUT",
+      "score": 7.3935
+    },
+    {
+      "numero": 2,
+      "cheval": "IMPOSE TOI",
+      "score": 7.2159
+    },
+    {
+      "numero": 1,
+      "cheval": "HONESTY POLICY",
+      "score": 7.1298
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-19:R7C4",
+  "stored_at": "2026-12-19T13:59:44.831927+00:00"
+}
