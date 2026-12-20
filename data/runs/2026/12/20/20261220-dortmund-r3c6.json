@@ -1,0 +1,975 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261220-dortmund-r3c6",
+  "date": "2026-12-20",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "DORTMUND",
+    "date": "2026-12-20",
+    "start_time": "2026-12-20T12:25:00+00:00",
+    "race_number": 6,
+    "name": "DAS SUPPCHEN FUR'S TRUPPCHEN-RENNEN",
+    "distance_m": 1200,
+    "terrain": null,
+    "prize": 5000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/20122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-20T11:04:12.943575+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "interactiv",
+        "name": "INTERACTIV",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zeolakis",
+        "name": "ZEOLAKIS",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "silver-impact",
+        "name": "SILVER IMPACT",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nofretete",
+        "name": "NOFRETETE",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mister-sketch",
+        "name": "MISTER SKETCH",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "eighth-note",
+        "name": "EIGHTH NOTE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tiffany-twisted",
+        "name": "TIFFANY TWISTED",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "mister-sketch"
+    ],
+    "warnings": [
+      "INTERACTIV (interactiv) : aucune cote récente disponible",
+      "ZEOLAKIS (zeolakis) : aucune cote récente disponible",
+      "SILVER IMPACT (silver-impact) : aucune cote récente disponible",
+      "NOFRETETE (nofretete) : aucune cote récente disponible",
+      "MISTER SKETCH (mister-sketch) : aucune cote récente disponible",
+      "EIGHTH NOTE (eighth-note) : aucune cote récente disponible",
+      "TIFFANY TWISTED (tiffany-twisted) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "interactiv",
+      "zeolakis",
+      "silver-impact",
+      "nofretete",
+      "eighth-note",
+      "tiffany-twisted"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "silver-impact",
+        "name": "SILVER IMPACT",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.864772134468616,
+          "forme": 4.910447761194029,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.5649,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nofretete",
+        "name": "NOFRETETE",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.3539285936796785,
+          "forme": 5.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9749,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "interactiv",
+        "name": "INTERACTIV",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.9014702266326635,
+          "forme": 4.776119402985074,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9663,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tiffany-twisted",
+        "name": "TIFFANY TWISTED",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.432369722987543,
+          "forme": 2.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3705,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zeolakis",
+        "name": "ZEOLAKIS",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.612903225806451,
+          "forme": 3.0149253731343286,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0298,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "eighth-note",
+        "name": "EIGHTH NOTE",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.888888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.3911,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "silver-impact",
+      "nofretete",
+      "interactiv",
+      "tiffany-twisted",
+      "zeolakis",
+      "eighth-note"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "interactiv": {
+          "horse_id": "interactiv",
+          "name": "INTERACTIV",
+          "p_win": 0.20998,
+          "p_top3": 0.62542,
+          "p_top5": 0.97784,
+          "expected_position": 2.9457,
+          "position_distribution": {
+            "1": 0.20998,
+            "2": 0.20898,
+            "3": 0.20646,
+            "4": 0.1967,
+            "5": 0.15572,
+            "6": 0.02216
+          }
+        },
+        "zeolakis": {
+          "horse_id": "zeolakis",
+          "name": "ZEOLAKIS",
+          "p_win": 0.13044,
+          "p_top3": 0.44838,
+          "p_top5": 0.94586,
+          "expected_position": 3.5428,
+          "position_distribution": {
+            "1": 0.13044,
+            "2": 0.14738,
+            "3": 0.17056,
+            "4": 0.2063,
+            "5": 0.29118,
+            "6": 0.05414
+          }
+        },
+        "silver-impact": {
+          "horse_id": "silver-impact",
+          "name": "SILVER IMPACT",
+          "p_win": 0.27968,
+          "p_top3": 0.73564,
+          "p_top5": 0.9885,
+          "expected_position": 2.5715,
+          "position_distribution": {
+            "1": 0.27968,
+            "2": 0.24914,
+            "3": 0.20682,
+            "4": 0.16018,
+            "5": 0.09268,
+            "6": 0.0115
+          }
+        },
+        "nofretete": {
+          "horse_id": "nofretete",
+          "name": "NOFRETETE",
+          "p_win": 0.20962,
+          "p_top3": 0.63194,
+          "p_top5": 0.9793,
+          "expected_position": 2.937,
+          "position_distribution": {
+            "1": 0.20962,
+            "2": 0.2107,
+            "3": 0.21162,
+            "4": 0.18984,
+            "5": 0.15752,
+            "6": 0.0207
+          }
+        },
+        "eighth-note": {
+          "horse_id": "eighth-note",
+          "name": "EIGHTH NOTE",
+          "p_win": 0.01254,
+          "p_top3": 0.04948,
+          "p_top5": 0.14948,
+          "expected_position": 5.6788,
+          "position_distribution": {
+            "1": 0.01254,
+            "2": 0.01548,
+            "3": 0.02146,
+            "4": 0.03216,
+            "5": 0.06784,
+            "6": 0.85052
+          }
+        },
+        "tiffany-twisted": {
+          "horse_id": "tiffany-twisted",
+          "name": "TIFFANY TWISTED",
+          "p_win": 0.15774,
+          "p_top3": 0.50914,
+          "p_top5": 0.95902,
+          "expected_position": 3.3241,
+          "position_distribution": {
+            "1": 0.15774,
+            "2": 0.16832,
+            "3": 0.18308,
+            "4": 0.21482,
+            "5": 0.23506,
+            "6": 0.04098
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "silver-impact",
+          "nofretete",
+          "interactiv"
+        ],
+        "23": [
+          "silver-impact",
+          "interactiv",
+          "nofretete"
+        ],
+        "37": [
+          "silver-impact",
+          "nofretete",
+          "interactiv"
+        ],
+        "51": [
+          "silver-impact",
+          "nofretete",
+          "interactiv"
+        ],
+        "73": [
+          "silver-impact",
+          "nofretete",
+          "interactiv"
+        ]
+      },
+      "reference_top": [
+        "interactiv",
+        "nofretete",
+        "silver-impact"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "silver-impact": 10.0,
+        "nofretete": 4.0,
+        "interactiv": 1.0
+      },
+      "order": [
+        "silver-impact",
+        "nofretete",
+        "interactiv"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "silver-impact": 5.0,
+        "nofretete": 4.0,
+        "interactiv": 3.0,
+        "tiffany-twisted": 2.0,
+        "zeolakis": 1.0,
+        "eighth-note": 0.0
+      },
+      "order": [
+        "silver-impact",
+        "nofretete",
+        "interactiv",
+        "tiffany-twisted",
+        "zeolakis",
+        "eighth-note"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "silver-impact",
+        "nofretete",
+        "interactiv",
+        "tiffany-twisted",
+        "zeolakis",
+        "eighth-note"
+      ],
+      "copeland": {
+        "silver-impact": 5.0,
+        "nofretete": 3.0,
+        "interactiv": 1.0,
+        "tiffany-twisted": -1.0,
+        "zeolakis": -3.0,
+        "eighth-note": -5.0
+      },
+      "normalized": {
+        "silver-impact": 1.0,
+        "nofretete": 0.8,
+        "interactiv": 0.6,
+        "tiffany-twisted": 0.4,
+        "zeolakis": 0.2,
+        "eighth-note": 0.0
+      },
+      "mean_rank": {
+        "silver-impact": 0.0,
+        "nofretete": 1.0,
+        "interactiv": 2.0,
+        "tiffany-twisted": 3.0,
+        "zeolakis": 4.0,
+        "eighth-note": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "interactiv",
+        "name": "INTERACTIV",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zeolakis",
+        "name": "ZEOLAKIS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "silver-impact",
+        "name": "SILVER IMPACT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nofretete",
+        "name": "NOFRETETE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "eighth-note",
+        "name": "EIGHTH NOTE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tiffany-twisted",
+        "name": "TIFFANY TWISTED",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [
+          "interactiv"
+        ],
+        "coverage": 0.167,
+        "usable": false,
+        "note": "couverture insuffisante (17%)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "interactiv",
+          "nofretete",
+          "silver-impact",
+          "zeolakis",
+          "eighth-note",
+          "tiffany-twisted"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-20T11:04:06.446245+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "silver-impact",
+      "nofretete",
+      "interactiv",
+      "tiffany-twisted",
+      "zeolakis"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.885,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.9498,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · INTERACTIV : odds",
+      "n°1 · INTERACTIV : aptitude",
+      "n°2 · ZEOLAKIS : odds",
+      "n°2 · ZEOLAKIS : aptitude",
+      "n°3 · SILVER IMPACT : odds",
+      "n°3 · SILVER IMPACT : aptitude",
+      "n°4 · NOFRETETE : odds",
+      "n°4 · NOFRETETE : aptitude",
+      "n°6 · EIGHTH NOTE : odds",
+      "n°6 · EIGHTH NOTE : aptitude",
+      "n°7 · TIFFANY TWISTED : odds",
+      "n°7 · TIFFANY TWISTED : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.59 (saturé à 2.0) → 2.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-20T12:25:00+00:00",
+    "betting_close": "2026-12-20T12:15:00+00:00",
+    "race_started": false,
+    "now": "2026-12-20T11:04:12.968781+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 70.78,
+    "schedule": {
+      "start_ouagadougou": "2026-12-20T12:25:00+00:00",
+      "start_paris": "2026-12-20T13:25:00+01:00",
+      "close_lonab": "2026-12-20T12:15:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "SILVER IMPACT",
+      "horse_id": "silver-impact"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "NOFRETETE",
+      "horse_id": "nofretete"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "INTERACTIV",
+      "horse_id": "interactiv"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "TIFFANY TWISTED",
+      "horse_id": "tiffany-twisted"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "ZEOLAKIS",
+      "horse_id": "zeolakis"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "EIGHTH NOTE",
+      "horse_id": "eighth-note"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "SILVER IMPACT",
+      "score": 6.5649
+    },
+    {
+      "numero": 4,
+      "cheval": "NOFRETETE",
+      "score": 5.9749
+    },
+    {
+      "numero": 1,
+      "cheval": "INTERACTIV",
+      "score": 5.9663
+    },
+    {
+      "numero": 7,
+      "cheval": "TIFFANY TWISTED",
+      "score": 5.3705
+    },
+    {
+      "numero": 2,
+      "cheval": "ZEOLAKIS",
+      "score": 5.0298
+    },
+    {
+      "numero": 6,
+      "cheval": "EIGHTH NOTE",
+      "score": 0.3911
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-20:R3C6",
+  "stored_at": "2026-12-20T11:04:12.970217+00:00"
+}
