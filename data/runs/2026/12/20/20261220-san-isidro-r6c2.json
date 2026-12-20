@@ -1,0 +1,1416 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261220-san-isidro-r6c2",
+  "date": "2026-12-20",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-20",
+    "start_time": "2026-12-20T17:44:00+00:00",
+    "race_number": 2,
+    "name": "PARADE MARSHAL (USA)",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 6569.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/20122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-20T18:54:52.788617+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "triumph-and-truth",
+        "name": "TRIUMPH AND TRUTH",
+        "number": 1,
+        "odds_pdf": 15.0,
+        "odds_latest": 14.0,
+        "delta": -0.06666666666666667,
+        "implied_shift": -0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mas-al-sur",
+        "name": "MAS AL SUR",
+        "number": 2,
+        "odds_pdf": 2.4,
+        "odds_latest": 4.5,
+        "delta": 0.8750000000000001,
+        "implied_shift": 0.19444444444444448,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "cala-nuri",
+        "name": "CALA NURI",
+        "number": 3,
+        "odds_pdf": 4.9,
+        "odds_latest": 2.7,
+        "delta": -0.4489795918367347,
+        "implied_shift": -0.16628873771730915,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "la-ambrosia",
+        "name": "LA AMBROSIA",
+        "number": 4,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "city-moda",
+        "name": "CITY MODA",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 5.4,
+        "delta": -0.5846153846153845,
+        "implied_shift": -0.10826210826210825,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "zarpada-sola",
+        "name": "ZARPADA SOLA",
+        "number": 6,
+        "odds_pdf": 4.9,
+        "odds_latest": 12.0,
+        "delta": 1.4489795918367345,
+        "implied_shift": 0.12074829931972787,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "point-break",
+        "name": "POINT BREAK",
+        "number": 7,
+        "odds_pdf": 17.0,
+        "odds_latest": 14.0,
+        "delta": -0.17647058823529413,
+        "implied_shift": -0.01260504201680672,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "la-reina-del-oeste",
+        "name": "LA REINA DEL OESTE",
+        "number": 8,
+        "odds_pdf": 15.0,
+        "odds_latest": 11.0,
+        "delta": -0.26666666666666666,
+        "implied_shift": -0.024242424242424246,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "triumph-and-truth",
+      "mas-al-sur",
+      "cala-nuri",
+      "la-ambrosia",
+      "city-moda",
+      "zarpada-sola",
+      "point-break",
+      "la-reina-del-oeste"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "cala-nuri",
+        "name": "CALA NURI",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 3.977611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5501,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mas-al-sur",
+        "name": "MAS AL SUR",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.821687111935451,
+          "forme": 2.9387755102040813,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.9932,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-ambrosia",
+        "name": "LA AMBROSIA",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.546516262438725,
+          "forme": 1.9104477611940298,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.3866,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "city-moda",
+        "name": "CITY MODA",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.22173085056759,
+          "forme": 1.877551020408163,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.1903,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "point-break",
+        "name": "POINT BREAK",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.84659293151399,
+          "forme": 1.0149253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.1607,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zarpada-sola",
+        "name": "ZARPADA SOLA",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.9818746781080416,
+          "forme": 1.6666666666666665,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.9632,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "triumph-and-truth",
+        "name": "TRIUMPH AND TRUTH",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-reina-del-oeste",
+        "name": "LA REINA DEL OESTE",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "cala-nuri",
+      "mas-al-sur",
+      "la-ambrosia",
+      "city-moda",
+      "point-break",
+      "zarpada-sola",
+      "la-reina-del-oeste",
+      "triumph-and-truth"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "triumph-and-truth": {
+          "horse_id": "triumph-and-truth",
+          "name": "TRIUMPH AND TRUTH",
+          "p_win": 0.0261,
+          "p_top3": 0.09372,
+          "p_top5": 0.20454,
+          "expected_position": 6.6084,
+          "position_distribution": {
+            "1": 0.0261,
+            "2": 0.03164,
+            "3": 0.03598,
+            "4": 0.04594,
+            "5": 0.06488,
+            "6": 0.09928,
+            "7": 0.26222,
+            "8": 0.43396
+          }
+        },
+        "mas-al-sur": {
+          "horse_id": "mas-al-sur",
+          "name": "MAS AL SUR",
+          "p_win": 0.18726,
+          "p_top3": 0.54748,
+          "p_top5": 0.83808,
+          "expected_position": 3.4204,
+          "position_distribution": {
+            "1": 0.18726,
+            "2": 0.18502,
+            "3": 0.1752,
+            "4": 0.1573,
+            "5": 0.1333,
+            "6": 0.10216,
+            "7": 0.0492,
+            "8": 0.01056
+          }
+        },
+        "cala-nuri": {
+          "horse_id": "cala-nuri",
+          "name": "CALA NURI",
+          "p_win": 0.25328,
+          "p_top3": 0.64988,
+          "p_top5": 0.90418,
+          "expected_position": 2.9593,
+          "position_distribution": {
+            "1": 0.25328,
+            "2": 0.21602,
+            "3": 0.18058,
+            "4": 0.14682,
+            "5": 0.10748,
+            "6": 0.06736,
+            "7": 0.02424,
+            "8": 0.00422
+          }
+        },
+        "la-ambrosia": {
+          "horse_id": "la-ambrosia",
+          "name": "LA AMBROSIA",
+          "p_win": 0.14292,
+          "p_top3": 0.44038,
+          "p_top5": 0.75148,
+          "expected_position": 3.9064,
+          "position_distribution": {
+            "1": 0.14292,
+            "2": 0.14812,
+            "3": 0.14934,
+            "4": 0.15746,
+            "5": 0.15364,
+            "6": 0.14188,
+            "7": 0.08322,
+            "8": 0.02342
+          }
+        },
+        "city-moda": {
+          "horse_id": "city-moda",
+          "name": "CITY MODA",
+          "p_win": 0.12572,
+          "p_top3": 0.40496,
+          "p_top5": 0.71372,
+          "expected_position": 4.0961,
+          "position_distribution": {
+            "1": 0.12572,
+            "2": 0.13566,
+            "3": 0.14358,
+            "4": 0.15004,
+            "5": 0.15872,
+            "6": 0.15858,
+            "7": 0.09852,
+            "8": 0.02918
+          }
+        },
+        "zarpada-sola": {
+          "horse_id": "zarpada-sola",
+          "name": "ZARPADA SOLA",
+          "p_win": 0.11438,
+          "p_top3": 0.36926,
+          "p_top5": 0.67318,
+          "expected_position": 4.2888,
+          "position_distribution": {
+            "1": 0.11438,
+            "2": 0.12076,
+            "3": 0.13412,
+            "4": 0.1449,
+            "5": 0.15902,
+            "6": 0.16986,
+            "7": 0.11896,
+            "8": 0.038
+          }
+        },
+        "point-break": {
+          "horse_id": "point-break",
+          "name": "POINT BREAK",
+          "p_win": 0.12328,
+          "p_top3": 0.39928,
+          "p_top5": 0.70884,
+          "expected_position": 4.1238,
+          "position_distribution": {
+            "1": 0.12328,
+            "2": 0.1326,
+            "3": 0.1434,
+            "4": 0.15028,
+            "5": 0.15928,
+            "6": 0.1614,
+            "7": 0.09886,
+            "8": 0.0309
+          }
+        },
+        "la-reina-del-oeste": {
+          "horse_id": "la-reina-del-oeste",
+          "name": "LA REINA DEL OESTE",
+          "p_win": 0.02706,
+          "p_top3": 0.09504,
+          "p_top5": 0.20598,
+          "expected_position": 6.5967,
+          "position_distribution": {
+            "1": 0.02706,
+            "2": 0.03018,
+            "3": 0.0378,
+            "4": 0.04726,
+            "5": 0.06368,
+            "6": 0.09948,
+            "7": 0.26478,
+            "8": 0.42976
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "cala-nuri",
+          "mas-al-sur",
+          "la-ambrosia"
+        ],
+        "23": [
+          "cala-nuri",
+          "mas-al-sur",
+          "la-ambrosia"
+        ],
+        "37": [
+          "cala-nuri",
+          "mas-al-sur",
+          "la-ambrosia"
+        ],
+        "51": [
+          "cala-nuri",
+          "mas-al-sur",
+          "la-ambrosia"
+        ],
+        "73": [
+          "cala-nuri",
+          "mas-al-sur",
+          "la-ambrosia"
+        ]
+      },
+      "reference_top": [
+        "cala-nuri",
+        "la-ambrosia",
+        "mas-al-sur"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "cala-nuri": 10.0,
+        "mas-al-sur": 5.0,
+        "la-ambrosia": 0.0
+      },
+      "order": [
+        "cala-nuri",
+        "mas-al-sur",
+        "la-ambrosia"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "cala-nuri": 7.0,
+        "mas-al-sur": 6.0,
+        "la-ambrosia": 5.0,
+        "city-moda": 4.0,
+        "point-break": 3.0,
+        "zarpada-sola": 2.0,
+        "triumph-and-truth": 1.0,
+        "la-reina-del-oeste": 0.0
+      },
+      "order": [
+        "cala-nuri",
+        "mas-al-sur",
+        "la-ambrosia",
+        "city-moda",
+        "point-break",
+        "zarpada-sola",
+        "triumph-and-truth",
+        "la-reina-del-oeste"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "cala-nuri",
+        "mas-al-sur",
+        "la-ambrosia",
+        "city-moda",
+        "point-break",
+        "zarpada-sola",
+        "la-reina-del-oeste",
+        "triumph-and-truth"
+      ],
+      "copeland": {
+        "cala-nuri": 7.0,
+        "mas-al-sur": 5.0,
+        "la-ambrosia": 3.0,
+        "city-moda": 1.0,
+        "point-break": -1.0,
+        "zarpada-sola": -3.0,
+        "la-reina-del-oeste": -5.5,
+        "triumph-and-truth": -5.5
+      },
+      "normalized": {
+        "cala-nuri": 1.0,
+        "mas-al-sur": 0.8571,
+        "la-ambrosia": 0.7143,
+        "city-moda": 0.5714,
+        "point-break": 0.4286,
+        "zarpada-sola": 0.2857,
+        "la-reina-del-oeste": 0.1071,
+        "triumph-and-truth": 0.1071
+      },
+      "mean_rank": {
+        "cala-nuri": 0.0,
+        "mas-al-sur": 1.0,
+        "la-ambrosia": 2.0,
+        "city-moda": 3.0,
+        "point-break": 4.0,
+        "zarpada-sola": 5.0,
+        "la-reina-del-oeste": 6.5,
+        "triumph-and-truth": 6.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "triumph-and-truth",
+        "name": "TRIUMPH AND TRUTH",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mas-al-sur",
+        "name": "MAS AL SUR",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cala-nuri",
+        "name": "CALA NURI",
+        "number": 3,
+        "signals": [
+          "cote fondue de -45% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-ambrosia",
+        "name": "LA AMBROSIA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "city-moda",
+        "name": "CITY MODA",
+        "number": 5,
+        "signals": [
+          "cote fondue de -58% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zarpada-sola",
+        "name": "ZARPADA SOLA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "point-break",
+        "name": "POINT BREAK",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-reina-del-oeste",
+        "name": "LA REINA DEL OESTE",
+        "number": 8,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "cala-nuri",
+      "city-moda",
+      "la-reina-del-oeste"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "cala-nuri",
+          "zarpada-sola",
+          "mas-al-sur",
+          "triumph-and-truth",
+          "city-moda",
+          "la-ambrosia",
+          "la-reina-del-oeste",
+          "point-break"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:54:46.540825+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "triumph-and-truth": 0.060237,
+      "mas-al-sur": 0.187405,
+      "cala-nuri": 0.312342,
+      "la-ambrosia": 0.076666,
+      "city-moda": 0.156171,
+      "zarpada-sola": 0.070277,
+      "point-break": 0.060237,
+      "la-reina-del-oeste": 0.076666
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "cala-nuri",
+      "mas-al-sur",
+      "la-ambrosia",
+      "city-moda",
+      "point-break"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.7847,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.75
+    },
+    "missing_data": [
+      "n°1 · TRIUMPH AND TRUTH : aptitude",
+      "n°2 · MAS AL SUR : aptitude",
+      "n°3 · CALA NURI : aptitude",
+      "n°4 · LA AMBROSIA : aptitude",
+      "n°5 · CITY MODA : aptitude",
+      "n°6 · ZARPADA SOLA : aptitude",
+      "n°7 · POINT BREAK : aptitude",
+      "n°8 · LA REINA DEL OESTE : recent_places",
+      "n°8 · LA REINA DEL OESTE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.56 (saturé à 2.0) → 2.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 78% (9 champ(s) manquant(s)) → 7.8/10",
+      "couverture du score = 47% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 47% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-20T17:44:00+00:00",
+    "betting_close": "2026-12-20T17:34:00+00:00",
+    "race_started": true,
+    "now": "2026-12-20T18:54:52.815182+00:00",
+    "minutes_late": 80.88,
+    "minutes_to_close": -80.88,
+    "schedule": {
+      "start_ouagadougou": "2026-12-20T17:44:00+00:00",
+      "start_paris": "2026-12-20T18:44:00+01:00",
+      "close_lonab": "2026-12-20T17:34:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "cala-nuri",
+          "number": 3,
+          "name": "CALA NURI",
+          "odds": 2.7,
+          "p_win": 0.3315011013176326,
+          "p_top3": 0.64085,
+          "p_top5": 0.8594,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "mas-al-sur",
+          "number": 2,
+          "name": "MAS AL SUR",
+          "odds": 4.5,
+          "p_win": 0.19051728169211352,
+          "p_top3": 0.4937,
+          "p_top5": 0.7569,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "cala-nuri",
+          "number": 3,
+          "name": "CALA NURI",
+          "odds": 2.7,
+          "p_win": 0.3315011013176326,
+          "p_top3": 0.64085,
+          "p_top5": 0.8594,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "mas-al-sur",
+          "number": 2,
+          "name": "MAS AL SUR",
+          "odds": 4.5,
+          "p_win": 0.19051728169211352,
+          "p_top3": 0.4937,
+          "p_top5": 0.7569,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "cala-nuri",
+        "number": 3,
+        "name": "CALA NURI",
+        "odds": 2.7,
+        "p_win": 0.3315011013176326,
+        "p_top3": 0.64085,
+        "p_top5": 0.8594,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "mas-al-sur",
+        "number": 2,
+        "name": "MAS AL SUR",
+        "odds": 4.5,
+        "p_win": 0.19051728169211352,
+        "p_top3": 0.4937,
+        "p_top5": 0.7569,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "city-moda",
+        "number": 5,
+        "name": "CITY MODA",
+        "odds": 5.4,
+        "p_win": 0.15634289562687714,
+        "p_top3": 0.4501,
+        "p_top5": 0.7143,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "la-ambrosia",
+        "number": 4,
+        "name": "LA AMBROSIA",
+        "odds": 11.0,
+        "p_win": 0.07228207586090532,
+        "p_top3": 0.29935,
+        "p_top5": 0.55135,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "la-reina-del-oeste",
+        "number": 8,
+        "name": "LA REINA DEL OESTE",
+        "odds": 11.0,
+        "p_win": 0.07228207586090532,
+        "p_top3": 0.30315,
+        "p_top5": 0.56115,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "cala-nuri",
+            "number": 3,
+            "name": "CALA NURI",
+            "odds": 2.7,
+            "p_win": 0.3315011013176326,
+            "p_top3": 0.64085,
+            "p_top5": 0.8594,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "mas-al-sur",
+            "number": 2,
+            "name": "MAS AL SUR",
+            "odds": 4.5,
+            "p_win": 0.19051728169211352,
+            "p_top3": 0.4937,
+            "p_top5": 0.7569,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "cala-nuri",
+            "number": 3,
+            "name": "CALA NURI",
+            "odds": 2.7,
+            "p_win": 0.3315011013176326,
+            "p_top3": 0.64085,
+            "p_top5": 0.8594,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "mas-al-sur",
+            "number": 2,
+            "name": "MAS AL SUR",
+            "odds": 4.5,
+            "p_win": 0.19051728169211352,
+            "p_top3": 0.4937,
+            "p_top5": 0.7569,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "CALA NURI",
+      "horse_id": "cala-nuri"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "MAS AL SUR",
+      "horse_id": "mas-al-sur"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "LA AMBROSIA",
+      "horse_id": "la-ambrosia"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "CITY MODA",
+      "horse_id": "city-moda"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "POINT BREAK",
+      "horse_id": "point-break"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "ZARPADA SOLA",
+      "horse_id": "zarpada-sola"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "LA REINA DEL OESTE",
+      "horse_id": "la-reina-del-oeste"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "TRIUMPH AND TRUTH",
+      "horse_id": "triumph-and-truth"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "CALA NURI",
+      "score": 4.5501
+    },
+    {
+      "numero": 2,
+      "cheval": "MAS AL SUR",
+      "score": 3.9932
+    },
+    {
+      "numero": 4,
+      "cheval": "LA AMBROSIA",
+      "score": 3.3866
+    },
+    {
+      "numero": 5,
+      "cheval": "CITY MODA",
+      "score": 3.1903
+    },
+    {
+      "numero": 7,
+      "cheval": "POINT BREAK",
+      "score": 3.1607
+    },
+    {
+      "numero": 6,
+      "cheval": "ZARPADA SOLA",
+      "score": 2.9632
+    },
+    {
+      "numero": 1,
+      "cheval": "TRIUMPH AND TRUTH",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "LA REINA DEL OESTE",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.2191,
+      "entropie_norm": 0.8908,
+      "p_favori": 0.3315,
+      "ratio_1_2": 1.74
+    },
+    "p_gagnant_dans_selection": 0.8222,
+    "nb_attendu_dans_top5": 3.443,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.925,
+      "4": 0.471,
+      "5": 0.0471
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-20T17:47:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "92 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "CALA NURI",
+        "cote": 2.7,
+        "p_gagne": 0.3315,
+        "p_top3": 0.6409,
+        "p_top5": 0.8594,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "MAS AL SUR",
+        "cote": 4.5,
+        "p_gagne": 0.1905,
+        "p_top3": 0.4937,
+        "p_top5": 0.7569,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "CITY MODA",
+        "cote": 5.4,
+        "p_gagne": 0.1563,
+        "p_top3": 0.4501,
+        "p_top5": 0.7143,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "LA AMBROSIA",
+        "cote": 11.0,
+        "p_gagne": 0.0723,
+        "p_top3": 0.2994,
+        "p_top5": 0.5514,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 8,
+        "cheval": "LA REINA DEL OESTE",
+        "cote": 11.0,
+        "p_gagne": 0.0723,
+        "p_top3": 0.3031,
+        "p_top5": 0.5612,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-20:R6C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-20T18:54:52.854727+00:00"
+}
