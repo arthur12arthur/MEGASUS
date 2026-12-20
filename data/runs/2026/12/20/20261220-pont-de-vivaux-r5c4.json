@@ -1,0 +1,1518 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261220-pont-de-vivaux-r5c4",
+  "date": "2026-12-20",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "PONT DE VIVAUX",
+    "date": "2026-12-20",
+    "start_time": "2026-12-20T16:52:00+00:00",
+    "race_number": 4,
+    "name": "PRIX DOMINIQUE GRISONI",
+    "distance_m": 2600,
+    "terrain": null,
+    "prize": 19200.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/20122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-20T16:05:01.198720+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "hugo-cabret",
+        "name": "HUGO CABRET",
+        "number": 1,
+        "odds_pdf": 6.0,
+        "odds_latest": 5.5,
+        "delta": -0.08333333333333333,
+        "implied_shift": -0.015151515151515166,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "the-magpie",
+        "name": "THE MAGPIE",
+        "number": 2,
+        "odds_pdf": 4.9,
+        "odds_latest": 5.2,
+        "delta": 0.061224489795918324,
+        "implied_shift": 0.01177394034536891,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "joyphoria",
+        "name": "JOYPHORIA",
+        "number": 3,
+        "odds_pdf": 5.2,
+        "odds_latest": 7.1,
+        "delta": 0.36538461538461525,
+        "implied_shift": 0.05146262188515707,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "red-scotch",
+        "name": "RED SCOTCH",
+        "number": 4,
+        "odds_pdf": 3.2,
+        "odds_latest": 2.8,
+        "delta": -0.1250000000000001,
+        "implied_shift": -0.04464285714285715,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pikes-peak",
+        "name": "PIKES PEAK",
+        "number": 5,
+        "odds_pdf": 14.0,
+        "odds_latest": 10.0,
+        "delta": -0.2857142857142857,
+        "implied_shift": -0.02857142857142858,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "mister-socks",
+        "name": "MISTER SOCKS",
+        "number": 6,
+        "odds_pdf": 22.0,
+        "odds_latest": 26.0,
+        "delta": 0.18181818181818182,
+        "implied_shift": 0.006993006993006992,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bella-crack",
+        "name": "BELLA CRACK",
+        "number": 7,
+        "odds_pdf": 18.0,
+        "odds_latest": 16.0,
+        "delta": -0.1111111111111111,
+        "implied_shift": -0.0069444444444444475,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bel-oriflamme",
+        "name": "BEL ORIFLAMME",
+        "number": 8,
+        "odds_pdf": 27.0,
+        "odds_latest": 42.0,
+        "delta": 0.5555555555555556,
+        "implied_shift": 0.013227513227513227,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nuevo-quartz",
+        "name": "NUEVO QUARTZ",
+        "number": 9,
+        "odds_pdf": 10.0,
+        "odds_latest": 12.0,
+        "delta": 0.2,
+        "implied_shift": 0.016666666666666677,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "hugo-cabret",
+      "the-magpie",
+      "joyphoria",
+      "red-scotch",
+      "pikes-peak",
+      "mister-socks",
+      "bella-crack",
+      "bel-oriflamme",
+      "nuevo-quartz"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "hugo-cabret",
+        "name": "HUGO CABRET",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 7.91044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.0806,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "joyphoria",
+        "name": "JOYPHORIA",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.8890500761461695,
+          "forme": 6.843283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8689,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nuevo-quartz",
+        "name": "NUEVO QUARTZ",
+        "number": 9,
+        "dimensions": {
+          "historique": 5.948305231820439,
+          "forme": 6.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2337,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bella-crack",
+        "name": "BELLA CRACK",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.6887539442555966,
+          "forme": 6.104477611940298,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8717,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "the-magpie",
+        "name": "THE MAGPIE",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.04137099584423,
+          "forme": 5.320895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7244,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bel-oriflamme",
+        "name": "BEL ORIFLAMME",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.396256887787693,
+          "forme": 3.432835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6524,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pikes-peak",
+        "name": "PIKES PEAK",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.473648840744419,
+          "forme": 6.44776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3423,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "red-scotch",
+        "name": "RED SCOTCH",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.8449222942091685,
+          "forme": 3.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8493,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mister-socks",
+        "name": "MISTER SOCKS",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.000190480322334,
+          "forme": 2.6417910447761193,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5225,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "hugo-cabret",
+      "joyphoria",
+      "nuevo-quartz",
+      "bella-crack",
+      "the-magpie",
+      "bel-oriflamme",
+      "pikes-peak",
+      "red-scotch",
+      "mister-socks"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "hugo-cabret": {
+          "horse_id": "hugo-cabret",
+          "name": "HUGO CABRET",
+          "p_win": 0.39608,
+          "p_top3": 0.82322,
+          "p_top5": 0.96506,
+          "expected_position": 2.2547,
+          "position_distribution": {
+            "1": 0.39608,
+            "2": 0.26502,
+            "3": 0.16212,
+            "4": 0.09224,
+            "5": 0.0496,
+            "6": 0.02302,
+            "7": 0.00876,
+            "8": 0.00264,
+            "9": 0.00052
+          }
+        },
+        "the-magpie": {
+          "horse_id": "the-magpie",
+          "name": "THE MAGPIE",
+          "p_win": 0.07598,
+          "p_top3": 0.2733,
+          "p_top5": 0.51742,
+          "expected_position": 5.2493,
+          "position_distribution": {
+            "1": 0.07598,
+            "2": 0.09254,
+            "3": 0.10478,
+            "4": 0.11836,
+            "5": 0.12576,
+            "6": 0.12952,
+            "7": 0.12838,
+            "8": 0.12624,
+            "9": 0.09844
+          }
+        },
+        "joyphoria": {
+          "horse_id": "joyphoria",
+          "name": "JOYPHORIA",
+          "p_win": 0.13036,
+          "p_top3": 0.44052,
+          "p_top5": 0.72518,
+          "expected_position": 4.0992,
+          "position_distribution": {
+            "1": 0.13036,
+            "2": 0.15186,
+            "3": 0.1583,
+            "4": 0.1501,
+            "5": 0.13456,
+            "6": 0.11116,
+            "7": 0.08416,
+            "8": 0.05458,
+            "9": 0.02492
+          }
+        },
+        "red-scotch": {
+          "horse_id": "red-scotch",
+          "name": "RED SCOTCH",
+          "p_win": 0.04668,
+          "p_top3": 0.18018,
+          "p_top5": 0.36556,
+          "expected_position": 6.1542,
+          "position_distribution": {
+            "1": 0.04668,
+            "2": 0.06008,
+            "3": 0.07342,
+            "4": 0.08472,
+            "5": 0.10066,
+            "6": 0.1159,
+            "7": 0.13608,
+            "8": 0.16518,
+            "9": 0.21728
+          }
+        },
+        "pikes-peak": {
+          "horse_id": "pikes-peak",
+          "name": "PIKES PEAK",
+          "p_win": 0.0609,
+          "p_top3": 0.2285,
+          "p_top5": 0.45114,
+          "expected_position": 5.6457,
+          "position_distribution": {
+            "1": 0.0609,
+            "2": 0.07488,
+            "3": 0.09272,
+            "4": 0.10506,
+            "5": 0.11758,
+            "6": 0.1252,
+            "7": 0.13542,
+            "8": 0.14454,
+            "9": 0.1437
+          }
+        },
+        "mister-socks": {
+          "horse_id": "mister-socks",
+          "name": "MISTER SOCKS",
+          "p_win": 0.04154,
+          "p_top3": 0.15738,
+          "p_top5": 0.31986,
+          "expected_position": 6.449,
+          "position_distribution": {
+            "1": 0.04154,
+            "2": 0.05292,
+            "3": 0.06292,
+            "4": 0.07572,
+            "5": 0.08676,
+            "6": 0.10512,
+            "7": 0.12972,
+            "8": 0.17026,
+            "9": 0.27504
+          }
+        },
+        "bella-crack": {
+          "horse_id": "bella-crack",
+          "name": "BELLA CRACK",
+          "p_win": 0.08018,
+          "p_top3": 0.29266,
+          "p_top5": 0.54308,
+          "expected_position": 5.0959,
+          "position_distribution": {
+            "1": 0.08018,
+            "2": 0.09888,
+            "3": 0.1136,
+            "4": 0.12176,
+            "5": 0.12866,
+            "6": 0.13018,
+            "7": 0.1297,
+            "8": 0.11556,
+            "9": 0.08148
+          }
+        },
+        "bel-oriflamme": {
+          "horse_id": "bel-oriflamme",
+          "name": "BEL ORIFLAMME",
+          "p_win": 0.07104,
+          "p_top3": 0.26264,
+          "p_top5": 0.50168,
+          "expected_position": 5.3316,
+          "position_distribution": {
+            "1": 0.07104,
+            "2": 0.0876,
+            "3": 0.104,
+            "4": 0.11542,
+            "5": 0.12362,
+            "6": 0.13144,
+            "7": 0.13384,
+            "8": 0.12934,
+            "9": 0.1037
+          }
+        },
+        "nuevo-quartz": {
+          "horse_id": "nuevo-quartz",
+          "name": "NUEVO QUARTZ",
+          "p_win": 0.09724,
+          "p_top3": 0.3416,
+          "p_top5": 0.61102,
+          "expected_position": 4.7205,
+          "position_distribution": {
+            "1": 0.09724,
+            "2": 0.11622,
+            "3": 0.12814,
+            "4": 0.13662,
+            "5": 0.1328,
+            "6": 0.12846,
+            "7": 0.11394,
+            "8": 0.09166,
+            "9": 0.05492
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "hugo-cabret",
+          "joyphoria",
+          "nuevo-quartz"
+        ],
+        "23": [
+          "hugo-cabret",
+          "joyphoria",
+          "nuevo-quartz"
+        ],
+        "37": [
+          "hugo-cabret",
+          "joyphoria",
+          "nuevo-quartz"
+        ],
+        "51": [
+          "hugo-cabret",
+          "joyphoria",
+          "nuevo-quartz"
+        ],
+        "73": [
+          "hugo-cabret",
+          "joyphoria",
+          "nuevo-quartz"
+        ]
+      },
+      "reference_top": [
+        "hugo-cabret",
+        "joyphoria",
+        "nuevo-quartz"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "hugo-cabret": 10.0,
+        "joyphoria": 5.0,
+        "nuevo-quartz": 0.0
+      },
+      "order": [
+        "hugo-cabret",
+        "joyphoria",
+        "nuevo-quartz"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "hugo-cabret": 8.0,
+        "joyphoria": 7.0,
+        "nuevo-quartz": 6.0,
+        "bella-crack": 5.0,
+        "the-magpie": 4.0,
+        "bel-oriflamme": 3.0,
+        "pikes-peak": 2.0,
+        "red-scotch": 1.0,
+        "mister-socks": 0.0
+      },
+      "order": [
+        "hugo-cabret",
+        "joyphoria",
+        "nuevo-quartz",
+        "bella-crack",
+        "the-magpie",
+        "bel-oriflamme",
+        "pikes-peak",
+        "red-scotch",
+        "mister-socks"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "hugo-cabret",
+        "joyphoria",
+        "nuevo-quartz",
+        "bella-crack",
+        "the-magpie",
+        "bel-oriflamme",
+        "pikes-peak",
+        "red-scotch",
+        "mister-socks"
+      ],
+      "copeland": {
+        "hugo-cabret": 8.0,
+        "joyphoria": 6.0,
+        "nuevo-quartz": 4.0,
+        "bella-crack": 2.0,
+        "the-magpie": 0.0,
+        "bel-oriflamme": -2.0,
+        "pikes-peak": -4.0,
+        "red-scotch": -6.0,
+        "mister-socks": -8.0
+      },
+      "normalized": {
+        "hugo-cabret": 1.0,
+        "joyphoria": 0.875,
+        "nuevo-quartz": 0.75,
+        "bella-crack": 0.625,
+        "the-magpie": 0.5,
+        "bel-oriflamme": 0.375,
+        "pikes-peak": 0.25,
+        "red-scotch": 0.125,
+        "mister-socks": 0.0
+      },
+      "mean_rank": {
+        "hugo-cabret": 0.0,
+        "joyphoria": 1.0,
+        "nuevo-quartz": 2.0,
+        "bella-crack": 3.0,
+        "the-magpie": 4.0,
+        "bel-oriflamme": 5.0,
+        "pikes-peak": 6.0,
+        "red-scotch": 7.0,
+        "mister-socks": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "hugo-cabret",
+        "name": "HUGO CABRET",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "the-magpie",
+        "name": "THE MAGPIE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "joyphoria",
+        "name": "JOYPHORIA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "red-scotch",
+        "name": "RED SCOTCH",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pikes-peak",
+        "name": "PIKES PEAK",
+        "number": 5,
+        "signals": [
+          "cote fondue de -29% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mister-socks",
+        "name": "MISTER SOCKS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bella-crack",
+        "name": "BELLA CRACK",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bel-oriflamme",
+        "name": "BEL ORIFLAMME",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nuevo-quartz",
+        "name": "NUEVO QUARTZ",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "pikes-peak",
+      "bella-crack",
+      "nuevo-quartz"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "hugo-cabret",
+          "the-magpie",
+          "joyphoria",
+          "pikes-peak",
+          "red-scotch",
+          "mister-socks",
+          "bella-crack",
+          "bel-oriflamme",
+          "nuevo-quartz"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:04:57.070532+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "hugo-cabret": 0.154055,
+      "the-magpie": 0.162942,
+      "joyphoria": 0.119338,
+      "red-scotch": 0.302607,
+      "pikes-peak": 0.08473,
+      "mister-socks": 0.032588,
+      "bella-crack": 0.052956,
+      "bel-oriflamme": 0.020174,
+      "nuevo-quartz": 0.070608
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "hugo-cabret",
+      "joyphoria",
+      "nuevo-quartz",
+      "bella-crack",
+      "the-magpie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 7.5,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · HUGO CABRET : aptitude",
+      "n°2 · THE MAGPIE : aptitude",
+      "n°3 · JOYPHORIA : aptitude",
+      "n°4 · RED SCOTCH : aptitude",
+      "n°5 · PIKES PEAK : aptitude",
+      "n°6 · MISTER SOCKS : aptitude",
+      "n°7 · BELLA CRACK : aptitude",
+      "n°8 · BEL ORIFLAMME : aptitude",
+      "n°9 · NUEVO QUARTZ : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.21 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-20T16:52:00+00:00",
+    "betting_close": "2026-12-20T16:42:00+00:00",
+    "race_started": false,
+    "now": "2026-12-20T16:05:01.221408+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 36.98,
+    "schedule": {
+      "start_ouagadougou": "2026-12-20T16:52:00+00:00",
+      "start_paris": "2026-12-20T17:52:00+01:00",
+      "close_lonab": "2026-12-20T16:42:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "red-scotch",
+          "number": 4,
+          "name": "RED SCOTCH",
+          "odds": 2.8,
+          "p_win": 0.3217585802765064,
+          "p_top3": 0.6167,
+          "p_top5": 0.83075,
+          "system_rank": 8
+        },
+        {
+          "horse_id": "the-magpie",
+          "number": 2,
+          "name": "THE MAGPIE",
+          "odds": 5.2,
+          "p_win": 0.1644451861809903,
+          "p_top3": 0.44745,
+          "p_top5": 0.6991,
+          "system_rank": 5
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "red-scotch",
+          "number": 4,
+          "name": "RED SCOTCH",
+          "odds": 2.8,
+          "p_win": 0.3217585802765064,
+          "p_top3": 0.6167,
+          "p_top5": 0.83075,
+          "system_rank": 8
+        },
+        {
+          "horse_id": "the-magpie",
+          "number": 2,
+          "name": "THE MAGPIE",
+          "odds": 5.2,
+          "p_win": 0.1644451861809903,
+          "p_top3": 0.44745,
+          "p_top5": 0.6991,
+          "system_rank": 5
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "red-scotch",
+        "number": 4,
+        "name": "RED SCOTCH",
+        "odds": 2.8,
+        "p_win": 0.3217585802765064,
+        "p_top3": 0.6167,
+        "p_top5": 0.83075,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "the-magpie",
+        "number": 2,
+        "name": "THE MAGPIE",
+        "odds": 5.2,
+        "p_win": 0.1644451861809903,
+        "p_top3": 0.44745,
+        "p_top5": 0.6991,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "hugo-cabret",
+        "number": 1,
+        "name": "HUGO CABRET",
+        "odds": 5.5,
+        "p_win": 0.1547420429158492,
+        "p_top3": 0.43165,
+        "p_top5": 0.6895,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "joyphoria",
+        "number": 3,
+        "name": "JOYPHORIA",
+        "odds": 7.1,
+        "p_win": 0.11731786822633726,
+        "p_top3": 0.3723,
+        "p_top5": 0.626,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "pikes-peak",
+        "number": 5,
+        "name": "PIKES PEAK",
+        "odds": 10.0,
+        "p_win": 0.08092516440339051,
+        "p_top3": 0.30515,
+        "p_top5": 0.54485,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "red-scotch",
+            "number": 4,
+            "name": "RED SCOTCH",
+            "odds": 2.8,
+            "p_win": 0.3217585802765064,
+            "p_top3": 0.6167,
+            "p_top5": 0.83075,
+            "system_rank": 8
+          },
+          {
+            "horse_id": "the-magpie",
+            "number": 2,
+            "name": "THE MAGPIE",
+            "odds": 5.2,
+            "p_win": 0.1644451861809903,
+            "p_top3": 0.44745,
+            "p_top5": 0.6991,
+            "system_rank": 5
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "red-scotch",
+            "number": 4,
+            "name": "RED SCOTCH",
+            "odds": 2.8,
+            "p_win": 0.3217585802765064,
+            "p_top3": 0.6167,
+            "p_top5": 0.83075,
+            "system_rank": 8
+          },
+          {
+            "horse_id": "the-magpie",
+            "number": 2,
+            "name": "THE MAGPIE",
+            "odds": 5.2,
+            "p_win": 0.1644451861809903,
+            "p_top3": 0.44745,
+            "p_top5": 0.6991,
+            "system_rank": 5
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "HUGO CABRET",
+      "horse_id": "hugo-cabret"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "JOYPHORIA",
+      "horse_id": "joyphoria"
+    },
+    {
+      "rang": 3,
+      "numero": 9,
+      "cheval": "NUEVO QUARTZ",
+      "horse_id": "nuevo-quartz"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "BELLA CRACK",
+      "horse_id": "bella-crack"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "THE MAGPIE",
+      "horse_id": "the-magpie"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "BEL ORIFLAMME",
+      "horse_id": "bel-oriflamme"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "PIKES PEAK",
+      "horse_id": "pikes-peak"
+    },
+    {
+      "rang": 8,
+      "numero": 4,
+      "cheval": "RED SCOTCH",
+      "horse_id": "red-scotch"
+    },
+    {
+      "rang": 9,
+      "numero": 6,
+      "cheval": "MISTER SOCKS",
+      "horse_id": "mister-socks"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "HUGO CABRET",
+      "score": 9.0806
+    },
+    {
+      "numero": 3,
+      "cheval": "JOYPHORIA",
+      "score": 6.8689
+    },
+    {
+      "numero": 9,
+      "cheval": "NUEVO QUARTZ",
+      "score": 6.2337
+    },
+    {
+      "numero": 7,
+      "cheval": "BELLA CRACK",
+      "score": 5.8717
+    },
+    {
+      "numero": 2,
+      "cheval": "THE MAGPIE",
+      "score": 5.7244
+    },
+    {
+      "numero": 8,
+      "cheval": "BEL ORIFLAMME",
+      "score": 5.6524
+    },
+    {
+      "numero": 5,
+      "cheval": "PIKES PEAK",
+      "score": 5.3423
+    },
+    {
+      "numero": 4,
+      "cheval": "RED SCOTCH",
+      "score": 4.8493
+    },
+    {
+      "numero": 6,
+      "cheval": "MISTER SOCKS",
+      "score": 4.5225
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.4729,
+      "entropie_norm": 0.8665,
+      "p_favori": 0.3218,
+      "ratio_1_2": 1.9566
+    },
+    "p_gagnant_dans_selection": 0.8391,
+    "nb_attendu_dans_top5": 3.39,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9954,
+      "3": 0.8943,
+      "4": 0.4491,
+      "5": 0.0514
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-20T16:00:52+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "89 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "RED SCOTCH",
+        "cote": 2.8,
+        "p_gagne": 0.3218,
+        "p_top3": 0.6167,
+        "p_top5": 0.8307,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 2,
+        "cheval": "THE MAGPIE",
+        "cote": 5.2,
+        "p_gagne": 0.1644,
+        "p_top3": 0.4475,
+        "p_top5": 0.6991,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 1,
+        "cheval": "HUGO CABRET",
+        "cote": 5.5,
+        "p_gagne": 0.1547,
+        "p_top3": 0.4316,
+        "p_top5": 0.6895,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "JOYPHORIA",
+        "cote": 7.1,
+        "p_gagne": 0.1173,
+        "p_top3": 0.3723,
+        "p_top5": 0.626,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "PIKES PEAK",
+        "cote": 10.0,
+        "p_gagne": 0.0809,
+        "p_top3": 0.3051,
+        "p_top5": 0.5448,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-20:R5C4",
+  "stored_at": "2026-12-20T16:05:01.229390+00:00"
+}
