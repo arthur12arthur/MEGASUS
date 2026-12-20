@@ -1,0 +1,1411 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261220-pont-de-vivaux-r5c7",
+  "date": "2026-12-20",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "PONT DE VIVAUX",
+    "date": "2026-12-20",
+    "start_time": "2026-12-20T18:35:00+00:00",
+    "race_number": 7,
+    "name": "PRIX HENRI BRUN",
+    "distance_m": 2000,
+    "terrain": null,
+    "prize": 20100.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/20122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-20T18:55:40.698349+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "morphewan",
+        "name": "MORPHEWAN",
+        "number": 1,
+        "odds_pdf": 5.0,
+        "odds_latest": 4.1,
+        "delta": -0.18000000000000008,
+        "implied_shift": -0.043902439024390255,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "altostratus",
+        "name": "ALTOSTRATUS",
+        "number": 2,
+        "odds_pdf": 2.5,
+        "odds_latest": 3.4,
+        "delta": 0.36,
+        "implied_shift": 0.10588235294117648,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "senorito",
+        "name": "SENORITO",
+        "number": 3,
+        "odds_pdf": 5.6,
+        "odds_latest": 3.1,
+        "delta": -0.4464285714285714,
+        "implied_shift": -0.14400921658986174,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "go-love",
+        "name": "GO LOVE",
+        "number": 4,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "hungry-heart",
+        "name": "HUNGRY HEART",
+        "number": 5,
+        "odds_pdf": 17.0,
+        "odds_latest": 27.0,
+        "delta": 0.5882352941176471,
+        "implied_shift": 0.02178649237472767,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "back-to-black",
+        "name": "BACK TO BLACK",
+        "number": 6,
+        "odds_pdf": 11.0,
+        "odds_latest": 18.0,
+        "delta": 0.6363636363636364,
+        "implied_shift": 0.03535353535353536,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "nova-hope",
+        "name": "NOVA HOPE",
+        "number": 7,
+        "odds_pdf": 12.0,
+        "odds_latest": 13.0,
+        "delta": 0.08333333333333333,
+        "implied_shift": 0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "breizh-moon",
+        "name": "BREIZH MOON",
+        "number": 8,
+        "odds_pdf": 13.0,
+        "odds_latest": 18.0,
+        "delta": 0.38461538461538464,
+        "implied_shift": 0.021367521367521375,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "morphewan",
+      "altostratus",
+      "senorito",
+      "go-love",
+      "hungry-heart",
+      "back-to-black",
+      "nova-hope",
+      "breizh-moon"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "altostratus",
+        "name": "ALTOSTRATUS",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.94245396991919,
+          "forme": 7.142857142857142,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1506,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "senorito",
+        "name": "SENORITO",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.851327173386617,
+          "forme": 7.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.063,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "back-to-black",
+        "name": "BACK TO BLACK",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.063069126927866,
+          "forme": 3.671641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6908,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "morphewan",
+        "name": "MORPHEWAN",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.962962962962963,
+          "forme": 4.164179104477611,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2915,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nova-hope",
+        "name": "NOVA HOPE",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.115179789477278,
+          "forme": 3.5522388059701493,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1075,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "go-love",
+        "name": "GO LOVE",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.018570153356491,
+          "forme": 4.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0516,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "breizh-moon",
+        "name": "BREIZH MOON",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.58126469468046,
+          "forme": 5.119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.938,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hungry-heart",
+        "name": "HUNGRY HEART",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.5152902175135585,
+          "forme": 3.2686567164179103,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0868,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "altostratus",
+      "senorito",
+      "back-to-black",
+      "morphewan",
+      "nova-hope",
+      "go-love",
+      "breizh-moon",
+      "hungry-heart"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "morphewan": {
+          "horse_id": "morphewan",
+          "name": "MORPHEWAN",
+          "p_win": 0.09534,
+          "p_top3": 0.31736,
+          "p_top5": 0.58424,
+          "expected_position": 4.7442,
+          "position_distribution": {
+            "1": 0.09534,
+            "2": 0.10698,
+            "3": 0.11504,
+            "4": 0.1271,
+            "5": 0.13978,
+            "6": 0.149,
+            "7": 0.14556,
+            "8": 0.1212
+          }
+        },
+        "altostratus": {
+          "horse_id": "altostratus",
+          "name": "ALTOSTRATUS",
+          "p_win": 0.24198,
+          "p_top3": 0.63994,
+          "p_top5": 0.88492,
+          "expected_position": 3.0576,
+          "position_distribution": {
+            "1": 0.24198,
+            "2": 0.21612,
+            "3": 0.18184,
+            "4": 0.13962,
+            "5": 0.10536,
+            "6": 0.06594,
+            "7": 0.0362,
+            "8": 0.01294
+          }
+        },
+        "senorito": {
+          "horse_id": "senorito",
+          "name": "SENORITO",
+          "p_win": 0.23488,
+          "p_top3": 0.62274,
+          "p_top5": 0.87542,
+          "expected_position": 3.1197,
+          "position_distribution": {
+            "1": 0.23488,
+            "2": 0.20834,
+            "3": 0.17952,
+            "4": 0.1474,
+            "5": 0.10528,
+            "6": 0.07216,
+            "7": 0.03876,
+            "8": 0.01366
+          }
+        },
+        "go-love": {
+          "horse_id": "go-love",
+          "name": "GO LOVE",
+          "p_win": 0.08708,
+          "p_top3": 0.29158,
+          "p_top5": 0.54526,
+          "expected_position": 4.9348,
+          "position_distribution": {
+            "1": 0.08708,
+            "2": 0.09712,
+            "3": 0.10738,
+            "4": 0.12118,
+            "5": 0.1325,
+            "6": 0.14762,
+            "7": 0.1586,
+            "8": 0.14852
+          }
+        },
+        "hungry-heart": {
+          "horse_id": "hungry-heart",
+          "name": "HUNGRY HEART",
+          "p_win": 0.05266,
+          "p_top3": 0.1818,
+          "p_top5": 0.37236,
+          "expected_position": 5.8331,
+          "position_distribution": {
+            "1": 0.05266,
+            "2": 0.059,
+            "3": 0.07014,
+            "4": 0.08538,
+            "5": 0.10518,
+            "6": 0.12912,
+            "7": 0.17832,
+            "8": 0.3202
+          }
+        },
+        "back-to-black": {
+          "horse_id": "back-to-black",
+          "name": "BACK TO BLACK",
+          "p_win": 0.11788,
+          "p_top3": 0.38012,
+          "p_top5": 0.66322,
+          "expected_position": 4.3508,
+          "position_distribution": {
+            "1": 0.11788,
+            "2": 0.12584,
+            "3": 0.1364,
+            "4": 0.14196,
+            "5": 0.14114,
+            "6": 0.1382,
+            "7": 0.11934,
+            "8": 0.07924
+          }
+        },
+        "nova-hope": {
+          "horse_id": "nova-hope",
+          "name": "NOVA HOPE",
+          "p_win": 0.08678,
+          "p_top3": 0.29058,
+          "p_top5": 0.55326,
+          "expected_position": 4.9113,
+          "position_distribution": {
+            "1": 0.08678,
+            "2": 0.0951,
+            "3": 0.1087,
+            "4": 0.12378,
+            "5": 0.1389,
+            "6": 0.1494,
+            "7": 0.15648,
+            "8": 0.14086
+          }
+        },
+        "breizh-moon": {
+          "horse_id": "breizh-moon",
+          "name": "BREIZH MOON",
+          "p_win": 0.0834,
+          "p_top3": 0.27588,
+          "p_top5": 0.52132,
+          "expected_position": 5.0485,
+          "position_distribution": {
+            "1": 0.0834,
+            "2": 0.0915,
+            "3": 0.10098,
+            "4": 0.11358,
+            "5": 0.13186,
+            "6": 0.14856,
+            "7": 0.16674,
+            "8": 0.16338
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "altostratus",
+          "senorito",
+          "back-to-black"
+        ],
+        "23": [
+          "altostratus",
+          "senorito",
+          "back-to-black"
+        ],
+        "37": [
+          "altostratus",
+          "senorito",
+          "back-to-black"
+        ],
+        "51": [
+          "altostratus",
+          "senorito",
+          "back-to-black"
+        ],
+        "73": [
+          "altostratus",
+          "senorito",
+          "back-to-black"
+        ]
+      },
+      "reference_top": [
+        "altostratus",
+        "back-to-black",
+        "senorito"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "altostratus": 10.0,
+        "senorito": 5.0,
+        "back-to-black": 0.0
+      },
+      "order": [
+        "altostratus",
+        "senorito",
+        "back-to-black"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "altostratus": 7.0,
+        "senorito": 6.0,
+        "back-to-black": 5.0,
+        "morphewan": 4.0,
+        "nova-hope": 3.0,
+        "go-love": 2.0,
+        "breizh-moon": 1.0,
+        "hungry-heart": 0.0
+      },
+      "order": [
+        "altostratus",
+        "senorito",
+        "back-to-black",
+        "morphewan",
+        "nova-hope",
+        "go-love",
+        "breizh-moon",
+        "hungry-heart"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "altostratus",
+        "senorito",
+        "back-to-black",
+        "morphewan",
+        "nova-hope",
+        "go-love",
+        "breizh-moon",
+        "hungry-heart"
+      ],
+      "copeland": {
+        "altostratus": 7.0,
+        "senorito": 5.0,
+        "back-to-black": 3.0,
+        "morphewan": 1.0,
+        "nova-hope": -1.0,
+        "go-love": -3.0,
+        "breizh-moon": -5.0,
+        "hungry-heart": -7.0
+      },
+      "normalized": {
+        "altostratus": 1.0,
+        "senorito": 0.8571,
+        "back-to-black": 0.7143,
+        "morphewan": 0.5714,
+        "nova-hope": 0.4286,
+        "go-love": 0.2857,
+        "breizh-moon": 0.1429,
+        "hungry-heart": 0.0
+      },
+      "mean_rank": {
+        "altostratus": 0.0,
+        "senorito": 1.0,
+        "back-to-black": 2.0,
+        "morphewan": 3.0,
+        "nova-hope": 4.0,
+        "go-love": 5.0,
+        "breizh-moon": 6.0,
+        "hungry-heart": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "morphewan",
+        "name": "MORPHEWAN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "altostratus",
+        "name": "ALTOSTRATUS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "senorito",
+        "name": "SENORITO",
+        "number": 3,
+        "signals": [
+          "cote fondue de -45% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "go-love",
+        "name": "GO LOVE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hungry-heart",
+        "name": "HUNGRY HEART",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "back-to-black",
+        "name": "BACK TO BLACK",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nova-hope",
+        "name": "NOVA HOPE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "breizh-moon",
+        "name": "BREIZH MOON",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "senorito",
+      "back-to-black"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "altostratus",
+          "senorito",
+          "morphewan",
+          "breizh-moon",
+          "go-love",
+          "nova-hope",
+          "back-to-black",
+          "hungry-heart"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:55:37.043491+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "morphewan": 0.205708,
+      "altostratus": 0.24806,
+      "senorito": 0.272066,
+      "go-love": 0.08434,
+      "hungry-heart": 0.031237,
+      "back-to-black": 0.046856,
+      "nova-hope": 0.064877,
+      "breizh-moon": 0.046856
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "altostratus",
+      "senorito",
+      "back-to-black",
+      "morphewan",
+      "nova-hope"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.631,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.4381,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · MORPHEWAN : aptitude",
+      "n°2 · ALTOSTRATUS : aptitude",
+      "n°3 · SENORITO : aptitude",
+      "n°4 · GO LOVE : aptitude",
+      "n°5 · HUNGRY HEART : aptitude",
+      "n°6 · BACK TO BLACK : aptitude",
+      "n°7 · NOVA HOPE : aptitude",
+      "n°8 · BREIZH MOON : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.09 (saturé à 2.0) → 0.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-20T18:35:00+00:00",
+    "betting_close": "2026-12-20T18:25:00+00:00",
+    "race_started": true,
+    "now": "2026-12-20T18:55:40.720043+00:00",
+    "minutes_late": 30.68,
+    "minutes_to_close": -30.68,
+    "schedule": {
+      "start_ouagadougou": "2026-12-20T18:35:00+00:00",
+      "start_paris": "2026-12-20T19:35:00+01:00",
+      "close_lonab": "2026-12-20T18:25:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "senorito",
+          "number": 3,
+          "name": "SENORITO",
+          "odds": 3.1,
+          "p_win": 0.28344731918413085,
+          "p_top3": 0.61265,
+          "p_top5": 0.85595,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "altostratus",
+          "number": 2,
+          "name": "ALTOSTRATUS",
+          "odds": 3.4,
+          "p_win": 0.25643260765420167,
+          "p_top3": 0.58925,
+          "p_top5": 0.83705,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "senorito",
+          "number": 3,
+          "name": "SENORITO",
+          "odds": 3.1,
+          "p_win": 0.28344731918413085,
+          "p_top3": 0.61265,
+          "p_top5": 0.85595,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "altostratus",
+          "number": 2,
+          "name": "ALTOSTRATUS",
+          "odds": 3.4,
+          "p_win": 0.25643260765420167,
+          "p_top3": 0.58925,
+          "p_top5": 0.83705,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "senorito",
+        "number": 3,
+        "name": "SENORITO",
+        "odds": 3.1,
+        "p_win": 0.28344731918413085,
+        "p_top3": 0.61265,
+        "p_top5": 0.85595,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "altostratus",
+        "number": 2,
+        "name": "ALTOSTRATUS",
+        "odds": 3.4,
+        "p_win": 0.25643260765420167,
+        "p_top3": 0.58925,
+        "p_top5": 0.83705,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "morphewan",
+        "number": 1,
+        "name": "MORPHEWAN",
+        "odds": 4.1,
+        "p_win": 0.20932172382190845,
+        "p_top3": 0.5359,
+        "p_top5": 0.8002,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "go-love",
+        "number": 4,
+        "name": "GO LOVE",
+        "odds": 10.0,
+        "p_win": 0.07960783965057601,
+        "p_top3": 0.32815,
+        "p_top5": 0.6078,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "nova-hope",
+        "number": 7,
+        "name": "NOVA HOPE",
+        "odds": 13.0,
+        "p_win": 0.05989727455149267,
+        "p_top3": 0.28695,
+        "p_top5": 0.5471,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "senorito",
+            "number": 3,
+            "name": "SENORITO",
+            "odds": 3.1,
+            "p_win": 0.28344731918413085,
+            "p_top3": 0.61265,
+            "p_top5": 0.85595,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "altostratus",
+            "number": 2,
+            "name": "ALTOSTRATUS",
+            "odds": 3.4,
+            "p_win": 0.25643260765420167,
+            "p_top3": 0.58925,
+            "p_top5": 0.83705,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "senorito",
+            "number": 3,
+            "name": "SENORITO",
+            "odds": 3.1,
+            "p_win": 0.28344731918413085,
+            "p_top3": 0.61265,
+            "p_top5": 0.85595,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "altostratus",
+            "number": 2,
+            "name": "ALTOSTRATUS",
+            "odds": 3.4,
+            "p_win": 0.25643260765420167,
+            "p_top3": 0.58925,
+            "p_top5": 0.83705,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "ALTOSTRATUS",
+      "horse_id": "altostratus"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "SENORITO",
+      "horse_id": "senorito"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "BACK TO BLACK",
+      "horse_id": "back-to-black"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "MORPHEWAN",
+      "horse_id": "morphewan"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "NOVA HOPE",
+      "horse_id": "nova-hope"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "GO LOVE",
+      "horse_id": "go-love"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "BREIZH MOON",
+      "horse_id": "breizh-moon"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "HUNGRY HEART",
+      "horse_id": "hungry-heart"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "ALTOSTRATUS",
+      "score": 8.1506
+    },
+    {
+      "numero": 3,
+      "cheval": "SENORITO",
+      "score": 8.063
+    },
+    {
+      "numero": 6,
+      "cheval": "BACK TO BLACK",
+      "score": 6.6908
+    },
+    {
+      "numero": 1,
+      "cheval": "MORPHEWAN",
+      "score": 6.2915
+    },
+    {
+      "numero": 7,
+      "cheval": "NOVA HOPE",
+      "score": 6.1075
+    },
+    {
+      "numero": 4,
+      "cheval": "GO LOVE",
+      "score": 6.0516
+    },
+    {
+      "numero": 8,
+      "cheval": "BREIZH MOON",
+      "score": 5.938
+    },
+    {
+      "numero": 5,
+      "cheval": "HUNGRY HEART",
+      "score": 5.0868
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 4.8991,
+      "entropie_norm": 0.8504,
+      "p_favori": 0.2834,
+      "ratio_1_2": 1.1053
+    },
+    "p_gagnant_dans_selection": 0.8893,
+    "nb_attendu_dans_top5": 3.648,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9618,
+      "4": 0.6002,
+      "5": 0.0861
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-20T18:38:40+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "SENORITO",
+        "cote": 3.1,
+        "p_gagne": 0.2834,
+        "p_top3": 0.6127,
+        "p_top5": 0.8559,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "ALTOSTRATUS",
+        "cote": 3.4,
+        "p_gagne": 0.2564,
+        "p_top3": 0.5893,
+        "p_top5": 0.837,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "MORPHEWAN",
+        "cote": 4.1,
+        "p_gagne": 0.2093,
+        "p_top3": 0.5359,
+        "p_top5": 0.8002,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "GO LOVE",
+        "cote": 10.0,
+        "p_gagne": 0.0796,
+        "p_top3": 0.3281,
+        "p_top5": 0.6078,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 7,
+        "cheval": "NOVA HOPE",
+        "cote": 13.0,
+        "p_gagne": 0.0599,
+        "p_top3": 0.2869,
+        "p_top5": 0.5471,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-20:R5C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-20T18:55:40.726814+00:00"
+}
