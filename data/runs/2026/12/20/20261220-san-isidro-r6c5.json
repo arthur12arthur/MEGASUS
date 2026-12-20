@@ -1,0 +1,1504 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261220-san-isidro-r6c5",
+  "date": "2026-12-20",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-20",
+    "start_time": "2026-12-20T19:22:00+00:00",
+    "race_number": 5,
+    "name": "PURE PRIZE (USA)",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 4692.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/20122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-20T18:56:27.033526+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "orsinia",
+        "name": "ORSINIA",
+        "number": 1,
+        "odds_pdf": 14.0,
+        "odds_latest": 15.0,
+        "delta": 0.07142857142857142,
+        "implied_shift": 0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nena-juguetona",
+        "name": "NENA JUGUETONA",
+        "number": 2,
+        "odds_pdf": 15.0,
+        "odds_latest": 13.0,
+        "delta": -0.13333333333333333,
+        "implied_shift": -0.010256410256410262,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "alma-para-sonar",
+        "name": "ALMA PARA SONAR",
+        "number": 3,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fragancia",
+        "name": "FRAGANCIA",
+        "number": 4,
+        "odds_pdf": 6.0,
+        "odds_latest": 6.4,
+        "delta": 0.06666666666666672,
+        "implied_shift": 0.010416666666666657,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "angelicada",
+        "name": "ANGELICADA",
+        "number": 5,
+        "odds_pdf": 4.9,
+        "odds_latest": 5.0,
+        "delta": 0.020408163265306048,
+        "implied_shift": 0.00408163265306119,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "wind-gate",
+        "name": "WIND GATE",
+        "number": 6,
+        "odds_pdf": 14.0,
+        "odds_latest": 13.0,
+        "delta": -0.07142857142857142,
+        "implied_shift": -0.005494505494505503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "novoymas",
+        "name": "NOVOYMAS",
+        "number": 7,
+        "odds_pdf": 6.8,
+        "odds_latest": 6.0,
+        "delta": -0.11764705882352938,
+        "implied_shift": -0.019607843137254888,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "girl-power",
+        "name": "GIRL POWER",
+        "number": 8,
+        "odds_pdf": 26.0,
+        "odds_latest": 28.0,
+        "delta": 0.07692307692307693,
+        "implied_shift": 0.0027472527472527514,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "santa-jeronima",
+        "name": "SANTA JERONIMA",
+        "number": 9,
+        "odds_pdf": 3.5,
+        "odds_latest": 3.7,
+        "delta": 0.0571428571428572,
+        "implied_shift": 0.015444015444015469,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "turquita-glory",
+        "name": "TURQUITA GLORY",
+        "number": 10,
+        "odds_pdf": 30.0,
+        "odds_latest": 32.0,
+        "delta": 0.06666666666666667,
+        "implied_shift": 0.002083333333333333,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "orsinia",
+      "nena-juguetona",
+      "alma-para-sonar",
+      "fragancia",
+      "angelicada",
+      "wind-gate",
+      "novoymas",
+      "girl-power",
+      "santa-jeronima",
+      "turquita-glory"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "santa-jeronima",
+        "name": "SANTA JERONIMA",
+        "number": 9,
+        "dimensions": {
+          "historique": 9.484494721799424,
+          "forme": 6.571428571428571,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2027,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fragancia",
+        "name": "FRAGANCIA",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.464014933954932,
+          "forme": 3.0508474576271185,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0822,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nena-juguetona",
+        "name": "NENA JUGUETONA",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.637512318621999,
+          "forme": 3.2238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6955,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "novoymas",
+        "name": "NOVOYMAS",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.279730572084702,
+          "forme": 3.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2635,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "alma-para-sonar",
+        "name": "ALMA PARA SONAR",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.041666666666666,
+          "forme": 3.373134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8675,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "wind-gate",
+        "name": "WIND GATE",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.626708322000936,
+          "forme": 2.5522388059701493,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.2739,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "girl-power",
+        "name": "GIRL POWER",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.201185230652041,
+          "forme": 2.2686567164179103,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.9109,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "angelicada",
+        "name": "ANGELICADA",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.169266746423659,
+          "forme": 3.5223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.8846,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "turquita-glory",
+        "name": "TURQUITA GLORY",
+        "number": 10,
+        "dimensions": {
+          "historique": 4.296669794412952,
+          "forme": 2.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6276,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "orsinia",
+        "name": "ORSINIA",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.285342426013616,
+          "forme": 1.328358208955224,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.5443,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "santa-jeronima",
+      "fragancia",
+      "nena-juguetona",
+      "novoymas",
+      "alma-para-sonar",
+      "wind-gate",
+      "girl-power",
+      "angelicada",
+      "turquita-glory",
+      "orsinia"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "orsinia": {
+          "horse_id": "orsinia",
+          "name": "ORSINIA",
+          "p_win": 0.03564,
+          "p_top3": 0.13734,
+          "p_top5": 0.28128,
+          "expected_position": 7.0054,
+          "position_distribution": {
+            "1": 0.03564,
+            "2": 0.04634,
+            "3": 0.05536,
+            "4": 0.06614,
+            "5": 0.0778,
+            "6": 0.09428,
+            "7": 0.1105,
+            "8": 0.12822,
+            "9": 0.16472,
+            "10": 0.221
+          }
+        },
+        "nena-juguetona": {
+          "horse_id": "nena-juguetona",
+          "name": "NENA JUGUETONA",
+          "p_win": 0.10898,
+          "p_top3": 0.372,
+          "p_top5": 0.64718,
+          "expected_position": 4.5894,
+          "position_distribution": {
+            "1": 0.10898,
+            "2": 0.12682,
+            "3": 0.1362,
+            "4": 0.14252,
+            "5": 0.13266,
+            "6": 0.11516,
+            "7": 0.0974,
+            "8": 0.0713,
+            "9": 0.048,
+            "10": 0.02096
+          }
+        },
+        "alma-para-sonar": {
+          "horse_id": "alma-para-sonar",
+          "name": "ALMA PARA SONAR",
+          "p_win": 0.07162,
+          "p_top3": 0.26284,
+          "p_top5": 0.4912,
+          "expected_position": 5.5088,
+          "position_distribution": {
+            "1": 0.07162,
+            "2": 0.08848,
+            "3": 0.10274,
+            "4": 0.10996,
+            "5": 0.1184,
+            "6": 0.12184,
+            "7": 0.1201,
+            "8": 0.1138,
+            "9": 0.09256,
+            "10": 0.0605
+          }
+        },
+        "fragancia": {
+          "horse_id": "fragancia",
+          "name": "FRAGANCIA",
+          "p_win": 0.13244,
+          "p_top3": 0.43846,
+          "p_top5": 0.71564,
+          "expected_position": 4.1728,
+          "position_distribution": {
+            "1": 0.13244,
+            "2": 0.1508,
+            "3": 0.15522,
+            "4": 0.14614,
+            "5": 0.13104,
+            "6": 0.10704,
+            "7": 0.0803,
+            "8": 0.055,
+            "9": 0.03122,
+            "10": 0.0108
+          }
+        },
+        "angelicada": {
+          "horse_id": "angelicada",
+          "name": "ANGELICADA",
+          "p_win": 0.04452,
+          "p_top3": 0.16354,
+          "p_top5": 0.3294,
+          "expected_position": 6.6248,
+          "position_distribution": {
+            "1": 0.04452,
+            "2": 0.05358,
+            "3": 0.06544,
+            "4": 0.07832,
+            "5": 0.08754,
+            "6": 0.10134,
+            "7": 0.11638,
+            "8": 0.1353,
+            "9": 0.1551,
+            "10": 0.16248
+          }
+        },
+        "wind-gate": {
+          "horse_id": "wind-gate",
+          "name": "WIND GATE",
+          "p_win": 0.05432,
+          "p_top3": 0.19966,
+          "p_top5": 0.38996,
+          "expected_position": 6.1838,
+          "position_distribution": {
+            "1": 0.05432,
+            "2": 0.06778,
+            "3": 0.07756,
+            "4": 0.08834,
+            "5": 0.10196,
+            "6": 0.11162,
+            "7": 0.12106,
+            "8": 0.13064,
+            "9": 0.13134,
+            "10": 0.11538
+          }
+        },
+        "novoymas": {
+          "horse_id": "novoymas",
+          "name": "NOVOYMAS",
+          "p_win": 0.08618,
+          "p_top3": 0.30998,
+          "p_top5": 0.56222,
+          "expected_position": 5.0764,
+          "position_distribution": {
+            "1": 0.08618,
+            "2": 0.1067,
+            "3": 0.1171,
+            "4": 0.12376,
+            "5": 0.12848,
+            "6": 0.12268,
+            "7": 0.11434,
+            "8": 0.09414,
+            "9": 0.0677,
+            "10": 0.03892
+          }
+        },
+        "girl-power": {
+          "horse_id": "girl-power",
+          "name": "GIRL POWER",
+          "p_win": 0.04438,
+          "p_top3": 0.1647,
+          "p_top5": 0.3312,
+          "expected_position": 6.6037,
+          "position_distribution": {
+            "1": 0.04438,
+            "2": 0.05482,
+            "3": 0.0655,
+            "4": 0.07822,
+            "5": 0.08828,
+            "6": 0.10378,
+            "7": 0.1175,
+            "8": 0.13628,
+            "9": 0.14892,
+            "10": 0.16232
+          }
+        },
+        "santa-jeronima": {
+          "horse_id": "santa-jeronima",
+          "name": "SANTA JERONIMA",
+          "p_win": 0.38296,
+          "p_top3": 0.80476,
+          "p_top5": 0.9562,
+          "expected_position": 2.3381,
+          "position_distribution": {
+            "1": 0.38296,
+            "2": 0.25628,
+            "3": 0.16552,
+            "4": 0.09702,
+            "5": 0.05442,
+            "6": 0.02728,
+            "7": 0.01132,
+            "8": 0.004,
+            "9": 0.00104,
+            "10": 0.00016
+          }
+        },
+        "turquita-glory": {
+          "horse_id": "turquita-glory",
+          "name": "TURQUITA GLORY",
+          "p_win": 0.03896,
+          "p_top3": 0.14672,
+          "p_top5": 0.29572,
+          "expected_position": 6.8968,
+          "position_distribution": {
+            "1": 0.03896,
+            "2": 0.0484,
+            "3": 0.05936,
+            "4": 0.06958,
+            "5": 0.07942,
+            "6": 0.09498,
+            "7": 0.1111,
+            "8": 0.13132,
+            "9": 0.1594,
+            "10": 0.20748
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "santa-jeronima",
+          "fragancia",
+          "nena-juguetona"
+        ],
+        "23": [
+          "santa-jeronima",
+          "fragancia",
+          "nena-juguetona"
+        ],
+        "37": [
+          "santa-jeronima",
+          "fragancia",
+          "nena-juguetona"
+        ],
+        "51": [
+          "santa-jeronima",
+          "fragancia",
+          "nena-juguetona"
+        ],
+        "73": [
+          "santa-jeronima",
+          "fragancia",
+          "nena-juguetona"
+        ]
+      },
+      "reference_top": [
+        "fragancia",
+        "nena-juguetona",
+        "santa-jeronima"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "santa-jeronima": 10.0,
+        "fragancia": 5.0,
+        "nena-juguetona": 0.0
+      },
+      "order": [
+        "santa-jeronima",
+        "fragancia",
+        "nena-juguetona"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "santa-jeronima": 9.0,
+        "fragancia": 8.0,
+        "nena-juguetona": 7.0,
+        "novoymas": 6.0,
+        "alma-para-sonar": 5.0,
+        "wind-gate": 4.0,
+        "girl-power": 3.0,
+        "angelicada": 2.0,
+        "turquita-glory": 1.0,
+        "orsinia": 0.0
+      },
+      "order": [
+        "santa-jeronima",
+        "fragancia",
+        "nena-juguetona",
+        "novoymas",
+        "alma-para-sonar",
+        "wind-gate",
+        "girl-power",
+        "angelicada",
+        "turquita-glory",
+        "orsinia"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "santa-jeronima",
+        "fragancia",
+        "nena-juguetona",
+        "novoymas",
+        "alma-para-sonar",
+        "wind-gate",
+        "girl-power",
+        "angelicada",
+        "turquita-glory",
+        "orsinia"
+      ],
+      "copeland": {
+        "santa-jeronima": 9.0,
+        "fragancia": 7.0,
+        "nena-juguetona": 5.0,
+        "novoymas": 3.0,
+        "alma-para-sonar": 1.0,
+        "wind-gate": -1.0,
+        "girl-power": -3.0,
+        "angelicada": -5.0,
+        "turquita-glory": -7.0,
+        "orsinia": -9.0
+      },
+      "normalized": {
+        "santa-jeronima": 1.0,
+        "fragancia": 0.8889,
+        "nena-juguetona": 0.7778,
+        "novoymas": 0.6667,
+        "alma-para-sonar": 0.5556,
+        "wind-gate": 0.4444,
+        "girl-power": 0.3333,
+        "angelicada": 0.2222,
+        "turquita-glory": 0.1111,
+        "orsinia": 0.0
+      },
+      "mean_rank": {
+        "santa-jeronima": 0.0,
+        "fragancia": 1.0,
+        "nena-juguetona": 2.0,
+        "novoymas": 3.0,
+        "alma-para-sonar": 4.0,
+        "wind-gate": 5.0,
+        "girl-power": 6.0,
+        "angelicada": 7.0,
+        "turquita-glory": 8.0,
+        "orsinia": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "orsinia",
+        "name": "ORSINIA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nena-juguetona",
+        "name": "NENA JUGUETONA",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "alma-para-sonar",
+        "name": "ALMA PARA SONAR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fragancia",
+        "name": "FRAGANCIA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "angelicada",
+        "name": "ANGELICADA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "wind-gate",
+        "name": "WIND GATE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "novoymas",
+        "name": "NOVOYMAS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "girl-power",
+        "name": "GIRL POWER",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "santa-jeronima",
+        "name": "SANTA JERONIMA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "turquita-glory",
+        "name": "TURQUITA GLORY",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nena-juguetona"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "santa-jeronima",
+          "angelicada",
+          "wind-gate",
+          "novoymas",
+          "alma-para-sonar",
+          "fragancia",
+          "orsinia",
+          "nena-juguetona",
+          "girl-power",
+          "turquita-glory"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T18:56:23.261209+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "orsinia": 0.056465,
+      "nena-juguetona": 0.065152,
+      "alma-para-sonar": 0.084698,
+      "fragancia": 0.132341,
+      "angelicada": 0.169396,
+      "wind-gate": 0.065152,
+      "novoymas": 0.141163,
+      "girl-power": 0.030249,
+      "santa-jeronima": 0.228914,
+      "turquita-glory": 0.026468
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "santa-jeronima",
+      "fragancia",
+      "nena-juguetona",
+      "novoymas",
+      "alma-para-sonar"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 7.5,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ORSINIA : aptitude",
+      "n°2 · NENA JUGUETONA : aptitude",
+      "n°3 · ALMA PARA SONAR : aptitude",
+      "n°4 · FRAGANCIA : aptitude",
+      "n°5 · ANGELICADA : aptitude",
+      "n°6 · WIND GATE : aptitude",
+      "n°7 · NOVOYMAS : aptitude",
+      "n°8 · GIRL POWER : aptitude",
+      "n°9 · SANTA JERONIMA : aptitude",
+      "n°10 · TURQUITA GLORY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.12 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (10 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-20T19:22:00+00:00",
+    "betting_close": "2026-12-20T19:12:00+00:00",
+    "race_started": false,
+    "now": "2026-12-20T18:56:27.059044+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 15.55,
+    "schedule": {
+      "start_ouagadougou": "2026-12-20T19:22:00+00:00",
+      "start_paris": "2026-12-20T20:22:00+01:00",
+      "close_lonab": "2026-12-20T19:12:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "santa-jeronima",
+        "number": 9,
+        "name": "SANTA JERONIMA",
+        "odds": 3.7,
+        "p_win": 0.24126535641128513,
+        "p_top3": 0.5132,
+        "p_top5": 0.73135,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "angelicada",
+        "number": 5,
+        "name": "ANGELICADA",
+        "odds": 5.0,
+        "p_win": 0.17406157912205864,
+        "p_top3": 0.432,
+        "p_top5": 0.6601,
+        "system_rank": 8
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "novoymas",
+        "number": 7,
+        "name": "NOVOYMAS",
+        "odds": 6.0,
+        "p_win": 0.14283896482056474,
+        "p_top3": 0.38025,
+        "p_top5": 0.61405,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "fragancia",
+        "number": 4,
+        "name": "FRAGANCIA",
+        "odds": 6.4,
+        "p_win": 0.1331849491170024,
+        "p_top3": 0.3787,
+        "p_top5": 0.60285,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "alma-para-sonar",
+        "number": 3,
+        "name": "ALMA PARA SONAR",
+        "odds": 10.0,
+        "p_win": 0.08209110373740393,
+        "p_top3": 0.2816,
+        "p_top5": 0.4942,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "SANTA JERONIMA",
+      "horse_id": "santa-jeronima"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "FRAGANCIA",
+      "horse_id": "fragancia"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "NENA JUGUETONA",
+      "horse_id": "nena-juguetona"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "NOVOYMAS",
+      "horse_id": "novoymas"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "ALMA PARA SONAR",
+      "horse_id": "alma-para-sonar"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "WIND GATE",
+      "horse_id": "wind-gate"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "GIRL POWER",
+      "horse_id": "girl-power"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "ANGELICADA",
+      "horse_id": "angelicada"
+    },
+    {
+      "rang": 9,
+      "numero": 10,
+      "cheval": "TURQUITA GLORY",
+      "horse_id": "turquita-glory"
+    },
+    {
+      "rang": 10,
+      "numero": 1,
+      "cheval": "ORSINIA",
+      "horse_id": "orsinia"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "SANTA JERONIMA",
+      "score": 8.2027
+    },
+    {
+      "numero": 4,
+      "cheval": "FRAGANCIA",
+      "score": 6.0822
+    },
+    {
+      "numero": 2,
+      "cheval": "NENA JUGUETONA",
+      "score": 5.6955
+    },
+    {
+      "numero": 7,
+      "cheval": "NOVOYMAS",
+      "score": 5.2635
+    },
+    {
+      "numero": 3,
+      "cheval": "ALMA PARA SONAR",
+      "score": 4.8675
+    },
+    {
+      "numero": 6,
+      "cheval": "WIND GATE",
+      "score": 4.2739
+    },
+    {
+      "numero": 8,
+      "cheval": "GIRL POWER",
+      "score": 3.9109
+    },
+    {
+      "numero": 5,
+      "cheval": "ANGELICADA",
+      "score": 3.8846
+    },
+    {
+      "numero": 10,
+      "cheval": "TURQUITA GLORY",
+      "score": 3.6276
+    },
+    {
+      "numero": 1,
+      "cheval": "ORSINIA",
+      "score": 3.5443
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.8929,
+      "entropie_norm": 0.9047,
+      "p_favori": 0.2413,
+      "ratio_1_2": 1.3861
+    },
+    "p_gagnant_dans_selection": 0.7707,
+    "nb_attendu_dans_top5": 3.103,
+    "p_au_moins": {
+      "1": 0.9998,
+      "2": 0.9819,
+      "3": 0.7894,
+      "4": 0.3066,
+      "5": 0.0249
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-20T18:56:19+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "79 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "SANTA JERONIMA",
+        "cote": 3.7,
+        "p_gagne": 0.2413,
+        "p_top3": 0.5132,
+        "p_top5": 0.7313,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "ANGELICADA",
+        "cote": 5.0,
+        "p_gagne": 0.1741,
+        "p_top3": 0.432,
+        "p_top5": 0.6601,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 7,
+        "cheval": "NOVOYMAS",
+        "cote": 6.0,
+        "p_gagne": 0.1428,
+        "p_top3": 0.3802,
+        "p_top5": 0.614,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "FRAGANCIA",
+        "cote": 6.4,
+        "p_gagne": 0.1332,
+        "p_top3": 0.3787,
+        "p_top5": 0.6028,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "ALMA PARA SONAR",
+        "cote": 10.0,
+        "p_gagne": 0.0821,
+        "p_top3": 0.2816,
+        "p_top5": 0.4942,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-20:R6C5",
+  "stored_at": "2026-12-20T18:56:27.067472+00:00"
+}
