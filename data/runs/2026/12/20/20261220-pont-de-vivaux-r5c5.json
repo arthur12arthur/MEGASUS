@@ -1,0 +1,1401 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261220-pont-de-vivaux-r5c5",
+  "date": "2026-12-20",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "PONT DE VIVAUX",
+    "date": "2026-12-20",
+    "start_time": "2026-12-20T17:27:00+00:00",
+    "race_number": 5,
+    "name": "PRIX DE NOEL",
+    "distance_m": 1500,
+    "terrain": null,
+    "prize": 15600.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/20122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-20T16:05:26.637907+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "romancier-nocturne",
+        "name": "ROMANCIER NOCTURNE",
+        "number": 1,
+        "odds_pdf": 9.5,
+        "odds_latest": 9.3,
+        "delta": -0.021052631578947295,
+        "implied_shift": -0.002263723825693259,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kanewko",
+        "name": "KANEWKO",
+        "number": 2,
+        "odds_pdf": 3.3,
+        "odds_latest": 3.0,
+        "delta": -0.09090909090909086,
+        "implied_shift": -0.030303030303030276,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "loule",
+        "name": "LOULE",
+        "number": 3,
+        "odds_pdf": 4.3,
+        "odds_latest": 3.8,
+        "delta": -0.11627906976744186,
+        "implied_shift": -0.030599755201958373,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "landman",
+        "name": "LANDMAN",
+        "number": 4,
+        "odds_pdf": 8.1,
+        "odds_latest": 8.5,
+        "delta": 0.04938271604938276,
+        "implied_shift": 0.005809731299927387,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pardo-bay",
+        "name": "PARDO BAY",
+        "number": 5,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.8,
+        "delta": 0.23076923076923075,
+        "implied_shift": 0.0480769230769231,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "boy-doctobre",
+        "name": "BOY DOCTOBRE",
+        "number": 6,
+        "odds_pdf": 21.0,
+        "odds_latest": 27.0,
+        "delta": 0.2857142857142857,
+        "implied_shift": 0.010582010582010581,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "chakilyah",
+        "name": "CHAKILYAH",
+        "number": 7,
+        "odds_pdf": 22.0,
+        "odds_latest": 29.0,
+        "delta": 0.3181818181818182,
+        "implied_shift": 0.010971786833855801,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "naturaliste",
+        "name": "NATURALISTE",
+        "number": 8,
+        "odds_pdf": 14.0,
+        "odds_latest": 12.0,
+        "delta": -0.14285714285714285,
+        "implied_shift": -0.011904761904761904,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "romancier-nocturne",
+      "kanewko",
+      "loule",
+      "landman",
+      "pardo-bay",
+      "boy-doctobre",
+      "chakilyah",
+      "naturaliste"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "kanewko",
+        "name": "KANEWKO",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 6.477611940298508,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6501,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pardo-bay",
+        "name": "PARDO BAY",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.832343552245992,
+          "forme": 5.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2542,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "loule",
+        "name": "LOULE",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.063477009393152,
+          "forme": 6.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.1355,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "romancier-nocturne",
+        "name": "ROMANCIER NOCTURNE",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.941877261742573,
+          "forme": 4.611940298507462,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7967,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "landman",
+        "name": "LANDMAN",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.687512434038792,
+          "forme": 3.477611940298508,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1552,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "naturaliste",
+        "name": "NATURALISTE",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.7349213501984835,
+          "forme": 2.1492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.5972,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "boy-doctobre",
+        "name": "BOY DOCTOBRE",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.519805925897615,
+          "forme": 2.469387755102041,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.0576,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "chakilyah",
+        "name": "CHAKILYAH",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.172569558963438,
+          "forme": 1.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.9999,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "kanewko",
+      "pardo-bay",
+      "loule",
+      "romancier-nocturne",
+      "landman",
+      "naturaliste",
+      "boy-doctobre",
+      "chakilyah"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "romancier-nocturne": {
+          "horse_id": "romancier-nocturne",
+          "name": "ROMANCIER NOCTURNE",
+          "p_win": 0.14196,
+          "p_top3": 0.42958,
+          "p_top5": 0.71482,
+          "expected_position": 4.0682,
+          "position_distribution": {
+            "1": 0.14196,
+            "2": 0.14108,
+            "3": 0.14654,
+            "4": 0.14396,
+            "5": 0.14128,
+            "6": 0.13006,
+            "7": 0.09912,
+            "8": 0.056
+          }
+        },
+        "kanewko": {
+          "horse_id": "kanewko",
+          "name": "KANEWKO",
+          "p_win": 0.21402,
+          "p_top3": 0.58516,
+          "p_top5": 0.84636,
+          "expected_position": 3.302,
+          "position_distribution": {
+            "1": 0.21402,
+            "2": 0.1974,
+            "3": 0.17374,
+            "4": 0.14482,
+            "5": 0.11638,
+            "6": 0.08398,
+            "7": 0.05034,
+            "8": 0.01932
+          }
+        },
+        "loule": {
+          "horse_id": "loule",
+          "name": "LOULE",
+          "p_win": 0.16756,
+          "p_top3": 0.48828,
+          "p_top5": 0.77436,
+          "expected_position": 3.7521,
+          "position_distribution": {
+            "1": 0.16756,
+            "2": 0.16444,
+            "3": 0.15628,
+            "4": 0.15076,
+            "5": 0.13532,
+            "6": 0.10994,
+            "7": 0.0781,
+            "8": 0.0376
+          }
+        },
+        "landman": {
+          "horse_id": "landman",
+          "name": "LANDMAN",
+          "p_win": 0.1039,
+          "p_top3": 0.3327,
+          "p_top5": 0.59996,
+          "expected_position": 4.6502,
+          "position_distribution": {
+            "1": 0.1039,
+            "2": 0.11148,
+            "3": 0.11732,
+            "4": 0.12884,
+            "5": 0.13842,
+            "6": 0.14566,
+            "7": 0.14506,
+            "8": 0.10932
+          }
+        },
+        "pardo-bay": {
+          "horse_id": "pardo-bay",
+          "name": "PARDO BAY",
+          "p_win": 0.1772,
+          "p_top3": 0.5107,
+          "p_top5": 0.79332,
+          "expected_position": 3.6419,
+          "position_distribution": {
+            "1": 0.1772,
+            "2": 0.17084,
+            "3": 0.16266,
+            "4": 0.1507,
+            "5": 0.13192,
+            "6": 0.1065,
+            "7": 0.06776,
+            "8": 0.03242
+          }
+        },
+        "boy-doctobre": {
+          "horse_id": "boy-doctobre",
+          "name": "BOY DOCTOBRE",
+          "p_win": 0.0592,
+          "p_top3": 0.20014,
+          "p_top5": 0.39568,
+          "expected_position": 5.6737,
+          "position_distribution": {
+            "1": 0.0592,
+            "2": 0.06494,
+            "3": 0.076,
+            "4": 0.08916,
+            "5": 0.10638,
+            "6": 0.13802,
+            "7": 0.19044,
+            "8": 0.27586
+          }
+        },
+        "chakilyah": {
+          "horse_id": "chakilyah",
+          "name": "CHAKILYAH",
+          "p_win": 0.05622,
+          "p_top3": 0.19302,
+          "p_top5": 0.386,
+          "expected_position": 5.7356,
+          "position_distribution": {
+            "1": 0.05622,
+            "2": 0.06372,
+            "3": 0.07308,
+            "4": 0.08588,
+            "5": 0.1071,
+            "6": 0.13348,
+            "7": 0.19134,
+            "8": 0.28918
+          }
+        },
+        "naturaliste": {
+          "horse_id": "naturaliste",
+          "name": "NATURALISTE",
+          "p_win": 0.07994,
+          "p_top3": 0.26042,
+          "p_top5": 0.4895,
+          "expected_position": 5.1762,
+          "position_distribution": {
+            "1": 0.07994,
+            "2": 0.0861,
+            "3": 0.09438,
+            "4": 0.10588,
+            "5": 0.1232,
+            "6": 0.15236,
+            "7": 0.17784,
+            "8": 0.1803
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "kanewko",
+          "pardo-bay",
+          "loule"
+        ],
+        "23": [
+          "kanewko",
+          "pardo-bay",
+          "loule"
+        ],
+        "37": [
+          "kanewko",
+          "pardo-bay",
+          "loule"
+        ],
+        "51": [
+          "kanewko",
+          "pardo-bay",
+          "loule"
+        ],
+        "73": [
+          "kanewko",
+          "pardo-bay",
+          "loule"
+        ]
+      },
+      "reference_top": [
+        "kanewko",
+        "loule",
+        "pardo-bay"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "kanewko": 10.0,
+        "pardo-bay": 5.0,
+        "loule": 0.0
+      },
+      "order": [
+        "kanewko",
+        "pardo-bay",
+        "loule"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "kanewko": 7.0,
+        "pardo-bay": 6.0,
+        "loule": 5.0,
+        "romancier-nocturne": 4.0,
+        "landman": 3.0,
+        "naturaliste": 2.0,
+        "boy-doctobre": 1.0,
+        "chakilyah": 0.0
+      },
+      "order": [
+        "kanewko",
+        "pardo-bay",
+        "loule",
+        "romancier-nocturne",
+        "landman",
+        "naturaliste",
+        "boy-doctobre",
+        "chakilyah"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "kanewko",
+        "pardo-bay",
+        "loule",
+        "romancier-nocturne",
+        "landman",
+        "naturaliste",
+        "boy-doctobre",
+        "chakilyah"
+      ],
+      "copeland": {
+        "kanewko": 7.0,
+        "pardo-bay": 5.0,
+        "loule": 3.0,
+        "romancier-nocturne": 1.0,
+        "landman": -1.0,
+        "naturaliste": -3.0,
+        "boy-doctobre": -5.0,
+        "chakilyah": -7.0
+      },
+      "normalized": {
+        "kanewko": 1.0,
+        "pardo-bay": 0.8571,
+        "loule": 0.7143,
+        "romancier-nocturne": 0.5714,
+        "landman": 0.4286,
+        "naturaliste": 0.2857,
+        "boy-doctobre": 0.1429,
+        "chakilyah": 0.0
+      },
+      "mean_rank": {
+        "kanewko": 0.0,
+        "pardo-bay": 1.0,
+        "loule": 2.0,
+        "romancier-nocturne": 3.0,
+        "landman": 4.0,
+        "naturaliste": 5.0,
+        "boy-doctobre": 6.0,
+        "chakilyah": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "romancier-nocturne",
+        "name": "ROMANCIER NOCTURNE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kanewko",
+        "name": "KANEWKO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "loule",
+        "name": "LOULE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "landman",
+        "name": "LANDMAN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pardo-bay",
+        "name": "PARDO BAY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "boy-doctobre",
+        "name": "BOY DOCTOBRE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "chakilyah",
+        "name": "CHAKILYAH",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "naturaliste",
+        "name": "NATURALISTE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "kanewko",
+          "loule",
+          "pardo-bay",
+          "romancier-nocturne",
+          "landman",
+          "boy-doctobre",
+          "chakilyah",
+          "naturaliste"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-20T16:05:23.033128+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "romancier-nocturne": 0.090751,
+      "kanewko": 0.281329,
+      "loule": 0.222102,
+      "landman": 0.099293,
+      "pardo-bay": 0.175831,
+      "boy-doctobre": 0.031259,
+      "chakilyah": 0.029103,
+      "naturaliste": 0.070332
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "kanewko",
+      "pardo-bay",
+      "loule",
+      "romancier-nocturne",
+      "landman"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.094,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 1.9799,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ROMANCIER NOCTURNE : aptitude",
+      "n°2 · KANEWKO : aptitude",
+      "n°3 · LOULE : aptitude",
+      "n°4 · LANDMAN : aptitude",
+      "n°5 · PARDO BAY : aptitude",
+      "n°6 · BOY DOCTOBRE : aptitude",
+      "n°7 · CHAKILYAH : aptitude",
+      "n°8 · NATURALISTE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.40 (saturé à 2.0) → 2.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-20T17:27:00+00:00",
+    "betting_close": "2026-12-20T17:17:00+00:00",
+    "race_started": false,
+    "now": "2026-12-20T16:05:26.658367+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 71.56,
+    "schedule": {
+      "start_ouagadougou": "2026-12-20T17:27:00+00:00",
+      "start_paris": "2026-12-20T18:27:00+01:00",
+      "close_lonab": "2026-12-20T17:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "kanewko",
+          "number": 2,
+          "name": "KANEWKO",
+          "odds": 3.0,
+          "p_win": 0.2948703778174236,
+          "p_top3": 0.6154,
+          "p_top5": 0.84885,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "loule",
+          "number": 3,
+          "name": "LOULE",
+          "odds": 3.8,
+          "p_win": 0.22819933207429113,
+          "p_top3": 0.5497,
+          "p_top5": 0.81245,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "kanewko",
+          "number": 2,
+          "name": "KANEWKO",
+          "odds": 3.0,
+          "p_win": 0.2948703778174236,
+          "p_top3": 0.6154,
+          "p_top5": 0.84885,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "loule",
+          "number": 3,
+          "name": "LOULE",
+          "odds": 3.8,
+          "p_win": 0.22819933207429113,
+          "p_top3": 0.5497,
+          "p_top5": 0.81245,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "kanewko",
+        "number": 2,
+        "name": "KANEWKO",
+        "odds": 3.0,
+        "p_win": 0.2948703778174236,
+        "p_top3": 0.6154,
+        "p_top5": 0.84885,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "loule",
+        "number": 3,
+        "name": "LOULE",
+        "odds": 3.8,
+        "p_win": 0.22819933207429113,
+        "p_top3": 0.5497,
+        "p_top5": 0.81245,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "pardo-bay",
+        "number": 5,
+        "name": "PARDO BAY",
+        "odds": 4.8,
+        "p_win": 0.17713478276796746,
+        "p_top3": 0.48595,
+        "p_top5": 0.75895,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "landman",
+        "number": 4,
+        "name": "LANDMAN",
+        "odds": 8.5,
+        "p_win": 0.09532455391128128,
+        "p_top3": 0.3536,
+        "p_top5": 0.63095,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "romancier-nocturne",
+        "number": 1,
+        "name": "ROMANCIER NOCTURNE",
+        "odds": 9.3,
+        "p_win": 0.08646645653938675,
+        "p_top3": 0.34395,
+        "p_top5": 0.6216,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "kanewko",
+            "number": 2,
+            "name": "KANEWKO",
+            "odds": 3.0,
+            "p_win": 0.2948703778174236,
+            "p_top3": 0.6154,
+            "p_top5": 0.84885,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "loule",
+            "number": 3,
+            "name": "LOULE",
+            "odds": 3.8,
+            "p_win": 0.22819933207429113,
+            "p_top3": 0.5497,
+            "p_top5": 0.81245,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "kanewko",
+            "number": 2,
+            "name": "KANEWKO",
+            "odds": 3.0,
+            "p_win": 0.2948703778174236,
+            "p_top3": 0.6154,
+            "p_top5": 0.84885,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "loule",
+            "number": 3,
+            "name": "LOULE",
+            "odds": 3.8,
+            "p_win": 0.22819933207429113,
+            "p_top3": 0.5497,
+            "p_top5": 0.81245,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "KANEWKO",
+      "horse_id": "kanewko"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "PARDO BAY",
+      "horse_id": "pardo-bay"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "LOULE",
+      "horse_id": "loule"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "ROMANCIER NOCTURNE",
+      "horse_id": "romancier-nocturne"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "LANDMAN",
+      "horse_id": "landman"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "NATURALISTE",
+      "horse_id": "naturaliste"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "BOY DOCTOBRE",
+      "horse_id": "boy-doctobre"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "CHAKILYAH",
+      "horse_id": "chakilyah"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "KANEWKO",
+      "score": 5.6501
+    },
+    {
+      "numero": 5,
+      "cheval": "PARDO BAY",
+      "score": 5.2542
+    },
+    {
+      "numero": 3,
+      "cheval": "LOULE",
+      "score": 5.1355
+    },
+    {
+      "numero": 1,
+      "cheval": "ROMANCIER NOCTURNE",
+      "score": 4.7967
+    },
+    {
+      "numero": 4,
+      "cheval": "LANDMAN",
+      "score": 4.1552
+    },
+    {
+      "numero": 8,
+      "cheval": "NATURALISTE",
+      "score": 3.5972
+    },
+    {
+      "numero": 6,
+      "cheval": "BOY DOCTOBRE",
+      "score": 3.0576
+    },
+    {
+      "numero": 7,
+      "cheval": "CHAKILYAH",
+      "score": 2.9999
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.191,
+      "entropie_norm": 0.87,
+      "p_favori": 0.2949,
+      "ratio_1_2": 1.2922
+    },
+    "p_gagnant_dans_selection": 0.8826,
+    "nb_attendu_dans_top5": 3.673,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9657,
+      "4": 0.6123,
+      "5": 0.0948
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-20T16:00:18+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "KANEWKO",
+        "cote": 3.0,
+        "p_gagne": 0.2949,
+        "p_top3": 0.6154,
+        "p_top5": 0.8488,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "LOULE",
+        "cote": 3.8,
+        "p_gagne": 0.2282,
+        "p_top3": 0.5497,
+        "p_top5": 0.8125,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "PARDO BAY",
+        "cote": 4.8,
+        "p_gagne": 0.1771,
+        "p_top3": 0.4859,
+        "p_top5": 0.759,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "LANDMAN",
+        "cote": 8.5,
+        "p_gagne": 0.0953,
+        "p_top3": 0.3536,
+        "p_top5": 0.631,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 1,
+        "cheval": "ROMANCIER NOCTURNE",
+        "cote": 9.3,
+        "p_gagne": 0.0865,
+        "p_top3": 0.3439,
+        "p_top5": 0.6216,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-20:R5C5",
+  "stored_at": "2026-12-20T16:05:26.665594+00:00"
+}
