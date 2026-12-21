@@ -1,0 +1,1318 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261221-santiago-r5c4",
+  "date": "2026-12-21",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "SANTIAGO",
+    "date": "2026-12-21",
+    "start_time": "2026-12-21T19:15:00+00:00",
+    "race_number": 4,
+    "name": "EL DEBUT POTRILLOS S.",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 9619.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-21T17:55:07.022422+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "kounde",
+        "name": "KOUNDE",
+        "number": 1,
+        "odds_pdf": 8.6,
+        "odds_latest": 8.3,
+        "delta": -0.03488372093023243,
+        "implied_shift": -0.0042028579434015,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "besalu",
+        "name": "BESALU",
+        "number": 2,
+        "odds_pdf": 7.1,
+        "odds_latest": 9.0,
+        "delta": 0.267605633802817,
+        "implied_shift": 0.029733959311424113,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "siempre-usted",
+        "name": "SIEMPRE USTED",
+        "number": 3,
+        "odds_pdf": 3.0,
+        "odds_latest": 7.2,
+        "delta": 1.4000000000000001,
+        "implied_shift": 0.19444444444444442,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "grand-toffee",
+        "name": "GRAND TOFFEE",
+        "number": 4,
+        "odds_pdf": 4.1,
+        "odds_latest": 3.8,
+        "delta": -0.07317073170731704,
+        "implied_shift": -0.019255455712451824,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "manolo-camina-solo",
+        "name": "MANOLO CAMINA SOLO",
+        "number": 5,
+        "odds_pdf": 5.5,
+        "odds_latest": 3.6,
+        "delta": -0.34545454545454546,
+        "implied_shift": -0.09595959595959597,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "janto",
+        "name": "JANTO",
+        "number": 6,
+        "odds_pdf": 21.0,
+        "odds_latest": 6.8,
+        "delta": -0.6761904761904761,
+        "implied_shift": -0.09943977591036415,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "americano-star",
+        "name": "AMERICANO STAR",
+        "number": 7,
+        "odds_pdf": 8.6,
+        "odds_latest": 8.7,
+        "delta": 0.011627906976744146,
+        "implied_shift": 0.0013365410318096627,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "kounde",
+      "besalu",
+      "siempre-usted",
+      "grand-toffee",
+      "manolo-camina-solo",
+      "janto",
+      "americano-star"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "kounde",
+        "name": "KOUNDE",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "besalu",
+        "name": "BESALU",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "siempre-usted",
+        "name": "SIEMPRE USTED",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "grand-toffee",
+        "name": "GRAND TOFFEE",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "manolo-camina-solo",
+        "name": "MANOLO CAMINA SOLO",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "janto",
+        "name": "JANTO",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "americano-star",
+        "name": "AMERICANO STAR",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "siempre-usted",
+      "americano-star",
+      "besalu",
+      "grand-toffee",
+      "kounde",
+      "janto",
+      "manolo-camina-solo"
+    ],
+    "stability": 0.2,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "kounde": {
+          "horse_id": "kounde",
+          "name": "KOUNDE",
+          "p_win": 0.14032,
+          "p_top3": 0.42604,
+          "p_top5": 0.71332,
+          "expected_position": 4.0104,
+          "position_distribution": {
+            "1": 0.14032,
+            "2": 0.14444,
+            "3": 0.14128,
+            "4": 0.14442,
+            "5": 0.14286,
+            "6": 0.1414,
+            "7": 0.14528
+          }
+        },
+        "besalu": {
+          "horse_id": "besalu",
+          "name": "BESALU",
+          "p_win": 0.14336,
+          "p_top3": 0.4271,
+          "p_top5": 0.71434,
+          "expected_position": 3.9974,
+          "position_distribution": {
+            "1": 0.14336,
+            "2": 0.14376,
+            "3": 0.13998,
+            "4": 0.14528,
+            "5": 0.14196,
+            "6": 0.14392,
+            "7": 0.14174
+          }
+        },
+        "siempre-usted": {
+          "horse_id": "siempre-usted",
+          "name": "SIEMPRE USTED",
+          "p_win": 0.14468,
+          "p_top3": 0.43262,
+          "p_top5": 0.71552,
+          "expected_position": 3.9893,
+          "position_distribution": {
+            "1": 0.14468,
+            "2": 0.14284,
+            "3": 0.1451,
+            "4": 0.1403,
+            "5": 0.1426,
+            "6": 0.14194,
+            "7": 0.14254
+          }
+        },
+        "grand-toffee": {
+          "horse_id": "grand-toffee",
+          "name": "GRAND TOFFEE",
+          "p_win": 0.1424,
+          "p_top3": 0.42654,
+          "p_top5": 0.71796,
+          "expected_position": 3.9979,
+          "position_distribution": {
+            "1": 0.1424,
+            "2": 0.14226,
+            "3": 0.14188,
+            "4": 0.1452,
+            "5": 0.14622,
+            "6": 0.14082,
+            "7": 0.14122
+          }
+        },
+        "manolo-camina-solo": {
+          "horse_id": "manolo-camina-solo",
+          "name": "MANOLO CAMINA SOLO",
+          "p_win": 0.14138,
+          "p_top3": 0.42944,
+          "p_top5": 0.71342,
+          "expected_position": 4.0022,
+          "position_distribution": {
+            "1": 0.14138,
+            "2": 0.14434,
+            "3": 0.14372,
+            "4": 0.1424,
+            "5": 0.14158,
+            "6": 0.14256,
+            "7": 0.14402
+          }
+        },
+        "janto": {
+          "horse_id": "janto",
+          "name": "JANTO",
+          "p_win": 0.1434,
+          "p_top3": 0.42722,
+          "p_top5": 0.71112,
+          "expected_position": 4.0062,
+          "position_distribution": {
+            "1": 0.1434,
+            "2": 0.14072,
+            "3": 0.1431,
+            "4": 0.14282,
+            "5": 0.14108,
+            "6": 0.14676,
+            "7": 0.14212
+          }
+        },
+        "americano-star": {
+          "horse_id": "americano-star",
+          "name": "AMERICANO STAR",
+          "p_win": 0.14446,
+          "p_top3": 0.43104,
+          "p_top5": 0.71432,
+          "expected_position": 3.9965,
+          "position_distribution": {
+            "1": 0.14446,
+            "2": 0.14164,
+            "3": 0.14494,
+            "4": 0.13958,
+            "5": 0.1437,
+            "6": 0.1426,
+            "7": 0.14308
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "siempre-usted",
+          "grand-toffee",
+          "manolo-camina-solo"
+        ],
+        "23": [
+          "siempre-usted",
+          "grand-toffee",
+          "kounde"
+        ],
+        "37": [
+          "americano-star",
+          "besalu",
+          "kounde"
+        ],
+        "51": [
+          "americano-star",
+          "besalu",
+          "siempre-usted"
+        ],
+        "73": [
+          "grand-toffee",
+          "janto",
+          "manolo-camina-solo"
+        ]
+      },
+      "reference_top": [
+        "grand-toffee",
+        "manolo-camina-solo",
+        "siempre-usted"
+      ],
+      "stable_seeds": 1,
+      "stability": 0.2,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "siempre-usted": 4.0,
+        "grand-toffee": 4.0,
+        "manolo-camina-solo": 0.0,
+        "kounde": 0.0,
+        "americano-star": 4.0,
+        "besalu": 2.0,
+        "janto": 1.0
+      },
+      "order": [
+        "americano-star",
+        "grand-toffee",
+        "siempre-usted",
+        "besalu",
+        "janto",
+        "kounde",
+        "manolo-camina-solo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "kounde": 6.0,
+        "besalu": 5.0,
+        "siempre-usted": 4.0,
+        "grand-toffee": 3.0,
+        "manolo-camina-solo": 2.0,
+        "janto": 1.0,
+        "americano-star": 0.0
+      },
+      "order": [
+        "kounde",
+        "besalu",
+        "siempre-usted",
+        "grand-toffee",
+        "manolo-camina-solo",
+        "janto",
+        "americano-star"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "siempre-usted",
+        "americano-star",
+        "besalu",
+        "grand-toffee",
+        "kounde",
+        "janto",
+        "manolo-camina-solo"
+      ],
+      "copeland": {
+        "siempre-usted": 6.0,
+        "americano-star": 4.0,
+        "besalu": 2.0,
+        "grand-toffee": 0.0,
+        "manolo-camina-solo": -4.0,
+        "janto": -4.0,
+        "kounde": -4.0
+      },
+      "normalized": {
+        "siempre-usted": 1.0,
+        "americano-star": 0.8333,
+        "besalu": 0.6667,
+        "grand-toffee": 0.5,
+        "manolo-camina-solo": 0.1667,
+        "janto": 0.1667,
+        "kounde": 0.1667
+      },
+      "mean_rank": {
+        "siempre-usted": 1.3333,
+        "americano-star": 2.3333,
+        "besalu": 2.0,
+        "grand-toffee": 2.3333,
+        "manolo-camina-solo": 4.6667,
+        "janto": 4.6667,
+        "kounde": 3.6667
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 1/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "kounde",
+        "name": "KOUNDE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "besalu",
+        "name": "BESALU",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "siempre-usted",
+        "name": "SIEMPRE USTED",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "grand-toffee",
+        "name": "GRAND TOFFEE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "manolo-camina-solo",
+        "name": "MANOLO CAMINA SOLO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "janto",
+        "name": "JANTO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "americano-star",
+        "name": "AMERICANO STAR",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "besalu",
+      "siempre-usted",
+      "americano-star"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "2 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:52:33.556936+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "kounde": 0.102676,
+      "besalu": 0.09469,
+      "siempre-usted": 0.118363,
+      "grand-toffee": 0.224266,
+      "manolo-camina-solo": 0.236725,
+      "janto": 0.125325,
+      "americano-star": 0.097955
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "siempre-usted",
+      "americano-star",
+      "besalu",
+      "grand-toffee",
+      "kounde"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 2.0,
+    "level": "très faible",
+    "components": {
+      "ecart_scores": 0.0,
+      "stabilite_seeds": 2.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · KOUNDE : recent_places",
+      "n°1 · KOUNDE : aptitude",
+      "n°2 · BESALU : recent_places",
+      "n°2 · BESALU : aptitude",
+      "n°3 · SIEMPRE USTED : recent_places",
+      "n°3 · SIEMPRE USTED : aptitude",
+      "n°4 · GRAND TOFFEE : recent_places",
+      "n°4 · GRAND TOFFEE : aptitude",
+      "n°5 · MANOLO CAMINA SOLO : recent_places",
+      "n°5 · MANOLO CAMINA SOLO : aptitude",
+      "n°6 · JANTO : recent_places",
+      "n°6 · JANTO : aptitude",
+      "n°7 · AMERICANO STAR : recent_places",
+      "n°7 · AMERICANO STAR : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 20% → 2.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 28% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-21T19:15:00+00:00",
+    "betting_close": "2026-12-21T19:05:00+00:00",
+    "race_started": false,
+    "now": "2026-12-21T17:55:07.038651+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 69.88,
+    "schedule": {
+      "start_ouagadougou": "2026-12-21T19:15:00+00:00",
+      "start_paris": "2026-12-21T20:15:00+01:00",
+      "close_lonab": "2026-12-21T19:05:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "manolo-camina-solo",
+          "number": 5,
+          "name": "MANOLO CAMINA SOLO",
+          "odds": 3.6,
+          "p_win": 0.2453930299615454,
+          "p_top3": 0.566,
+          "p_top5": 0.8312,
+          "system_rank": 7
+        },
+        {
+          "horse_id": "grand-toffee",
+          "number": 4,
+          "name": "GRAND TOFFEE",
+          "odds": 3.8,
+          "p_win": 0.23142041647241665,
+          "p_top3": 0.55705,
+          "p_top5": 0.827,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "manolo-camina-solo",
+          "number": 5,
+          "name": "MANOLO CAMINA SOLO",
+          "odds": 3.6,
+          "p_win": 0.2453930299615454,
+          "p_top3": 0.566,
+          "p_top5": 0.8312,
+          "system_rank": 7
+        },
+        {
+          "horse_id": "grand-toffee",
+          "number": 4,
+          "name": "GRAND TOFFEE",
+          "odds": 3.8,
+          "p_win": 0.23142041647241665,
+          "p_top3": 0.55705,
+          "p_top5": 0.827,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "manolo-camina-solo",
+        "number": 5,
+        "name": "MANOLO CAMINA SOLO",
+        "odds": 3.6,
+        "p_win": 0.2453930299615454,
+        "p_top3": 0.566,
+        "p_top5": 0.8312,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "grand-toffee",
+        "number": 4,
+        "name": "GRAND TOFFEE",
+        "odds": 3.8,
+        "p_win": 0.23142041647241665,
+        "p_top3": 0.55705,
+        "p_top5": 0.827,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "janto",
+        "number": 6,
+        "name": "JANTO",
+        "odds": 6.8,
+        "p_win": 0.12313219192429768,
+        "p_top3": 0.4025,
+        "p_top5": 0.7002,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "siempre-usted",
+        "number": 3,
+        "name": "SIEMPRE USTED",
+        "odds": 7.2,
+        "p_win": 0.11573251708168718,
+        "p_top3": 0.4007,
+        "p_top5": 0.69025,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "kounde",
+        "number": 1,
+        "name": "KOUNDE",
+        "odds": 8.3,
+        "p_win": 0.09919839582517294,
+        "p_top3": 0.3678,
+        "p_top5": 0.66745,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "manolo-camina-solo",
+            "number": 5,
+            "name": "MANOLO CAMINA SOLO",
+            "odds": 3.6,
+            "p_win": 0.2453930299615454,
+            "p_top3": 0.566,
+            "p_top5": 0.8312,
+            "system_rank": 7
+          },
+          {
+            "horse_id": "grand-toffee",
+            "number": 4,
+            "name": "GRAND TOFFEE",
+            "odds": 3.8,
+            "p_win": 0.23142041647241665,
+            "p_top3": 0.55705,
+            "p_top5": 0.827,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "manolo-camina-solo",
+            "number": 5,
+            "name": "MANOLO CAMINA SOLO",
+            "odds": 3.6,
+            "p_win": 0.2453930299615454,
+            "p_top3": 0.566,
+            "p_top5": 0.8312,
+            "system_rank": 7
+          },
+          {
+            "horse_id": "grand-toffee",
+            "number": 4,
+            "name": "GRAND TOFFEE",
+            "odds": 3.8,
+            "p_win": 0.23142041647241665,
+            "p_top3": 0.55705,
+            "p_top5": 0.827,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "SIEMPRE USTED",
+      "horse_id": "siempre-usted"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "AMERICANO STAR",
+      "horse_id": "americano-star"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "BESALU",
+      "horse_id": "besalu"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "GRAND TOFFEE",
+      "horse_id": "grand-toffee"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "KOUNDE",
+      "horse_id": "kounde"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "JANTO",
+      "horse_id": "janto"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "MANOLO CAMINA SOLO",
+      "horse_id": "manolo-camina-solo"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "KOUNDE",
+      "score": 0.0
+    },
+    {
+      "numero": 2,
+      "cheval": "BESALU",
+      "score": 0.0
+    },
+    {
+      "numero": 3,
+      "cheval": "SIEMPRE USTED",
+      "score": 0.0
+    },
+    {
+      "numero": 4,
+      "cheval": "GRAND TOFFEE",
+      "score": 0.0
+    },
+    {
+      "numero": 5,
+      "cheval": "MANOLO CAMINA SOLO",
+      "score": 0.0
+    },
+    {
+      "numero": 6,
+      "cheval": "JANTO",
+      "score": 0.0
+    },
+    {
+      "numero": 7,
+      "cheval": "AMERICANO STAR",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.9063,
+      "entropie_norm": 0.9562,
+      "p_favori": 0.2454,
+      "ratio_1_2": 1.0604
+    },
+    "p_gagnant_dans_selection": 0.8144,
+    "nb_attendu_dans_top5": 3.716,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.6322,
+      "5": 0.0839
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-21T17:45:44+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "MANOLO CAMINA SOLO",
+        "cote": 3.6,
+        "p_gagne": 0.2454,
+        "p_top3": 0.566,
+        "p_top5": 0.8312,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "GRAND TOFFEE",
+        "cote": 3.8,
+        "p_gagne": 0.2314,
+        "p_top3": 0.5571,
+        "p_top5": 0.827,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "JANTO",
+        "cote": 6.8,
+        "p_gagne": 0.1231,
+        "p_top3": 0.4025,
+        "p_top5": 0.7002,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 3,
+        "cheval": "SIEMPRE USTED",
+        "cote": 7.2,
+        "p_gagne": 0.1157,
+        "p_top3": 0.4007,
+        "p_top5": 0.6903,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "KOUNDE",
+        "cote": 8.3,
+        "p_gagne": 0.0992,
+        "p_top3": 0.3678,
+        "p_top5": 0.6674,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-21:R5C4",
+  "stored_at": "2026-12-21T17:55:07.044071+00:00"
+}
