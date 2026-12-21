@@ -1,0 +1,783 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261221-palermo-r6c6",
+  "date": "2026-12-21",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "PALERMO",
+    "date": "2026-12-21",
+    "start_time": "2026-12-21T22:35:00+00:00",
+    "race_number": 6,
+    "name": "PREMIO LA FARCE (ALT)",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 7585.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-21T23:36:28.273853+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "cool-tex",
+        "name": "COOL TEX",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "music-day",
+        "name": "MUSIC DAY",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nino-matico",
+        "name": "NINO MATICO",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "es-stroyano",
+        "name": "ES STROYANO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "thomas-shelby",
+        "name": "THOMAS SHELBY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "caboral",
+        "name": "CABORAL",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "es-stroyano",
+      "thomas-shelby"
+    ],
+    "warnings": [
+      "COOL TEX (cool-tex) : aucune cote récente disponible",
+      "MUSIC DAY (music-day) : aucune cote récente disponible",
+      "NINO MATICO (nino-matico) : aucune cote récente disponible",
+      "ES STROYANO (es-stroyano) : aucune cote récente disponible",
+      "THOMAS SHELBY (thomas-shelby) : aucune cote récente disponible",
+      "CABORAL (caboral) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "cool-tex",
+      "music-day",
+      "nino-matico",
+      "caboral"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "music-day",
+        "name": "MUSIC DAY",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.935620035002197,
+          "forme": 8.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.2795,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "caboral",
+        "name": "CABORAL",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.846502804378538,
+          "forme": 7.112244897959183,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.6434,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nino-matico",
+        "name": "NINO MATICO",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.380952380952381,
+          "forme": 5.619402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6059,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cool-tex",
+        "name": "COOL TEX",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.025795377322077,
+          "forme": 4.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9834,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "music-day",
+      "caboral",
+      "nino-matico",
+      "cool-tex"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "cool-tex": {
+          "horse_id": "cool-tex",
+          "name": "COOL TEX",
+          "p_win": 0.08836,
+          "p_top3": 0.48596,
+          "p_top5": 1.0,
+          "expected_position": 3.2066,
+          "position_distribution": {
+            "1": 0.08836,
+            "2": 0.13074,
+            "3": 0.26686,
+            "4": 0.51404
+          }
+        },
+        "music-day": {
+          "horse_id": "music-day",
+          "name": "MUSIC DAY",
+          "p_win": 0.4556,
+          "p_top3": 0.9571,
+          "p_top5": 1.0,
+          "expected_position": 1.7944,
+          "position_distribution": {
+            "1": 0.4556,
+            "2": 0.33734,
+            "3": 0.16416,
+            "4": 0.0429
+          }
+        },
+        "nino-matico": {
+          "horse_id": "nino-matico",
+          "name": "NINO MATICO",
+          "p_win": 0.11902,
+          "p_top3": 0.6345,
+          "p_top5": 1.0,
+          "expected_position": 2.9551,
+          "position_distribution": {
+            "1": 0.11902,
+            "2": 0.17234,
+            "3": 0.34314,
+            "4": 0.3655
+          }
+        },
+        "caboral": {
+          "horse_id": "caboral",
+          "name": "CABORAL",
+          "p_win": 0.33702,
+          "p_top3": 0.92244,
+          "p_top5": 1.0,
+          "expected_position": 2.0439,
+          "position_distribution": {
+            "1": 0.33702,
+            "2": 0.35958,
+            "3": 0.22584,
+            "4": 0.07756
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "music-day",
+          "caboral",
+          "nino-matico"
+        ],
+        "23": [
+          "music-day",
+          "caboral",
+          "nino-matico"
+        ],
+        "37": [
+          "music-day",
+          "caboral",
+          "nino-matico"
+        ],
+        "51": [
+          "music-day",
+          "caboral",
+          "nino-matico"
+        ],
+        "73": [
+          "music-day",
+          "caboral",
+          "nino-matico"
+        ]
+      },
+      "reference_top": [
+        "caboral",
+        "music-day",
+        "nino-matico"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "music-day": 10.0,
+        "caboral": 5.0,
+        "nino-matico": 0.0
+      },
+      "order": [
+        "music-day",
+        "caboral",
+        "nino-matico"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "music-day": 3.0,
+        "caboral": 2.0,
+        "nino-matico": 1.0,
+        "cool-tex": 0.0
+      },
+      "order": [
+        "music-day",
+        "caboral",
+        "nino-matico",
+        "cool-tex"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "music-day",
+        "caboral",
+        "nino-matico",
+        "cool-tex"
+      ],
+      "copeland": {
+        "music-day": 3.0,
+        "caboral": 1.0,
+        "nino-matico": -1.0,
+        "cool-tex": -3.0
+      },
+      "normalized": {
+        "music-day": 1.0,
+        "caboral": 0.6667,
+        "nino-matico": 0.3333,
+        "cool-tex": 0.0
+      },
+      "mean_rank": {
+        "music-day": 0.0,
+        "caboral": 1.0,
+        "nino-matico": 2.0,
+        "cool-tex": 3.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "cool-tex",
+        "name": "COOL TEX",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "music-day",
+        "name": "MUSIC DAY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nino-matico",
+        "name": "NINO MATICO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "caboral",
+        "name": "CABORAL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T23:36:08.194542+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "music-day",
+      "caboral",
+      "nino-matico",
+      "cool-tex"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.954,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.1804,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · COOL TEX : odds",
+      "n°1 · COOL TEX : aptitude",
+      "n°2 · MUSIC DAY : odds",
+      "n°2 · MUSIC DAY : aptitude",
+      "n°3 · NINO MATICO : odds",
+      "n°3 · NINO MATICO : aptitude",
+      "n°6 · CABORAL : odds",
+      "n°6 · CABORAL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.64 (saturé à 2.0) → 3.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (8 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-21T22:35:00+00:00",
+    "betting_close": "2026-12-21T22:25:00+00:00",
+    "race_started": true,
+    "now": "2026-12-21T23:36:28.294320+00:00",
+    "minutes_late": 71.47,
+    "minutes_to_close": -71.47,
+    "schedule": {
+      "start_ouagadougou": "2026-12-21T22:35:00+00:00",
+      "start_paris": "2026-12-21T23:35:00+01:00",
+      "close_lonab": "2026-12-21T22:25:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "MUSIC DAY",
+      "horse_id": "music-day"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "CABORAL",
+      "horse_id": "caboral"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "NINO MATICO",
+      "horse_id": "nino-matico"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "COOL TEX",
+      "horse_id": "cool-tex"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "MUSIC DAY",
+      "score": 9.2795
+    },
+    {
+      "numero": 6,
+      "cheval": "CABORAL",
+      "score": 8.6434
+    },
+    {
+      "numero": 3,
+      "cheval": "NINO MATICO",
+      "score": 6.6059
+    },
+    {
+      "numero": 1,
+      "cheval": "COOL TEX",
+      "score": 5.9834
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-21:R6C6",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-21T23:36:28.295877+00:00"
+}
