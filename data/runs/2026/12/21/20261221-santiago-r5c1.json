@@ -1,0 +1,1290 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261221-santiago-r5c1",
+  "date": "2026-12-21",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "SANTIAGO",
+    "date": "2026-12-21",
+    "start_time": "2026-12-21T17:42:00+00:00",
+    "race_number": 1,
+    "name": "UP VALLEY (T) H.",
+    "distance_m": 1800,
+    "terrain": null,
+    "prize": 4219.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-21T17:38:54.467252+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sorrento",
+        "name": "SORRENTO",
+        "number": 1,
+        "odds_pdf": 7.9,
+        "odds_latest": 8.0,
+        "delta": 0.01265822784810122,
+        "implied_shift": 0.001582278481012639,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "celtic-legend",
+        "name": "CELTIC LEGEND",
+        "number": 2,
+        "odds_pdf": 8.1,
+        "odds_latest": 8.6,
+        "delta": 0.0617283950617284,
+        "implied_shift": 0.007177720356014938,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "daktari",
+        "name": "DAKTARI",
+        "number": 3,
+        "odds_pdf": 7.5,
+        "odds_latest": 6.6,
+        "delta": -0.12000000000000005,
+        "implied_shift": -0.018181818181818188,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jannik",
+        "name": "JANNIK",
+        "number": 4,
+        "odds_pdf": 7.0,
+        "odds_latest": 6.7,
+        "delta": -0.04285714285714283,
+        "implied_shift": -0.00639658848614072,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "a-todo-galope",
+        "name": "A TODO GALOPE",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 10.0,
+        "delta": -0.23076923076923078,
+        "implied_shift": -0.023076923076923078,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "don-amancio",
+        "name": "DON AMANCIO",
+        "number": 6,
+        "odds_pdf": 5.4,
+        "odds_latest": 5.0,
+        "delta": -0.07407407407407414,
+        "implied_shift": -0.014814814814814836,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "soberano-rey",
+        "name": "SOBERANO REY",
+        "number": 7,
+        "odds_pdf": 3.0,
+        "odds_latest": 3.7,
+        "delta": 0.2333333333333334,
+        "implied_shift": 0.06306306306306309,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "amor-clandestino",
+        "name": "AMOR CLANDESTINO",
+        "number": 8,
+        "odds_pdf": 19.0,
+        "odds_latest": 15.0,
+        "delta": -0.21052631578947367,
+        "implied_shift": -0.014035087719298248,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "sorrento",
+      "celtic-legend",
+      "daktari",
+      "jannik",
+      "a-todo-galope",
+      "don-amancio",
+      "soberano-rey",
+      "amor-clandestino"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "celtic-legend",
+        "name": "CELTIC LEGEND",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.95972954572418,
+          "forme": 7.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1172,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "soberano-rey",
+        "name": "SOBERANO REY",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.431386438283997,
+          "forme": 7.529850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.0347,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "daktari",
+        "name": "DAKTARI",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.225806451612902,
+          "forme": 5.194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8918,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jannik",
+        "name": "JANNIK",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.204198335123124,
+          "forme": 5.164179104477612,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8666,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "don-amancio",
+        "name": "DON AMANCIO",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.63099780237622,
+          "forme": 7.044776119402984,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8131,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "a-todo-galope",
+        "name": "A TODO GALOPE",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.1294378441046415,
+          "forme": 6.925373134328359,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.4796,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sorrento",
+        "name": "SORRENTO",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.6334574286651975,
+          "forme": 4.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2055,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "amor-clandestino",
+        "name": "AMOR CLANDESTINO",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.774334632259382,
+          "forme": 3.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.002,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "celtic-legend",
+      "soberano-rey",
+      "daktari",
+      "jannik",
+      "don-amancio",
+      "a-todo-galope",
+      "sorrento",
+      "amor-clandestino"
+    ],
+    "stability": 0.6,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sorrento": {
+          "horse_id": "sorrento",
+          "name": "SORRENTO",
+          "p_win": 0.08134,
+          "p_top3": 0.26562,
+          "p_top5": 0.48914,
+          "expected_position": 5.1977,
+          "position_distribution": {
+            "1": 0.08134,
+            "2": 0.08902,
+            "3": 0.09526,
+            "4": 0.10702,
+            "5": 0.1165,
+            "6": 0.13942,
+            "7": 0.16604,
+            "8": 0.2054
+          }
+        },
+        "celtic-legend": {
+          "horse_id": "celtic-legend",
+          "name": "CELTIC LEGEND",
+          "p_win": 0.20978,
+          "p_top3": 0.57014,
+          "p_top5": 0.83014,
+          "expected_position": 3.3883,
+          "position_distribution": {
+            "1": 0.20978,
+            "2": 0.18932,
+            "3": 0.17104,
+            "4": 0.1421,
+            "5": 0.1179,
+            "6": 0.08668,
+            "7": 0.0567,
+            "8": 0.02648
+          }
+        },
+        "daktari": {
+          "horse_id": "daktari",
+          "name": "DAKTARI",
+          "p_win": 0.114,
+          "p_top3": 0.3574,
+          "p_top5": 0.62244,
+          "expected_position": 4.5379,
+          "position_distribution": {
+            "1": 0.114,
+            "2": 0.12024,
+            "3": 0.12316,
+            "4": 0.12914,
+            "5": 0.1359,
+            "6": 0.13552,
+            "7": 0.1316,
+            "8": 0.11044
+          }
+        },
+        "jannik": {
+          "horse_id": "jannik",
+          "name": "JANNIK",
+          "p_win": 0.11492,
+          "p_top3": 0.35738,
+          "p_top5": 0.6217,
+          "expected_position": 4.5375,
+          "position_distribution": {
+            "1": 0.11492,
+            "2": 0.11884,
+            "3": 0.12362,
+            "4": 0.12996,
+            "5": 0.13436,
+            "6": 0.1371,
+            "7": 0.12978,
+            "8": 0.11142
+          }
+        },
+        "a-todo-galope": {
+          "horse_id": "a-todo-galope",
+          "name": "A TODO GALOPE",
+          "p_win": 0.09084,
+          "p_top3": 0.29966,
+          "p_top5": 0.54514,
+          "expected_position": 4.9309,
+          "position_distribution": {
+            "1": 0.09084,
+            "2": 0.09998,
+            "3": 0.10884,
+            "4": 0.11666,
+            "5": 0.12882,
+            "6": 0.14106,
+            "7": 0.1539,
+            "8": 0.1599
+          }
+        },
+        "don-amancio": {
+          "horse_id": "don-amancio",
+          "name": "DON AMANCIO",
+          "p_win": 0.11132,
+          "p_top3": 0.34986,
+          "p_top5": 0.61096,
+          "expected_position": 4.5996,
+          "position_distribution": {
+            "1": 0.11132,
+            "2": 0.11404,
+            "3": 0.1245,
+            "4": 0.1277,
+            "5": 0.1334,
+            "6": 0.13436,
+            "7": 0.13468,
+            "8": 0.12
+          }
+        },
+        "soberano-rey": {
+          "horse_id": "soberano-rey",
+          "name": "SOBERANO REY",
+          "p_win": 0.20222,
+          "p_top3": 0.55592,
+          "p_top5": 0.82242,
+          "expected_position": 3.4423,
+          "position_distribution": {
+            "1": 0.20222,
+            "2": 0.18758,
+            "3": 0.16612,
+            "4": 0.14704,
+            "5": 0.11946,
+            "6": 0.09018,
+            "7": 0.05914,
+            "8": 0.02826
+          }
+        },
+        "amor-clandestino": {
+          "horse_id": "amor-clandestino",
+          "name": "AMOR CLANDESTINO",
+          "p_win": 0.07558,
+          "p_top3": 0.24402,
+          "p_top5": 0.45806,
+          "expected_position": 5.3657,
+          "position_distribution": {
+            "1": 0.07558,
+            "2": 0.08098,
+            "3": 0.08746,
+            "4": 0.10038,
+            "5": 0.11366,
+            "6": 0.13568,
+            "7": 0.16816,
+            "8": 0.2381
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "celtic-legend",
+          "soberano-rey",
+          "daktari"
+        ],
+        "23": [
+          "celtic-legend",
+          "soberano-rey",
+          "jannik"
+        ],
+        "37": [
+          "celtic-legend",
+          "soberano-rey",
+          "daktari"
+        ],
+        "51": [
+          "celtic-legend",
+          "soberano-rey",
+          "jannik"
+        ],
+        "73": [
+          "celtic-legend",
+          "soberano-rey",
+          "jannik"
+        ]
+      },
+      "reference_top": [
+        "celtic-legend",
+        "jannik",
+        "soberano-rey"
+      ],
+      "stable_seeds": 3,
+      "stability": 0.6,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "celtic-legend": 10.0,
+        "soberano-rey": 5.0,
+        "daktari": 0.0,
+        "jannik": 0.0
+      },
+      "order": [
+        "celtic-legend",
+        "soberano-rey",
+        "daktari",
+        "jannik"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "celtic-legend": 7.0,
+        "soberano-rey": 6.0,
+        "daktari": 5.0,
+        "jannik": 4.0,
+        "don-amancio": 3.0,
+        "a-todo-galope": 2.0,
+        "sorrento": 1.0,
+        "amor-clandestino": 0.0
+      },
+      "order": [
+        "celtic-legend",
+        "soberano-rey",
+        "daktari",
+        "jannik",
+        "don-amancio",
+        "a-todo-galope",
+        "sorrento",
+        "amor-clandestino"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "celtic-legend",
+        "soberano-rey",
+        "daktari",
+        "jannik",
+        "don-amancio",
+        "a-todo-galope",
+        "sorrento",
+        "amor-clandestino"
+      ],
+      "copeland": {
+        "celtic-legend": 7.0,
+        "soberano-rey": 5.0,
+        "jannik": 1.0,
+        "daktari": 3.0,
+        "don-amancio": -1.0,
+        "a-todo-galope": -3.0,
+        "sorrento": -5.0,
+        "amor-clandestino": -7.0
+      },
+      "normalized": {
+        "celtic-legend": 1.0,
+        "soberano-rey": 0.8571,
+        "jannik": 0.5714,
+        "daktari": 0.7143,
+        "don-amancio": 0.4286,
+        "a-todo-galope": 0.2857,
+        "sorrento": 0.1429,
+        "amor-clandestino": 0.0
+      },
+      "mean_rank": {
+        "celtic-legend": 0.0,
+        "soberano-rey": 1.0,
+        "jannik": 2.6667,
+        "daktari": 2.3333,
+        "don-amancio": 4.0,
+        "a-todo-galope": 5.0,
+        "sorrento": 6.0,
+        "amor-clandestino": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 3/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sorrento",
+        "name": "SORRENTO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "celtic-legend",
+        "name": "CELTIC LEGEND",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "daktari",
+        "name": "DAKTARI",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jannik",
+        "name": "JANNIK",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "a-todo-galope",
+        "name": "A TODO GALOPE",
+        "number": 5,
+        "signals": [
+          "cote fondue de -23% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "don-amancio",
+        "name": "DON AMANCIO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "soberano-rey",
+        "name": "SOBERANO REY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "amor-clandestino",
+        "name": "AMOR CLANDESTINO",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "celtic-legend",
+      "a-todo-galope"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "jannik"
+        ],
+        "coverage": 0.125,
+        "usable": false,
+        "note": "couverture insuffisante (12%)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-21T17:36:19.715185+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "sorrento": 0.106023,
+      "celtic-legend": 0.098626,
+      "daktari": 0.128513,
+      "jannik": 0.126595,
+      "a-todo-galope": 0.084819,
+      "don-amancio": 0.169637,
+      "soberano-rey": 0.22924,
+      "amor-clandestino": 0.056546
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "celtic-legend",
+      "soberano-rey",
+      "daktari",
+      "jannik",
+      "don-amancio"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 3.624,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.4122,
+      "stabilite_seeds": 6.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SORRENTO : aptitude",
+      "n°2 · CELTIC LEGEND : aptitude",
+      "n°3 · DAKTARI : aptitude",
+      "n°4 · JANNIK : aptitude",
+      "n°5 · A TODO GALOPE : aptitude",
+      "n°6 · DON AMANCIO : aptitude",
+      "n°7 · SOBERANO REY : aptitude",
+      "n°8 · AMOR CLANDESTINO : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.08 (saturé à 2.0) → 0.4/10",
+      "stabilité inter-seeds = 60% → 6.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-21T17:42:00+00:00",
+    "betting_close": "2026-12-21T17:32:00+00:00",
+    "race_started": false,
+    "now": "2026-12-21T17:38:54.483692+00:00",
+    "minutes_late": 6.91,
+    "minutes_to_close": -6.91,
+    "schedule": {
+      "start_ouagadougou": "2026-12-21T17:42:00+00:00",
+      "start_paris": "2026-12-21T18:42:00+01:00",
+      "close_lonab": "2026-12-21T17:32:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "soberano-rey",
+        "number": 7,
+        "name": "SOBERANO REY",
+        "odds": 3.7,
+        "p_win": 0.23956669289268967,
+        "p_top3": 0.53735,
+        "p_top5": 0.77915,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "don-amancio",
+        "number": 6,
+        "name": "DON AMANCIO",
+        "odds": 5.0,
+        "p_win": 0.17283607348444144,
+        "p_top3": 0.45135,
+        "p_top5": 0.71285,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "daktari",
+        "number": 3,
+        "name": "DAKTARI",
+        "odds": 6.6,
+        "p_win": 0.12790751979396764,
+        "p_top3": 0.38485,
+        "p_top5": 0.6505,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "jannik",
+        "number": 4,
+        "name": "JANNIK",
+        "odds": 6.7,
+        "p_win": 0.12583882617039796,
+        "p_top3": 0.3864,
+        "p_top5": 0.6454,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "sorrento",
+        "number": 1,
+        "name": "SORRENTO",
+        "odds": 8.0,
+        "p_win": 0.10382623225073903,
+        "p_top3": 0.35505,
+        "p_top5": 0.60875,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "CELTIC LEGEND",
+      "horse_id": "celtic-legend"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "SOBERANO REY",
+      "horse_id": "soberano-rey"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "DAKTARI",
+      "horse_id": "daktari"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "JANNIK",
+      "horse_id": "jannik"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "DON AMANCIO",
+      "horse_id": "don-amancio"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "A TODO GALOPE",
+      "horse_id": "a-todo-galope"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "SORRENTO",
+      "horse_id": "sorrento"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "AMOR CLANDESTINO",
+      "horse_id": "amor-clandestino"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "CELTIC LEGEND",
+      "score": 8.1172
+    },
+    {
+      "numero": 7,
+      "cheval": "SOBERANO REY",
+      "score": 8.0347
+    },
+    {
+      "numero": 3,
+      "cheval": "DAKTARI",
+      "score": 6.8918
+    },
+    {
+      "numero": 4,
+      "cheval": "JANNIK",
+      "score": 6.8666
+    },
+    {
+      "numero": 6,
+      "cheval": "DON AMANCIO",
+      "score": 6.8131
+    },
+    {
+      "numero": 5,
+      "cheval": "A TODO GALOPE",
+      "score": 6.4796
+    },
+    {
+      "numero": 1,
+      "cheval": "SORRENTO",
+      "score": 6.2055
+    },
+    {
+      "numero": 8,
+      "cheval": "AMOR CLANDESTINO",
+      "score": 6.002
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.7178,
+      "entropie_norm": 0.9564,
+      "p_favori": 0.2396,
+      "ratio_1_2": 1.3861
+    },
+    "p_gagnant_dans_selection": 0.7662,
+    "nb_attendu_dans_top5": 3.397,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9105,
+      "4": 0.441,
+      "5": 0.045
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-21T17:36:13+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "91 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 7,
+        "cheval": "SOBERANO REY",
+        "cote": 3.7,
+        "p_gagne": 0.2396,
+        "p_top3": 0.5373,
+        "p_top5": 0.7792,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "DON AMANCIO",
+        "cote": 5.0,
+        "p_gagne": 0.1728,
+        "p_top3": 0.4513,
+        "p_top5": 0.7128,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "DAKTARI",
+        "cote": 6.6,
+        "p_gagne": 0.1279,
+        "p_top3": 0.3849,
+        "p_top5": 0.6505,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "JANNIK",
+        "cote": 6.7,
+        "p_gagne": 0.1258,
+        "p_top3": 0.3864,
+        "p_top5": 0.6454,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "SORRENTO",
+        "cote": 8.0,
+        "p_gagne": 0.1038,
+        "p_top3": 0.355,
+        "p_top5": 0.6088,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-21:R5C1",
+  "stored_at": "2026-12-21T17:38:54.488737+00:00"
+}
