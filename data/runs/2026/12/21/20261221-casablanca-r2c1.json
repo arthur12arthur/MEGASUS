@@ -1,0 +1,1409 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261221-casablanca-r2c1",
+  "date": "2026-12-21",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CASABLANCA",
+    "date": "2026-12-21",
+    "start_time": "2026-12-21T10:05:00+00:00",
+    "race_number": 1,
+    "name": "PRIX BOUREGREG",
+    "distance_m": 1900,
+    "terrain": null,
+    "prize": 6727.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-21T09:33:47.243509+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "shakpoet-fal",
+        "name": "SHAKPOET FAL",
+        "number": 1,
+        "odds_pdf": 16.0,
+        "odds_latest": 17.0,
+        "delta": 0.0625,
+        "implied_shift": 0.003676470588235295,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "energizer-fal",
+        "name": "ENERGIZER FAL",
+        "number": 2,
+        "odds_pdf": 11.0,
+        "odds_latest": 12.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "calice-fal",
+        "name": "CALICE FAL",
+        "number": 3,
+        "odds_pdf": 1.8,
+        "odds_latest": 1.9,
+        "delta": 0.05555555555555548,
+        "implied_shift": 0.0292397660818714,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "flami-grine",
+        "name": "FLAMI GRINE",
+        "number": 4,
+        "odds_pdf": 9.5,
+        "odds_latest": 5.0,
+        "delta": -0.47368421052631576,
+        "implied_shift": -0.09473684210526317,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "dijlupi-fal",
+        "name": "DIJLUPI FAL",
+        "number": 5,
+        "odds_pdf": 15.0,
+        "odds_latest": 14.0,
+        "delta": -0.06666666666666667,
+        "implied_shift": -0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "colronce-fal",
+        "name": "COLRONCE FAL",
+        "number": 6,
+        "odds_pdf": 11.0,
+        "odds_latest": 10.0,
+        "delta": -0.09090909090909091,
+        "implied_shift": -0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "high-spin",
+        "name": "HIGH SPIN",
+        "number": 7,
+        "odds_pdf": 6.0,
+        "odds_latest": 8.6,
+        "delta": 0.4333333333333333,
+        "implied_shift": 0.0503875968992248,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "free-val",
+        "name": "FREE VAL",
+        "number": 8,
+        "odds_pdf": 20.0,
+        "odds_latest": 25.0,
+        "delta": 0.25,
+        "implied_shift": 0.010000000000000002,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "shakpoet-fal",
+      "energizer-fal",
+      "calice-fal",
+      "flami-grine",
+      "dijlupi-fal",
+      "colronce-fal",
+      "high-spin",
+      "free-val"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "calice-fal",
+        "name": "CALICE FAL",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.009158266113367,
+          "forme": 6.507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3484,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "flami-grine",
+        "name": "FLAMI GRINE",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.248463514728828,
+          "forme": 2.9104477611940296,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8997,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "shakpoet-fal",
+        "name": "SHAKPOET FAL",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.074074074074074,
+          "forme": 1.373134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6857,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "high-spin",
+        "name": "HIGH SPIN",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.949850194893273,
+          "forme": 3.4925373134328357,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4286,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "colronce-fal",
+        "name": "COLRONCE FAL",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.55391811413722,
+          "forme": 2.9850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9836,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dijlupi-fal",
+        "name": "DIJLUPI FAL",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.92666866188547,
+          "forme": 2.4477611940298503,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9559,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "energizer-fal",
+        "name": "ENERGIZER FAL",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.365237462407428,
+          "forme": 0.9850746268656717,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.558,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "free-val",
+        "name": "FREE VAL",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.7093312215685135,
+          "forme": 0.8059701492537312,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1119,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "calice-fal",
+      "flami-grine",
+      "shakpoet-fal",
+      "high-spin",
+      "colronce-fal",
+      "dijlupi-fal",
+      "energizer-fal",
+      "free-val"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "shakpoet-fal": {
+          "horse_id": "shakpoet-fal",
+          "name": "SHAKPOET FAL",
+          "p_win": 0.13002,
+          "p_top3": 0.40834,
+          "p_top5": 0.6943,
+          "expected_position": 4.1977,
+          "position_distribution": {
+            "1": 0.13002,
+            "2": 0.13756,
+            "3": 0.14076,
+            "4": 0.1428,
+            "5": 0.14316,
+            "6": 0.12578,
+            "7": 0.1108,
+            "8": 0.06912
+          }
+        },
+        "energizer-fal": {
+          "horse_id": "energizer-fal",
+          "name": "ENERGIZER FAL",
+          "p_win": 0.07108,
+          "p_top3": 0.2488,
+          "p_top5": 0.47948,
+          "expected_position": 5.2774,
+          "position_distribution": {
+            "1": 0.07108,
+            "2": 0.08366,
+            "3": 0.09406,
+            "4": 0.106,
+            "5": 0.12468,
+            "6": 0.14132,
+            "7": 0.17206,
+            "8": 0.20714
+          }
+        },
+        "calice-fal": {
+          "horse_id": "calice-fal",
+          "name": "CALICE FAL",
+          "p_win": 0.30004,
+          "p_top3": 0.71114,
+          "p_top5": 0.92138,
+          "expected_position": 2.7329,
+          "position_distribution": {
+            "1": 0.30004,
+            "2": 0.23332,
+            "3": 0.17778,
+            "4": 0.1252,
+            "5": 0.08504,
+            "6": 0.04998,
+            "7": 0.02216,
+            "8": 0.00648
+          }
+        },
+        "flami-grine": {
+          "horse_id": "flami-grine",
+          "name": "FLAMI GRINE",
+          "p_win": 0.14758,
+          "p_top3": 0.45166,
+          "p_top5": 0.73456,
+          "expected_position": 3.9649,
+          "position_distribution": {
+            "1": 0.14758,
+            "2": 0.15252,
+            "3": 0.15156,
+            "4": 0.14822,
+            "5": 0.13468,
+            "6": 0.12034,
+            "7": 0.09154,
+            "8": 0.05356
+          }
+        },
+        "dijlupi-fal": {
+          "horse_id": "dijlupi-fal",
+          "name": "DIJLUPI FAL",
+          "p_win": 0.08902,
+          "p_top3": 0.30058,
+          "p_top5": 0.5547,
+          "expected_position": 4.8851,
+          "position_distribution": {
+            "1": 0.08902,
+            "2": 0.09864,
+            "3": 0.11292,
+            "4": 0.12268,
+            "5": 0.13144,
+            "6": 0.14848,
+            "7": 0.15328,
+            "8": 0.14354
+          }
+        },
+        "colronce-fal": {
+          "horse_id": "colronce-fal",
+          "name": "COLRONCE FAL",
+          "p_win": 0.0905,
+          "p_top3": 0.3048,
+          "p_top5": 0.56266,
+          "expected_position": 4.8526,
+          "position_distribution": {
+            "1": 0.0905,
+            "2": 0.10284,
+            "3": 0.11146,
+            "4": 0.12536,
+            "5": 0.1325,
+            "6": 0.14484,
+            "7": 0.15094,
+            "8": 0.14156
+          }
+        },
+        "high-spin": {
+          "horse_id": "high-spin",
+          "name": "HIGH SPIN",
+          "p_win": 0.11174,
+          "p_top3": 0.36726,
+          "p_top5": 0.64748,
+          "expected_position": 4.4408,
+          "position_distribution": {
+            "1": 0.11174,
+            "2": 0.12144,
+            "3": 0.13408,
+            "4": 0.13934,
+            "5": 0.14088,
+            "6": 0.13744,
+            "7": 0.12308,
+            "8": 0.092
+          }
+        },
+        "free-val": {
+          "horse_id": "free-val",
+          "name": "FREE VAL",
+          "p_win": 0.06002,
+          "p_top3": 0.20742,
+          "p_top5": 0.40544,
+          "expected_position": 5.6486,
+          "position_distribution": {
+            "1": 0.06002,
+            "2": 0.07002,
+            "3": 0.07738,
+            "4": 0.0904,
+            "5": 0.10762,
+            "6": 0.13182,
+            "7": 0.17614,
+            "8": 0.2866
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "calice-fal",
+          "flami-grine",
+          "shakpoet-fal"
+        ],
+        "23": [
+          "calice-fal",
+          "flami-grine",
+          "shakpoet-fal"
+        ],
+        "37": [
+          "calice-fal",
+          "flami-grine",
+          "shakpoet-fal"
+        ],
+        "51": [
+          "calice-fal",
+          "flami-grine",
+          "shakpoet-fal"
+        ],
+        "73": [
+          "calice-fal",
+          "flami-grine",
+          "shakpoet-fal"
+        ]
+      },
+      "reference_top": [
+        "calice-fal",
+        "flami-grine",
+        "shakpoet-fal"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "calice-fal": 10.0,
+        "flami-grine": 5.0,
+        "shakpoet-fal": 0.0
+      },
+      "order": [
+        "calice-fal",
+        "flami-grine",
+        "shakpoet-fal"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "calice-fal": 7.0,
+        "flami-grine": 6.0,
+        "shakpoet-fal": 5.0,
+        "high-spin": 4.0,
+        "colronce-fal": 3.0,
+        "dijlupi-fal": 2.0,
+        "energizer-fal": 1.0,
+        "free-val": 0.0
+      },
+      "order": [
+        "calice-fal",
+        "flami-grine",
+        "shakpoet-fal",
+        "high-spin",
+        "colronce-fal",
+        "dijlupi-fal",
+        "energizer-fal",
+        "free-val"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "calice-fal",
+        "flami-grine",
+        "shakpoet-fal",
+        "high-spin",
+        "colronce-fal",
+        "dijlupi-fal",
+        "energizer-fal",
+        "free-val"
+      ],
+      "copeland": {
+        "calice-fal": 7.0,
+        "flami-grine": 5.0,
+        "shakpoet-fal": 3.0,
+        "high-spin": 1.0,
+        "colronce-fal": -1.0,
+        "dijlupi-fal": -3.0,
+        "energizer-fal": -5.0,
+        "free-val": -7.0
+      },
+      "normalized": {
+        "calice-fal": 1.0,
+        "flami-grine": 0.8571,
+        "shakpoet-fal": 0.7143,
+        "high-spin": 0.5714,
+        "colronce-fal": 0.4286,
+        "dijlupi-fal": 0.2857,
+        "energizer-fal": 0.1429,
+        "free-val": 0.0
+      },
+      "mean_rank": {
+        "calice-fal": 0.0,
+        "flami-grine": 1.0,
+        "shakpoet-fal": 2.0,
+        "high-spin": 3.0,
+        "colronce-fal": 4.0,
+        "dijlupi-fal": 5.0,
+        "energizer-fal": 6.0,
+        "free-val": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "shakpoet-fal",
+        "name": "SHAKPOET FAL",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "energizer-fal",
+        "name": "ENERGIZER FAL",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "calice-fal",
+        "name": "CALICE FAL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "flami-grine",
+        "name": "FLAMI GRINE",
+        "number": 4,
+        "signals": [
+          "cote fondue de -47% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dijlupi-fal",
+        "name": "DIJLUPI FAL",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "colronce-fal",
+        "name": "COLRONCE FAL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "high-spin",
+        "name": "HIGH SPIN",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "free-val",
+        "name": "FREE VAL",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "shakpoet-fal",
+      "flami-grine"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "calice-fal",
+          "flami-grine",
+          "shakpoet-fal",
+          "dijlupi-fal",
+          "energizer-fal",
+          "colronce-fal",
+          "high-spin",
+          "free-val"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-21T09:33:40.579859+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "shakpoet-fal": 0.049176,
+      "energizer-fal": 0.069666,
+      "calice-fal": 0.439997,
+      "flami-grine": 0.167199,
+      "dijlupi-fal": 0.059714,
+      "colronce-fal": 0.083599,
+      "high-spin": 0.097209,
+      "free-val": 0.03344
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "calice-fal",
+      "flami-grine",
+      "shakpoet-fal",
+      "high-spin",
+      "colronce-fal"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.673,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 7.2434,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SHAKPOET FAL : aptitude",
+      "n°2 · ENERGIZER FAL : aptitude",
+      "n°3 · CALICE FAL : aptitude",
+      "n°4 · FLAMI GRINE : aptitude",
+      "n°5 · DIJLUPI FAL : aptitude",
+      "n°6 · COLRONCE FAL : aptitude",
+      "n°7 · HIGH SPIN : aptitude",
+      "n°8 · FREE VAL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.45 (saturé à 2.0) → 7.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-21T10:05:00+00:00",
+    "betting_close": "2026-12-21T09:55:00+00:00",
+    "race_started": false,
+    "now": "2026-12-21T09:33:47.284633+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 21.21,
+    "schedule": {
+      "start_ouagadougou": "2026-12-21T10:05:00+00:00",
+      "start_paris": "2026-12-21T11:05:00+01:00",
+      "close_lonab": "2026-12-21T09:55:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "calice-fal",
+          "number": 3,
+          "name": "CALICE FAL",
+          "odds": 1.9,
+          "p_win": 0.47298211494616355,
+          "p_top3": 0.7659,
+          "p_top5": 0.9272,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "flami-grine",
+          "number": 4,
+          "name": "FLAMI GRINE",
+          "odds": 5.0,
+          "p_win": 0.16565481839828922,
+          "p_top3": 0.4886,
+          "p_top5": 0.76535,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "calice-fal",
+          "number": 3,
+          "name": "CALICE FAL",
+          "odds": 1.9,
+          "p_win": 0.47298211494616355,
+          "p_top3": 0.7659,
+          "p_top5": 0.9272,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "flami-grine",
+          "number": 4,
+          "name": "FLAMI GRINE",
+          "odds": 5.0,
+          "p_win": 0.16565481839828922,
+          "p_top3": 0.4886,
+          "p_top5": 0.76535,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "calice-fal",
+        "number": 3,
+        "name": "CALICE FAL",
+        "odds": 1.9,
+        "p_win": 0.47298211494616355,
+        "p_top3": 0.7659,
+        "p_top5": 0.9272,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "flami-grine",
+        "number": 4,
+        "name": "FLAMI GRINE",
+        "odds": 5.0,
+        "p_win": 0.16565481839828922,
+        "p_top3": 0.4886,
+        "p_top5": 0.76535,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "high-spin",
+        "number": 7,
+        "name": "HIGH SPIN",
+        "odds": 8.6,
+        "p_win": 0.09200693803287367,
+        "p_top3": 0.37135,
+        "p_top5": 0.64935,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "colronce-fal",
+        "number": 6,
+        "name": "COLRONCE FAL",
+        "odds": 10.0,
+        "p_win": 0.07812629846474495,
+        "p_top3": 0.33435,
+        "p_top5": 0.61435,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "energizer-fal",
+        "number": 2,
+        "name": "ENERGIZER FAL",
+        "odds": 12.0,
+        "p_win": 0.06411225070031791,
+        "p_top3": 0.30425,
+        "p_top5": 0.5749,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "calice-fal",
+            "number": 3,
+            "name": "CALICE FAL",
+            "odds": 1.9,
+            "p_win": 0.47298211494616355,
+            "p_top3": 0.7659,
+            "p_top5": 0.9272,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "flami-grine",
+            "number": 4,
+            "name": "FLAMI GRINE",
+            "odds": 5.0,
+            "p_win": 0.16565481839828922,
+            "p_top3": 0.4886,
+            "p_top5": 0.76535,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "calice-fal",
+            "number": 3,
+            "name": "CALICE FAL",
+            "odds": 1.9,
+            "p_win": 0.47298211494616355,
+            "p_top3": 0.7659,
+            "p_top5": 0.9272,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "flami-grine",
+            "number": 4,
+            "name": "FLAMI GRINE",
+            "odds": 5.0,
+            "p_win": 0.16565481839828922,
+            "p_top3": 0.4886,
+            "p_top5": 0.76535,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "CALICE FAL",
+      "horse_id": "calice-fal"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "FLAMI GRINE",
+      "horse_id": "flami-grine"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "SHAKPOET FAL",
+      "horse_id": "shakpoet-fal"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "HIGH SPIN",
+      "horse_id": "high-spin"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "COLRONCE FAL",
+      "horse_id": "colronce-fal"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "DIJLUPI FAL",
+      "horse_id": "dijlupi-fal"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "ENERGIZER FAL",
+      "horse_id": "energizer-fal"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "FREE VAL",
+      "horse_id": "free-val"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "CALICE FAL",
+      "score": 7.3484
+    },
+    {
+      "numero": 4,
+      "cheval": "FLAMI GRINE",
+      "score": 5.8997
+    },
+    {
+      "numero": 1,
+      "cheval": "SHAKPOET FAL",
+      "score": 5.6857
+    },
+    {
+      "numero": 7,
+      "cheval": "HIGH SPIN",
+      "score": 5.4286
+    },
+    {
+      "numero": 6,
+      "cheval": "COLRONCE FAL",
+      "score": 4.9836
+    },
+    {
+      "numero": 5,
+      "cheval": "DIJLUPI FAL",
+      "score": 4.9559
+    },
+    {
+      "numero": 2,
+      "cheval": "ENERGIZER FAL",
+      "score": 4.558
+    },
+    {
+      "numero": 8,
+      "cheval": "FREE VAL",
+      "score": 4.1119
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.6292,
+      "entropie_norm": 0.7909,
+      "p_favori": 0.473,
+      "ratio_1_2": 2.8552
+    },
+    "p_gagnant_dans_selection": 0.8732,
+    "nb_attendu_dans_top5": 3.531,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9434,
+      "4": 0.5275,
+      "5": 0.0603
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-21T09:30:21+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "CALICE FAL",
+        "cote": 1.9,
+        "p_gagne": 0.473,
+        "p_top3": 0.7659,
+        "p_top5": 0.9272,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "FLAMI GRINE",
+        "cote": 5.0,
+        "p_gagne": 0.1657,
+        "p_top3": 0.4886,
+        "p_top5": 0.7653,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "HIGH SPIN",
+        "cote": 8.6,
+        "p_gagne": 0.092,
+        "p_top3": 0.3714,
+        "p_top5": 0.6493,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "COLRONCE FAL",
+        "cote": 10.0,
+        "p_gagne": 0.0781,
+        "p_top3": 0.3343,
+        "p_top5": 0.6143,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "ENERGIZER FAL",
+        "cote": 12.0,
+        "p_gagne": 0.0641,
+        "p_top3": 0.3043,
+        "p_top5": 0.5749,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-21:R2C1",
+  "stored_at": "2026-12-21T09:33:47.303015+00:00"
+}
