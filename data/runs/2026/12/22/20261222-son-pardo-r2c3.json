@@ -1,0 +1,1552 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261222-son-pardo-r2c3",
+  "date": "2026-12-22",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "SON PARDO",
+    "date": "2026-12-22",
+    "start_time": "2026-12-22T11:07:00+00:00",
+    "race_number": 3,
+    "name": "PREMI ECU D'OR D                        ESPAGNE",
+    "distance_m": 2650,
+    "terrain": null,
+    "prize": 8000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/22122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-22T11:46:27.709277+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "green-de-larre",
+        "name": "GREEN DE LARRE",
+        "number": 1,
+        "odds_pdf": 36.0,
+        "odds_latest": 14.0,
+        "delta": -0.6111111111111112,
+        "implied_shift": -0.04365079365079365,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kito-turgot",
+        "name": "KITO TURGOT",
+        "number": 2,
+        "odds_pdf": 1.1,
+        "odds_latest": 1.3,
+        "delta": 0.18181818181818177,
+        "implied_shift": 0.1398601398601399,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "faster-wic",
+        "name": "FASTER WIC",
+        "number": 3,
+        "odds_pdf": 108.0,
+        "odds_latest": 70.0,
+        "delta": -0.35185185185185186,
+        "implied_shift": -0.0050264550264550265,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "illenc-des-bosc",
+        "name": "ILLENC DES BOSC",
+        "number": 4,
+        "odds_pdf": 19.0,
+        "odds_latest": 8.1,
+        "delta": -0.5736842105263158,
+        "implied_shift": -0.07082521117608838,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "gold-de-la-coudre",
+        "name": "GOLD DE LA COUDRE",
+        "number": 5,
+        "odds_pdf": 104.0,
+        "odds_latest": 55.0,
+        "delta": -0.47115384615384615,
+        "implied_shift": -0.008566433566433565,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "gamin-de-mahey",
+        "name": "GAMIN DE MAHEY",
+        "number": 6,
+        "odds_pdf": 23.0,
+        "odds_latest": 17.0,
+        "delta": -0.2608695652173913,
+        "implied_shift": -0.015345268542199489,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "falcon-d-espace",
+        "name": "FALCON D'ESPACE",
+        "number": 7,
+        "odds_pdf": 21.0,
+        "odds_latest": 39.0,
+        "delta": 0.8571428571428571,
+        "implied_shift": 0.021978021978021976,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "favary",
+        "name": "FAVARY",
+        "number": 8,
+        "odds_pdf": 14.0,
+        "odds_latest": 15.0,
+        "delta": 0.07142857142857142,
+        "implied_shift": 0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jack-fouloniere",
+        "name": "JACK FOULONIERE",
+        "number": 9,
+        "odds_pdf": 30.0,
+        "odds_latest": 13.0,
+        "delta": -0.5666666666666667,
+        "implied_shift": -0.043589743589743594,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "green-de-larre",
+      "kito-turgot",
+      "faster-wic",
+      "illenc-des-bosc",
+      "gold-de-la-coudre",
+      "gamin-de-mahey",
+      "falcon-d-espace",
+      "favary",
+      "jack-fouloniere"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "kito-turgot",
+        "name": "KITO TURGOT",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.8556964714787245,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.6976,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "illenc-des-bosc",
+        "name": "ILLENC DES BOSC",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.95789032726883,
+          "forme": 2.6865671641791042,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.7262,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gamin-de-mahey",
+        "name": "GAMIN DE MAHEY",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.53959899903751,
+          "forme": 6.664179104477611,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.595,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jack-fouloniere",
+        "name": "JACK FOULONIERE",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.036320258704486,
+          "forme": 7.261194029850747,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.5807,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gold-de-la-coudre",
+        "name": "GOLD DE LA COUDRE",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.945059272310942,
+          "forme": 5.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0939,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "falcon-d-espace",
+        "name": "FALCON D'ESPACE",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.604166666666668,
+          "forme": 3.6417910447761193,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.8431,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "green-de-larre",
+        "name": "GREEN DE LARRE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.373561974443051,
+          "forme": 5.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.579,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "favary",
+        "name": "FAVARY",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.815204067416369,
+          "forme": 4.910447761194029,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.4131,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "faster-wic",
+        "name": "FASTER WIC",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.2807604569156075,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.9338,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "kito-turgot",
+      "illenc-des-bosc",
+      "gamin-de-mahey",
+      "jack-fouloniere",
+      "gold-de-la-coudre",
+      "falcon-d-espace",
+      "green-de-larre",
+      "favary",
+      "faster-wic"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "green-de-larre": {
+          "horse_id": "green-de-larre",
+          "name": "GREEN DE LARRE",
+          "p_win": 0.07972,
+          "p_top3": 0.25436,
+          "p_top5": 0.4733,
+          "expected_position": 5.4179,
+          "position_distribution": {
+            "1": 0.07972,
+            "2": 0.08474,
+            "3": 0.0899,
+            "4": 0.10278,
+            "5": 0.11616,
+            "6": 0.12586,
+            "7": 0.14454,
+            "8": 0.16654,
+            "9": 0.08976
+          }
+        },
+        "kito-turgot": {
+          "horse_id": "kito-turgot",
+          "name": "KITO TURGOT",
+          "p_win": 0.2304,
+          "p_top3": 0.5953,
+          "p_top5": 0.84166,
+          "expected_position": 3.2851,
+          "position_distribution": {
+            "1": 0.2304,
+            "2": 0.198,
+            "3": 0.1669,
+            "4": 0.14058,
+            "5": 0.10578,
+            "6": 0.07774,
+            "7": 0.04992,
+            "8": 0.02522,
+            "9": 0.00546
+          }
+        },
+        "faster-wic": {
+          "horse_id": "faster-wic",
+          "name": "FASTER WIC",
+          "p_win": 0.01998,
+          "p_top3": 0.07298,
+          "p_top5": 0.14792,
+          "expected_position": 7.7267,
+          "position_distribution": {
+            "1": 0.01998,
+            "2": 0.02496,
+            "3": 0.02804,
+            "4": 0.03366,
+            "5": 0.04128,
+            "6": 0.05286,
+            "7": 0.07374,
+            "8": 0.13104,
+            "9": 0.59444
+          }
+        },
+        "illenc-des-bosc": {
+          "horse_id": "illenc-des-bosc",
+          "name": "ILLENC DES BOSC",
+          "p_win": 0.13904,
+          "p_top3": 0.42164,
+          "p_top5": 0.68538,
+          "expected_position": 4.2324,
+          "position_distribution": {
+            "1": 0.13904,
+            "2": 0.14168,
+            "3": 0.14092,
+            "4": 0.13616,
+            "5": 0.12758,
+            "6": 0.11892,
+            "7": 0.09906,
+            "8": 0.07204,
+            "9": 0.0246
+          }
+        },
+        "gold-de-la-coudre": {
+          "horse_id": "gold-de-la-coudre",
+          "name": "GOLD DE LA COUDRE",
+          "p_win": 0.10258,
+          "p_top3": 0.32542,
+          "p_top5": 0.57066,
+          "expected_position": 4.8739,
+          "position_distribution": {
+            "1": 0.10258,
+            "2": 0.10646,
+            "3": 0.11638,
+            "4": 0.11896,
+            "5": 0.12628,
+            "6": 0.12808,
+            "7": 0.12862,
+            "8": 0.12056,
+            "9": 0.05208
+          }
+        },
+        "gamin-de-mahey": {
+          "horse_id": "gamin-de-mahey",
+          "name": "GAMIN DE MAHEY",
+          "p_win": 0.13264,
+          "p_top3": 0.40104,
+          "p_top5": 0.66176,
+          "expected_position": 4.3542,
+          "position_distribution": {
+            "1": 0.13264,
+            "2": 0.13464,
+            "3": 0.13376,
+            "4": 0.1328,
+            "5": 0.12792,
+            "6": 0.12316,
+            "7": 0.10784,
+            "8": 0.07882,
+            "9": 0.02842
+          }
+        },
+        "falcon-d-espace": {
+          "horse_id": "falcon-d-espace",
+          "name": "FALCON D'ESPACE",
+          "p_win": 0.09178,
+          "p_top3": 0.2942,
+          "p_top5": 0.51762,
+          "expected_position": 5.1365,
+          "position_distribution": {
+            "1": 0.09178,
+            "2": 0.09802,
+            "3": 0.1044,
+            "4": 0.10652,
+            "5": 0.1169,
+            "6": 0.1306,
+            "7": 0.14092,
+            "8": 0.1429,
+            "9": 0.06796
+          }
+        },
+        "favary": {
+          "horse_id": "favary",
+          "name": "FAVARY",
+          "p_win": 0.07258,
+          "p_top3": 0.23776,
+          "p_top5": 0.44164,
+          "expected_position": 5.5926,
+          "position_distribution": {
+            "1": 0.07258,
+            "2": 0.07838,
+            "3": 0.0868,
+            "4": 0.09734,
+            "5": 0.10654,
+            "6": 0.12268,
+            "7": 0.14836,
+            "8": 0.1797,
+            "9": 0.10762
+          }
+        },
+        "jack-fouloniere": {
+          "horse_id": "jack-fouloniere",
+          "name": "JACK FOULONIERE",
+          "p_win": 0.13128,
+          "p_top3": 0.3973,
+          "p_top5": 0.66006,
+          "expected_position": 4.3808,
+          "position_distribution": {
+            "1": 0.13128,
+            "2": 0.13312,
+            "3": 0.1329,
+            "4": 0.1312,
+            "5": 0.13156,
+            "6": 0.1201,
+            "7": 0.107,
+            "8": 0.08318,
+            "9": 0.02966
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "kito-turgot",
+          "illenc-des-bosc",
+          "gamin-de-mahey"
+        ],
+        "23": [
+          "kito-turgot",
+          "illenc-des-bosc",
+          "gamin-de-mahey"
+        ],
+        "37": [
+          "kito-turgot",
+          "illenc-des-bosc",
+          "gamin-de-mahey"
+        ],
+        "51": [
+          "kito-turgot",
+          "illenc-des-bosc",
+          "gamin-de-mahey"
+        ],
+        "73": [
+          "kito-turgot",
+          "illenc-des-bosc",
+          "jack-fouloniere"
+        ]
+      },
+      "reference_top": [
+        "gamin-de-mahey",
+        "illenc-des-bosc",
+        "kito-turgot"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "kito-turgot": 10.0,
+        "illenc-des-bosc": 5.0,
+        "gamin-de-mahey": 0.0,
+        "jack-fouloniere": 0.0
+      },
+      "order": [
+        "kito-turgot",
+        "illenc-des-bosc",
+        "gamin-de-mahey",
+        "jack-fouloniere"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "kito-turgot": 8.0,
+        "illenc-des-bosc": 7.0,
+        "gamin-de-mahey": 6.0,
+        "jack-fouloniere": 5.0,
+        "gold-de-la-coudre": 4.0,
+        "falcon-d-espace": 3.0,
+        "green-de-larre": 2.0,
+        "favary": 1.0,
+        "faster-wic": 0.0
+      },
+      "order": [
+        "kito-turgot",
+        "illenc-des-bosc",
+        "gamin-de-mahey",
+        "jack-fouloniere",
+        "gold-de-la-coudre",
+        "falcon-d-espace",
+        "green-de-larre",
+        "favary",
+        "faster-wic"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "kito-turgot",
+        "illenc-des-bosc",
+        "gamin-de-mahey",
+        "jack-fouloniere",
+        "gold-de-la-coudre",
+        "falcon-d-espace",
+        "green-de-larre",
+        "favary",
+        "faster-wic"
+      ],
+      "copeland": {
+        "kito-turgot": 8.0,
+        "illenc-des-bosc": 6.0,
+        "gamin-de-mahey": 4.0,
+        "jack-fouloniere": 2.0,
+        "gold-de-la-coudre": 0.0,
+        "falcon-d-espace": -2.0,
+        "green-de-larre": -4.0,
+        "favary": -6.0,
+        "faster-wic": -8.0
+      },
+      "normalized": {
+        "kito-turgot": 1.0,
+        "illenc-des-bosc": 0.875,
+        "gamin-de-mahey": 0.75,
+        "jack-fouloniere": 0.625,
+        "gold-de-la-coudre": 0.5,
+        "falcon-d-espace": 0.375,
+        "green-de-larre": 0.25,
+        "favary": 0.125,
+        "faster-wic": 0.0
+      },
+      "mean_rank": {
+        "kito-turgot": 0.0,
+        "illenc-des-bosc": 1.0,
+        "gamin-de-mahey": 2.0,
+        "jack-fouloniere": 3.0,
+        "gold-de-la-coudre": 4.0,
+        "falcon-d-espace": 5.0,
+        "green-de-larre": 6.0,
+        "favary": 7.0,
+        "faster-wic": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "green-de-larre",
+        "name": "GREEN DE LARRE",
+        "number": 1,
+        "signals": [
+          "cote fondue de -61% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kito-turgot",
+        "name": "KITO TURGOT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "faster-wic",
+        "name": "FASTER WIC",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "illenc-des-bosc",
+        "name": "ILLENC DES BOSC",
+        "number": 4,
+        "signals": [
+          "cote fondue de -57% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gold-de-la-coudre",
+        "name": "GOLD DE LA COUDRE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gamin-de-mahey",
+        "name": "GAMIN DE MAHEY",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "falcon-d-espace",
+        "name": "FALCON D'ESPACE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "favary",
+        "name": "FAVARY",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jack-fouloniere",
+        "name": "JACK FOULONIERE",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "green-de-larre",
+      "illenc-des-bosc",
+      "gamin-de-mahey"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "kito-turgot",
+          "green-de-larre",
+          "gamin-de-mahey",
+          "jack-fouloniere",
+          "falcon-d-espace",
+          "illenc-des-bosc",
+          "favary",
+          "faster-wic",
+          "gold-de-la-coudre"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T11:46:15.193105+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "green-de-larre": 0.058326,
+      "kito-turgot": 0.628129,
+      "faster-wic": 0.011665,
+      "illenc-des-bosc": 0.100811,
+      "gold-de-la-coudre": 0.014847,
+      "gamin-de-mahey": 0.048033,
+      "falcon-d-espace": 0.020938,
+      "favary": 0.054438,
+      "jack-fouloniere": 0.062813
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "kito-turgot",
+      "illenc-des-bosc",
+      "gamin-de-mahey",
+      "jack-fouloniere",
+      "gold-de-la-coudre"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.8571,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · GREEN DE LARRE : aptitude",
+      "n°1 · GREEN DE LARRE : shoeing",
+      "n°2 · KITO TURGOT : aptitude",
+      "n°2 · KITO TURGOT : shoeing",
+      "n°3 · FASTER WIC : aptitude",
+      "n°3 · FASTER WIC : shoeing",
+      "n°4 · ILLENC DES BOSC : aptitude",
+      "n°4 · ILLENC DES BOSC : shoeing",
+      "n°5 · GOLD DE LA COUDRE : aptitude",
+      "n°5 · GOLD DE LA COUDRE : shoeing",
+      "n°6 · GAMIN DE MAHEY : aptitude",
+      "n°6 · GAMIN DE MAHEY : shoeing",
+      "n°7 · FALCON D'ESPACE : aptitude",
+      "n°7 · FALCON D'ESPACE : shoeing",
+      "n°8 · FAVARY : aptitude",
+      "n°8 · FAVARY : shoeing",
+      "n°9 · JACK FOULONIERE : aptitude",
+      "n°9 · JACK FOULONIERE : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.97 (saturé à 2.0) → 4.9/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-22T11:07:00+00:00",
+    "betting_close": "2026-12-22T10:57:00+00:00",
+    "race_started": true,
+    "now": "2026-12-22T11:46:27.732056+00:00",
+    "minutes_late": 49.46,
+    "minutes_to_close": -49.46,
+    "schedule": {
+      "start_ouagadougou": "2026-12-22T11:07:00+00:00",
+      "start_paris": "2026-12-22T12:07:00+01:00",
+      "close_lonab": "2026-12-22T10:57:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "kito-turgot",
+          "number": 2,
+          "name": "KITO TURGOT",
+          "odds": 1.3,
+          "p_win": 0.6740661618922594,
+          "p_top3": 0.88645,
+          "p_top5": 0.9739,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "illenc-des-bosc",
+          "number": 4,
+          "name": "ILLENC DES BOSC",
+          "odds": 8.1,
+          "p_win": 0.09272161705018193,
+          "p_top3": 0.4232,
+          "p_top5": 0.71285,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "kito-turgot",
+          "number": 2,
+          "name": "KITO TURGOT",
+          "odds": 1.3,
+          "p_win": 0.6740661618922594,
+          "p_top3": 0.88645,
+          "p_top5": 0.9739,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "illenc-des-bosc",
+          "number": 4,
+          "name": "ILLENC DES BOSC",
+          "odds": 8.1,
+          "p_win": 0.09272161705018193,
+          "p_top3": 0.4232,
+          "p_top5": 0.71285,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "kito-turgot",
+        "number": 2,
+        "name": "KITO TURGOT",
+        "odds": 1.3,
+        "p_win": 0.6740661618922594,
+        "p_top3": 0.88645,
+        "p_top5": 0.9739,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "illenc-des-bosc",
+        "number": 4,
+        "name": "ILLENC DES BOSC",
+        "odds": 8.1,
+        "p_win": 0.09272161705018193,
+        "p_top3": 0.4232,
+        "p_top5": 0.71285,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "jack-fouloniere",
+        "number": 9,
+        "name": "JACK FOULONIERE",
+        "odds": 13.0,
+        "p_win": 0.05551400064461144,
+        "p_top3": 0.3318,
+        "p_top5": 0.6104,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "green-de-larre",
+        "number": 1,
+        "name": "GREEN DE LARRE",
+        "odds": 14.0,
+        "p_win": 0.05122767834224083,
+        "p_top3": 0.313,
+        "p_top5": 0.5852,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "favary",
+        "number": 8,
+        "name": "FAVARY",
+        "odds": 15.0,
+        "p_win": 0.04753522466213571,
+        "p_top3": 0.3024,
+        "p_top5": 0.5762,
+        "system_rank": 8
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "kito-turgot",
+            "number": 2,
+            "name": "KITO TURGOT",
+            "odds": 1.3,
+            "p_win": 0.6740661618922594,
+            "p_top3": 0.88645,
+            "p_top5": 0.9739,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "illenc-des-bosc",
+            "number": 4,
+            "name": "ILLENC DES BOSC",
+            "odds": 8.1,
+            "p_win": 0.09272161705018193,
+            "p_top3": 0.4232,
+            "p_top5": 0.71285,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "kito-turgot",
+            "number": 2,
+            "name": "KITO TURGOT",
+            "odds": 1.3,
+            "p_win": 0.6740661618922594,
+            "p_top3": 0.88645,
+            "p_top5": 0.9739,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "illenc-des-bosc",
+            "number": 4,
+            "name": "ILLENC DES BOSC",
+            "odds": 8.1,
+            "p_win": 0.09272161705018193,
+            "p_top3": 0.4232,
+            "p_top5": 0.71285,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "KITO TURGOT",
+      "horse_id": "kito-turgot"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "ILLENC DES BOSC",
+      "horse_id": "illenc-des-bosc"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "GAMIN DE MAHEY",
+      "horse_id": "gamin-de-mahey"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "JACK FOULONIERE",
+      "horse_id": "jack-fouloniere"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "GOLD DE LA COUDRE",
+      "horse_id": "gold-de-la-coudre"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "FALCON D'ESPACE",
+      "horse_id": "falcon-d-espace"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "GREEN DE LARRE",
+      "horse_id": "green-de-larre"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "FAVARY",
+      "horse_id": "favary"
+    },
+    {
+      "rang": 9,
+      "numero": 3,
+      "cheval": "FASTER WIC",
+      "horse_id": "faster-wic"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "KITO TURGOT",
+      "score": 7.6976
+    },
+    {
+      "numero": 4,
+      "cheval": "ILLENC DES BOSC",
+      "score": 6.7262
+    },
+    {
+      "numero": 6,
+      "cheval": "GAMIN DE MAHEY",
+      "score": 6.595
+    },
+    {
+      "numero": 9,
+      "cheval": "JACK FOULONIERE",
+      "score": 6.5807
+    },
+    {
+      "numero": 5,
+      "cheval": "GOLD DE LA COUDRE",
+      "score": 6.0939
+    },
+    {
+      "numero": 7,
+      "cheval": "FALCON D'ESPACE",
+      "score": 5.8431
+    },
+    {
+      "numero": 1,
+      "cheval": "GREEN DE LARRE",
+      "score": 5.579
+    },
+    {
+      "numero": 8,
+      "cheval": "FAVARY",
+      "score": 5.4131
+    },
+    {
+      "numero": 3,
+      "cheval": "FASTER WIC",
+      "score": 2.9338
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.1135,
+      "entropie_norm": 0.5638,
+      "p_favori": 0.6741,
+      "ratio_1_2": 7.2698
+    },
+    "p_gagnant_dans_selection": 0.9208,
+    "nb_attendu_dans_top5": 3.459,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9984,
+      "3": 0.9173,
+      "4": 0.4849,
+      "5": 0.0578
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-22T11:09:10+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "92 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "KITO TURGOT",
+        "cote": 1.3,
+        "p_gagne": 0.6741,
+        "p_top3": 0.8864,
+        "p_top5": 0.9739,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "ILLENC DES BOSC",
+        "cote": 8.1,
+        "p_gagne": 0.0927,
+        "p_top3": 0.4232,
+        "p_top5": 0.7128,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 9,
+        "cheval": "JACK FOULONIERE",
+        "cote": 13.0,
+        "p_gagne": 0.0555,
+        "p_top3": 0.3318,
+        "p_top5": 0.6104,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "GREEN DE LARRE",
+        "cote": 14.0,
+        "p_gagne": 0.0512,
+        "p_top3": 0.313,
+        "p_top5": 0.5852,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 8,
+        "cheval": "FAVARY",
+        "cote": 15.0,
+        "p_gagne": 0.0475,
+        "p_top3": 0.3024,
+        "p_top5": 0.5762,
+        "rang_systeme": 8
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-22:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-22T11:46:27.739031+00:00"
+}
