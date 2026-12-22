@@ -1,0 +1,1191 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261222-concepcion-r6c5",
+  "date": "2026-12-22",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "CONCEPCION",
+    "date": "2026-12-22",
+    "start_time": "2026-12-22T20:40:00+00:00",
+    "race_number": 5,
+    "name": "BOSFORO",
+    "distance_m": 1100,
+    "terrain": null,
+    "prize": 1145.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/22122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-22T21:09:44.432082+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ludmila",
+        "name": "LUDMILA",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mago-de-naipes",
+        "name": "MAGO DE NAIPES",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gandhi-report",
+        "name": "GANDHI REPORT",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "la-recaudadora",
+        "name": "LA RECAUDADORA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nina-viajera",
+        "name": "NINA VIAJERA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "macklin",
+        "name": "MACKLIN",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "danger-in-rio",
+        "name": "DANGER IN RIO",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pumara",
+        "name": "PUMARA",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "the-real-fafa",
+        "name": "THE REAL FAFA",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "nina-viajera"
+    ],
+    "warnings": [
+      "LUDMILA (ludmila) : aucune cote récente disponible",
+      "MAGO DE NAIPES (mago-de-naipes) : aucune cote récente disponible",
+      "GANDHI REPORT (gandhi-report) : aucune cote récente disponible",
+      "LA RECAUDADORA (la-recaudadora) : aucune cote récente disponible",
+      "NINA VIAJERA (nina-viajera) : aucune cote récente disponible",
+      "MACKLIN (macklin) : aucune cote récente disponible",
+      "DANGER IN RIO (danger-in-rio) : aucune cote récente disponible",
+      "PUMARA (pumara) : aucune cote récente disponible",
+      "THE REAL FAFA (the-real-fafa) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "ludmila",
+      "mago-de-naipes",
+      "gandhi-report",
+      "la-recaudadora",
+      "macklin",
+      "danger-in-rio",
+      "pumara",
+      "the-real-fafa"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "ludmila",
+        "name": "LUDMILA",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.285660619046343,
+          "forme": 3.8656716417910446,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.6609,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "la-recaudadora",
+        "name": "LA RECAUDADORA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.069583702647524,
+          "forme": 2.4477611940298503,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.476,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "danger-in-rio",
+        "name": "DANGER IN RIO",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.773695440248556,
+          "forme": 3.738805970149253,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.3183,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pumara",
+        "name": "PUMARA",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.013604011948976,
+          "forme": 3.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1276,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mago-de-naipes",
+        "name": "MAGO DE NAIPES",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.06951871657754,
+          "forme": 1.4328358208955223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.0294,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "the-real-fafa",
+        "name": "THE REAL FAFA",
+        "number": 9,
+        "dimensions": {
+          "historique": 5.870041871563934,
+          "forme": 1.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.9308,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gandhi-report",
+        "name": "GANDHI REPORT",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.277509396272002,
+          "forme": 1.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.599,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "macklin",
+        "name": "MACKLIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.624702728254311,
+          "forme": 1.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.3779,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "ludmila",
+      "la-recaudadora",
+      "danger-in-rio",
+      "pumara",
+      "mago-de-naipes",
+      "the-real-fafa",
+      "gandhi-report",
+      "macklin"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ludmila": {
+          "horse_id": "ludmila",
+          "name": "LUDMILA",
+          "p_win": 0.1633,
+          "p_top3": 0.46742,
+          "p_top5": 0.73488,
+          "expected_position": 3.9249,
+          "position_distribution": {
+            "1": 0.1633,
+            "2": 0.15798,
+            "3": 0.14614,
+            "4": 0.13858,
+            "5": 0.12888,
+            "6": 0.11008,
+            "7": 0.09228,
+            "8": 0.06276
+          }
+        },
+        "mago-de-naipes": {
+          "horse_id": "mago-de-naipes",
+          "name": "MAGO DE NAIPES",
+          "p_win": 0.11898,
+          "p_top3": 0.36308,
+          "p_top5": 0.61584,
+          "expected_position": 4.555,
+          "position_distribution": {
+            "1": 0.11898,
+            "2": 0.12028,
+            "3": 0.12382,
+            "4": 0.12532,
+            "5": 0.12744,
+            "6": 0.12962,
+            "7": 0.12848,
+            "8": 0.12606
+          }
+        },
+        "gandhi-report": {
+          "horse_id": "gandhi-report",
+          "name": "GANDHI REPORT",
+          "p_win": 0.09654,
+          "p_top3": 0.30382,
+          "p_top5": 0.53466,
+          "expected_position": 4.9689,
+          "position_distribution": {
+            "1": 0.09654,
+            "2": 0.1016,
+            "3": 0.10568,
+            "4": 0.11012,
+            "5": 0.12072,
+            "6": 0.1326,
+            "7": 0.14952,
+            "8": 0.18322
+          }
+        },
+        "la-recaudadora": {
+          "horse_id": "la-recaudadora",
+          "name": "LA RECAUDADORA",
+          "p_win": 0.15484,
+          "p_top3": 0.44272,
+          "p_top5": 0.70502,
+          "expected_position": 4.0722,
+          "position_distribution": {
+            "1": 0.15484,
+            "2": 0.1464,
+            "3": 0.14148,
+            "4": 0.13442,
+            "5": 0.12788,
+            "6": 0.1174,
+            "7": 0.10196,
+            "8": 0.07562
+          }
+        },
+        "macklin": {
+          "horse_id": "macklin",
+          "name": "MACKLIN",
+          "p_win": 0.08482,
+          "p_top3": 0.27612,
+          "p_top5": 0.49612,
+          "expected_position": 5.1764,
+          "position_distribution": {
+            "1": 0.08482,
+            "2": 0.0912,
+            "3": 0.1001,
+            "4": 0.1065,
+            "5": 0.1135,
+            "6": 0.13072,
+            "7": 0.1542,
+            "8": 0.21896
+          }
+        },
+        "danger-in-rio": {
+          "horse_id": "danger-in-rio",
+          "name": "DANGER IN RIO",
+          "p_win": 0.13928,
+          "p_top3": 0.41442,
+          "p_top5": 0.67486,
+          "expected_position": 4.2421,
+          "position_distribution": {
+            "1": 0.13928,
+            "2": 0.13786,
+            "3": 0.13728,
+            "4": 0.13246,
+            "5": 0.12798,
+            "6": 0.12064,
+            "7": 0.1143,
+            "8": 0.0902
+          }
+        },
+        "pumara": {
+          "horse_id": "pumara",
+          "name": "PUMARA",
+          "p_win": 0.1241,
+          "p_top3": 0.37962,
+          "p_top5": 0.63774,
+          "expected_position": 4.4408,
+          "position_distribution": {
+            "1": 0.1241,
+            "2": 0.1276,
+            "3": 0.12792,
+            "4": 0.13004,
+            "5": 0.12808,
+            "6": 0.12918,
+            "7": 0.12256,
+            "8": 0.11052
+          }
+        },
+        "the-real-fafa": {
+          "horse_id": "the-real-fafa",
+          "name": "THE REAL FAFA",
+          "p_win": 0.11814,
+          "p_top3": 0.3528,
+          "p_top5": 0.60088,
+          "expected_position": 4.6196,
+          "position_distribution": {
+            "1": 0.11814,
+            "2": 0.11708,
+            "3": 0.11758,
+            "4": 0.12256,
+            "5": 0.12552,
+            "6": 0.12976,
+            "7": 0.1367,
+            "8": 0.13266
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "ludmila",
+          "la-recaudadora",
+          "danger-in-rio"
+        ],
+        "23": [
+          "ludmila",
+          "la-recaudadora",
+          "danger-in-rio"
+        ],
+        "37": [
+          "ludmila",
+          "la-recaudadora",
+          "danger-in-rio"
+        ],
+        "51": [
+          "ludmila",
+          "la-recaudadora",
+          "danger-in-rio"
+        ],
+        "73": [
+          "ludmila",
+          "la-recaudadora",
+          "danger-in-rio"
+        ]
+      },
+      "reference_top": [
+        "danger-in-rio",
+        "la-recaudadora",
+        "ludmila"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "ludmila": 10.0,
+        "la-recaudadora": 5.0,
+        "danger-in-rio": 0.0
+      },
+      "order": [
+        "ludmila",
+        "la-recaudadora",
+        "danger-in-rio"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "ludmila": 7.0,
+        "la-recaudadora": 6.0,
+        "danger-in-rio": 5.0,
+        "pumara": 4.0,
+        "mago-de-naipes": 3.0,
+        "the-real-fafa": 2.0,
+        "gandhi-report": 1.0,
+        "macklin": 0.0
+      },
+      "order": [
+        "ludmila",
+        "la-recaudadora",
+        "danger-in-rio",
+        "pumara",
+        "mago-de-naipes",
+        "the-real-fafa",
+        "gandhi-report",
+        "macklin"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "ludmila",
+        "la-recaudadora",
+        "danger-in-rio",
+        "pumara",
+        "mago-de-naipes",
+        "the-real-fafa",
+        "gandhi-report",
+        "macklin"
+      ],
+      "copeland": {
+        "ludmila": 7.0,
+        "la-recaudadora": 5.0,
+        "danger-in-rio": 3.0,
+        "pumara": 1.0,
+        "mago-de-naipes": -1.0,
+        "the-real-fafa": -3.0,
+        "gandhi-report": -5.0,
+        "macklin": -7.0
+      },
+      "normalized": {
+        "ludmila": 1.0,
+        "la-recaudadora": 0.8571,
+        "danger-in-rio": 0.7143,
+        "pumara": 0.5714,
+        "mago-de-naipes": 0.4286,
+        "the-real-fafa": 0.2857,
+        "gandhi-report": 0.1429,
+        "macklin": 0.0
+      },
+      "mean_rank": {
+        "ludmila": 0.0,
+        "la-recaudadora": 1.0,
+        "danger-in-rio": 2.0,
+        "pumara": 3.0,
+        "mago-de-naipes": 4.0,
+        "the-real-fafa": 5.0,
+        "gandhi-report": 6.0,
+        "macklin": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ludmila",
+        "name": "LUDMILA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mago-de-naipes",
+        "name": "MAGO DE NAIPES",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gandhi-report",
+        "name": "GANDHI REPORT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "la-recaudadora",
+        "name": "LA RECAUDADORA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "macklin",
+        "name": "MACKLIN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "danger-in-rio",
+        "name": "DANGER IN RIO",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pumara",
+        "name": "PUMARA",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "the-real-fafa",
+        "name": "THE REAL FAFA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "danger-in-rio",
+      "pumara"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "la-recaudadora",
+          "danger-in-rio",
+          "ludmila",
+          "pumara",
+          "the-real-fafa",
+          "macklin",
+          "mago-de-naipes",
+          "gandhi-report"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:09:31.358422+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "ludmila",
+      "la-recaudadora",
+      "danger-in-rio",
+      "pumara",
+      "mago-de-naipes"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.277,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.9244,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · LUDMILA : odds",
+      "n°1 · LUDMILA : aptitude",
+      "n°2 · MAGO DE NAIPES : odds",
+      "n°2 · MAGO DE NAIPES : aptitude",
+      "n°3 · GANDHI REPORT : odds",
+      "n°3 · GANDHI REPORT : aptitude",
+      "n°4 · LA RECAUDADORA : odds",
+      "n°4 · LA RECAUDADORA : aptitude",
+      "n°6 · MACKLIN : odds",
+      "n°6 · MACKLIN : aptitude",
+      "n°7 · DANGER IN RIO : odds",
+      "n°7 · DANGER IN RIO : aptitude",
+      "n°8 · PUMARA : odds",
+      "n°8 · PUMARA : aptitude",
+      "n°9 · THE REAL FAFA : odds",
+      "n°9 · THE REAL FAFA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.18 (saturé à 2.0) → 0.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-22T20:40:00+00:00",
+    "betting_close": "2026-12-22T20:30:00+00:00",
+    "race_started": true,
+    "now": "2026-12-22T21:09:44.457942+00:00",
+    "minutes_late": 39.74,
+    "minutes_to_close": -39.74,
+    "schedule": {
+      "start_ouagadougou": "2026-12-22T20:40:00+00:00",
+      "start_paris": "2026-12-22T21:40:00+01:00",
+      "close_lonab": "2026-12-22T20:30:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "LUDMILA",
+      "horse_id": "ludmila"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "LA RECAUDADORA",
+      "horse_id": "la-recaudadora"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "DANGER IN RIO",
+      "horse_id": "danger-in-rio"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "PUMARA",
+      "horse_id": "pumara"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "MAGO DE NAIPES",
+      "horse_id": "mago-de-naipes"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "THE REAL FAFA",
+      "horse_id": "the-real-fafa"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "GANDHI REPORT",
+      "horse_id": "gandhi-report"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "MACKLIN",
+      "horse_id": "macklin"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "LUDMILA",
+      "score": 4.6609
+    },
+    {
+      "numero": 4,
+      "cheval": "LA RECAUDADORA",
+      "score": 4.476
+    },
+    {
+      "numero": 7,
+      "cheval": "DANGER IN RIO",
+      "score": 4.3183
+    },
+    {
+      "numero": 8,
+      "cheval": "PUMARA",
+      "score": 4.1276
+    },
+    {
+      "numero": 2,
+      "cheval": "MAGO DE NAIPES",
+      "score": 4.0294
+    },
+    {
+      "numero": 9,
+      "cheval": "THE REAL FAFA",
+      "score": 3.9308
+    },
+    {
+      "numero": 3,
+      "cheval": "GANDHI REPORT",
+      "score": 3.599
+    },
+    {
+      "numero": 6,
+      "cheval": "MACKLIN",
+      "score": 3.3779
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-22:R6C5",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-22T21:09:44.459408+00:00"
+}
