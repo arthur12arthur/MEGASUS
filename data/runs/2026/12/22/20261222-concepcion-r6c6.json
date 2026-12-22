@@ -1,0 +1,1192 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261222-concepcion-r6c6",
+  "date": "2026-12-22",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "CONCEPCION",
+    "date": "2026-12-22",
+    "start_time": "2026-12-22T21:10:00+00:00",
+    "race_number": 6,
+    "name": "BORGHI",
+    "distance_m": 1100,
+    "terrain": null,
+    "prize": 1145.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/22122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-22T21:10:26.118493+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "catapos",
+        "name": "CATAPOS",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "el-barrero",
+        "name": "EL BARRERO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "albiorix",
+        "name": "ALBIORIX",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "assadi",
+        "name": "ASSADI",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "john-sunday",
+        "name": "JOHN SUNDAY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "desert-win",
+        "name": "DESERT WIN",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "alashdi",
+        "name": "ALASHDI",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "juntitos-siempre",
+        "name": "JUNTITOS SIEMPRE",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "republic-ana",
+        "name": "REPUBLIC ANA",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "alashdi"
+    ],
+    "warnings": [
+      "CATAPOS (catapos) : aucune cote récente disponible",
+      "EL BARRERO (el-barrero) : aucune cote récente disponible",
+      "ALBIORIX (albiorix) : aucune cote récente disponible",
+      "ASSADI (assadi) : aucune cote récente disponible",
+      "JOHN SUNDAY (john-sunday) : aucune cote récente disponible",
+      "DESERT WIN (desert-win) : aucune cote récente disponible",
+      "ALASHDI (alashdi) : aucune cote récente disponible",
+      "JUNTITOS SIEMPRE (juntitos-siempre) : aucune cote récente disponible",
+      "REPUBLIC ANA (republic-ana) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "catapos",
+      "el-barrero",
+      "albiorix",
+      "assadi",
+      "john-sunday",
+      "desert-win",
+      "juntitos-siempre",
+      "republic-ana"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "desert-win",
+        "name": "DESERT WIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.908417099554441,
+          "forme": 6.6716417910447765,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2442,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "john-sunday",
+        "name": "JOHN SUNDAY",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.653639106067734,
+          "forme": 3.3582089552238803,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.7636,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "albiorix",
+        "name": "ALBIORIX",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.193064712915966,
+          "forme": 3.7313432835820897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6699,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "el-barrero",
+        "name": "EL BARRERO",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.82815734989648,
+          "forme": 5.328358208955224,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.6082,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "assadi",
+        "name": "ASSADI",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.877824610415445,
+          "forme": 4.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4128,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "republic-ana",
+        "name": "REPUBLIC ANA",
+        "number": 9,
+        "dimensions": {
+          "historique": 5.552227941095829,
+          "forme": 3.029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4424,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "catapos",
+        "name": "CATAPOS",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.360073511559161,
+          "forme": 3.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.9915,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "juntitos-siempre",
+        "name": "JUNTITOS SIEMPRE",
+        "number": 8,
+        "dimensions": {
+          "historique": 3.585643824886504,
+          "forme": 3.947761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.745,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "desert-win",
+      "john-sunday",
+      "albiorix",
+      "el-barrero",
+      "assadi",
+      "republic-ana",
+      "catapos",
+      "juntitos-siempre"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "catapos": {
+          "horse_id": "catapos",
+          "name": "CATAPOS",
+          "p_win": 0.0661,
+          "p_top3": 0.21676,
+          "p_top5": 0.41718,
+          "expected_position": 5.5593,
+          "position_distribution": {
+            "1": 0.0661,
+            "2": 0.07188,
+            "3": 0.07878,
+            "4": 0.09328,
+            "5": 0.10714,
+            "6": 0.13496,
+            "7": 0.18836,
+            "8": 0.2595
+          }
+        },
+        "el-barrero": {
+          "horse_id": "el-barrero",
+          "name": "EL BARRERO",
+          "p_win": 0.144,
+          "p_top3": 0.43888,
+          "p_top5": 0.7192,
+          "expected_position": 4.0428,
+          "position_distribution": {
+            "1": 0.144,
+            "2": 0.14708,
+            "3": 0.1478,
+            "4": 0.1433,
+            "5": 0.13702,
+            "6": 0.12172,
+            "7": 0.1,
+            "8": 0.05908
+          }
+        },
+        "albiorix": {
+          "horse_id": "albiorix",
+          "name": "ALBIORIX",
+          "p_win": 0.15178,
+          "p_top3": 0.448,
+          "p_top5": 0.72994,
+          "expected_position": 3.977,
+          "position_distribution": {
+            "1": 0.15178,
+            "2": 0.1512,
+            "3": 0.14502,
+            "4": 0.1426,
+            "5": 0.13934,
+            "6": 0.12234,
+            "7": 0.09512,
+            "8": 0.0526
+          }
+        },
+        "assadi": {
+          "horse_id": "assadi",
+          "name": "ASSADI",
+          "p_win": 0.1355,
+          "p_top3": 0.41048,
+          "p_top5": 0.68718,
+          "expected_position": 4.1981,
+          "position_distribution": {
+            "1": 0.1355,
+            "2": 0.13654,
+            "3": 0.13844,
+            "4": 0.13778,
+            "5": 0.13892,
+            "6": 0.13256,
+            "7": 0.10896,
+            "8": 0.0713
+          }
+        },
+        "john-sunday": {
+          "horse_id": "john-sunday",
+          "name": "JOHN SUNDAY",
+          "p_win": 0.15844,
+          "p_top3": 0.46806,
+          "p_top5": 0.74712,
+          "expected_position": 3.8816,
+          "position_distribution": {
+            "1": 0.15844,
+            "2": 0.15546,
+            "3": 0.15416,
+            "4": 0.1437,
+            "5": 0.13536,
+            "6": 0.1187,
+            "7": 0.0875,
+            "8": 0.04668
+          }
+        },
+        "desert-win": {
+          "horse_id": "desert-win",
+          "name": "DESERT WIN",
+          "p_win": 0.20246,
+          "p_top3": 0.55562,
+          "p_top5": 0.82174,
+          "expected_position": 3.4403,
+          "position_distribution": {
+            "1": 0.20246,
+            "2": 0.18644,
+            "3": 0.16672,
+            "4": 0.14598,
+            "5": 0.12014,
+            "6": 0.09312,
+            "7": 0.05966,
+            "8": 0.02548
+          }
+        },
+        "juntitos-siempre": {
+          "horse_id": "juntitos-siempre",
+          "name": "JUNTITOS SIEMPRE",
+          "p_win": 0.05724,
+          "p_top3": 0.19242,
+          "p_top5": 0.37782,
+          "expected_position": 5.7757,
+          "position_distribution": {
+            "1": 0.05724,
+            "2": 0.06238,
+            "3": 0.0728,
+            "4": 0.08474,
+            "5": 0.10066,
+            "6": 0.12894,
+            "7": 0.18656,
+            "8": 0.30668
+          }
+        },
+        "republic-ana": {
+          "horse_id": "republic-ana",
+          "name": "REPUBLIC ANA",
+          "p_win": 0.08448,
+          "p_top3": 0.26978,
+          "p_top5": 0.49982,
+          "expected_position": 5.1252,
+          "position_distribution": {
+            "1": 0.08448,
+            "2": 0.08902,
+            "3": 0.09628,
+            "4": 0.10862,
+            "5": 0.12142,
+            "6": 0.14766,
+            "7": 0.17384,
+            "8": 0.17868
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "desert-win",
+          "john-sunday",
+          "albiorix"
+        ],
+        "23": [
+          "desert-win",
+          "john-sunday",
+          "albiorix"
+        ],
+        "37": [
+          "desert-win",
+          "john-sunday",
+          "albiorix"
+        ],
+        "51": [
+          "desert-win",
+          "john-sunday",
+          "albiorix"
+        ],
+        "73": [
+          "desert-win",
+          "john-sunday",
+          "albiorix"
+        ]
+      },
+      "reference_top": [
+        "albiorix",
+        "desert-win",
+        "john-sunday"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "desert-win": 10.0,
+        "john-sunday": 5.0,
+        "albiorix": 0.0
+      },
+      "order": [
+        "desert-win",
+        "john-sunday",
+        "albiorix"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "desert-win": 7.0,
+        "john-sunday": 6.0,
+        "albiorix": 5.0,
+        "el-barrero": 4.0,
+        "assadi": 3.0,
+        "republic-ana": 2.0,
+        "catapos": 1.0,
+        "juntitos-siempre": 0.0
+      },
+      "order": [
+        "desert-win",
+        "john-sunday",
+        "albiorix",
+        "el-barrero",
+        "assadi",
+        "republic-ana",
+        "catapos",
+        "juntitos-siempre"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "desert-win",
+        "john-sunday",
+        "albiorix",
+        "el-barrero",
+        "assadi",
+        "republic-ana",
+        "catapos",
+        "juntitos-siempre"
+      ],
+      "copeland": {
+        "desert-win": 7.0,
+        "john-sunday": 5.0,
+        "albiorix": 3.0,
+        "el-barrero": 1.0,
+        "assadi": -1.0,
+        "republic-ana": -3.0,
+        "catapos": -5.0,
+        "juntitos-siempre": -7.0
+      },
+      "normalized": {
+        "desert-win": 1.0,
+        "john-sunday": 0.8571,
+        "albiorix": 0.7143,
+        "el-barrero": 0.5714,
+        "assadi": 0.4286,
+        "republic-ana": 0.2857,
+        "catapos": 0.1429,
+        "juntitos-siempre": 0.0
+      },
+      "mean_rank": {
+        "desert-win": 0.0,
+        "john-sunday": 1.0,
+        "albiorix": 2.0,
+        "el-barrero": 3.0,
+        "assadi": 4.0,
+        "republic-ana": 5.0,
+        "catapos": 6.0,
+        "juntitos-siempre": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "catapos",
+        "name": "CATAPOS",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "el-barrero",
+        "name": "EL BARRERO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "albiorix",
+        "name": "ALBIORIX",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "assadi",
+        "name": "ASSADI",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "john-sunday",
+        "name": "JOHN SUNDAY",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "desert-win",
+        "name": "DESERT WIN",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "juntitos-siempre",
+        "name": "JUNTITOS SIEMPRE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "republic-ana",
+        "name": "REPUBLIC ANA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "john-sunday",
+      "desert-win"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "desert-win",
+          "el-barrero",
+          "assadi",
+          "albiorix",
+          "juntitos-siempre",
+          "catapos",
+          "john-sunday",
+          "republic-ana"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T21:10:12.336509+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "desert-win",
+      "john-sunday",
+      "albiorix",
+      "el-barrero",
+      "assadi"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.721,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.4029,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · CATAPOS : odds",
+      "n°1 · CATAPOS : aptitude",
+      "n°2 · EL BARRERO : odds",
+      "n°2 · EL BARRERO : aptitude",
+      "n°3 · ALBIORIX : odds",
+      "n°3 · ALBIORIX : aptitude",
+      "n°4 · ASSADI : odds",
+      "n°4 · ASSADI : aptitude",
+      "n°5 · JOHN SUNDAY : odds",
+      "n°5 · JOHN SUNDAY : aptitude",
+      "n°6 · DESERT WIN : odds",
+      "n°6 · DESERT WIN : aptitude",
+      "n°8 · JUNTITOS SIEMPRE : odds",
+      "n°8 · JUNTITOS SIEMPRE : aptitude",
+      "n°9 · REPUBLIC ANA : odds",
+      "n°9 · REPUBLIC ANA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.48 (saturé à 2.0) → 2.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-22T21:10:00+00:00",
+    "betting_close": "2026-12-22T21:00:00+00:00",
+    "race_started": true,
+    "now": "2026-12-22T21:10:26.144596+00:00",
+    "minutes_late": 10.44,
+    "minutes_to_close": -10.44,
+    "schedule": {
+      "start_ouagadougou": "2026-12-22T21:10:00+00:00",
+      "start_paris": "2026-12-22T22:10:00+01:00",
+      "close_lonab": "2026-12-22T21:00:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "DESERT WIN",
+      "horse_id": "desert-win"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "JOHN SUNDAY",
+      "horse_id": "john-sunday"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "ALBIORIX",
+      "horse_id": "albiorix"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "EL BARRERO",
+      "horse_id": "el-barrero"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "ASSADI",
+      "horse_id": "assadi"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "REPUBLIC ANA",
+      "horse_id": "republic-ana"
+    },
+    {
+      "rang": 7,
+      "numero": 1,
+      "cheval": "CATAPOS",
+      "horse_id": "catapos"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "JUNTITOS SIEMPRE",
+      "horse_id": "juntitos-siempre"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "DESERT WIN",
+      "score": 6.2442
+    },
+    {
+      "numero": 5,
+      "cheval": "JOHN SUNDAY",
+      "score": 5.7636
+    },
+    {
+      "numero": 3,
+      "cheval": "ALBIORIX",
+      "score": 5.6699
+    },
+    {
+      "numero": 2,
+      "cheval": "EL BARRERO",
+      "score": 5.6082
+    },
+    {
+      "numero": 4,
+      "cheval": "ASSADI",
+      "score": 5.4128
+    },
+    {
+      "numero": 9,
+      "cheval": "REPUBLIC ANA",
+      "score": 4.4424
+    },
+    {
+      "numero": 1,
+      "cheval": "CATAPOS",
+      "score": 3.9915
+    },
+    {
+      "numero": 8,
+      "cheval": "JUNTITOS SIEMPRE",
+      "score": 3.745
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-22:R6C6",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-22T21:10:26.146023+00:00"
+}
