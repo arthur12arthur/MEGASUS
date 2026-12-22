@@ -1,0 +1,1471 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261222-vincennes-r1c2",
+  "date": "2026-12-22",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-22",
+    "start_time": "2026-12-22T13:30:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DE GRIMAULT",
+    "distance_m": 2850,
+    "terrain": null,
+    "prize": 35000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/22122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-22T15:47:29.067173+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nouba-du-saphir",
+        "name": "NOUBA DU SAPHIR",
+        "number": 1,
+        "odds_pdf": 28.0,
+        "odds_latest": 51.0,
+        "delta": 0.8214285714285714,
+        "implied_shift": 0.01610644257703081,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nereide-sibey",
+        "name": "NEREIDE SIBEY",
+        "number": 2,
+        "odds_pdf": 7.3,
+        "odds_latest": 6.2,
+        "delta": -0.15068493150684928,
+        "implied_shift": -0.02430402121078215,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "native-d-auvers",
+        "name": "NATIVE D'AUVERS",
+        "number": 3,
+        "odds_pdf": 16.0,
+        "odds_latest": 23.0,
+        "delta": 0.4375,
+        "implied_shift": 0.019021739130434784,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "name": "NAPOLI DU CEBE",
+        "number": 4,
+        "odds_pdf": 6.2,
+        "odds_latest": 7.5,
+        "delta": 0.20967741935483866,
+        "implied_shift": 0.027956989247311825,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "nuit-du-perche",
+        "name": "NUIT DU PERCHE",
+        "number": 5,
+        "odds_pdf": 8.3,
+        "odds_latest": 7.2,
+        "delta": -0.13253012048192778,
+        "implied_shift": -0.018406961178045536,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "neiva-du-roy",
+        "name": "NEIVA DU ROY",
+        "number": 6,
+        "odds_pdf": 9.4,
+        "odds_latest": 11.0,
+        "delta": 0.17021276595744678,
+        "implied_shift": 0.015473887814313345,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nazla-girl",
+        "name": "NAZLA GIRL",
+        "number": 7,
+        "odds_pdf": 2.9,
+        "odds_latest": 2.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nicoletta-du-clos",
+        "name": "NICOLETTA DU CLOS",
+        "number": 8,
+        "odds_pdf": 20.0,
+        "odds_latest": 21.0,
+        "delta": 0.05,
+        "implied_shift": 0.0023809523809523864,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "norma-first",
+        "name": "NORMA FIRST",
+        "number": 9,
+        "odds_pdf": 6.4,
+        "odds_latest": 5.0,
+        "delta": -0.21875000000000006,
+        "implied_shift": -0.04375000000000001,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "nereide-sibey",
+      "native-d-auvers",
+      "napoli-du-cebe",
+      "nuit-du-perche",
+      "neiva-du-roy",
+      "nazla-girl",
+      "nicoletta-du-clos",
+      "norma-first"
+    ],
+    "excluded": [
+      {
+        "horse_id": "nouba-du-saphir",
+        "name": "NOUBA DU SAPHIR",
+        "number": 1,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nuit-du-perche",
+        "name": "NUIT DU PERCHE",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.914693086354054,
+          "forme": 5.35820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2229,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nazla-girl",
+        "name": "NAZLA GIRL",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.936098584231759,
+          "forme": 6.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.5151,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nicoletta-du-clos",
+        "name": "NICOLETTA DU CLOS",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.950795878852747,
+          "forme": 5.73134328358209,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2977,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "neiva-du-roy",
+        "name": "NEIVA DU ROY",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.9294875675997005,
+          "forme": 4.074626865671642,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.5495,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "norma-first",
+        "name": "NORMA FIRST",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.041666666666666,
+          "forme": 2.1044776119402986,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.2918,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "native-d-auvers",
+        "name": "NATIVE D'AUVERS",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.557491141382103,
+          "forme": 3.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.2102,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "name": "NAPOLI DU CEBE",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.700648928296043,
+          "forme": 2.6122448979591835,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.7725,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nereide-sibey",
+        "name": "NEREIDE SIBEY",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.556036220460617,
+          "forme": 1.9104477611940298,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.3802,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nuit-du-perche",
+      "nazla-girl",
+      "nicoletta-du-clos",
+      "neiva-du-roy",
+      "norma-first",
+      "native-d-auvers",
+      "napoli-du-cebe",
+      "nereide-sibey"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nereide-sibey": {
+          "horse_id": "nereide-sibey",
+          "name": "NEREIDE SIBEY",
+          "p_win": 0.05978,
+          "p_top3": 0.202,
+          "p_top5": 0.39524,
+          "expected_position": 5.6853,
+          "position_distribution": {
+            "1": 0.05978,
+            "2": 0.06668,
+            "3": 0.07554,
+            "4": 0.09066,
+            "5": 0.10258,
+            "6": 0.13356,
+            "7": 0.18094,
+            "8": 0.29026
+          }
+        },
+        "native-d-auvers": {
+          "horse_id": "native-d-auvers",
+          "name": "NATIVE D'AUVERS",
+          "p_win": 0.08716,
+          "p_top3": 0.29204,
+          "p_top5": 0.54556,
+          "expected_position": 4.9394,
+          "position_distribution": {
+            "1": 0.08716,
+            "2": 0.09812,
+            "3": 0.10676,
+            "4": 0.11848,
+            "5": 0.13504,
+            "6": 0.14608,
+            "7": 0.15676,
+            "8": 0.1516
+          }
+        },
+        "napoli-du-cebe": {
+          "horse_id": "napoli-du-cebe",
+          "name": "NAPOLI DU CEBE",
+          "p_win": 0.07246,
+          "p_top3": 0.24274,
+          "p_top5": 0.46338,
+          "expected_position": 5.3343,
+          "position_distribution": {
+            "1": 0.07246,
+            "2": 0.07986,
+            "3": 0.09042,
+            "4": 0.1013,
+            "5": 0.11934,
+            "6": 0.1446,
+            "7": 0.17482,
+            "8": 0.2172
+          }
+        },
+        "nuit-du-perche": {
+          "horse_id": "nuit-du-perche",
+          "name": "NUIT DU PERCHE",
+          "p_win": 0.2503,
+          "p_top3": 0.63724,
+          "p_top5": 0.8826,
+          "expected_position": 3.0493,
+          "position_distribution": {
+            "1": 0.2503,
+            "2": 0.21544,
+            "3": 0.1715,
+            "4": 0.14186,
+            "5": 0.1035,
+            "6": 0.06728,
+            "7": 0.03592,
+            "8": 0.0142
+          }
+        },
+        "neiva-du-roy": {
+          "horse_id": "neiva-du-roy",
+          "name": "NEIVA DU ROY",
+          "p_win": 0.1061,
+          "p_top3": 0.34352,
+          "p_top5": 0.61306,
+          "expected_position": 4.5954,
+          "position_distribution": {
+            "1": 0.1061,
+            "2": 0.1122,
+            "3": 0.12522,
+            "4": 0.131,
+            "5": 0.13854,
+            "6": 0.14246,
+            "7": 0.13806,
+            "8": 0.10642
+          }
+        },
+        "nazla-girl": {
+          "horse_id": "nazla-girl",
+          "name": "NAZLA GIRL",
+          "p_win": 0.1741,
+          "p_top3": 0.50654,
+          "p_top5": 0.78412,
+          "expected_position": 3.6804,
+          "position_distribution": {
+            "1": 0.1741,
+            "2": 0.1709,
+            "3": 0.16154,
+            "4": 0.14896,
+            "5": 0.12862,
+            "6": 0.10614,
+            "7": 0.07384,
+            "8": 0.0359
+          }
+        },
+        "nicoletta-du-clos": {
+          "horse_id": "nicoletta-du-clos",
+          "name": "NICOLETTA DU CLOS",
+          "p_win": 0.15338,
+          "p_top3": 0.46548,
+          "p_top5": 0.75184,
+          "expected_position": 3.8884,
+          "position_distribution": {
+            "1": 0.15338,
+            "2": 0.15466,
+            "3": 0.15744,
+            "4": 0.14944,
+            "5": 0.13692,
+            "6": 0.114,
+            "7": 0.08626,
+            "8": 0.0479
+          }
+        },
+        "norma-first": {
+          "horse_id": "norma-first",
+          "name": "NORMA FIRST",
+          "p_win": 0.09672,
+          "p_top3": 0.31044,
+          "p_top5": 0.5642,
+          "expected_position": 4.8275,
+          "position_distribution": {
+            "1": 0.09672,
+            "2": 0.10214,
+            "3": 0.11158,
+            "4": 0.1183,
+            "5": 0.13546,
+            "6": 0.14588,
+            "7": 0.1534,
+            "8": 0.13652
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nuit-du-perche",
+          "nazla-girl",
+          "nicoletta-du-clos"
+        ],
+        "23": [
+          "nuit-du-perche",
+          "nazla-girl",
+          "nicoletta-du-clos"
+        ],
+        "37": [
+          "nuit-du-perche",
+          "nazla-girl",
+          "nicoletta-du-clos"
+        ],
+        "51": [
+          "nuit-du-perche",
+          "nazla-girl",
+          "nicoletta-du-clos"
+        ],
+        "73": [
+          "nuit-du-perche",
+          "nazla-girl",
+          "nicoletta-du-clos"
+        ]
+      },
+      "reference_top": [
+        "nazla-girl",
+        "nicoletta-du-clos",
+        "nuit-du-perche"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nuit-du-perche": 10.0,
+        "nazla-girl": 5.0,
+        "nicoletta-du-clos": 0.0
+      },
+      "order": [
+        "nuit-du-perche",
+        "nazla-girl",
+        "nicoletta-du-clos"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nuit-du-perche": 7.0,
+        "nazla-girl": 6.0,
+        "nicoletta-du-clos": 5.0,
+        "neiva-du-roy": 4.0,
+        "norma-first": 3.0,
+        "native-d-auvers": 2.0,
+        "napoli-du-cebe": 1.0,
+        "nereide-sibey": 0.0
+      },
+      "order": [
+        "nuit-du-perche",
+        "nazla-girl",
+        "nicoletta-du-clos",
+        "neiva-du-roy",
+        "norma-first",
+        "native-d-auvers",
+        "napoli-du-cebe",
+        "nereide-sibey"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nuit-du-perche",
+        "nazla-girl",
+        "nicoletta-du-clos",
+        "neiva-du-roy",
+        "norma-first",
+        "native-d-auvers",
+        "napoli-du-cebe",
+        "nereide-sibey"
+      ],
+      "copeland": {
+        "nuit-du-perche": 7.0,
+        "nazla-girl": 5.0,
+        "nicoletta-du-clos": 3.0,
+        "neiva-du-roy": 1.0,
+        "norma-first": -1.0,
+        "native-d-auvers": -3.0,
+        "napoli-du-cebe": -5.0,
+        "nereide-sibey": -7.0
+      },
+      "normalized": {
+        "nuit-du-perche": 1.0,
+        "nazla-girl": 0.8571,
+        "nicoletta-du-clos": 0.7143,
+        "neiva-du-roy": 0.5714,
+        "norma-first": 0.4286,
+        "native-d-auvers": 0.2857,
+        "napoli-du-cebe": 0.1429,
+        "nereide-sibey": 0.0
+      },
+      "mean_rank": {
+        "nuit-du-perche": 0.0,
+        "nazla-girl": 1.0,
+        "nicoletta-du-clos": 2.0,
+        "neiva-du-roy": 3.0,
+        "norma-first": 4.0,
+        "native-d-auvers": 5.0,
+        "napoli-du-cebe": 6.0,
+        "nereide-sibey": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nouba-du-saphir",
+        "name": "NOUBA DU SAPHIR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nereide-sibey",
+        "name": "NEREIDE SIBEY",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "native-d-auvers",
+        "name": "NATIVE D'AUVERS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "name": "NAPOLI DU CEBE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nuit-du-perche",
+        "name": "NUIT DU PERCHE",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "neiva-du-roy",
+        "name": "NEIVA DU ROY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nazla-girl",
+        "name": "NAZLA GIRL",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nicoletta-du-clos",
+        "name": "NICOLETTA DU CLOS",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "norma-first",
+        "name": "NORMA FIRST",
+        "number": 9,
+        "signals": [
+          "cote fondue de -22% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nuit-du-perche",
+      "nicoletta-du-clos",
+      "norma-first"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "napoli-du-cebe",
+          "nazla-girl",
+          "neiva-du-roy",
+          "nereide-sibey",
+          "norma-first",
+          "nuit-du-perche",
+          "native-d-auvers",
+          "nicoletta-du-clos",
+          "nouba-du-saphir"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T15:47:14.135544+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "nouba-du-saphir": 0.016617,
+      "nereide-sibey": 0.136692,
+      "native-d-auvers": 0.036847,
+      "napoli-du-cebe": 0.112999,
+      "nuit-du-perche": 0.117707,
+      "neiva-du-roy": 0.077045,
+      "nazla-girl": 0.292238,
+      "nicoletta-du-clos": 0.040357,
+      "norma-first": 0.169498
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nuit-du-perche",
+      "nazla-girl",
+      "nicoletta-du-clos",
+      "neiva-du-roy",
+      "norma-first"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.5392,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · NOUBA DU SAPHIR : aptitude",
+      "n°1 · NOUBA DU SAPHIR : shoeing",
+      "n°2 · NEREIDE SIBEY : aptitude",
+      "n°2 · NEREIDE SIBEY : shoeing",
+      "n°3 · NATIVE D'AUVERS : aptitude",
+      "n°3 · NATIVE D'AUVERS : shoeing",
+      "n°4 · NAPOLI DU CEBE : aptitude",
+      "n°4 · NAPOLI DU CEBE : shoeing",
+      "n°5 · NUIT DU PERCHE : aptitude",
+      "n°5 · NUIT DU PERCHE : shoeing",
+      "n°6 · NEIVA DU ROY : aptitude",
+      "n°6 · NEIVA DU ROY : shoeing",
+      "n°7 · NAZLA GIRL : aptitude",
+      "n°7 · NAZLA GIRL : shoeing",
+      "n°8 · NICOLETTA DU CLOS : aptitude",
+      "n°8 · NICOLETTA DU CLOS : shoeing",
+      "n°9 · NORMA FIRST : aptitude",
+      "n°9 · NORMA FIRST : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.71 (saturé à 2.0) → 3.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-22T13:30:00+00:00",
+    "betting_close": "2026-12-22T13:20:00+00:00",
+    "race_started": true,
+    "now": "2026-12-22T15:47:29.110067+00:00",
+    "minutes_late": 147.49,
+    "minutes_to_close": -147.49,
+    "schedule": {
+      "start_ouagadougou": "2026-12-22T13:30:00+00:00",
+      "start_paris": "2026-12-22T14:30:00+01:00",
+      "close_lonab": "2026-12-22T13:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nazla-girl",
+          "number": 7,
+          "name": "NAZLA GIRL",
+          "odds": 2.9,
+          "p_win": 0.31001317489651137,
+          "p_top3": 0.6107,
+          "p_top5": 0.8311,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "norma-first",
+          "number": 9,
+          "name": "NORMA FIRST",
+          "odds": 5.0,
+          "p_win": 0.17173749513309686,
+          "p_top3": 0.45595,
+          "p_top5": 0.70895,
+          "system_rank": 5
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nazla-girl",
+          "number": 7,
+          "name": "NAZLA GIRL",
+          "odds": 2.9,
+          "p_win": 0.31001317489651137,
+          "p_top3": 0.6107,
+          "p_top5": 0.8311,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "norma-first",
+          "number": 9,
+          "name": "NORMA FIRST",
+          "odds": 5.0,
+          "p_win": 0.17173749513309686,
+          "p_top3": 0.45595,
+          "p_top5": 0.70895,
+          "system_rank": 5
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nazla-girl",
+        "number": 7,
+        "name": "NAZLA GIRL",
+        "odds": 2.9,
+        "p_win": 0.31001317489651137,
+        "p_top3": 0.6107,
+        "p_top5": 0.8311,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "norma-first",
+        "number": 9,
+        "name": "NORMA FIRST",
+        "odds": 5.0,
+        "p_win": 0.17173749513309686,
+        "p_top3": 0.45595,
+        "p_top5": 0.70895,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "nereide-sibey",
+        "number": 2,
+        "name": "NEREIDE SIBEY",
+        "odds": 6.2,
+        "p_win": 0.13600910757978024,
+        "p_top3": 0.4062,
+        "p_top5": 0.66225,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "nuit-du-perche",
+        "number": 5,
+        "name": "NUIT DU PERCHE",
+        "odds": 7.2,
+        "p_win": 0.1156518739117978,
+        "p_top3": 0.3649,
+        "p_top5": 0.6209,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "napoli-du-cebe",
+        "number": 4,
+        "name": "NAPOLI DU CEBE",
+        "odds": 7.5,
+        "p_win": 0.11064438318254907,
+        "p_top3": 0.36685,
+        "p_top5": 0.62255,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nazla-girl",
+            "number": 7,
+            "name": "NAZLA GIRL",
+            "odds": 2.9,
+            "p_win": 0.31001317489651137,
+            "p_top3": 0.6107,
+            "p_top5": 0.8311,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "norma-first",
+            "number": 9,
+            "name": "NORMA FIRST",
+            "odds": 5.0,
+            "p_win": 0.17173749513309686,
+            "p_top3": 0.45595,
+            "p_top5": 0.70895,
+            "system_rank": 5
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nazla-girl",
+            "number": 7,
+            "name": "NAZLA GIRL",
+            "odds": 2.9,
+            "p_win": 0.31001317489651137,
+            "p_top3": 0.6107,
+            "p_top5": 0.8311,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "norma-first",
+            "number": 9,
+            "name": "NORMA FIRST",
+            "odds": 5.0,
+            "p_win": 0.17173749513309686,
+            "p_top3": 0.45595,
+            "p_top5": 0.70895,
+            "system_rank": 5
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "NUIT DU PERCHE",
+      "horse_id": "nuit-du-perche"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "NAZLA GIRL",
+      "horse_id": "nazla-girl"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "NICOLETTA DU CLOS",
+      "horse_id": "nicoletta-du-clos"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "NEIVA DU ROY",
+      "horse_id": "neiva-du-roy"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "NORMA FIRST",
+      "horse_id": "norma-first"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "NATIVE D'AUVERS",
+      "horse_id": "native-d-auvers"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "NAPOLI DU CEBE",
+      "horse_id": "napoli-du-cebe"
+    },
+    {
+      "rang": 8,
+      "numero": 2,
+      "cheval": "NEREIDE SIBEY",
+      "horse_id": "nereide-sibey"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "NUIT DU PERCHE",
+      "score": 6.2229
+    },
+    {
+      "numero": 7,
+      "cheval": "NAZLA GIRL",
+      "score": 5.5151
+    },
+    {
+      "numero": 8,
+      "cheval": "NICOLETTA DU CLOS",
+      "score": 5.2977
+    },
+    {
+      "numero": 6,
+      "cheval": "NEIVA DU ROY",
+      "score": 4.5495
+    },
+    {
+      "numero": 9,
+      "cheval": "NORMA FIRST",
+      "score": 4.2918
+    },
+    {
+      "numero": 3,
+      "cheval": "NATIVE D'AUVERS",
+      "score": 4.2102
+    },
+    {
+      "numero": 4,
+      "cheval": "NAPOLI DU CEBE",
+      "score": 3.7725
+    },
+    {
+      "numero": 2,
+      "cheval": "NEREIDE SIBEY",
+      "score": 3.3802
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.6295,
+      "entropie_norm": 0.8705,
+      "p_favori": 0.31,
+      "ratio_1_2": 1.8052
+    },
+    "p_gagnant_dans_selection": 0.8443,
+    "nb_attendu_dans_top5": 3.446,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.997,
+      "3": 0.9114,
+      "4": 0.4787,
+      "5": 0.0586
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-22T13:30:50+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "91 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 7,
+        "cheval": "NAZLA GIRL",
+        "cote": 2.9,
+        "p_gagne": 0.31,
+        "p_top3": 0.6107,
+        "p_top5": 0.8311,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 9,
+        "cheval": "NORMA FIRST",
+        "cote": 5.0,
+        "p_gagne": 0.1717,
+        "p_top3": 0.456,
+        "p_top5": 0.7089,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "NEREIDE SIBEY",
+        "cote": 6.2,
+        "p_gagne": 0.136,
+        "p_top3": 0.4062,
+        "p_top5": 0.6623,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 5,
+        "cheval": "NUIT DU PERCHE",
+        "cote": 7.2,
+        "p_gagne": 0.1157,
+        "p_top3": 0.3649,
+        "p_top5": 0.6209,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "NAPOLI DU CEBE",
+        "cote": 7.5,
+        "p_gagne": 0.1106,
+        "p_top3": 0.3669,
+        "p_top5": 0.6226,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-22:R1C2",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-22T15:47:29.139954+00:00"
+}
