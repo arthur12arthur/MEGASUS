@@ -1,0 +1,1399 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261222-pornichet-r4c8",
+  "date": "2026-12-22",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PORNICHET",
+    "date": "2026-12-22",
+    "start_time": "2026-12-22T19:31:00+00:00",
+    "race_number": 8,
+    "name": "PRIX FINALE DU CHALLENGE FRANCE SIRE",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 12800.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/22122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-22T18:23:10.109671+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "hutton",
+        "name": "HUTTON",
+        "number": 1,
+        "odds_pdf": 14.0,
+        "odds_latest": 6.2,
+        "delta": -0.5571428571428572,
+        "implied_shift": -0.08986175115207373,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "coeur-de-roume",
+        "name": "COEUR DE ROUME",
+        "number": 2,
+        "odds_pdf": 8.1,
+        "odds_latest": 8.2,
+        "delta": 0.012345679012345635,
+        "implied_shift": 0.001505570611261664,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cazadero",
+        "name": "CAZADERO",
+        "number": 3,
+        "odds_pdf": 11.0,
+        "odds_latest": 20.0,
+        "delta": 0.8181818181818182,
+        "implied_shift": 0.04090909090909091,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "my-eden-james",
+        "name": "MY EDEN JAMES",
+        "number": 4,
+        "odds_pdf": 15.0,
+        "odds_latest": 14.0,
+        "delta": -0.06666666666666667,
+        "implied_shift": -0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "see-the-light",
+        "name": "SEE THE LIGHT",
+        "number": 5,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.1,
+        "delta": -0.13559322033898316,
+        "implied_shift": -0.02658690594882024,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "linterprete",
+        "name": "LINTERPRETE",
+        "number": 6,
+        "odds_pdf": 5.7,
+        "odds_latest": 5.0,
+        "delta": -0.12280701754385967,
+        "implied_shift": -0.02456140350877195,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cannello",
+        "name": "CANNELLO",
+        "number": 7,
+        "odds_pdf": 7.4,
+        "odds_latest": 9.6,
+        "delta": 0.2972972972972972,
+        "implied_shift": 0.030968468468468444,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "bon-esprit",
+        "name": "BON ESPRIT",
+        "number": 8,
+        "odds_pdf": 6.1,
+        "odds_latest": 8.3,
+        "delta": 0.3606557377049182,
+        "implied_shift": 0.04345249851866485,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "gris-de-perles",
+        "name": "GRIS DE PERLES",
+        "number": 9,
+        "odds_pdf": 5.6,
+        "odds_latest": 6.9,
+        "delta": 0.2321428571428573,
+        "implied_shift": 0.03364389233954451,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "hutton",
+      "coeur-de-roume",
+      "cazadero",
+      "my-eden-james",
+      "see-the-light",
+      "linterprete",
+      "cannello",
+      "bon-esprit",
+      "gris-de-perles"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "hutton",
+        "name": "HUTTON",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.341349185562862,
+          "forme": 5.731343283582089,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.1929,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "coeur-de-roume",
+        "name": "COEUR DE ROUME",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.03803045383173,
+          "forme": 6.17910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6601,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "linterprete",
+        "name": "LINTERPRETE",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.594146628619028,
+          "forme": 4.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2294,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bon-esprit",
+        "name": "BON ESPRIT",
+        "number": 8,
+        "dimensions": {
+          "historique": 7.233895826610111,
+          "forme": 1.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8784,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-eden-james",
+        "name": "MY EDEN JAMES",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.112839360050053,
+          "forme": 2.9850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7366,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cannello",
+        "name": "CANNELLO",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.724137931034483,
+          "forme": 1.8059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5601,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cazadero",
+        "name": "CAZADERO",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.542277155946254,
+          "forme": 3.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.4828,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "see-the-light",
+        "name": "SEE THE LIGHT",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.900934771913592,
+          "forme": 2.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.2699,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gris-de-perles",
+        "name": "GRIS DE PERLES",
+        "number": 9,
+        "dimensions": {
+          "historique": 5.826236354830519,
+          "forme": 1.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.0705,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "hutton",
+      "coeur-de-roume",
+      "linterprete",
+      "bon-esprit",
+      "my-eden-james",
+      "cannello",
+      "cazadero",
+      "see-the-light",
+      "gris-de-perles"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "hutton": {
+          "horse_id": "hutton",
+          "name": "HUTTON",
+          "p_win": 0.2523,
+          "p_top3": 0.64428,
+          "p_top5": 0.88016,
+          "expected_position": 3.059,
+          "position_distribution": {
+            "1": 0.2523,
+            "2": 0.2152,
+            "3": 0.17678,
+            "4": 0.13602,
+            "5": 0.09986,
+            "6": 0.06194,
+            "7": 0.03714,
+            "8": 0.0159,
+            "9": 0.00486
+          }
+        },
+        "coeur-de-roume": {
+          "horse_id": "coeur-de-roume",
+          "name": "COEUR DE ROUME",
+          "p_win": 0.19528,
+          "p_top3": 0.5443,
+          "p_top5": 0.81152,
+          "expected_position": 3.5314,
+          "position_distribution": {
+            "1": 0.19528,
+            "2": 0.18386,
+            "3": 0.16516,
+            "4": 0.14786,
+            "5": 0.11936,
+            "6": 0.08778,
+            "7": 0.05776,
+            "8": 0.0328,
+            "9": 0.01014
+          }
+        },
+        "cazadero": {
+          "horse_id": "cazadero",
+          "name": "CAZADERO",
+          "p_win": 0.06472,
+          "p_top3": 0.21756,
+          "p_top5": 0.42104,
+          "expected_position": 5.782,
+          "position_distribution": {
+            "1": 0.06472,
+            "2": 0.072,
+            "3": 0.08084,
+            "4": 0.0949,
+            "5": 0.10858,
+            "6": 0.1231,
+            "7": 0.13858,
+            "8": 0.15588,
+            "9": 0.1614
+          }
+        },
+        "my-eden-james": {
+          "horse_id": "my-eden-james",
+          "name": "MY EDEN JAMES",
+          "p_win": 0.0725,
+          "p_top3": 0.24564,
+          "p_top5": 0.4693,
+          "expected_position": 5.5028,
+          "position_distribution": {
+            "1": 0.0725,
+            "2": 0.0821,
+            "3": 0.09104,
+            "4": 0.10556,
+            "5": 0.1181,
+            "6": 0.12662,
+            "7": 0.1381,
+            "8": 0.13996,
+            "9": 0.12602
+          }
+        },
+        "see-the-light": {
+          "horse_id": "see-the-light",
+          "name": "SEE THE LIGHT",
+          "p_win": 0.0576,
+          "p_top3": 0.19926,
+          "p_top5": 0.39018,
+          "expected_position": 5.9702,
+          "position_distribution": {
+            "1": 0.0576,
+            "2": 0.0651,
+            "3": 0.07656,
+            "4": 0.0897,
+            "5": 0.10122,
+            "6": 0.1215,
+            "7": 0.13828,
+            "8": 0.15948,
+            "9": 0.19056
+          }
+        },
+        "linterprete": {
+          "horse_id": "linterprete",
+          "name": "LINTERPRETE",
+          "p_win": 0.15686,
+          "p_top3": 0.47046,
+          "p_top5": 0.74212,
+          "expected_position": 3.9413,
+          "position_distribution": {
+            "1": 0.15686,
+            "2": 0.15846,
+            "3": 0.15514,
+            "4": 0.14486,
+            "5": 0.1268,
+            "6": 0.10796,
+            "7": 0.0798,
+            "8": 0.04876,
+            "9": 0.02136
+          }
+        },
+        "cannello": {
+          "horse_id": "cannello",
+          "name": "CANNELLO",
+          "p_win": 0.06798,
+          "p_top3": 0.23186,
+          "p_top5": 0.43734,
+          "expected_position": 5.677,
+          "position_distribution": {
+            "1": 0.06798,
+            "2": 0.077,
+            "3": 0.08688,
+            "4": 0.09418,
+            "5": 0.1113,
+            "6": 0.12564,
+            "7": 0.1372,
+            "8": 0.15144,
+            "9": 0.14838
+          }
+        },
+        "bon-esprit": {
+          "horse_id": "bon-esprit",
+          "name": "BON ESPRIT",
+          "p_win": 0.0793,
+          "p_top3": 0.26402,
+          "p_top5": 0.49132,
+          "expected_position": 5.3555,
+          "position_distribution": {
+            "1": 0.0793,
+            "2": 0.08498,
+            "3": 0.09974,
+            "4": 0.10786,
+            "5": 0.11944,
+            "6": 0.13234,
+            "7": 0.13696,
+            "8": 0.1288,
+            "9": 0.11058
+          }
+        },
+        "gris-de-perles": {
+          "horse_id": "gris-de-perles",
+          "name": "GRIS DE PERLES",
+          "p_win": 0.05346,
+          "p_top3": 0.18262,
+          "p_top5": 0.35702,
+          "expected_position": 6.1807,
+          "position_distribution": {
+            "1": 0.05346,
+            "2": 0.0613,
+            "3": 0.06786,
+            "4": 0.07906,
+            "5": 0.09534,
+            "6": 0.11312,
+            "7": 0.13618,
+            "8": 0.16698,
+            "9": 0.2267
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "hutton",
+          "coeur-de-roume",
+          "linterprete"
+        ],
+        "23": [
+          "hutton",
+          "coeur-de-roume",
+          "linterprete"
+        ],
+        "37": [
+          "hutton",
+          "coeur-de-roume",
+          "linterprete"
+        ],
+        "51": [
+          "hutton",
+          "coeur-de-roume",
+          "linterprete"
+        ],
+        "73": [
+          "hutton",
+          "coeur-de-roume",
+          "linterprete"
+        ]
+      },
+      "reference_top": [
+        "coeur-de-roume",
+        "hutton",
+        "linterprete"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "hutton": 10.0,
+        "coeur-de-roume": 5.0,
+        "linterprete": 0.0
+      },
+      "order": [
+        "hutton",
+        "coeur-de-roume",
+        "linterprete"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "hutton": 8.0,
+        "coeur-de-roume": 7.0,
+        "linterprete": 6.0,
+        "bon-esprit": 5.0,
+        "my-eden-james": 4.0,
+        "cannello": 3.0,
+        "cazadero": 2.0,
+        "see-the-light": 1.0,
+        "gris-de-perles": 0.0
+      },
+      "order": [
+        "hutton",
+        "coeur-de-roume",
+        "linterprete",
+        "bon-esprit",
+        "my-eden-james",
+        "cannello",
+        "cazadero",
+        "see-the-light",
+        "gris-de-perles"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "hutton",
+        "coeur-de-roume",
+        "linterprete",
+        "bon-esprit",
+        "my-eden-james",
+        "cannello",
+        "cazadero",
+        "see-the-light",
+        "gris-de-perles"
+      ],
+      "copeland": {
+        "hutton": 8.0,
+        "coeur-de-roume": 6.0,
+        "linterprete": 4.0,
+        "bon-esprit": 2.0,
+        "my-eden-james": 0.0,
+        "cannello": -2.0,
+        "cazadero": -4.0,
+        "see-the-light": -6.0,
+        "gris-de-perles": -8.0
+      },
+      "normalized": {
+        "hutton": 1.0,
+        "coeur-de-roume": 0.875,
+        "linterprete": 0.75,
+        "bon-esprit": 0.625,
+        "my-eden-james": 0.5,
+        "cannello": 0.375,
+        "cazadero": 0.25,
+        "see-the-light": 0.125,
+        "gris-de-perles": 0.0
+      },
+      "mean_rank": {
+        "hutton": 0.0,
+        "coeur-de-roume": 1.0,
+        "linterprete": 2.0,
+        "bon-esprit": 3.0,
+        "my-eden-james": 4.0,
+        "cannello": 5.0,
+        "cazadero": 6.0,
+        "see-the-light": 7.0,
+        "gris-de-perles": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "hutton",
+        "name": "HUTTON",
+        "number": 1,
+        "signals": [
+          "cote fondue de -56% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "coeur-de-roume",
+        "name": "COEUR DE ROUME",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cazadero",
+        "name": "CAZADERO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-eden-james",
+        "name": "MY EDEN JAMES",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "see-the-light",
+        "name": "SEE THE LIGHT",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "linterprete",
+        "name": "LINTERPRETE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cannello",
+        "name": "CANNELLO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bon-esprit",
+        "name": "BON ESPRIT",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gris-de-perles",
+        "name": "GRIS DE PERLES",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "hutton",
+      "coeur-de-roume"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "hutton",
+          "linterprete",
+          "see-the-light",
+          "bon-esprit",
+          "coeur-de-roume",
+          "cazadero",
+          "my-eden-james",
+          "cannello",
+          "gris-de-perles"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-22T18:22:54.595404+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "hutton": 0.137817,
+      "coeur-de-roume": 0.104203,
+      "cazadero": 0.042723,
+      "my-eden-james": 0.061033,
+      "see-the-light": 0.167542,
+      "linterprete": 0.170893,
+      "cannello": 0.089007,
+      "bon-esprit": 0.102947,
+      "gris-de-perles": 0.123835
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "hutton",
+      "coeur-de-roume",
+      "linterprete",
+      "bon-esprit",
+      "my-eden-james"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.299,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 2.6642,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · HUTTON : aptitude",
+      "n°2 · COEUR DE ROUME : aptitude",
+      "n°3 · CAZADERO : aptitude",
+      "n°4 · MY EDEN JAMES : aptitude",
+      "n°5 · SEE THE LIGHT : aptitude",
+      "n°6 · LINTERPRETE : aptitude",
+      "n°7 · CANNELLO : aptitude",
+      "n°8 · BON ESPRIT : aptitude",
+      "n°9 · GRIS DE PERLES : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.53 (saturé à 2.0) → 2.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-22T19:31:00+00:00",
+    "betting_close": "2026-12-22T19:21:00+00:00",
+    "race_started": false,
+    "now": "2026-12-22T18:23:10.141562+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 57.83,
+    "schedule": {
+      "start_ouagadougou": "2026-12-22T19:31:00+00:00",
+      "start_paris": "2026-12-22T20:31:00+01:00",
+      "close_lonab": "2026-12-22T19:21:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "linterprete",
+        "number": 6,
+        "name": "LINTERPRETE",
+        "odds": 5.0,
+        "p_win": 0.1760299686293685,
+        "p_top3": 0.44195,
+        "p_top5": 0.6723,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "see-the-light",
+        "number": 5,
+        "name": "SEE THE LIGHT",
+        "odds": 5.1,
+        "p_win": 0.17229054521678105,
+        "p_top3": 0.42845,
+        "p_top5": 0.66385,
+        "system_rank": 8
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "hutton",
+        "number": 1,
+        "name": "HUTTON",
+        "odds": 6.2,
+        "p_win": 0.13940857191391012,
+        "p_top3": 0.38155,
+        "p_top5": 0.62165,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "gris-de-perles",
+        "number": 9,
+        "name": "GRIS DE PERLES",
+        "odds": 6.9,
+        "p_win": 0.12414113684350375,
+        "p_top3": 0.36385,
+        "p_top5": 0.59575,
+        "system_rank": 9
+      },
+      {
+        "horse_id": "coeur-de-roume",
+        "number": 2,
+        "name": "COEUR DE ROUME",
+        "odds": 8.2,
+        "p_win": 0.10295120332259575,
+        "p_top3": 0.33265,
+        "p_top5": 0.55715,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "HUTTON",
+      "horse_id": "hutton"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "COEUR DE ROUME",
+      "horse_id": "coeur-de-roume"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "LINTERPRETE",
+      "horse_id": "linterprete"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "BON ESPRIT",
+      "horse_id": "bon-esprit"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "MY EDEN JAMES",
+      "horse_id": "my-eden-james"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "CANNELLO",
+      "horse_id": "cannello"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "CAZADERO",
+      "horse_id": "cazadero"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "SEE THE LIGHT",
+      "horse_id": "see-the-light"
+    },
+    {
+      "rang": 9,
+      "numero": 9,
+      "cheval": "GRIS DE PERLES",
+      "horse_id": "gris-de-perles"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "HUTTON",
+      "score": 7.1929
+    },
+    {
+      "numero": 2,
+      "cheval": "COEUR DE ROUME",
+      "score": 6.6601
+    },
+    {
+      "numero": 6,
+      "cheval": "LINTERPRETE",
+      "score": 6.2294
+    },
+    {
+      "numero": 8,
+      "cheval": "BON ESPRIT",
+      "score": 4.8784
+    },
+    {
+      "numero": 4,
+      "cheval": "MY EDEN JAMES",
+      "score": 4.7366
+    },
+    {
+      "numero": 7,
+      "cheval": "CANNELLO",
+      "score": 4.5601
+    },
+    {
+      "numero": 3,
+      "cheval": "CAZADERO",
+      "score": 4.4828
+    },
+    {
+      "numero": 5,
+      "cheval": "SEE THE LIGHT",
+      "score": 4.2699
+    },
+    {
+      "numero": 9,
+      "cheval": "GRIS DE PERLES",
+      "score": 4.0705
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 7.7625,
+      "entropie_norm": 0.9614,
+      "p_favori": 0.176,
+      "ratio_1_2": 1.0217
+    },
+    "p_gagnant_dans_selection": 0.7195,
+    "nb_attendu_dans_top5": 3.111,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9868,
+      "3": 0.7994,
+      "4": 0.3023,
+      "5": 0.0223
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-22T18:15:58+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "80 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "LINTERPRETE",
+        "cote": 5.0,
+        "p_gagne": 0.176,
+        "p_top3": 0.442,
+        "p_top5": 0.6723,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "SEE THE LIGHT",
+        "cote": 5.1,
+        "p_gagne": 0.1723,
+        "p_top3": 0.4284,
+        "p_top5": 0.6639,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 1,
+        "cheval": "HUTTON",
+        "cote": 6.2,
+        "p_gagne": 0.1394,
+        "p_top3": 0.3816,
+        "p_top5": 0.6217,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 9,
+        "cheval": "GRIS DE PERLES",
+        "cote": 6.9,
+        "p_gagne": 0.1241,
+        "p_top3": 0.3639,
+        "p_top5": 0.5958,
+        "rang_systeme": 9
+      },
+      {
+        "numero": 2,
+        "cheval": "COEUR DE ROUME",
+        "cote": 8.2,
+        "p_gagne": 0.103,
+        "p_top3": 0.3327,
+        "p_top5": 0.5572,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-22:R4C8",
+  "stored_at": "2026-12-22T18:23:10.149177+00:00"
+}
