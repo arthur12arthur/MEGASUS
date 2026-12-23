@@ -1,0 +1,1383 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261223-le-bouscat-r2c2",
+  "date": "2026-12-23",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "LE BOUSCAT",
+    "date": "2026-12-23",
+    "start_time": "2026-12-23T11:25:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DE L'HIPPODROME DE CAGNES-SUR-MER",
+    "distance_m": 2650,
+    "terrain": null,
+    "prize": 25000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/23122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-23T10:47:42.975218+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "ovni-de-la-cote",
+        "name": "OVNI DE LA COTE",
+        "number": 1,
+        "odds_pdf": 36.0,
+        "odds_latest": 37.0,
+        "delta": 0.027777777777777776,
+        "implied_shift": 0.0007507507507507477,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ocean-du-dropt",
+        "name": "OCEAN DU DROPT",
+        "number": 2,
+        "odds_pdf": 107.0,
+        "odds_latest": 118.0,
+        "delta": 0.102803738317757,
+        "implied_shift": 0.0008712181213369231,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ouzo-sim",
+        "name": "OUZO SIM",
+        "number": 3,
+        "odds_pdf": 44.0,
+        "odds_latest": 45.0,
+        "delta": 0.022727272727272728,
+        "implied_shift": 0.0005050505050505048,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ocorsico",
+        "name": "OCORSICO",
+        "number": 4,
+        "odds_pdf": 15.0,
+        "odds_latest": 16.0,
+        "delta": 0.06666666666666667,
+        "implied_shift": 0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "olly-duem",
+        "name": "OLLY DUEM",
+        "number": 5,
+        "odds_pdf": 24.0,
+        "odds_latest": 26.0,
+        "delta": 0.08333333333333333,
+        "implied_shift": 0.0032051282051282007,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ovalie-du-feynat",
+        "name": "OVALIE DU FEYNAT",
+        "number": 6,
+        "odds_pdf": 18.0,
+        "odds_latest": 19.0,
+        "delta": 0.05555555555555555,
+        "implied_shift": 0.0029239766081871343,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "orlando-magic",
+        "name": "ORLANDO MAGIC",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "occitan",
+        "name": "OCCITAN",
+        "number": 8,
+        "odds_pdf": 2.8,
+        "odds_latest": 2.5,
+        "delta": -0.10714285714285708,
+        "implied_shift": -0.04285714285714287,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "obella-des-bordes",
+        "name": "OBELLA DES BORDES",
+        "number": 9,
+        "odds_pdf": 1.9,
+        "odds_latest": 2.0,
+        "delta": 0.052631578947368474,
+        "implied_shift": 0.02631578947368418,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "ouzo-sim",
+      "ocorsico",
+      "olly-duem",
+      "ovalie-du-feynat",
+      "orlando-magic",
+      "occitan",
+      "obella-des-bordes"
+    ],
+    "excluded": [
+      {
+        "horse_id": "ovni-de-la-cote",
+        "name": "OVNI DE LA COTE",
+        "number": 1,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      },
+      {
+        "horse_id": "ocean-du-dropt",
+        "name": "OCEAN DU DROPT",
+        "number": 2,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "ocorsico",
+        "name": "OCORSICO",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.312606265972335,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.6181,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "occitan",
+        "name": "OCCITAN",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.807910785841031,
+          "forme": 9.183673469387754,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.5305,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ovalie-du-feynat",
+        "name": "OVALIE DU FEYNAT",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.652822660696343,
+          "forme": 7.877551020408163,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.8638,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "obella-des-bordes",
+        "name": "OBELLA DES BORDES",
+        "number": 9,
+        "dimensions": {
+          "historique": 7.777777777777778,
+          "forme": 4.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2712,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "olly-duem",
+        "name": "OLLY DUEM",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.336463113398455,
+          "forme": 8.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.9647,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ouzo-sim",
+        "name": "OUZO SIM",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.734806551803781,
+          "forme": 6.5,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.9638,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "orlando-magic",
+        "name": "ORLANDO MAGIC",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.791310821010061,
+          "forme": 4.26865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.559,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "ocorsico",
+      "occitan",
+      "ovalie-du-feynat",
+      "obella-des-bordes",
+      "olly-duem",
+      "ouzo-sim",
+      "orlando-magic"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "ouzo-sim": {
+          "horse_id": "ouzo-sim",
+          "name": "OUZO SIM",
+          "p_win": 0.0313,
+          "p_top3": 0.12924,
+          "p_top5": 0.41806,
+          "expected_position": 5.4271,
+          "position_distribution": {
+            "1": 0.0313,
+            "2": 0.0395,
+            "3": 0.05844,
+            "4": 0.11062,
+            "5": 0.1782,
+            "6": 0.2656,
+            "7": 0.31634
+          }
+        },
+        "ocorsico": {
+          "horse_id": "ocorsico",
+          "name": "OCORSICO",
+          "p_win": 0.31572,
+          "p_top3": 0.81342,
+          "p_top5": 0.98566,
+          "expected_position": 2.3526,
+          "position_distribution": {
+            "1": 0.31572,
+            "2": 0.28,
+            "3": 0.2177,
+            "4": 0.12508,
+            "5": 0.04716,
+            "6": 0.01276,
+            "7": 0.00158
+          }
+        },
+        "olly-duem": {
+          "horse_id": "olly-duem",
+          "name": "OLLY DUEM",
+          "p_win": 0.05054,
+          "p_top3": 0.2118,
+          "p_top5": 0.61994,
+          "expected_position": 4.7683,
+          "position_distribution": {
+            "1": 0.05054,
+            "2": 0.0659,
+            "3": 0.09536,
+            "4": 0.17114,
+            "5": 0.237,
+            "6": 0.23008,
+            "7": 0.14998
+          }
+        },
+        "ovalie-du-feynat": {
+          "horse_id": "ovalie-du-feynat",
+          "name": "OVALIE DU FEYNAT",
+          "p_win": 0.21708,
+          "p_top3": 0.69672,
+          "p_top5": 0.96324,
+          "expected_position": 2.8043,
+          "position_distribution": {
+            "1": 0.21708,
+            "2": 0.23172,
+            "3": 0.24792,
+            "4": 0.17894,
+            "5": 0.08758,
+            "6": 0.03096,
+            "7": 0.0058
+          }
+        },
+        "orlando-magic": {
+          "horse_id": "orlando-magic",
+          "name": "ORLANDO MAGIC",
+          "p_win": 0.0245,
+          "p_top3": 0.1045,
+          "p_top5": 0.35104,
+          "expected_position": 5.6776,
+          "position_distribution": {
+            "1": 0.0245,
+            "2": 0.03122,
+            "3": 0.04878,
+            "4": 0.08968,
+            "5": 0.15686,
+            "6": 0.24138,
+            "7": 0.40758
+          }
+        },
+        "occitan": {
+          "horse_id": "occitan",
+          "name": "OCCITAN",
+          "p_win": 0.30152,
+          "p_top3": 0.80228,
+          "p_top5": 0.98502,
+          "expected_position": 2.4029,
+          "position_distribution": {
+            "1": 0.30152,
+            "2": 0.27628,
+            "3": 0.22448,
+            "4": 0.13004,
+            "5": 0.0527,
+            "6": 0.01318,
+            "7": 0.0018
+          }
+        },
+        "obella-des-bordes": {
+          "horse_id": "obella-des-bordes",
+          "name": "OBELLA DES BORDES",
+          "p_win": 0.05934,
+          "p_top3": 0.24204,
+          "p_top5": 0.67704,
+          "expected_position": 4.5672,
+          "position_distribution": {
+            "1": 0.05934,
+            "2": 0.07538,
+            "3": 0.10732,
+            "4": 0.1945,
+            "5": 0.2405,
+            "6": 0.20604,
+            "7": 0.11692
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "ocorsico",
+          "occitan",
+          "ovalie-du-feynat"
+        ],
+        "23": [
+          "ocorsico",
+          "occitan",
+          "ovalie-du-feynat"
+        ],
+        "37": [
+          "ocorsico",
+          "occitan",
+          "ovalie-du-feynat"
+        ],
+        "51": [
+          "ocorsico",
+          "occitan",
+          "ovalie-du-feynat"
+        ],
+        "73": [
+          "ocorsico",
+          "occitan",
+          "ovalie-du-feynat"
+        ]
+      },
+      "reference_top": [
+        "occitan",
+        "ocorsico",
+        "ovalie-du-feynat"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "ocorsico": 10.0,
+        "occitan": 5.0,
+        "ovalie-du-feynat": 0.0
+      },
+      "order": [
+        "ocorsico",
+        "occitan",
+        "ovalie-du-feynat"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "ocorsico": 6.0,
+        "occitan": 5.0,
+        "ovalie-du-feynat": 4.0,
+        "obella-des-bordes": 3.0,
+        "olly-duem": 2.0,
+        "ouzo-sim": 1.0,
+        "orlando-magic": 0.0
+      },
+      "order": [
+        "ocorsico",
+        "occitan",
+        "ovalie-du-feynat",
+        "obella-des-bordes",
+        "olly-duem",
+        "ouzo-sim",
+        "orlando-magic"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "ocorsico",
+        "occitan",
+        "ovalie-du-feynat",
+        "obella-des-bordes",
+        "olly-duem",
+        "ouzo-sim",
+        "orlando-magic"
+      ],
+      "copeland": {
+        "ocorsico": 6.0,
+        "occitan": 4.0,
+        "ovalie-du-feynat": 2.0,
+        "obella-des-bordes": 0.0,
+        "olly-duem": -2.0,
+        "ouzo-sim": -4.0,
+        "orlando-magic": -6.0
+      },
+      "normalized": {
+        "ocorsico": 1.0,
+        "occitan": 0.8333,
+        "ovalie-du-feynat": 0.6667,
+        "obella-des-bordes": 0.5,
+        "olly-duem": 0.3333,
+        "ouzo-sim": 0.1667,
+        "orlando-magic": 0.0
+      },
+      "mean_rank": {
+        "ocorsico": 0.0,
+        "occitan": 1.0,
+        "ovalie-du-feynat": 2.0,
+        "obella-des-bordes": 3.0,
+        "olly-duem": 4.0,
+        "ouzo-sim": 5.0,
+        "orlando-magic": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "ovni-de-la-cote",
+        "name": "OVNI DE LA COTE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ocean-du-dropt",
+        "name": "OCEAN DU DROPT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ouzo-sim",
+        "name": "OUZO SIM",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ocorsico",
+        "name": "OCORSICO",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "olly-duem",
+        "name": "OLLY DUEM",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ovalie-du-feynat",
+        "name": "OVALIE DU FEYNAT",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "orlando-magic",
+        "name": "ORLANDO MAGIC",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "occitan",
+        "name": "OCCITAN",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "obella-des-bordes",
+        "name": "OBELLA DES BORDES",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "ocorsico"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "occitan",
+          "obella-des-bordes",
+          "orlando-magic",
+          "ovalie-du-feynat",
+          "ocorsico",
+          "ovni-de-la-cote",
+          "ocean-du-dropt",
+          "ouzo-sim",
+          "olly-duem"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T10:47:29.213179+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "ovni-de-la-cote": 0.022481,
+      "ocean-du-dropt": 0.007049,
+      "ouzo-sim": 0.018484,
+      "ocorsico": 0.051987,
+      "olly-duem": 0.031992,
+      "ovalie-du-feynat": 0.043778,
+      "orlando-magic": 0.075617,
+      "occitan": 0.332716,
+      "obella-des-bordes": 0.415895
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "ocorsico",
+      "occitan",
+      "ovalie-du-feynat",
+      "obella-des-bordes",
+      "olly-duem"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.298,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.4382,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · OVNI DE LA COTE : aptitude",
+      "n°1 · OVNI DE LA COTE : shoeing",
+      "n°2 · OCEAN DU DROPT : aptitude",
+      "n°2 · OCEAN DU DROPT : shoeing",
+      "n°3 · OUZO SIM : aptitude",
+      "n°3 · OUZO SIM : shoeing",
+      "n°4 · OCORSICO : aptitude",
+      "n°4 · OCORSICO : shoeing",
+      "n°5 · OLLY DUEM : aptitude",
+      "n°5 · OLLY DUEM : shoeing",
+      "n°6 · OVALIE DU FEYNAT : aptitude",
+      "n°6 · OVALIE DU FEYNAT : shoeing",
+      "n°7 · ORLANDO MAGIC : aptitude",
+      "n°7 · ORLANDO MAGIC : shoeing",
+      "n°8 · OCCITAN : aptitude",
+      "n°8 · OCCITAN : shoeing",
+      "n°9 · OBELLA DES BORDES : aptitude",
+      "n°9 · OBELLA DES BORDES : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.09 (saturé à 2.0) → 0.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-23T11:25:00+00:00",
+    "betting_close": "2026-12-23T11:15:00+00:00",
+    "race_started": false,
+    "now": "2026-12-23T10:47:42.998335+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 27.28,
+    "schedule": {
+      "start_ouagadougou": "2026-12-23T11:25:00+00:00",
+      "start_paris": "2026-12-23T12:25:00+01:00",
+      "close_lonab": "2026-12-23T11:15:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "obella-des-bordes",
+          "number": 9,
+          "name": "OBELLA DES BORDES",
+          "odds": 2.0,
+          "p_win": 0.43764132308447073,
+          "p_top3": 0.77615,
+          "p_top5": 0.9376,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "occitan",
+          "number": 8,
+          "name": "OCCITAN",
+          "odds": 2.5,
+          "p_win": 0.34358863906398407,
+          "p_top3": 0.7067,
+          "p_top5": 0.91165,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "obella-des-bordes",
+          "number": 9,
+          "name": "OBELLA DES BORDES",
+          "odds": 2.0,
+          "p_win": 0.43764132308447073,
+          "p_top3": 0.77615,
+          "p_top5": 0.9376,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "occitan",
+          "number": 8,
+          "name": "OCCITAN",
+          "odds": 2.5,
+          "p_win": 0.34358863906398407,
+          "p_top3": 0.7067,
+          "p_top5": 0.91165,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "obella-des-bordes",
+        "number": 9,
+        "name": "OBELLA DES BORDES",
+        "odds": 2.0,
+        "p_win": 0.43764132308447073,
+        "p_top3": 0.77615,
+        "p_top5": 0.9376,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "occitan",
+        "number": 8,
+        "name": "OCCITAN",
+        "odds": 2.5,
+        "p_win": 0.34358863906398407,
+        "p_top3": 0.7067,
+        "p_top5": 0.91165,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "orlando-magic",
+        "number": 7,
+        "name": "ORLANDO MAGIC",
+        "odds": 11.0,
+        "p_win": 0.06891964918126327,
+        "p_top3": 0.3517,
+        "p_top5": 0.6516,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "ocorsico",
+        "number": 4,
+        "name": "OCORSICO",
+        "odds": 16.0,
+        "p_win": 0.04590900174037386,
+        "p_top3": 0.28285,
+        "p_top5": 0.56025,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "ovalie-du-feynat",
+        "number": 6,
+        "name": "OVALIE DU FEYNAT",
+        "odds": 19.0,
+        "p_win": 0.038104179740881615,
+        "p_top3": 0.25735,
+        "p_top5": 0.5235,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "obella-des-bordes",
+            "number": 9,
+            "name": "OBELLA DES BORDES",
+            "odds": 2.0,
+            "p_win": 0.43764132308447073,
+            "p_top3": 0.77615,
+            "p_top5": 0.9376,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "occitan",
+            "number": 8,
+            "name": "OCCITAN",
+            "odds": 2.5,
+            "p_win": 0.34358863906398407,
+            "p_top3": 0.7067,
+            "p_top5": 0.91165,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "obella-des-bordes",
+            "number": 9,
+            "name": "OBELLA DES BORDES",
+            "odds": 2.0,
+            "p_win": 0.43764132308447073,
+            "p_top3": 0.77615,
+            "p_top5": 0.9376,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "occitan",
+            "number": 8,
+            "name": "OCCITAN",
+            "odds": 2.5,
+            "p_win": 0.34358863906398407,
+            "p_top3": 0.7067,
+            "p_top5": 0.91165,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "OCORSICO",
+      "horse_id": "ocorsico"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "OCCITAN",
+      "horse_id": "occitan"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "OVALIE DU FEYNAT",
+      "horse_id": "ovalie-du-feynat"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "OBELLA DES BORDES",
+      "horse_id": "obella-des-bordes"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "OLLY DUEM",
+      "horse_id": "olly-duem"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "OUZO SIM",
+      "horse_id": "ouzo-sim"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "ORLANDO MAGIC",
+      "horse_id": "orlando-magic"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "OCORSICO",
+      "score": 9.6181
+    },
+    {
+      "numero": 8,
+      "cheval": "OCCITAN",
+      "score": 9.5305
+    },
+    {
+      "numero": 6,
+      "cheval": "OVALIE DU FEYNAT",
+      "score": 8.8638
+    },
+    {
+      "numero": 9,
+      "cheval": "OBELLA DES BORDES",
+      "score": 6.2712
+    },
+    {
+      "numero": 5,
+      "cheval": "OLLY DUEM",
+      "score": 5.9647
+    },
+    {
+      "numero": 3,
+      "cheval": "OUZO SIM",
+      "score": 4.9638
+    },
+    {
+      "numero": 7,
+      "cheval": "ORLANDO MAGIC",
+      "score": 4.559
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.1326,
+      "entropie_norm": 0.6559,
+      "p_favori": 0.4376,
+      "ratio_1_2": 1.2737
+    },
+    "p_gagnant_dans_selection": 0.9317,
+    "nb_attendu_dans_top5": 3.585,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9992,
+      "3": 0.9458,
+      "4": 0.5606,
+      "5": 0.079
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-23T10:45:54+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "OBELLA DES BORDES",
+        "cote": 2.0,
+        "p_gagne": 0.4376,
+        "p_top3": 0.7762,
+        "p_top5": 0.9376,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 8,
+        "cheval": "OCCITAN",
+        "cote": 2.5,
+        "p_gagne": 0.3436,
+        "p_top3": 0.7067,
+        "p_top5": 0.9116,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "ORLANDO MAGIC",
+        "cote": 11.0,
+        "p_gagne": 0.0689,
+        "p_top3": 0.3517,
+        "p_top5": 0.6516,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "OCORSICO",
+        "cote": 16.0,
+        "p_gagne": 0.0459,
+        "p_top3": 0.2828,
+        "p_top5": 0.5603,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 6,
+        "cheval": "OVALIE DU FEYNAT",
+        "cote": 19.0,
+        "p_gagne": 0.0381,
+        "p_top3": 0.2574,
+        "p_top5": 0.5235,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-23:R2C2",
+  "stored_at": "2026-12-23T10:47:43.007627+00:00"
+}
