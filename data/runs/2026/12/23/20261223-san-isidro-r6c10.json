@@ -1,0 +1,1094 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261223-san-isidro-r6c10",
+  "date": "2026-12-23",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-23",
+    "start_time": "2026-12-23T21:30:00+00:00",
+    "race_number": 10,
+    "name": "PREMIO OTHELLIZA 2001",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 4614.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/23122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-23T20:49:50.741108+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "savile-thunder",
+        "name": "SAVILE THUNDER",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mina-salvaje",
+        "name": "MINA SALVAJE",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "chismosa-grey",
+        "name": "CHISMOSA GREY",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "florcita-escondida",
+        "name": "FLORCITA ESCONDIDA",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "decime-maruca",
+        "name": "DECIME MARUCA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "suggestive-beam",
+        "name": "SUGGESTIVE BEAM",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "puerto-esmeralda",
+        "name": "PUERTO ESMERALDA",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mill-beach",
+        "name": "MILL BEACH",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "siriniana",
+        "name": "SIRINIANA",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "mina-salvaje",
+      "florcita-escondida"
+    ],
+    "warnings": [
+      "SAVILE THUNDER (savile-thunder) : aucune cote récente disponible",
+      "MINA SALVAJE (mina-salvaje) : aucune cote récente disponible",
+      "CHISMOSA GREY (chismosa-grey) : aucune cote récente disponible",
+      "FLORCITA ESCONDIDA (florcita-escondida) : aucune cote récente disponible",
+      "DECIME MARUCA (decime-maruca) : aucune cote récente disponible",
+      "SUGGESTIVE BEAM (suggestive-beam) : aucune cote récente disponible",
+      "PUERTO ESMERALDA (puerto-esmeralda) : aucune cote récente disponible",
+      "MILL BEACH (mill-beach) : aucune cote récente disponible",
+      "SIRINIANA (siriniana) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "savile-thunder",
+      "chismosa-grey",
+      "decime-maruca",
+      "suggestive-beam",
+      "puerto-esmeralda",
+      "mill-beach",
+      "siriniana"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "suggestive-beam",
+        "name": "SUGGESTIVE BEAM",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 6.313559322033898,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.578,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "decime-maruca",
+        "name": "DECIME MARUCA",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.983075050032838,
+          "forme": 6.076271186440678,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4641,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "puerto-esmeralda",
+        "name": "PUERTO ESMERALDA",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.3478081308915115,
+          "forme": 5.388888888888888,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8059,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "savile-thunder",
+        "name": "SAVILE THUNDER",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.671299458527612,
+          "forme": 2.542372881355932,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.7346,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "siriniana",
+        "name": "SIRINIANA",
+        "number": 9,
+        "dimensions": {
+          "historique": 4.742229232312977,
+          "forme": 2.23728813559322,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.6401,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mill-beach",
+        "name": "MILL BEACH",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.691261080382921,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.6271,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "chismosa-grey",
+        "name": "CHISMOSA GREY",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.8615354268343376,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.1625,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "suggestive-beam",
+      "decime-maruca",
+      "puerto-esmeralda",
+      "savile-thunder",
+      "siriniana",
+      "mill-beach",
+      "chismosa-grey"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "savile-thunder": {
+          "horse_id": "savile-thunder",
+          "name": "SAVILE THUNDER",
+          "p_win": 0.10266,
+          "p_top3": 0.3537,
+          "p_top5": 0.70054,
+          "expected_position": 4.229,
+          "position_distribution": {
+            "1": 0.10266,
+            "2": 0.11526,
+            "3": 0.13578,
+            "4": 0.16336,
+            "5": 0.18348,
+            "6": 0.17862,
+            "7": 0.12084
+          }
+        },
+        "chismosa-grey": {
+          "horse_id": "chismosa-grey",
+          "name": "CHISMOSA GREY",
+          "p_win": 0.04624,
+          "p_top3": 0.17472,
+          "p_top5": 0.40112,
+          "expected_position": 5.3925,
+          "position_distribution": {
+            "1": 0.04624,
+            "2": 0.05812,
+            "3": 0.07036,
+            "4": 0.09464,
+            "5": 0.13176,
+            "6": 0.21056,
+            "7": 0.38832
+          }
+        },
+        "decime-maruca": {
+          "horse_id": "decime-maruca",
+          "name": "DECIME MARUCA",
+          "p_win": 0.2519,
+          "p_top3": 0.6717,
+          "p_top5": 0.92966,
+          "expected_position": 2.8604,
+          "position_distribution": {
+            "1": 0.2519,
+            "2": 0.22628,
+            "3": 0.19352,
+            "4": 0.15324,
+            "5": 0.10472,
+            "6": 0.05358,
+            "7": 0.01676
+          }
+        },
+        "suggestive-beam": {
+          "horse_id": "suggestive-beam",
+          "name": "SUGGESTIVE BEAM",
+          "p_win": 0.26098,
+          "p_top3": 0.69462,
+          "p_top5": 0.93712,
+          "expected_position": 2.7817,
+          "position_distribution": {
+            "1": 0.26098,
+            "2": 0.23692,
+            "3": 0.19672,
+            "4": 0.14686,
+            "5": 0.09564,
+            "6": 0.04904,
+            "7": 0.01384
+          }
+        },
+        "puerto-esmeralda": {
+          "horse_id": "puerto-esmeralda",
+          "name": "PUERTO ESMERALDA",
+          "p_win": 0.17792,
+          "p_top3": 0.54634,
+          "p_top5": 0.8645,
+          "expected_position": 3.3706,
+          "position_distribution": {
+            "1": 0.17792,
+            "2": 0.18334,
+            "3": 0.18508,
+            "4": 0.17194,
+            "5": 0.14622,
+            "6": 0.09662,
+            "7": 0.03888
+          }
+        },
+        "mill-beach": {
+          "horse_id": "mill-beach",
+          "name": "MILL BEACH",
+          "p_win": 0.06154,
+          "p_top3": 0.21608,
+          "p_top5": 0.4824,
+          "expected_position": 5.0703,
+          "position_distribution": {
+            "1": 0.06154,
+            "2": 0.06912,
+            "3": 0.08542,
+            "4": 0.11402,
+            "5": 0.1523,
+            "6": 0.22656,
+            "7": 0.29104
+          }
+        },
+        "siriniana": {
+          "horse_id": "siriniana",
+          "name": "SIRINIANA",
+          "p_win": 0.09876,
+          "p_top3": 0.34284,
+          "p_top5": 0.68466,
+          "expected_position": 4.2956,
+          "position_distribution": {
+            "1": 0.09876,
+            "2": 0.11096,
+            "3": 0.13312,
+            "4": 0.15594,
+            "5": 0.18588,
+            "6": 0.18502,
+            "7": 0.13032
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "suggestive-beam",
+          "decime-maruca",
+          "puerto-esmeralda"
+        ],
+        "23": [
+          "suggestive-beam",
+          "decime-maruca",
+          "puerto-esmeralda"
+        ],
+        "37": [
+          "suggestive-beam",
+          "decime-maruca",
+          "puerto-esmeralda"
+        ],
+        "51": [
+          "suggestive-beam",
+          "decime-maruca",
+          "puerto-esmeralda"
+        ],
+        "73": [
+          "suggestive-beam",
+          "decime-maruca",
+          "puerto-esmeralda"
+        ]
+      },
+      "reference_top": [
+        "decime-maruca",
+        "puerto-esmeralda",
+        "suggestive-beam"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "suggestive-beam": 10.0,
+        "decime-maruca": 5.0,
+        "puerto-esmeralda": 0.0
+      },
+      "order": [
+        "suggestive-beam",
+        "decime-maruca",
+        "puerto-esmeralda"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "suggestive-beam": 6.0,
+        "decime-maruca": 5.0,
+        "puerto-esmeralda": 4.0,
+        "savile-thunder": 3.0,
+        "siriniana": 2.0,
+        "mill-beach": 1.0,
+        "chismosa-grey": 0.0
+      },
+      "order": [
+        "suggestive-beam",
+        "decime-maruca",
+        "puerto-esmeralda",
+        "savile-thunder",
+        "siriniana",
+        "mill-beach",
+        "chismosa-grey"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "suggestive-beam",
+        "decime-maruca",
+        "puerto-esmeralda",
+        "savile-thunder",
+        "siriniana",
+        "mill-beach",
+        "chismosa-grey"
+      ],
+      "copeland": {
+        "suggestive-beam": 6.0,
+        "decime-maruca": 4.0,
+        "puerto-esmeralda": 2.0,
+        "savile-thunder": 0.0,
+        "siriniana": -2.0,
+        "mill-beach": -4.0,
+        "chismosa-grey": -6.0
+      },
+      "normalized": {
+        "suggestive-beam": 1.0,
+        "decime-maruca": 0.8333,
+        "puerto-esmeralda": 0.6667,
+        "savile-thunder": 0.5,
+        "siriniana": 0.3333,
+        "mill-beach": 0.1667,
+        "chismosa-grey": 0.0
+      },
+      "mean_rank": {
+        "suggestive-beam": 0.0,
+        "decime-maruca": 1.0,
+        "puerto-esmeralda": 2.0,
+        "savile-thunder": 3.0,
+        "siriniana": 4.0,
+        "mill-beach": 5.0,
+        "chismosa-grey": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "savile-thunder",
+        "name": "SAVILE THUNDER",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "chismosa-grey",
+        "name": "CHISMOSA GREY",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "decime-maruca",
+        "name": "DECIME MARUCA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "suggestive-beam",
+        "name": "SUGGESTIVE BEAM",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "puerto-esmeralda",
+        "name": "PUERTO ESMERALDA",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mill-beach",
+        "name": "MILL BEACH",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "siriniana",
+        "name": "SIRINIANA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "suggestive-beam"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "suggestive-beam",
+          "puerto-esmeralda",
+          "decime-maruca",
+          "siriniana",
+          "savile-thunder",
+          "chismosa-grey",
+          "mill-beach"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-23T20:49:32.180550+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "suggestive-beam",
+      "decime-maruca",
+      "puerto-esmeralda",
+      "savile-thunder",
+      "siriniana"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.171,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.5694,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · SAVILE THUNDER : odds",
+      "n°1 · SAVILE THUNDER : aptitude",
+      "n°3 · CHISMOSA GREY : odds",
+      "n°3 · CHISMOSA GREY : aptitude",
+      "n°5 · DECIME MARUCA : odds",
+      "n°5 · DECIME MARUCA : aptitude",
+      "n°6 · SUGGESTIVE BEAM : odds",
+      "n°6 · SUGGESTIVE BEAM : aptitude",
+      "n°7 · PUERTO ESMERALDA : odds",
+      "n°7 · PUERTO ESMERALDA : aptitude",
+      "n°8 · MILL BEACH : odds",
+      "n°8 · MILL BEACH : aptitude",
+      "n°9 · SIRINIANA : odds",
+      "n°9 · SIRINIANA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.11 (saturé à 2.0) → 0.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-23T21:30:00+00:00",
+    "betting_close": "2026-12-23T21:20:00+00:00",
+    "race_started": false,
+    "now": "2026-12-23T20:49:50.768661+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 30.15,
+    "schedule": {
+      "start_ouagadougou": "2026-12-23T21:30:00+00:00",
+      "start_paris": "2026-12-23T22:30:00+01:00",
+      "close_lonab": "2026-12-23T21:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "SUGGESTIVE BEAM",
+      "horse_id": "suggestive-beam"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "DECIME MARUCA",
+      "horse_id": "decime-maruca"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "PUERTO ESMERALDA",
+      "horse_id": "puerto-esmeralda"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "SAVILE THUNDER",
+      "horse_id": "savile-thunder"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "SIRINIANA",
+      "horse_id": "siriniana"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "MILL BEACH",
+      "horse_id": "mill-beach"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "CHISMOSA GREY",
+      "horse_id": "chismosa-grey"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "SUGGESTIVE BEAM",
+      "score": 5.578
+    },
+    {
+      "numero": 5,
+      "cheval": "DECIME MARUCA",
+      "score": 5.4641
+    },
+    {
+      "numero": 7,
+      "cheval": "PUERTO ESMERALDA",
+      "score": 4.8059
+    },
+    {
+      "numero": 1,
+      "cheval": "SAVILE THUNDER",
+      "score": 3.7346
+    },
+    {
+      "numero": 9,
+      "cheval": "SIRINIANA",
+      "score": 3.6401
+    },
+    {
+      "numero": 8,
+      "cheval": "MILL BEACH",
+      "score": 2.6271
+    },
+    {
+      "numero": 3,
+      "cheval": "CHISMOSA GREY",
+      "score": 2.1625
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-23:R6C10",
+  "stored_at": "2026-12-23T20:49:50.770133+00:00"
+}
