@@ -1,0 +1,1365 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261223-deauville-r1c3",
+  "date": "2026-12-23",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "DEAUVILLE",
+    "date": "2026-12-23",
+    "start_time": "2026-12-23T14:05:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DU JARDIN DU TRIPOT",
+    "distance_m": 1900,
+    "terrain": null,
+    "prize": 31100.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/23122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-23T15:15:35.536154+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "duc-d-aumale",
+        "name": "DUC D'AUMALE",
+        "number": 1,
+        "odds_pdf": 3.9,
+        "odds_latest": 3.1,
+        "delta": -0.2051282051282051,
+        "implied_shift": -0.06617038875103387,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "ouest-donc-denuo",
+        "name": "OUEST DONC DENUO",
+        "number": 2,
+        "odds_pdf": 40.0,
+        "odds_latest": 35.0,
+        "delta": -0.125,
+        "implied_shift": -0.003571428571428569,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ikemen",
+        "name": "IKEMEN",
+        "number": 3,
+        "odds_pdf": 19.0,
+        "odds_latest": 14.0,
+        "delta": -0.2631578947368421,
+        "implied_shift": -0.018796992481203006,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "sunny-queen",
+        "name": "SUNNY QUEEN",
+        "number": 4,
+        "odds_pdf": 5.4,
+        "odds_latest": 4.9,
+        "delta": -0.09259259259259259,
+        "implied_shift": -0.018896447467876026,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "miss-moss",
+        "name": "MISS MOSS",
+        "number": 5,
+        "odds_pdf": 11.0,
+        "odds_latest": 9.1,
+        "delta": -0.17272727272727276,
+        "implied_shift": -0.018981018981018977,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "shaunagrey",
+        "name": "SHAUNAGREY",
+        "number": 6,
+        "odds_pdf": 2.1,
+        "odds_latest": 3.0,
+        "delta": 0.4285714285714285,
+        "implied_shift": 0.14285714285714285,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "mag-mas",
+        "name": "MAG MAS",
+        "number": 7,
+        "odds_pdf": 55.0,
+        "odds_latest": 33.0,
+        "delta": -0.4,
+        "implied_shift": -0.012121212121212123,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "poliakoff",
+        "name": "POLIAKOFF",
+        "number": 8,
+        "odds_pdf": 18.0,
+        "odds_latest": 19.0,
+        "delta": 0.05555555555555555,
+        "implied_shift": 0.0029239766081871343,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "erruptium",
+        "name": "ERRUPTIUM",
+        "number": 9,
+        "odds_pdf": 34.0,
+        "odds_latest": 36.0,
+        "delta": 0.058823529411764705,
+        "implied_shift": 0.0016339869281045763,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "duc-d-aumale",
+      "ouest-donc-denuo",
+      "ikemen",
+      "sunny-queen",
+      "miss-moss",
+      "shaunagrey",
+      "poliakoff"
+    ],
+    "excluded": [
+      {
+        "horse_id": "mag-mas",
+        "name": "MAG MAS",
+        "number": 7,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      },
+      {
+        "horse_id": "erruptium",
+        "name": "ERRUPTIUM",
+        "number": 9,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "duc-d-aumale",
+        "name": "DUC D'AUMALE",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.512183553097415,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.7268,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miss-moss",
+        "name": "MISS MOSS",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.422631561945881,
+          "forme": 7.333333333333333,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.5033,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ikemen",
+        "name": "IKEMEN",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.242764330965331,
+          "forme": 6.888888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2071,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ouest-donc-denuo",
+        "name": "OUEST DONC DENUO",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.2560107406758,
+          "forme": 6.111111111111111,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.8723,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sunny-queen",
+        "name": "SUNNY QUEEN",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.666666666666668,
+          "forme": 6.708955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6853,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "shaunagrey",
+        "name": "SHAUNAGREY",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.7000257352233175,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.272,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "poliakoff",
+        "name": "POLIAKOFF",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "duc-d-aumale",
+      "miss-moss",
+      "ikemen",
+      "ouest-donc-denuo",
+      "sunny-queen",
+      "shaunagrey",
+      "poliakoff"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "duc-d-aumale": {
+          "horse_id": "duc-d-aumale",
+          "name": "DUC D'AUMALE",
+          "p_win": 0.36898,
+          "p_top3": 0.8394,
+          "p_top5": 0.99254,
+          "expected_position": 2.2035,
+          "position_distribution": {
+            "1": 0.36898,
+            "2": 0.27928,
+            "3": 0.19114,
+            "4": 0.10808,
+            "5": 0.04506,
+            "6": 0.00726,
+            "7": 0.0002
+          }
+        },
+        "ouest-donc-denuo": {
+          "horse_id": "ouest-donc-denuo",
+          "name": "OUEST DONC DENUO",
+          "p_win": 0.1478,
+          "p_top3": 0.5167,
+          "p_top5": 0.93358,
+          "expected_position": 3.349,
+          "position_distribution": {
+            "1": 0.1478,
+            "2": 0.16906,
+            "3": 0.19984,
+            "4": 0.22254,
+            "5": 0.19434,
+            "6": 0.0632,
+            "7": 0.00322
+          }
+        },
+        "ikemen": {
+          "horse_id": "ikemen",
+          "name": "IKEMEN",
+          "p_win": 0.17532,
+          "p_top3": 0.581,
+          "p_top5": 0.9505,
+          "expected_position": 3.1337,
+          "position_distribution": {
+            "1": 0.17532,
+            "2": 0.19392,
+            "3": 0.21176,
+            "4": 0.21158,
+            "5": 0.15792,
+            "6": 0.04712,
+            "7": 0.00238
+          }
+        },
+        "sunny-queen": {
+          "horse_id": "sunny-queen",
+          "name": "SUNNY QUEEN",
+          "p_win": 0.07992,
+          "p_top3": 0.31466,
+          "p_top5": 0.81686,
+          "expected_position": 4.1219,
+          "position_distribution": {
+            "1": 0.07992,
+            "2": 0.10248,
+            "3": 0.13226,
+            "4": 0.18182,
+            "5": 0.32038,
+            "6": 0.17094,
+            "7": 0.0122
+          }
+        },
+        "miss-moss": {
+          "horse_id": "miss-moss",
+          "name": "MISS MOSS",
+          "p_win": 0.19948,
+          "p_top3": 0.63684,
+          "p_top5": 0.96418,
+          "expected_position": 2.9461,
+          "position_distribution": {
+            "1": 0.19948,
+            "2": 0.22,
+            "3": 0.21736,
+            "4": 0.19852,
+            "5": 0.12882,
+            "6": 0.0344,
+            "7": 0.00142
+          }
+        },
+        "shaunagrey": {
+          "horse_id": "shaunagrey",
+          "name": "SHAUNAGREY",
+          "p_win": 0.02602,
+          "p_top3": 0.09986,
+          "p_top5": 0.30372,
+          "expected_position": 5.4394,
+          "position_distribution": {
+            "1": 0.02602,
+            "2": 0.03118,
+            "3": 0.04266,
+            "4": 0.06834,
+            "5": 0.13552,
+            "6": 0.60192,
+            "7": 0.09436
+          }
+        },
+        "poliakoff": {
+          "horse_id": "poliakoff",
+          "name": "POLIAKOFF",
+          "p_win": 0.00248,
+          "p_top3": 0.01154,
+          "p_top5": 0.03862,
+          "expected_position": 6.8064,
+          "position_distribution": {
+            "1": 0.00248,
+            "2": 0.00408,
+            "3": 0.00498,
+            "4": 0.00912,
+            "5": 0.01796,
+            "6": 0.07516,
+            "7": 0.88622
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "duc-d-aumale",
+          "miss-moss",
+          "ikemen"
+        ],
+        "23": [
+          "duc-d-aumale",
+          "miss-moss",
+          "ikemen"
+        ],
+        "37": [
+          "duc-d-aumale",
+          "miss-moss",
+          "ikemen"
+        ],
+        "51": [
+          "duc-d-aumale",
+          "miss-moss",
+          "ikemen"
+        ],
+        "73": [
+          "duc-d-aumale",
+          "miss-moss",
+          "ikemen"
+        ]
+      },
+      "reference_top": [
+        "duc-d-aumale",
+        "ikemen",
+        "miss-moss"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "duc-d-aumale": 10.0,
+        "miss-moss": 5.0,
+        "ikemen": 0.0
+      },
+      "order": [
+        "duc-d-aumale",
+        "miss-moss",
+        "ikemen"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "duc-d-aumale": 6.0,
+        "miss-moss": 5.0,
+        "ikemen": 4.0,
+        "ouest-donc-denuo": 3.0,
+        "sunny-queen": 2.0,
+        "shaunagrey": 1.0,
+        "poliakoff": 0.0
+      },
+      "order": [
+        "duc-d-aumale",
+        "miss-moss",
+        "ikemen",
+        "ouest-donc-denuo",
+        "sunny-queen",
+        "shaunagrey",
+        "poliakoff"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "duc-d-aumale",
+        "miss-moss",
+        "ikemen",
+        "ouest-donc-denuo",
+        "sunny-queen",
+        "shaunagrey",
+        "poliakoff"
+      ],
+      "copeland": {
+        "duc-d-aumale": 6.0,
+        "miss-moss": 4.0,
+        "ikemen": 2.0,
+        "ouest-donc-denuo": 0.0,
+        "sunny-queen": -2.0,
+        "shaunagrey": -4.0,
+        "poliakoff": -6.0
+      },
+      "normalized": {
+        "duc-d-aumale": 1.0,
+        "miss-moss": 0.8333,
+        "ikemen": 0.6667,
+        "ouest-donc-denuo": 0.5,
+        "sunny-queen": 0.3333,
+        "shaunagrey": 0.1667,
+        "poliakoff": 0.0
+      },
+      "mean_rank": {
+        "duc-d-aumale": 0.0,
+        "miss-moss": 1.0,
+        "ikemen": 2.0,
+        "ouest-donc-denuo": 3.0,
+        "sunny-queen": 4.0,
+        "shaunagrey": 5.0,
+        "poliakoff": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "duc-d-aumale",
+        "name": "DUC D'AUMALE",
+        "number": 1,
+        "signals": [
+          "cote fondue de -21% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ouest-donc-denuo",
+        "name": "OUEST DONC DENUO",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 4 vs marché 8)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ikemen",
+        "name": "IKEMEN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sunny-queen",
+        "name": "SUNNY QUEEN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miss-moss",
+        "name": "MISS MOSS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "shaunagrey",
+        "name": "SHAUNAGREY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mag-mas",
+        "name": "MAG MAS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "poliakoff",
+        "name": "POLIAKOFF",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "erruptium",
+        "name": "ERRUPTIUM",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "duc-d-aumale",
+      "ouest-donc-denuo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "shaunagrey",
+          "mag-mas",
+          "duc-d-aumale",
+          "miss-moss",
+          "erruptium",
+          "poliakoff",
+          "sunny-queen",
+          "ouest-donc-denuo",
+          "ikemen"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-23T15:15:21.886481+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "duc-d-aumale": 0.273235,
+      "ouest-donc-denuo": 0.024201,
+      "ikemen": 0.060502,
+      "sunny-queen": 0.172863,
+      "miss-moss": 0.09308,
+      "shaunagrey": 0.282343,
+      "mag-mas": 0.025668,
+      "poliakoff": 0.04458,
+      "erruptium": 0.023529
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "duc-d-aumale",
+      "miss-moss",
+      "ikemen",
+      "ouest-donc-denuo",
+      "sunny-queen"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.335,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 6.1174,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · DUC D'AUMALE : aptitude",
+      "n°2 · OUEST DONC DENUO : aptitude",
+      "n°3 · IKEMEN : aptitude",
+      "n°4 · SUNNY QUEEN : aptitude",
+      "n°5 · MISS MOSS : aptitude",
+      "n°6 · SHAUNAGREY : aptitude",
+      "n°7 · MAG MAS : aptitude",
+      "n°8 · POLIAKOFF : aptitude",
+      "n°9 · ERRUPTIUM : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.22 (saturé à 2.0) → 6.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-23T14:05:00+00:00",
+    "betting_close": "2026-12-23T13:55:00+00:00",
+    "race_started": true,
+    "now": "2026-12-23T15:15:35.550847+00:00",
+    "minutes_late": 80.59,
+    "minutes_to_close": -80.59,
+    "schedule": {
+      "start_ouagadougou": "2026-12-23T14:05:00+00:00",
+      "start_paris": "2026-12-23T15:05:00+01:00",
+      "close_lonab": "2026-12-23T13:55:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "shaunagrey",
+          "number": 6,
+          "name": "SHAUNAGREY",
+          "odds": 3.0,
+          "p_win": 0.295193676421466,
+          "p_top3": 0.61865,
+          "p_top5": 0.8416,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "duc-d-aumale",
+          "number": 1,
+          "name": "DUC D'AUMALE",
+          "odds": 3.1,
+          "p_win": 0.2848827426395339,
+          "p_top3": 0.6034,
+          "p_top5": 0.8388,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "shaunagrey",
+          "number": 6,
+          "name": "SHAUNAGREY",
+          "odds": 3.0,
+          "p_win": 0.295193676421466,
+          "p_top3": 0.61865,
+          "p_top5": 0.8416,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "duc-d-aumale",
+          "number": 1,
+          "name": "DUC D'AUMALE",
+          "odds": 3.1,
+          "p_win": 0.2848827426395339,
+          "p_top3": 0.6034,
+          "p_top5": 0.8388,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "shaunagrey",
+        "number": 6,
+        "name": "SHAUNAGREY",
+        "odds": 3.0,
+        "p_win": 0.295193676421466,
+        "p_top3": 0.61865,
+        "p_top5": 0.8416,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "duc-d-aumale",
+        "number": 1,
+        "name": "DUC D'AUMALE",
+        "odds": 3.1,
+        "p_win": 0.2848827426395339,
+        "p_top3": 0.6034,
+        "p_top5": 0.8388,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "sunny-queen",
+        "number": 4,
+        "name": "SUNNY QUEEN",
+        "odds": 4.9,
+        "p_win": 0.17340835435468507,
+        "p_top3": 0.4818,
+        "p_top5": 0.7448,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "miss-moss",
+        "number": 5,
+        "name": "MISS MOSS",
+        "odds": 9.1,
+        "p_win": 0.0886259788089868,
+        "p_top3": 0.33665,
+        "p_top5": 0.60295,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "ikemen",
+        "number": 3,
+        "name": "IKEMEN",
+        "odds": 14.0,
+        "p_win": 0.05555242187590585,
+        "p_top3": 0.26315,
+        "p_top5": 0.5058,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "shaunagrey",
+            "number": 6,
+            "name": "SHAUNAGREY",
+            "odds": 3.0,
+            "p_win": 0.295193676421466,
+            "p_top3": 0.61865,
+            "p_top5": 0.8416,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "duc-d-aumale",
+            "number": 1,
+            "name": "DUC D'AUMALE",
+            "odds": 3.1,
+            "p_win": 0.2848827426395339,
+            "p_top3": 0.6034,
+            "p_top5": 0.8388,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "shaunagrey",
+            "number": 6,
+            "name": "SHAUNAGREY",
+            "odds": 3.0,
+            "p_win": 0.295193676421466,
+            "p_top3": 0.61865,
+            "p_top5": 0.8416,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "duc-d-aumale",
+            "number": 1,
+            "name": "DUC D'AUMALE",
+            "odds": 3.1,
+            "p_win": 0.2848827426395339,
+            "p_top3": 0.6034,
+            "p_top5": 0.8388,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "DUC D'AUMALE",
+      "horse_id": "duc-d-aumale"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "MISS MOSS",
+      "horse_id": "miss-moss"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "IKEMEN",
+      "horse_id": "ikemen"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "OUEST DONC DENUO",
+      "horse_id": "ouest-donc-denuo"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "SUNNY QUEEN",
+      "horse_id": "sunny-queen"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "SHAUNAGREY",
+      "horse_id": "shaunagrey"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "POLIAKOFF",
+      "horse_id": "poliakoff"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "DUC D'AUMALE",
+      "score": 9.7268
+    },
+    {
+      "numero": 5,
+      "cheval": "MISS MOSS",
+      "score": 8.5033
+    },
+    {
+      "numero": 3,
+      "cheval": "IKEMEN",
+      "score": 8.2071
+    },
+    {
+      "numero": 2,
+      "cheval": "OUEST DONC DENUO",
+      "score": 7.8723
+    },
+    {
+      "numero": 4,
+      "cheval": "SUNNY QUEEN",
+      "score": 6.6853
+    },
+    {
+      "numero": 6,
+      "cheval": "SHAUNAGREY",
+      "score": 4.272
+    },
+    {
+      "numero": 8,
+      "cheval": "POLIAKOFF",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.7125,
+      "entropie_norm": 0.8043,
+      "p_favori": 0.2952,
+      "ratio_1_2": 1.0362
+    },
+    "p_gagnant_dans_selection": 0.8969,
+    "nb_attendu_dans_top5": 3.534,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9978,
+      "3": 0.9298,
+      "4": 0.5344,
+      "5": 0.072
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-23T14:06:20+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "93 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "SHAUNAGREY",
+        "cote": 3.0,
+        "p_gagne": 0.2952,
+        "p_top3": 0.6187,
+        "p_top5": 0.8416,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 1,
+        "cheval": "DUC D'AUMALE",
+        "cote": 3.1,
+        "p_gagne": 0.2849,
+        "p_top3": 0.6034,
+        "p_top5": 0.8388,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "SUNNY QUEEN",
+        "cote": 4.9,
+        "p_gagne": 0.1734,
+        "p_top3": 0.4818,
+        "p_top5": 0.7448,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "MISS MOSS",
+        "cote": 9.1,
+        "p_gagne": 0.0886,
+        "p_top3": 0.3367,
+        "p_top5": 0.6029,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "IKEMEN",
+        "cote": 14.0,
+        "p_gagne": 0.0556,
+        "p_top3": 0.2631,
+        "p_top5": 0.5058,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-23:R1C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-23T15:15:35.556203+00:00"
+}
