@@ -1,0 +1,1547 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-mons-(ghlin)-r3c6",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T16:56:00+00:00",
+    "race_number": 6,
+    "name": "PRIX ZETURF - PARIS HIPPIQUES EN LIGNE  BELGIQUE",
+    "distance_m": 2300,
+    "terrain": null,
+    "prize": 3000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T16:47:29.950265+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "loto-de-bezillat",
+        "name": "LOTO DE BEZILLAT",
+        "number": 1,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mystere-d-erpion",
+        "name": "MYSTERE D'ERPION",
+        "number": 2,
+        "odds_pdf": 7.2,
+        "odds_latest": 8.5,
+        "delta": 0.18055555555555552,
+        "implied_shift": 0.021241830065359485,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mitsyboy",
+        "name": "MITSYBOY",
+        "number": 3,
+        "odds_pdf": 88.0,
+        "odds_latest": 68.0,
+        "delta": -0.22727272727272727,
+        "implied_shift": -0.0033422459893048123,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "legende-de-tala",
+        "name": "LEGENDE DE TALA",
+        "number": 4,
+        "odds_pdf": 8.2,
+        "odds_latest": 5.3,
+        "delta": -0.35365853658536583,
+        "implied_shift": -0.06672802577082375,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "maestro-de-lahaye",
+        "name": "MAESTRO DE LAHAYE",
+        "number": 5,
+        "odds_pdf": 6.2,
+        "odds_latest": 4.5,
+        "delta": -0.2741935483870968,
+        "implied_shift": -0.06093189964157705,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "mojito-du-chatault",
+        "name": "MOJITO DU CHATAULT",
+        "number": 6,
+        "odds_pdf": 20.0,
+        "odds_latest": 44.0,
+        "delta": 1.2,
+        "implied_shift": 0.027272727272727275,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jager-over",
+        "name": "JAGER OVER",
+        "number": 7,
+        "odds_pdf": 45.0,
+        "odds_latest": 26.0,
+        "delta": -0.4222222222222222,
+        "implied_shift": -0.01623931623931624,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "moose-blue",
+        "name": "MOOSE BLUE",
+        "number": 8,
+        "odds_pdf": 6.9,
+        "odds_latest": 6.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lando",
+        "name": "LANDO",
+        "number": 9,
+        "odds_pdf": 2.3,
+        "odds_latest": 3.0,
+        "delta": 0.3043478260869566,
+        "implied_shift": 0.1014492753623189,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "loto-de-bezillat",
+      "mystere-d-erpion",
+      "mitsyboy",
+      "legende-de-tala",
+      "maestro-de-lahaye",
+      "mojito-du-chatault",
+      "jager-over",
+      "moose-blue",
+      "lando"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lando",
+        "name": "LANDO",
+        "number": 9,
+        "dimensions": {
+          "historique": 8.699087600395709,
+          "forme": 5.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.2872,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "legende-de-tala",
+        "name": "LEGENDE DE TALA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.234567901234568,
+          "forme": 6.634328358208956,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.4122,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "loto-de-bezillat",
+        "name": "LOTO DE BEZILLAT",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.499070111275371,
+          "forme": 4.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.9638,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maestro-de-lahaye",
+        "name": "MAESTRO DE LAHAYE",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.608433575920957,
+          "forme": 4.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.668,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jager-over",
+        "name": "JAGER OVER",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.620794636710884,
+          "forme": 5.171641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.4212,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "moose-blue",
+        "name": "MOOSE BLUE",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.357063829597213,
+          "forme": 6.462686567164178,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2929,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mystere-d-erpion",
+        "name": "MYSTERE D'ERPION",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.646637232680472,
+          "forme": 2.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.807,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mojito-du-chatault",
+        "name": "MOJITO DU CHATAULT",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.959256661541185,
+          "forme": 1.9402985074626866,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.6175,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mitsyboy",
+        "name": "MITSYBOY",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.886736212820056,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.7149,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lando",
+      "legende-de-tala",
+      "loto-de-bezillat",
+      "maestro-de-lahaye",
+      "jager-over",
+      "moose-blue",
+      "mystere-d-erpion",
+      "mojito-du-chatault",
+      "mitsyboy"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "loto-de-bezillat": {
+          "horse_id": "loto-de-bezillat",
+          "name": "LOTO DE BEZILLAT",
+          "p_win": 0.13098,
+          "p_top3": 0.40402,
+          "p_top5": 0.67802,
+          "expected_position": 4.2917,
+          "position_distribution": {
+            "1": 0.13098,
+            "2": 0.13626,
+            "3": 0.13678,
+            "4": 0.13892,
+            "5": 0.13508,
+            "6": 0.12508,
+            "7": 0.1041,
+            "8": 0.06762,
+            "9": 0.02518
+          }
+        },
+        "mystere-d-erpion": {
+          "horse_id": "mystere-d-erpion",
+          "name": "MYSTERE D'ERPION",
+          "p_win": 0.07502,
+          "p_top3": 0.24674,
+          "p_top5": 0.46348,
+          "expected_position": 5.4631,
+          "position_distribution": {
+            "1": 0.07502,
+            "2": 0.08012,
+            "3": 0.0916,
+            "4": 0.10054,
+            "5": 0.1162,
+            "6": 0.13332,
+            "7": 0.15306,
+            "8": 0.15276,
+            "9": 0.09738
+          }
+        },
+        "mitsyboy": {
+          "horse_id": "mitsyboy",
+          "name": "MITSYBOY",
+          "p_win": 0.02554,
+          "p_top3": 0.08992,
+          "p_top5": 0.18516,
+          "expected_position": 7.3681,
+          "position_distribution": {
+            "1": 0.02554,
+            "2": 0.0302,
+            "3": 0.03418,
+            "4": 0.04344,
+            "5": 0.0518,
+            "6": 0.06916,
+            "7": 0.09846,
+            "8": 0.18234,
+            "9": 0.46488
+          }
+        },
+        "legende-de-tala": {
+          "horse_id": "legende-de-tala",
+          "name": "LEGENDE DE TALA",
+          "p_win": 0.16362,
+          "p_top3": 0.48438,
+          "p_top5": 0.75638,
+          "expected_position": 3.8466,
+          "position_distribution": {
+            "1": 0.16362,
+            "2": 0.16284,
+            "3": 0.15792,
+            "4": 0.14312,
+            "5": 0.12888,
+            "6": 0.1079,
+            "7": 0.07978,
+            "8": 0.0427,
+            "9": 0.01324
+          }
+        },
+        "maestro-de-lahaye": {
+          "horse_id": "maestro-de-lahaye",
+          "name": "MAESTRO DE LAHAYE",
+          "p_win": 0.11286,
+          "p_top3": 0.35998,
+          "p_top5": 0.62614,
+          "expected_position": 4.5817,
+          "position_distribution": {
+            "1": 0.11286,
+            "2": 0.11826,
+            "3": 0.12886,
+            "4": 0.13188,
+            "5": 0.13428,
+            "6": 0.13136,
+            "7": 0.11828,
+            "8": 0.0873,
+            "9": 0.03692
+          }
+        },
+        "mojito-du-chatault": {
+          "horse_id": "mojito-du-chatault",
+          "name": "MOJITO DU CHATAULT",
+          "p_win": 0.04118,
+          "p_top3": 0.14176,
+          "p_top5": 0.28528,
+          "expected_position": 6.5957,
+          "position_distribution": {
+            "1": 0.04118,
+            "2": 0.04664,
+            "3": 0.05394,
+            "4": 0.06534,
+            "5": 0.07818,
+            "6": 0.09494,
+            "7": 0.13626,
+            "8": 0.22798,
+            "9": 0.25554
+          }
+        },
+        "jager-over": {
+          "horse_id": "jager-over",
+          "name": "JAGER OVER",
+          "p_win": 0.10182,
+          "p_top3": 0.32348,
+          "p_top5": 0.57594,
+          "expected_position": 4.8343,
+          "position_distribution": {
+            "1": 0.10182,
+            "2": 0.10856,
+            "3": 0.1131,
+            "4": 0.12284,
+            "5": 0.12962,
+            "6": 0.13444,
+            "7": 0.13448,
+            "8": 0.1077,
+            "9": 0.04744
+          }
+        },
+        "moose-blue": {
+          "horse_id": "moose-blue",
+          "name": "MOOSE BLUE",
+          "p_win": 0.09396,
+          "p_top3": 0.30476,
+          "p_top5": 0.551,
+          "expected_position": 4.9725,
+          "position_distribution": {
+            "1": 0.09396,
+            "2": 0.10108,
+            "3": 0.10972,
+            "4": 0.11868,
+            "5": 0.12756,
+            "6": 0.1375,
+            "7": 0.13862,
+            "8": 0.11658,
+            "9": 0.0563
+          }
+        },
+        "lando": {
+          "horse_id": "lando",
+          "name": "LANDO",
+          "p_win": 0.25502,
+          "p_top3": 0.64496,
+          "p_top5": 0.8786,
+          "expected_position": 3.0465,
+          "position_distribution": {
+            "1": 0.25502,
+            "2": 0.21604,
+            "3": 0.1739,
+            "4": 0.13524,
+            "5": 0.0984,
+            "6": 0.0663,
+            "7": 0.03696,
+            "8": 0.01502,
+            "9": 0.00312
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lando",
+          "legende-de-tala",
+          "loto-de-bezillat"
+        ],
+        "23": [
+          "lando",
+          "legende-de-tala",
+          "loto-de-bezillat"
+        ],
+        "37": [
+          "lando",
+          "legende-de-tala",
+          "loto-de-bezillat"
+        ],
+        "51": [
+          "lando",
+          "legende-de-tala",
+          "loto-de-bezillat"
+        ],
+        "73": [
+          "lando",
+          "legende-de-tala",
+          "loto-de-bezillat"
+        ]
+      },
+      "reference_top": [
+        "lando",
+        "legende-de-tala",
+        "loto-de-bezillat"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lando": 10.0,
+        "legende-de-tala": 5.0,
+        "loto-de-bezillat": 0.0
+      },
+      "order": [
+        "lando",
+        "legende-de-tala",
+        "loto-de-bezillat"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lando": 8.0,
+        "legende-de-tala": 7.0,
+        "loto-de-bezillat": 6.0,
+        "maestro-de-lahaye": 5.0,
+        "jager-over": 4.0,
+        "moose-blue": 3.0,
+        "mystere-d-erpion": 2.0,
+        "mojito-du-chatault": 1.0,
+        "mitsyboy": 0.0
+      },
+      "order": [
+        "lando",
+        "legende-de-tala",
+        "loto-de-bezillat",
+        "maestro-de-lahaye",
+        "jager-over",
+        "moose-blue",
+        "mystere-d-erpion",
+        "mojito-du-chatault",
+        "mitsyboy"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lando",
+        "legende-de-tala",
+        "loto-de-bezillat",
+        "maestro-de-lahaye",
+        "jager-over",
+        "moose-blue",
+        "mystere-d-erpion",
+        "mojito-du-chatault",
+        "mitsyboy"
+      ],
+      "copeland": {
+        "lando": 8.0,
+        "legende-de-tala": 6.0,
+        "loto-de-bezillat": 4.0,
+        "maestro-de-lahaye": 2.0,
+        "jager-over": 0.0,
+        "moose-blue": -2.0,
+        "mystere-d-erpion": -4.0,
+        "mojito-du-chatault": -6.0,
+        "mitsyboy": -8.0
+      },
+      "normalized": {
+        "lando": 1.0,
+        "legende-de-tala": 0.875,
+        "loto-de-bezillat": 0.75,
+        "maestro-de-lahaye": 0.625,
+        "jager-over": 0.5,
+        "moose-blue": 0.375,
+        "mystere-d-erpion": 0.25,
+        "mojito-du-chatault": 0.125,
+        "mitsyboy": 0.0
+      },
+      "mean_rank": {
+        "lando": 0.0,
+        "legende-de-tala": 1.0,
+        "loto-de-bezillat": 2.0,
+        "maestro-de-lahaye": 3.0,
+        "jager-over": 4.0,
+        "moose-blue": 5.0,
+        "mystere-d-erpion": 6.0,
+        "mojito-du-chatault": 7.0,
+        "mitsyboy": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "loto-de-bezillat",
+        "name": "LOTO DE BEZILLAT",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mystere-d-erpion",
+        "name": "MYSTERE D'ERPION",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mitsyboy",
+        "name": "MITSYBOY",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "legende-de-tala",
+        "name": "LEGENDE DE TALA",
+        "number": 4,
+        "signals": [
+          "cote fondue de -35% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maestro-de-lahaye",
+        "name": "MAESTRO DE LAHAYE",
+        "number": 5,
+        "signals": [
+          "cote fondue de -27% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mojito-du-chatault",
+        "name": "MOJITO DU CHATAULT",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jager-over",
+        "name": "JAGER OVER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "moose-blue",
+        "name": "MOOSE BLUE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lando",
+        "name": "LANDO",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "loto-de-bezillat",
+      "legende-de-tala",
+      "maestro-de-lahaye"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lando",
+          "maestro-de-lahaye",
+          "legende-de-tala",
+          "loto-de-bezillat",
+          "moose-blue",
+          "mystere-d-erpion",
+          "mitsyboy",
+          "mojito-du-chatault",
+          "jager-over"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:47:17.728304+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "loto-de-bezillat": 0.077461,
+      "mystere-d-erpion": 0.100243,
+      "mitsyboy": 0.01253,
+      "legende-de-tala": 0.160768,
+      "maestro-de-lahaye": 0.189349,
+      "mojito-du-chatault": 0.019365,
+      "jager-over": 0.032772,
+      "moose-blue": 0.123488,
+      "lando": 0.284023
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lando",
+      "legende-de-tala",
+      "loto-de-bezillat",
+      "maestro-de-lahaye",
+      "jager-over"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.3749,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · LOTO DE BEZILLAT : aptitude",
+      "n°1 · LOTO DE BEZILLAT : shoeing",
+      "n°2 · MYSTERE D'ERPION : aptitude",
+      "n°2 · MYSTERE D'ERPION : shoeing",
+      "n°3 · MITSYBOY : aptitude",
+      "n°3 · MITSYBOY : shoeing",
+      "n°4 · LEGENDE DE TALA : aptitude",
+      "n°4 · LEGENDE DE TALA : shoeing",
+      "n°5 · MAESTRO DE LAHAYE : aptitude",
+      "n°5 · MAESTRO DE LAHAYE : shoeing",
+      "n°6 · MOJITO DU CHATAULT : aptitude",
+      "n°6 · MOJITO DU CHATAULT : shoeing",
+      "n°7 · JAGER OVER : aptitude",
+      "n°7 · JAGER OVER : shoeing",
+      "n°8 · MOOSE BLUE : aptitude",
+      "n°8 · MOOSE BLUE : shoeing",
+      "n°9 · LANDO : aptitude",
+      "n°9 · LANDO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.87 (saturé à 2.0) → 4.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-24T16:56:00+00:00",
+    "betting_close": "2026-12-24T16:46:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T16:47:29.978783+00:00",
+    "minutes_late": 1.5,
+    "minutes_to_close": -1.5,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T16:56:00+00:00",
+      "start_paris": "2026-12-24T17:56:00+01:00",
+      "close_lonab": "2026-12-24T16:46:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "lando",
+          "number": 9,
+          "name": "LANDO",
+          "odds": 3.0,
+          "p_win": 0.29928828342572766,
+          "p_top3": 0.6079,
+          "p_top5": 0.83395,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "maestro-de-lahaye",
+          "number": 5,
+          "name": "MAESTRO DE LAHAYE",
+          "odds": 4.5,
+          "p_win": 0.19282083675285772,
+          "p_top3": 0.48795,
+          "p_top5": 0.7486,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "lando",
+          "number": 9,
+          "name": "LANDO",
+          "odds": 3.0,
+          "p_win": 0.29928828342572766,
+          "p_top3": 0.6079,
+          "p_top5": 0.83395,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "maestro-de-lahaye",
+          "number": 5,
+          "name": "MAESTRO DE LAHAYE",
+          "odds": 4.5,
+          "p_win": 0.19282083675285772,
+          "p_top3": 0.48795,
+          "p_top5": 0.7486,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "lando",
+        "number": 9,
+        "name": "LANDO",
+        "odds": 3.0,
+        "p_win": 0.29928828342572766,
+        "p_top3": 0.6079,
+        "p_top5": 0.83395,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "maestro-de-lahaye",
+        "number": 5,
+        "name": "MAESTRO DE LAHAYE",
+        "odds": 4.5,
+        "p_win": 0.19282083675285772,
+        "p_top3": 0.48795,
+        "p_top5": 0.7486,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "legende-de-tala",
+        "number": 4,
+        "name": "LEGENDE DE TALA",
+        "odds": 5.3,
+        "p_win": 0.16147301946571743,
+        "p_top3": 0.456,
+        "p_top5": 0.7156,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "moose-blue",
+        "number": 8,
+        "name": "MOOSE BLUE",
+        "odds": 6.9,
+        "p_win": 0.12130207298064376,
+        "p_top3": 0.38985,
+        "p_top5": 0.65705,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "mystere-d-erpion",
+        "number": 2,
+        "name": "MYSTERE D'ERPION",
+        "odds": 8.5,
+        "p_win": 0.09675275732883343,
+        "p_top3": 0.34785,
+        "p_top5": 0.60665,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "lando",
+            "number": 9,
+            "name": "LANDO",
+            "odds": 3.0,
+            "p_win": 0.29928828342572766,
+            "p_top3": 0.6079,
+            "p_top5": 0.83395,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "maestro-de-lahaye",
+            "number": 5,
+            "name": "MAESTRO DE LAHAYE",
+            "odds": 4.5,
+            "p_win": 0.19282083675285772,
+            "p_top3": 0.48795,
+            "p_top5": 0.7486,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "lando",
+            "number": 9,
+            "name": "LANDO",
+            "odds": 3.0,
+            "p_win": 0.29928828342572766,
+            "p_top3": 0.6079,
+            "p_top5": 0.83395,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "maestro-de-lahaye",
+            "number": 5,
+            "name": "MAESTRO DE LAHAYE",
+            "odds": 4.5,
+            "p_win": 0.19282083675285772,
+            "p_top3": 0.48795,
+            "p_top5": 0.7486,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "LANDO",
+      "horse_id": "lando"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "LEGENDE DE TALA",
+      "horse_id": "legende-de-tala"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "LOTO DE BEZILLAT",
+      "horse_id": "loto-de-bezillat"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "MAESTRO DE LAHAYE",
+      "horse_id": "maestro-de-lahaye"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "JAGER OVER",
+      "horse_id": "jager-over"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "MOOSE BLUE",
+      "horse_id": "moose-blue"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "MYSTERE D'ERPION",
+      "horse_id": "mystere-d-erpion"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "MOJITO DU CHATAULT",
+      "horse_id": "mojito-du-chatault"
+    },
+    {
+      "rang": 9,
+      "numero": 3,
+      "cheval": "MITSYBOY",
+      "horse_id": "mitsyboy"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "LANDO",
+      "score": 7.2872
+    },
+    {
+      "numero": 4,
+      "cheval": "LEGENDE DE TALA",
+      "score": 6.4122
+    },
+    {
+      "numero": 1,
+      "cheval": "LOTO DE BEZILLAT",
+      "score": 5.9638
+    },
+    {
+      "numero": 5,
+      "cheval": "MAESTRO DE LAHAYE",
+      "score": 5.668
+    },
+    {
+      "numero": 7,
+      "cheval": "JAGER OVER",
+      "score": 5.4212
+    },
+    {
+      "numero": 8,
+      "cheval": "MOOSE BLUE",
+      "score": 5.2929
+    },
+    {
+      "numero": 2,
+      "cheval": "MYSTERE D'ERPION",
+      "score": 4.807
+    },
+    {
+      "numero": 6,
+      "cheval": "MOJITO DU CHATAULT",
+      "score": 3.6175
+    },
+    {
+      "numero": 3,
+      "cheval": "MITSYBOY",
+      "score": 2.7149
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.4511,
+      "entropie_norm": 0.8473,
+      "p_favori": 0.2993,
+      "ratio_1_2": 1.5522
+    },
+    "p_gagnant_dans_selection": 0.8717,
+    "nb_attendu_dans_top5": 3.562,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9981,
+      "3": 0.9361,
+      "4": 0.5528,
+      "5": 0.0748
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-24T16:47:14+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "LANDO",
+        "cote": 3.0,
+        "p_gagne": 0.2993,
+        "p_top3": 0.6079,
+        "p_top5": 0.8339,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "MAESTRO DE LAHAYE",
+        "cote": 4.5,
+        "p_gagne": 0.1928,
+        "p_top3": 0.4879,
+        "p_top5": 0.7486,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "LEGENDE DE TALA",
+        "cote": 5.3,
+        "p_gagne": 0.1615,
+        "p_top3": 0.456,
+        "p_top5": 0.7156,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 8,
+        "cheval": "MOOSE BLUE",
+        "cote": 6.9,
+        "p_gagne": 0.1213,
+        "p_top3": 0.3898,
+        "p_top5": 0.6571,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 2,
+        "cheval": "MYSTERE D'ERPION",
+        "cote": 8.5,
+        "p_gagne": 0.0968,
+        "p_top3": 0.3478,
+        "p_top5": 0.6067,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R3C6",
+  "stored_at": "2026-12-24T16:47:29.987766+00:00"
+}
