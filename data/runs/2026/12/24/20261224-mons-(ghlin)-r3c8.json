@@ -1,0 +1,1360 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-mons-(ghlin)-r3c8",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T18:04:00+00:00",
+    "race_number": 8,
+    "name": "PRIX LETROT.COM                         BELGIQUE",
+    "distance_m": 2300,
+    "terrain": null,
+    "prize": 6000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T16:48:52.513304+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "kapoor-d-olmen",
+        "name": "KAPOOR D'OLMEN",
+        "number": 1,
+        "odds_pdf": 2.0,
+        "odds_latest": 2.3,
+        "delta": 0.1499999999999999,
+        "implied_shift": 0.06521739130434778,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "keops-du-rabutin",
+        "name": "KEOPS DU RABUTIN",
+        "number": 2,
+        "odds_pdf": 14.0,
+        "odds_latest": 15.0,
+        "delta": 0.07142857142857142,
+        "implied_shift": 0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kajagoogoo",
+        "name": "KAJAGOOGOO",
+        "number": 3,
+        "odds_pdf": 9.3,
+        "odds_latest": 9.1,
+        "delta": -0.021505376344086134,
+        "implied_shift": -0.002363228169679793,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "indiano-jim",
+        "name": "INDIANO JIM",
+        "number": 4,
+        "odds_pdf": 12.0,
+        "odds_latest": 21.0,
+        "delta": 0.75,
+        "implied_shift": 0.03571428571428571,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "mix-cash",
+        "name": "MIX CASH",
+        "number": 5,
+        "odds_pdf": 11.0,
+        "odds_latest": 5.9,
+        "delta": -0.4636363636363636,
+        "implied_shift": -0.0785824345146379,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jerom-butterfly",
+        "name": "JEROM BUTTERFLY",
+        "number": 6,
+        "odds_pdf": 16.0,
+        "odds_latest": 41.0,
+        "delta": 1.5625,
+        "implied_shift": 0.038109756097560975,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "lamsou-san",
+        "name": "LAMSOU SAN",
+        "number": 7,
+        "odds_pdf": 6.3,
+        "odds_latest": 4.2,
+        "delta": -0.33333333333333326,
+        "implied_shift": -0.07936507936507936,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "hades-du-theys",
+        "name": "HADES DU THEYS",
+        "number": 8,
+        "odds_pdf": 9.0,
+        "odds_latest": 10.0,
+        "delta": 0.1111111111111111,
+        "implied_shift": 0.0111111111111111,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "kapoor-d-olmen",
+      "keops-du-rabutin",
+      "kajagoogoo",
+      "indiano-jim",
+      "mix-cash",
+      "lamsou-san",
+      "hades-du-theys"
+    ],
+    "excluded": [
+      {
+        "horse_id": "jerom-butterfly",
+        "name": "JEROM BUTTERFLY",
+        "number": 6,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "kapoor-d-olmen",
+        "name": "KAPOOR D'OLMEN",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.160724776743951,
+          "forme": 3.4029850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0462,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mix-cash",
+        "name": "MIX CASH",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.072682528367562,
+          "forme": 2.7313432835820897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.6988,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "indiano-jim",
+        "name": "INDIANO JIM",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.116402116402116,
+          "forme": 1.4477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.597,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "keops-du-rabutin",
+        "name": "KEOPS DU RABUTIN",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.54847204233858,
+          "forme": 1.2388059701492538,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.1886,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lamsou-san",
+        "name": "LAMSOU SAN",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.347584969025469,
+          "forme": 2.6119402985074625,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.1317,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kajagoogoo",
+        "name": "KAJAGOOGOO",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.760944977333745,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.7312,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hades-du-theys",
+        "name": "HADES DU THEYS",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.771806111356465,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.2066,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "kapoor-d-olmen",
+      "mix-cash",
+      "indiano-jim",
+      "keops-du-rabutin",
+      "lamsou-san",
+      "kajagoogoo",
+      "hades-du-theys"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "kapoor-d-olmen": {
+          "horse_id": "kapoor-d-olmen",
+          "name": "KAPOOR D'OLMEN",
+          "p_win": 0.27018,
+          "p_top3": 0.69586,
+          "p_top5": 0.92924,
+          "expected_position": 2.781,
+          "position_distribution": {
+            "1": 0.27018,
+            "2": 0.23628,
+            "3": 0.1894,
+            "4": 0.1395,
+            "5": 0.09388,
+            "6": 0.0527,
+            "7": 0.01806
+          }
+        },
+        "keops-du-rabutin": {
+          "horse_id": "keops-du-rabutin",
+          "name": "KEOPS DU RABUTIN",
+          "p_win": 0.10806,
+          "p_top3": 0.36198,
+          "p_top5": 0.67842,
+          "expected_position": 4.2596,
+          "position_distribution": {
+            "1": 0.10806,
+            "2": 0.1207,
+            "3": 0.13322,
+            "4": 0.15032,
+            "5": 0.16612,
+            "6": 0.17242,
+            "7": 0.14916
+          }
+        },
+        "kajagoogoo": {
+          "horse_id": "kajagoogoo",
+          "name": "KAJAGOOGOO",
+          "p_win": 0.0889,
+          "p_top3": 0.29888,
+          "p_top5": 0.58976,
+          "expected_position": 4.6224,
+          "position_distribution": {
+            "1": 0.0889,
+            "2": 0.09654,
+            "3": 0.11344,
+            "4": 0.13444,
+            "5": 0.15644,
+            "6": 0.19152,
+            "7": 0.21872
+          }
+        },
+        "indiano-jim": {
+          "horse_id": "indiano-jim",
+          "name": "INDIANO JIM",
+          "p_win": 0.1311,
+          "p_top3": 0.42762,
+          "p_top5": 0.75346,
+          "expected_position": 3.9264,
+          "position_distribution": {
+            "1": 0.1311,
+            "2": 0.14318,
+            "3": 0.15334,
+            "4": 0.16238,
+            "5": 0.16346,
+            "6": 0.1437,
+            "7": 0.10284
+          }
+        },
+        "mix-cash": {
+          "horse_id": "mix-cash",
+          "name": "MIX CASH",
+          "p_win": 0.22972,
+          "p_top3": 0.63198,
+          "p_top5": 0.89934,
+          "expected_position": 3.0417,
+          "position_distribution": {
+            "1": 0.22972,
+            "2": 0.2121,
+            "3": 0.19016,
+            "4": 0.15248,
+            "5": 0.11488,
+            "6": 0.07168,
+            "7": 0.02898
+          }
+        },
+        "lamsou-san": {
+          "horse_id": "lamsou-san",
+          "name": "LAMSOU SAN",
+          "p_win": 0.10638,
+          "p_top3": 0.35116,
+          "p_top5": 0.66514,
+          "expected_position": 4.3147,
+          "position_distribution": {
+            "1": 0.10638,
+            "2": 0.11442,
+            "3": 0.13036,
+            "4": 0.14808,
+            "5": 0.1659,
+            "6": 0.17742,
+            "7": 0.15744
+          }
+        },
+        "hades-du-theys": {
+          "horse_id": "hades-du-theys",
+          "name": "HADES DU THEYS",
+          "p_win": 0.06566,
+          "p_top3": 0.23252,
+          "p_top5": 0.48464,
+          "expected_position": 5.0542,
+          "position_distribution": {
+            "1": 0.06566,
+            "2": 0.07678,
+            "3": 0.09008,
+            "4": 0.1128,
+            "5": 0.13932,
+            "6": 0.19056,
+            "7": 0.3248
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "kapoor-d-olmen",
+          "mix-cash",
+          "indiano-jim"
+        ],
+        "23": [
+          "kapoor-d-olmen",
+          "mix-cash",
+          "indiano-jim"
+        ],
+        "37": [
+          "kapoor-d-olmen",
+          "mix-cash",
+          "indiano-jim"
+        ],
+        "51": [
+          "kapoor-d-olmen",
+          "mix-cash",
+          "indiano-jim"
+        ],
+        "73": [
+          "kapoor-d-olmen",
+          "mix-cash",
+          "indiano-jim"
+        ]
+      },
+      "reference_top": [
+        "indiano-jim",
+        "kapoor-d-olmen",
+        "mix-cash"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "kapoor-d-olmen": 10.0,
+        "mix-cash": 5.0,
+        "indiano-jim": 0.0
+      },
+      "order": [
+        "kapoor-d-olmen",
+        "mix-cash",
+        "indiano-jim"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "kapoor-d-olmen": 6.0,
+        "mix-cash": 5.0,
+        "indiano-jim": 4.0,
+        "keops-du-rabutin": 3.0,
+        "lamsou-san": 2.0,
+        "kajagoogoo": 1.0,
+        "hades-du-theys": 0.0
+      },
+      "order": [
+        "kapoor-d-olmen",
+        "mix-cash",
+        "indiano-jim",
+        "keops-du-rabutin",
+        "lamsou-san",
+        "kajagoogoo",
+        "hades-du-theys"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "kapoor-d-olmen",
+        "mix-cash",
+        "indiano-jim",
+        "keops-du-rabutin",
+        "lamsou-san",
+        "kajagoogoo",
+        "hades-du-theys"
+      ],
+      "copeland": {
+        "kapoor-d-olmen": 6.0,
+        "mix-cash": 4.0,
+        "indiano-jim": 2.0,
+        "keops-du-rabutin": 0.0,
+        "lamsou-san": -2.0,
+        "kajagoogoo": -4.0,
+        "hades-du-theys": -6.0
+      },
+      "normalized": {
+        "kapoor-d-olmen": 1.0,
+        "mix-cash": 0.8333,
+        "indiano-jim": 0.6667,
+        "keops-du-rabutin": 0.5,
+        "lamsou-san": 0.3333,
+        "kajagoogoo": 0.1667,
+        "hades-du-theys": 0.0
+      },
+      "mean_rank": {
+        "kapoor-d-olmen": 0.0,
+        "mix-cash": 1.0,
+        "indiano-jim": 2.0,
+        "keops-du-rabutin": 3.0,
+        "lamsou-san": 4.0,
+        "kajagoogoo": 5.0,
+        "hades-du-theys": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "kapoor-d-olmen",
+        "name": "KAPOOR D'OLMEN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "keops-du-rabutin",
+        "name": "KEOPS DU RABUTIN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kajagoogoo",
+        "name": "KAJAGOOGOO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "indiano-jim",
+        "name": "INDIANO JIM",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mix-cash",
+        "name": "MIX CASH",
+        "number": 5,
+        "signals": [
+          "cote fondue de -46% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jerom-butterfly",
+        "name": "JEROM BUTTERFLY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lamsou-san",
+        "name": "LAMSOU SAN",
+        "number": 7,
+        "signals": [
+          "cote fondue de -33% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hades-du-theys",
+        "name": "HADES DU THEYS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "indiano-jim",
+      "mix-cash",
+      "lamsou-san"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "mix-cash",
+          "lamsou-san",
+          "kajagoogoo",
+          "kapoor-d-olmen",
+          "keops-du-rabutin",
+          "indiano-jim",
+          "jerom-butterfly",
+          "hades-du-theys"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T16:48:40.403595+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "kapoor-d-olmen": 0.365077,
+      "keops-du-rabutin": 0.055978,
+      "kajagoogoo": 0.092272,
+      "indiano-jim": 0.039985,
+      "mix-cash": 0.142318,
+      "jerom-butterfly": 0.02048,
+      "lamsou-san": 0.199923,
+      "hades-du-theys": 0.083968
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "kapoor-d-olmen",
+      "mix-cash",
+      "indiano-jim",
+      "keops-du-rabutin",
+      "lamsou-san"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.688,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.7371,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · KAPOOR D'OLMEN : aptitude",
+      "n°1 · KAPOOR D'OLMEN : shoeing",
+      "n°2 · KEOPS DU RABUTIN : aptitude",
+      "n°2 · KEOPS DU RABUTIN : shoeing",
+      "n°3 · KAJAGOOGOO : aptitude",
+      "n°3 · KAJAGOOGOO : shoeing",
+      "n°4 · INDIANO JIM : aptitude",
+      "n°4 · INDIANO JIM : shoeing",
+      "n°5 · MIX CASH : aptitude",
+      "n°5 · MIX CASH : shoeing",
+      "n°6 · JEROM BUTTERFLY : aptitude",
+      "n°6 · JEROM BUTTERFLY : shoeing",
+      "n°7 · LAMSOU SAN : aptitude",
+      "n°7 · LAMSOU SAN : shoeing",
+      "n°8 · HADES DU THEYS : aptitude",
+      "n°8 · HADES DU THEYS : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.35 (saturé à 2.0) → 1.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (16 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-24T18:04:00+00:00",
+    "betting_close": "2026-12-24T17:54:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T16:48:52.536347+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 65.12,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T18:04:00+00:00",
+      "start_paris": "2026-12-24T19:04:00+01:00",
+      "close_lonab": "2026-12-24T17:54:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "kapoor-d-olmen",
+          "number": 1,
+          "name": "KAPOOR D'OLMEN",
+          "odds": 2.3,
+          "p_win": 0.3883989912724471,
+          "p_top3": 0.7073,
+          "p_top5": 0.904,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "lamsou-san",
+          "number": 7,
+          "name": "LAMSOU SAN",
+          "odds": 4.2,
+          "p_win": 0.20216705296493953,
+          "p_top3": 0.5324,
+          "p_top5": 0.8018,
+          "system_rank": 5
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "kapoor-d-olmen",
+          "number": 1,
+          "name": "KAPOOR D'OLMEN",
+          "odds": 2.3,
+          "p_win": 0.3883989912724471,
+          "p_top3": 0.7073,
+          "p_top5": 0.904,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "lamsou-san",
+          "number": 7,
+          "name": "LAMSOU SAN",
+          "odds": 4.2,
+          "p_win": 0.20216705296493953,
+          "p_top3": 0.5324,
+          "p_top5": 0.8018,
+          "system_rank": 5
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "kapoor-d-olmen",
+        "number": 1,
+        "name": "KAPOOR D'OLMEN",
+        "odds": 2.3,
+        "p_win": 0.3883989912724471,
+        "p_top3": 0.7073,
+        "p_top5": 0.904,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "lamsou-san",
+        "number": 7,
+        "name": "LAMSOU SAN",
+        "odds": 4.2,
+        "p_win": 0.20216705296493953,
+        "p_top3": 0.5324,
+        "p_top5": 0.8018,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mix-cash",
+        "number": 5,
+        "name": "MIX CASH",
+        "odds": 5.9,
+        "p_win": 0.13985073386969699,
+        "p_top3": 0.44795,
+        "p_top5": 0.73525,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "kajagoogoo",
+        "number": 3,
+        "name": "KAJAGOOGOO",
+        "odds": 9.1,
+        "p_win": 0.08742004067291312,
+        "p_top3": 0.3514,
+        "p_top5": 0.6416,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "hades-du-theys",
+        "number": 8,
+        "name": "HADES DU THEYS",
+        "odds": 10.0,
+        "p_win": 0.07892227322773897,
+        "p_top3": 0.3358,
+        "p_top5": 0.6193,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "kapoor-d-olmen",
+            "number": 1,
+            "name": "KAPOOR D'OLMEN",
+            "odds": 2.3,
+            "p_win": 0.3883989912724471,
+            "p_top3": 0.7073,
+            "p_top5": 0.904,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "lamsou-san",
+            "number": 7,
+            "name": "LAMSOU SAN",
+            "odds": 4.2,
+            "p_win": 0.20216705296493953,
+            "p_top3": 0.5324,
+            "p_top5": 0.8018,
+            "system_rank": 5
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "kapoor-d-olmen",
+            "number": 1,
+            "name": "KAPOOR D'OLMEN",
+            "odds": 2.3,
+            "p_win": 0.3883989912724471,
+            "p_top3": 0.7073,
+            "p_top5": 0.904,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "lamsou-san",
+            "number": 7,
+            "name": "LAMSOU SAN",
+            "odds": 4.2,
+            "p_win": 0.20216705296493953,
+            "p_top3": 0.5324,
+            "p_top5": 0.8018,
+            "system_rank": 5
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "KAPOOR D'OLMEN",
+      "horse_id": "kapoor-d-olmen"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "MIX CASH",
+      "horse_id": "mix-cash"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "INDIANO JIM",
+      "horse_id": "indiano-jim"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "KEOPS DU RABUTIN",
+      "horse_id": "keops-du-rabutin"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "LAMSOU SAN",
+      "horse_id": "lamsou-san"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "KAJAGOOGOO",
+      "horse_id": "kajagoogoo"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "HADES DU THEYS",
+      "horse_id": "hades-du-theys"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "KAPOOR D'OLMEN",
+      "score": 6.0462
+    },
+    {
+      "numero": 5,
+      "cheval": "MIX CASH",
+      "score": 5.6988
+    },
+    {
+      "numero": 4,
+      "cheval": "INDIANO JIM",
+      "score": 4.597
+    },
+    {
+      "numero": 2,
+      "cheval": "KEOPS DU RABUTIN",
+      "score": 4.1886
+    },
+    {
+      "numero": 7,
+      "cheval": "LAMSOU SAN",
+      "score": 4.1317
+    },
+    {
+      "numero": 3,
+      "cheval": "KAJAGOOGOO",
+      "score": 3.7312
+    },
+    {
+      "numero": 8,
+      "cheval": "HADES DU THEYS",
+      "score": 3.2066
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.3615,
+      "entropie_norm": 0.8263,
+      "p_favori": 0.3884,
+      "ratio_1_2": 1.9212
+    },
+    "p_gagnant_dans_selection": 0.8969,
+    "nb_attendu_dans_top5": 3.702,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9692,
+      "4": 0.6321,
+      "5": 0.1006
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-24T16:45:07+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "KAPOOR D'OLMEN",
+        "cote": 2.3,
+        "p_gagne": 0.3884,
+        "p_top3": 0.7073,
+        "p_top5": 0.904,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "LAMSOU SAN",
+        "cote": 4.2,
+        "p_gagne": 0.2022,
+        "p_top3": 0.5324,
+        "p_top5": 0.8018,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "MIX CASH",
+        "cote": 5.9,
+        "p_gagne": 0.1399,
+        "p_top3": 0.448,
+        "p_top5": 0.7352,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "KAJAGOOGOO",
+        "cote": 9.1,
+        "p_gagne": 0.0874,
+        "p_top3": 0.3514,
+        "p_top5": 0.6416,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 8,
+        "cheval": "HADES DU THEYS",
+        "cote": 10.0,
+        "p_gagne": 0.0789,
+        "p_top3": 0.3358,
+        "p_top5": 0.6193,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R3C8",
+  "stored_at": "2026-12-24T16:48:52.543745+00:00"
+}
