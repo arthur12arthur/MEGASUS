@@ -1,0 +1,1513 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-pau-r2c2",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T11:28:00+00:00",
+    "race_number": 2,
+    "name": "PRIX FRANCOIS DE JUGE MONTESPIEU",
+    "distance_m": 4100,
+    "terrain": null,
+    "prize": 33000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T08:50:32.951832+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "porzman",
+        "name": "PORZMAN",
+        "number": 1,
+        "odds_pdf": 6.2,
+        "odds_latest": 7.6,
+        "delta": 0.22580645161290314,
+        "implied_shift": 0.02971137521222411,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "l-audacieux",
+        "name": "L AUDACIEUX",
+        "number": 2,
+        "odds_pdf": 14.0,
+        "odds_latest": 15.0,
+        "delta": 0.07142857142857142,
+        "implied_shift": 0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bariton-debelair",
+        "name": "BARITON DEBELAIR",
+        "number": 3,
+        "odds_pdf": 2.6,
+        "odds_latest": 2.5,
+        "delta": -0.03846153846153849,
+        "implied_shift": -0.015384615384615441,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "le-divin",
+        "name": "LE DIVIN",
+        "number": 4,
+        "odds_pdf": 12.0,
+        "odds_latest": 15.0,
+        "delta": 0.25,
+        "implied_shift": 0.016666666666666663,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "cargo-de-nuit",
+        "name": "CARGO DE NUIT",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "st-henri-detaillon",
+        "name": "ST HENRI DETAILLON",
+        "number": 6,
+        "odds_pdf": 8.0,
+        "odds_latest": 8.4,
+        "delta": 0.050000000000000044,
+        "implied_shift": 0.005952380952380959,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "folkoriko",
+        "name": "FOLKORIKO",
+        "number": 7,
+        "odds_pdf": 7.1,
+        "odds_latest": 6.3,
+        "delta": -0.11267605633802814,
+        "implied_shift": -0.017885088307623503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "le-charme",
+        "name": "LE CHARME",
+        "number": 8,
+        "odds_pdf": 21.0,
+        "odds_latest": 31.0,
+        "delta": 0.47619047619047616,
+        "implied_shift": 0.015360983102918585,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "demoisel-de-paris",
+        "name": "DEMOISEL DE PARIS",
+        "number": 9,
+        "odds_pdf": 14.0,
+        "odds_latest": 8.8,
+        "delta": -0.3714285714285714,
+        "implied_shift": -0.04220779220779221,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "porzman",
+      "l-audacieux",
+      "bariton-debelair",
+      "le-divin",
+      "cargo-de-nuit",
+      "st-henri-detaillon",
+      "folkoriko",
+      "le-charme",
+      "demoisel-de-paris"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "bariton-debelair",
+        "name": "BARITON DEBELAIR",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.732680837531442,
+          "forme": 9.238805970149253,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.5259,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "porzman",
+        "name": "PORZMAN",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.8061573562516084,
+          "forme": 7.888059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8404,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "st-henri-detaillon",
+        "name": "ST HENRI DETAILLON",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.72195241623096,
+          "forme": 6.4179104477611935,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.7575,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "folkoriko",
+        "name": "FOLKORIKO",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.185053959413054,
+          "forme": 4.955223880597014,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.833,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "cargo-de-nuit",
+        "name": "CARGO DE NUIT",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.333333333333333,
+          "forme": 6.104477611940298,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2375,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "demoisel-de-paris",
+        "name": "DEMOISEL DE PARIS",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.28336606838058,
+          "forme": 5.104477611940299,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.7899,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "l-audacieux",
+        "name": "L AUDACIEUX",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.67300370244932,
+          "forme": 6.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.4472,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "le-charme",
+        "name": "LE CHARME",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.484969117483047,
+          "forme": 4.544776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.0914,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "le-divin",
+        "name": "LE DIVIN",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.733324126822855,
+          "forme": 2.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.2393,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "bariton-debelair",
+      "porzman",
+      "st-henri-detaillon",
+      "folkoriko",
+      "cargo-de-nuit",
+      "demoisel-de-paris",
+      "l-audacieux",
+      "le-charme",
+      "le-divin"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "porzman": {
+          "horse_id": "porzman",
+          "name": "PORZMAN",
+          "p_win": 0.15644,
+          "p_top3": 0.49988,
+          "p_top5": 0.7963,
+          "expected_position": 3.7126,
+          "position_distribution": {
+            "1": 0.15644,
+            "2": 0.17002,
+            "3": 0.17342,
+            "4": 0.16062,
+            "5": 0.1358,
+            "6": 0.10024,
+            "7": 0.0638,
+            "8": 0.03064,
+            "9": 0.00902
+          }
+        },
+        "l-audacieux": {
+          "horse_id": "l-audacieux",
+          "name": "L AUDACIEUX",
+          "p_win": 0.04708,
+          "p_top3": 0.17858,
+          "p_top5": 0.37112,
+          "expected_position": 6.0308,
+          "position_distribution": {
+            "1": 0.04708,
+            "2": 0.05842,
+            "3": 0.07308,
+            "4": 0.08566,
+            "5": 0.10688,
+            "6": 0.13032,
+            "7": 0.15858,
+            "8": 0.18118,
+            "9": 0.1588
+          }
+        },
+        "bariton-debelair": {
+          "horse_id": "bariton-debelair",
+          "name": "BARITON DEBELAIR",
+          "p_win": 0.35956,
+          "p_top3": 0.79382,
+          "p_top5": 0.95936,
+          "expected_position": 2.3807,
+          "position_distribution": {
+            "1": 0.35956,
+            "2": 0.26114,
+            "3": 0.17312,
+            "4": 0.10792,
+            "5": 0.05762,
+            "6": 0.0278,
+            "7": 0.01026,
+            "8": 0.00212,
+            "9": 0.00046
+          }
+        },
+        "le-divin": {
+          "horse_id": "le-divin",
+          "name": "LE DIVIN",
+          "p_win": 0.02456,
+          "p_top3": 0.0962,
+          "p_top5": 0.21462,
+          "expected_position": 7.1136,
+          "position_distribution": {
+            "1": 0.02456,
+            "2": 0.03184,
+            "3": 0.0398,
+            "4": 0.05146,
+            "5": 0.06696,
+            "6": 0.08872,
+            "7": 0.12374,
+            "8": 0.18948,
+            "9": 0.38344
+          }
+        },
+        "cargo-de-nuit": {
+          "horse_id": "cargo-de-nuit",
+          "name": "CARGO DE NUIT",
+          "p_win": 0.07042,
+          "p_top3": 0.25474,
+          "p_top5": 0.51102,
+          "expected_position": 5.2493,
+          "position_distribution": {
+            "1": 0.07042,
+            "2": 0.0833,
+            "3": 0.10102,
+            "4": 0.12184,
+            "5": 0.13444,
+            "6": 0.1466,
+            "7": 0.14366,
+            "8": 0.12404,
+            "9": 0.07468
+          }
+        },
+        "st-henri-detaillon": {
+          "horse_id": "st-henri-detaillon",
+          "name": "ST HENRI DETAILLON",
+          "p_win": 0.15018,
+          "p_top3": 0.48656,
+          "p_top5": 0.78526,
+          "expected_position": 3.7764,
+          "position_distribution": {
+            "1": 0.15018,
+            "2": 0.16748,
+            "3": 0.1689,
+            "4": 0.16186,
+            "5": 0.13684,
+            "6": 0.10426,
+            "7": 0.06688,
+            "8": 0.03316,
+            "9": 0.01044
+          }
+        },
+        "folkoriko": {
+          "horse_id": "folkoriko",
+          "name": "FOLKORIKO",
+          "p_win": 0.09586,
+          "p_top3": 0.33548,
+          "p_top5": 0.61726,
+          "expected_position": 4.6656,
+          "position_distribution": {
+            "1": 0.09586,
+            "2": 0.11238,
+            "3": 0.12724,
+            "4": 0.13788,
+            "5": 0.1439,
+            "6": 0.14246,
+            "7": 0.12138,
+            "8": 0.08232,
+            "9": 0.03658
+          }
+        },
+        "le-charme": {
+          "horse_id": "le-charme",
+          "name": "LE CHARME",
+          "p_win": 0.03938,
+          "p_top3": 0.1467,
+          "p_top5": 0.31804,
+          "expected_position": 6.3675,
+          "position_distribution": {
+            "1": 0.03938,
+            "2": 0.04684,
+            "3": 0.06048,
+            "4": 0.0756,
+            "5": 0.09574,
+            "6": 0.11918,
+            "7": 0.15504,
+            "8": 0.19814,
+            "9": 0.2096
+          }
+        },
+        "demoisel-de-paris": {
+          "horse_id": "demoisel-de-paris",
+          "name": "DEMOISEL DE PARIS",
+          "p_win": 0.05652,
+          "p_top3": 0.20804,
+          "p_top5": 0.42702,
+          "expected_position": 5.7036,
+          "position_distribution": {
+            "1": 0.05652,
+            "2": 0.06858,
+            "3": 0.08294,
+            "4": 0.09716,
+            "5": 0.12182,
+            "6": 0.14042,
+            "7": 0.15666,
+            "8": 0.15892,
+            "9": 0.11698
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "bariton-debelair",
+          "porzman",
+          "st-henri-detaillon"
+        ],
+        "23": [
+          "bariton-debelair",
+          "porzman",
+          "st-henri-detaillon"
+        ],
+        "37": [
+          "bariton-debelair",
+          "porzman",
+          "st-henri-detaillon"
+        ],
+        "51": [
+          "bariton-debelair",
+          "porzman",
+          "st-henri-detaillon"
+        ],
+        "73": [
+          "bariton-debelair",
+          "porzman",
+          "st-henri-detaillon"
+        ]
+      },
+      "reference_top": [
+        "bariton-debelair",
+        "porzman",
+        "st-henri-detaillon"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "bariton-debelair": 10.0,
+        "porzman": 5.0,
+        "st-henri-detaillon": 0.0
+      },
+      "order": [
+        "bariton-debelair",
+        "porzman",
+        "st-henri-detaillon"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "bariton-debelair": 8.0,
+        "porzman": 7.0,
+        "st-henri-detaillon": 6.0,
+        "folkoriko": 5.0,
+        "cargo-de-nuit": 4.0,
+        "demoisel-de-paris": 3.0,
+        "l-audacieux": 2.0,
+        "le-charme": 1.0,
+        "le-divin": 0.0
+      },
+      "order": [
+        "bariton-debelair",
+        "porzman",
+        "st-henri-detaillon",
+        "folkoriko",
+        "cargo-de-nuit",
+        "demoisel-de-paris",
+        "l-audacieux",
+        "le-charme",
+        "le-divin"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "bariton-debelair",
+        "porzman",
+        "st-henri-detaillon",
+        "folkoriko",
+        "cargo-de-nuit",
+        "demoisel-de-paris",
+        "l-audacieux",
+        "le-charme",
+        "le-divin"
+      ],
+      "copeland": {
+        "bariton-debelair": 8.0,
+        "porzman": 6.0,
+        "st-henri-detaillon": 4.0,
+        "folkoriko": 2.0,
+        "cargo-de-nuit": 0.0,
+        "demoisel-de-paris": -2.0,
+        "l-audacieux": -4.0,
+        "le-charme": -6.0,
+        "le-divin": -8.0
+      },
+      "normalized": {
+        "bariton-debelair": 1.0,
+        "porzman": 0.875,
+        "st-henri-detaillon": 0.75,
+        "folkoriko": 0.625,
+        "cargo-de-nuit": 0.5,
+        "demoisel-de-paris": 0.375,
+        "l-audacieux": 0.25,
+        "le-charme": 0.125,
+        "le-divin": 0.0
+      },
+      "mean_rank": {
+        "bariton-debelair": 0.0,
+        "porzman": 1.0,
+        "st-henri-detaillon": 2.0,
+        "folkoriko": 3.0,
+        "cargo-de-nuit": 4.0,
+        "demoisel-de-paris": 5.0,
+        "l-audacieux": 6.0,
+        "le-charme": 7.0,
+        "le-divin": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "porzman",
+        "name": "PORZMAN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "l-audacieux",
+        "name": "L AUDACIEUX",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bariton-debelair",
+        "name": "BARITON DEBELAIR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "le-divin",
+        "name": "LE DIVIN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "cargo-de-nuit",
+        "name": "CARGO DE NUIT",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "st-henri-detaillon",
+        "name": "ST HENRI DETAILLON",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "folkoriko",
+        "name": "FOLKORIKO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "le-charme",
+        "name": "LE CHARME",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "demoisel-de-paris",
+        "name": "DEMOISEL DE PARIS",
+        "number": 9,
+        "signals": [
+          "cote fondue de -37% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "demoisel-de-paris"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "bariton-debelair",
+          "st-henri-detaillon",
+          "porzman",
+          "folkoriko",
+          "l-audacieux",
+          "cargo-de-nuit",
+          "le-divin",
+          "le-charme",
+          "demoisel-de-paris"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-24T08:50:18.805220+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "porzman": 0.111555,
+      "l-audacieux": 0.056521,
+      "bariton-debelair": 0.339129,
+      "le-divin": 0.056521,
+      "cargo-de-nuit": 0.077075,
+      "st-henri-detaillon": 0.100931,
+      "folkoriko": 0.134575,
+      "le-charme": 0.027349,
+      "demoisel-de-paris": 0.096343
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "bariton-debelair",
+      "porzman",
+      "st-henri-detaillon",
+      "folkoriko",
+      "cargo-de-nuit"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 8.4275,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · PORZMAN : aptitude",
+      "n°2 · L AUDACIEUX : aptitude",
+      "n°3 · BARITON DEBELAIR : aptitude",
+      "n°4 · LE DIVIN : aptitude",
+      "n°5 · CARGO DE NUIT : aptitude",
+      "n°6 · ST HENRI DETAILLON : aptitude",
+      "n°7 · FOLKORIKO : aptitude",
+      "n°8 · LE CHARME : aptitude",
+      "n°9 · DEMOISEL DE PARIS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.69 (saturé à 2.0) → 8.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-24T11:28:00+00:00",
+    "betting_close": "2026-12-24T11:18:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T08:50:32.990482+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 147.45,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T11:28:00+00:00",
+      "start_paris": "2026-12-24T12:28:00+01:00",
+      "close_lonab": "2026-12-24T11:18:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "bariton-debelair",
+          "number": 3,
+          "name": "BARITON DEBELAIR",
+          "odds": 2.5,
+          "p_win": 0.36453505428629723,
+          "p_top3": 0.64505,
+          "p_top5": 0.8499,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "folkoriko",
+          "number": 7,
+          "name": "FOLKORIKO",
+          "odds": 6.3,
+          "p_win": 0.13381373435032304,
+          "p_top3": 0.40005,
+          "p_top5": 0.65195,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "bariton-debelair",
+          "number": 3,
+          "name": "BARITON DEBELAIR",
+          "odds": 2.5,
+          "p_win": 0.36453505428629723,
+          "p_top3": 0.64505,
+          "p_top5": 0.8499,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "folkoriko",
+          "number": 7,
+          "name": "FOLKORIKO",
+          "odds": 6.3,
+          "p_win": 0.13381373435032304,
+          "p_top3": 0.40005,
+          "p_top5": 0.65195,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "bariton-debelair",
+        "number": 3,
+        "name": "BARITON DEBELAIR",
+        "odds": 2.5,
+        "p_win": 0.36453505428629723,
+        "p_top3": 0.64505,
+        "p_top5": 0.8499,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "folkoriko",
+        "number": 7,
+        "name": "FOLKORIKO",
+        "odds": 6.3,
+        "p_win": 0.13381373435032304,
+        "p_top3": 0.40005,
+        "p_top5": 0.65195,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "porzman",
+        "number": 1,
+        "name": "PORZMAN",
+        "odds": 7.6,
+        "p_win": 0.10918411806170852,
+        "p_top3": 0.35545,
+        "p_top5": 0.60095,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "st-henri-detaillon",
+        "number": 6,
+        "name": "ST HENRI DETAILLON",
+        "odds": 8.4,
+        "p_win": 0.09795567883881404,
+        "p_top3": 0.3409,
+        "p_top5": 0.5811,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "demoisel-de-paris",
+        "number": 9,
+        "name": "DEMOISEL DE PARIS",
+        "odds": 8.8,
+        "p_win": 0.0931371806126958,
+        "p_top3": 0.32905,
+        "p_top5": 0.57095,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "bariton-debelair",
+            "number": 3,
+            "name": "BARITON DEBELAIR",
+            "odds": 2.5,
+            "p_win": 0.36453505428629723,
+            "p_top3": 0.64505,
+            "p_top5": 0.8499,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "folkoriko",
+            "number": 7,
+            "name": "FOLKORIKO",
+            "odds": 6.3,
+            "p_win": 0.13381373435032304,
+            "p_top3": 0.40005,
+            "p_top5": 0.65195,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "bariton-debelair",
+            "number": 3,
+            "name": "BARITON DEBELAIR",
+            "odds": 2.5,
+            "p_win": 0.36453505428629723,
+            "p_top3": 0.64505,
+            "p_top5": 0.8499,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "folkoriko",
+            "number": 7,
+            "name": "FOLKORIKO",
+            "odds": 6.3,
+            "p_win": 0.13381373435032304,
+            "p_top3": 0.40005,
+            "p_top5": 0.65195,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "BARITON DEBELAIR",
+      "horse_id": "bariton-debelair"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "PORZMAN",
+      "horse_id": "porzman"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "ST HENRI DETAILLON",
+      "horse_id": "st-henri-detaillon"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "FOLKORIKO",
+      "horse_id": "folkoriko"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "CARGO DE NUIT",
+      "horse_id": "cargo-de-nuit"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "DEMOISEL DE PARIS",
+      "horse_id": "demoisel-de-paris"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "L AUDACIEUX",
+      "horse_id": "l-audacieux"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "LE CHARME",
+      "horse_id": "le-charme"
+    },
+    {
+      "rang": 9,
+      "numero": 4,
+      "cheval": "LE DIVIN",
+      "horse_id": "le-divin"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "BARITON DEBELAIR",
+      "score": 9.5259
+    },
+    {
+      "numero": 1,
+      "cheval": "PORZMAN",
+      "score": 7.8404
+    },
+    {
+      "numero": 6,
+      "cheval": "ST HENRI DETAILLON",
+      "score": 7.7575
+    },
+    {
+      "numero": 7,
+      "cheval": "FOLKORIKO",
+      "score": 6.833
+    },
+    {
+      "numero": 5,
+      "cheval": "CARGO DE NUIT",
+      "score": 6.2375
+    },
+    {
+      "numero": 9,
+      "cheval": "DEMOISEL DE PARIS",
+      "score": 5.7899
+    },
+    {
+      "numero": 2,
+      "cheval": "L AUDACIEUX",
+      "score": 5.4472
+    },
+    {
+      "numero": 8,
+      "cheval": "LE CHARME",
+      "score": 5.0914
+    },
+    {
+      "numero": 4,
+      "cheval": "LE DIVIN",
+      "score": 4.2393
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.1988,
+      "entropie_norm": 0.872,
+      "p_favori": 0.3645,
+      "ratio_1_2": 2.7242
+    },
+    "p_gagnant_dans_selection": 0.7982,
+    "nb_attendu_dans_top5": 3.255,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9942,
+      "3": 0.855,
+      "4": 0.3696,
+      "5": 0.036
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-24T08:45:36+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "86 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "BARITON DEBELAIR",
+        "cote": 2.5,
+        "p_gagne": 0.3645,
+        "p_top3": 0.6451,
+        "p_top5": 0.8499,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "FOLKORIKO",
+        "cote": 6.3,
+        "p_gagne": 0.1338,
+        "p_top3": 0.4001,
+        "p_top5": 0.652,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "PORZMAN",
+        "cote": 7.6,
+        "p_gagne": 0.1092,
+        "p_top3": 0.3554,
+        "p_top5": 0.6009,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "ST HENRI DETAILLON",
+        "cote": 8.4,
+        "p_gagne": 0.098,
+        "p_top3": 0.3409,
+        "p_top5": 0.5811,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 9,
+        "cheval": "DEMOISEL DE PARIS",
+        "cote": 8.8,
+        "p_gagne": 0.0931,
+        "p_top3": 0.3291,
+        "p_top5": 0.5709,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-24T08:50:33.019016+00:00"
+}
