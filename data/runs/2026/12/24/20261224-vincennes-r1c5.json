@@ -1,0 +1,1434 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-vincennes-r1c5",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T13:33:00+00:00",
+    "race_number": 5,
+    "name": "PRIX D'ESTISSAC",
+    "distance_m": 2700,
+    "terrain": null,
+    "prize": 35000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T13:09:22.148476+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mevoila-vivanciere",
+        "name": "MEVOILA VIVANCIERE",
+        "number": 1,
+        "odds_pdf": 6.0,
+        "odds_latest": 6.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "madonette",
+        "name": "MADONETTE",
+        "number": 2,
+        "odds_pdf": 31.0,
+        "odds_latest": 32.0,
+        "delta": 0.03225806451612903,
+        "implied_shift": 0.0010080645161290314,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maya-de-cahot",
+        "name": "MAYA DE CAHOT",
+        "number": 3,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "margot-de-betan",
+        "name": "MARGOT DE BETAN",
+        "number": 4,
+        "odds_pdf": 15.0,
+        "odds_latest": 15.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maestria-du-plain",
+        "name": "MAESTRIA DU PLAIN",
+        "number": 5,
+        "odds_pdf": 4.8,
+        "odds_latest": 5.0,
+        "delta": 0.041666666666666706,
+        "implied_shift": 0.008333333333333331,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "malaga-turgot",
+        "name": "MALAGA TURGOT",
+        "number": 6,
+        "odds_pdf": 17.0,
+        "odds_latest": 17.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "merveille-du-gazon",
+        "name": "MERVEILLE DU GAZON",
+        "number": 7,
+        "odds_pdf": 2.9,
+        "odds_latest": 2.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mila-caal",
+        "name": "MILA CAAL",
+        "number": 8,
+        "odds_pdf": 4.7,
+        "odds_latest": 4.7,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "mevoila-vivanciere",
+      "madonette",
+      "maya-de-cahot",
+      "margot-de-betan",
+      "maestria-du-plain",
+      "malaga-turgot",
+      "merveille-du-gazon",
+      "mila-caal"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "malaga-turgot",
+        "name": "MALAGA TURGOT",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.990014676649901,
+          "forme": 5.559701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.7988,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maya-de-cahot",
+        "name": "MAYA DE CAHOT",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.690486854909736,
+          "forme": 4.029850746268656,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.508,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maestria-du-plain",
+        "name": "MAESTRIA DU PLAIN",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.710650320468455,
+          "forme": 2.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3981,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mila-caal",
+        "name": "MILA CAAL",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.455223880597014,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2023,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "merveille-du-gazon",
+        "name": "MERVEILLE DU GAZON",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.027006597556431,
+          "forme": 4.104477611940299,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.1725,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "madonette",
+        "name": "MADONETTE",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.515648257388342,
+          "forme": 2.328358208955224,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.0991,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "margot-de-betan",
+        "name": "MARGOT DE BETAN",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.068932205596181,
+          "forme": 1.2611940298507465,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.9322,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mevoila-vivanciere",
+        "name": "MEVOILA VIVANCIERE",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.487256601024414,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.0236,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "malaga-turgot",
+      "maya-de-cahot",
+      "maestria-du-plain",
+      "mila-caal",
+      "merveille-du-gazon",
+      "madonette",
+      "margot-de-betan",
+      "mevoila-vivanciere"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mevoila-vivanciere": {
+          "horse_id": "mevoila-vivanciere",
+          "name": "MEVOILA VIVANCIERE",
+          "p_win": 0.04848,
+          "p_top3": 0.163,
+          "p_top5": 0.31952,
+          "expected_position": 6.0869,
+          "position_distribution": {
+            "1": 0.04848,
+            "2": 0.05326,
+            "3": 0.06126,
+            "4": 0.0709,
+            "5": 0.08562,
+            "6": 0.1152,
+            "7": 0.177,
+            "8": 0.38828
+          }
+        },
+        "madonette": {
+          "horse_id": "madonette",
+          "name": "MADONETTE",
+          "p_win": 0.07962,
+          "p_top3": 0.26364,
+          "p_top5": 0.49496,
+          "expected_position": 5.1616,
+          "position_distribution": {
+            "1": 0.07962,
+            "2": 0.0872,
+            "3": 0.09682,
+            "4": 0.10576,
+            "5": 0.12556,
+            "6": 0.14614,
+            "7": 0.18176,
+            "8": 0.17714
+          }
+        },
+        "maya-de-cahot": {
+          "horse_id": "maya-de-cahot",
+          "name": "MAYA DE CAHOT",
+          "p_win": 0.16574,
+          "p_top3": 0.47682,
+          "p_top5": 0.75676,
+          "expected_position": 3.8201,
+          "position_distribution": {
+            "1": 0.16574,
+            "2": 0.15968,
+            "3": 0.1514,
+            "4": 0.1466,
+            "5": 0.13334,
+            "6": 0.1161,
+            "7": 0.08598,
+            "8": 0.04116
+          }
+        },
+        "margot-de-betan": {
+          "horse_id": "margot-de-betan",
+          "name": "MARGOT DE BETAN",
+          "p_win": 0.07664,
+          "p_top3": 0.2481,
+          "p_top5": 0.46988,
+          "expected_position": 5.2786,
+          "position_distribution": {
+            "1": 0.07664,
+            "2": 0.08076,
+            "3": 0.0907,
+            "4": 0.10364,
+            "5": 0.11814,
+            "6": 0.14662,
+            "7": 0.1846,
+            "8": 0.1989
+          }
+        },
+        "maestria-du-plain": {
+          "horse_id": "maestria-du-plain",
+          "name": "MAESTRIA DU PLAIN",
+          "p_win": 0.15552,
+          "p_top3": 0.46252,
+          "p_top5": 0.7439,
+          "expected_position": 3.9055,
+          "position_distribution": {
+            "1": 0.15552,
+            "2": 0.15488,
+            "3": 0.15212,
+            "4": 0.14394,
+            "5": 0.13744,
+            "6": 0.1182,
+            "7": 0.09152,
+            "8": 0.04638
+          }
+        },
+        "malaga-turgot": {
+          "horse_id": "malaga-turgot",
+          "name": "MALAGA TURGOT",
+          "p_win": 0.19104,
+          "p_top3": 0.5365,
+          "p_top5": 0.80574,
+          "expected_position": 3.5348,
+          "position_distribution": {
+            "1": 0.19104,
+            "2": 0.18184,
+            "3": 0.16362,
+            "4": 0.14516,
+            "5": 0.12408,
+            "6": 0.1002,
+            "7": 0.06546,
+            "8": 0.0286
+          }
+        },
+        "merveille-du-gazon": {
+          "horse_id": "merveille-du-gazon",
+          "name": "MERVEILLE DU GAZON",
+          "p_win": 0.13812,
+          "p_top3": 0.42122,
+          "p_top5": 0.70164,
+          "expected_position": 4.1262,
+          "position_distribution": {
+            "1": 0.13812,
+            "2": 0.14012,
+            "3": 0.14298,
+            "4": 0.14338,
+            "5": 0.13704,
+            "6": 0.12996,
+            "7": 0.1068,
+            "8": 0.0616
+          }
+        },
+        "mila-caal": {
+          "horse_id": "mila-caal",
+          "name": "MILA CAAL",
+          "p_win": 0.14484,
+          "p_top3": 0.4282,
+          "p_top5": 0.7076,
+          "expected_position": 4.0862,
+          "position_distribution": {
+            "1": 0.14484,
+            "2": 0.14226,
+            "3": 0.1411,
+            "4": 0.14062,
+            "5": 0.13878,
+            "6": 0.12758,
+            "7": 0.10688,
+            "8": 0.05794
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "malaga-turgot",
+          "maya-de-cahot",
+          "maestria-du-plain"
+        ],
+        "23": [
+          "malaga-turgot",
+          "maya-de-cahot",
+          "maestria-du-plain"
+        ],
+        "37": [
+          "malaga-turgot",
+          "maya-de-cahot",
+          "maestria-du-plain"
+        ],
+        "51": [
+          "malaga-turgot",
+          "maya-de-cahot",
+          "maestria-du-plain"
+        ],
+        "73": [
+          "malaga-turgot",
+          "maya-de-cahot",
+          "maestria-du-plain"
+        ]
+      },
+      "reference_top": [
+        "maestria-du-plain",
+        "malaga-turgot",
+        "maya-de-cahot"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "malaga-turgot": 10.0,
+        "maya-de-cahot": 5.0,
+        "maestria-du-plain": 0.0
+      },
+      "order": [
+        "malaga-turgot",
+        "maya-de-cahot",
+        "maestria-du-plain"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "malaga-turgot": 7.0,
+        "maya-de-cahot": 6.0,
+        "maestria-du-plain": 5.0,
+        "mila-caal": 4.0,
+        "merveille-du-gazon": 3.0,
+        "madonette": 2.0,
+        "margot-de-betan": 1.0,
+        "mevoila-vivanciere": 0.0
+      },
+      "order": [
+        "malaga-turgot",
+        "maya-de-cahot",
+        "maestria-du-plain",
+        "mila-caal",
+        "merveille-du-gazon",
+        "madonette",
+        "margot-de-betan",
+        "mevoila-vivanciere"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "malaga-turgot",
+        "maya-de-cahot",
+        "maestria-du-plain",
+        "mila-caal",
+        "merveille-du-gazon",
+        "madonette",
+        "margot-de-betan",
+        "mevoila-vivanciere"
+      ],
+      "copeland": {
+        "malaga-turgot": 7.0,
+        "maya-de-cahot": 5.0,
+        "maestria-du-plain": 3.0,
+        "mila-caal": 1.0,
+        "merveille-du-gazon": -1.0,
+        "madonette": -3.0,
+        "margot-de-betan": -5.0,
+        "mevoila-vivanciere": -7.0
+      },
+      "normalized": {
+        "malaga-turgot": 1.0,
+        "maya-de-cahot": 0.8571,
+        "maestria-du-plain": 0.7143,
+        "mila-caal": 0.5714,
+        "merveille-du-gazon": 0.4286,
+        "madonette": 0.2857,
+        "margot-de-betan": 0.1429,
+        "mevoila-vivanciere": 0.0
+      },
+      "mean_rank": {
+        "malaga-turgot": 0.0,
+        "maya-de-cahot": 1.0,
+        "maestria-du-plain": 2.0,
+        "mila-caal": 3.0,
+        "merveille-du-gazon": 4.0,
+        "madonette": 5.0,
+        "margot-de-betan": 6.0,
+        "mevoila-vivanciere": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mevoila-vivanciere",
+        "name": "MEVOILA VIVANCIERE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "madonette",
+        "name": "MADONETTE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maya-de-cahot",
+        "name": "MAYA DE CAHOT",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "margot-de-betan",
+        "name": "MARGOT DE BETAN",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maestria-du-plain",
+        "name": "MAESTRIA DU PLAIN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "malaga-turgot",
+        "name": "MALAGA TURGOT",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "merveille-du-gazon",
+        "name": "MERVEILLE DU GAZON",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mila-caal",
+        "name": "MILA CAAL",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "maya-de-cahot",
+      "malaga-turgot"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "merveille-du-gazon",
+          "maestria-du-plain",
+          "maya-de-cahot",
+          "mevoila-vivanciere",
+          "mila-caal",
+          "madonette",
+          "margot-de-betan",
+          "malaga-turgot"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:04.311320+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "mevoila-vivanciere": 0.141123,
+      "madonette": 0.026461,
+      "maya-de-cahot": 0.084674,
+      "margot-de-betan": 0.056449,
+      "maestria-du-plain": 0.169348,
+      "malaga-turgot": 0.049808,
+      "merveille-du-gazon": 0.291979,
+      "mila-caal": 0.180157
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "malaga-turgot",
+      "maya-de-cahot",
+      "maestria-du-plain",
+      "mila-caal",
+      "merveille-du-gazon"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.603,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.4539,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · MEVOILA VIVANCIERE : aptitude",
+      "n°1 · MEVOILA VIVANCIERE : shoeing",
+      "n°2 · MADONETTE : aptitude",
+      "n°2 · MADONETTE : shoeing",
+      "n°3 · MAYA DE CAHOT : aptitude",
+      "n°3 · MAYA DE CAHOT : shoeing",
+      "n°4 · MARGOT DE BETAN : aptitude",
+      "n°4 · MARGOT DE BETAN : shoeing",
+      "n°5 · MAESTRIA DU PLAIN : aptitude",
+      "n°5 · MAESTRIA DU PLAIN : shoeing",
+      "n°6 · MALAGA TURGOT : aptitude",
+      "n°6 · MALAGA TURGOT : shoeing",
+      "n°7 · MERVEILLE DU GAZON : aptitude",
+      "n°7 · MERVEILLE DU GAZON : shoeing",
+      "n°8 · MILA CAAL : aptitude",
+      "n°8 · MILA CAAL : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.29 (saturé à 2.0) → 1.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (16 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-24T13:33:00+00:00",
+    "betting_close": "2026-12-24T13:23:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T13:09:22.179312+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 13.63,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T13:33:00+00:00",
+      "start_paris": "2026-12-24T14:33:00+01:00",
+      "close_lonab": "2026-12-24T13:23:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "merveille-du-gazon",
+          "number": 7,
+          "name": "MERVEILLE DU GAZON",
+          "odds": 2.9,
+          "p_win": 0.30754622695556244,
+          "p_top3": 0.62525,
+          "p_top5": 0.8547,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "mila-caal",
+          "number": 8,
+          "name": "MILA CAAL",
+          "odds": 4.7,
+          "p_win": 0.18219348584787948,
+          "p_top3": 0.4926,
+          "p_top5": 0.762,
+          "system_rank": 4
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "merveille-du-gazon",
+          "number": 7,
+          "name": "MERVEILLE DU GAZON",
+          "odds": 2.9,
+          "p_win": 0.30754622695556244,
+          "p_top3": 0.62525,
+          "p_top5": 0.8547,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "mila-caal",
+          "number": 8,
+          "name": "MILA CAAL",
+          "odds": 4.7,
+          "p_win": 0.18219348584787948,
+          "p_top3": 0.4926,
+          "p_top5": 0.762,
+          "system_rank": 4
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "merveille-du-gazon",
+        "number": 7,
+        "name": "MERVEILLE DU GAZON",
+        "odds": 2.9,
+        "p_win": 0.30754622695556244,
+        "p_top3": 0.62525,
+        "p_top5": 0.8547,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "mila-caal",
+        "number": 8,
+        "name": "MILA CAAL",
+        "odds": 4.7,
+        "p_win": 0.18219348584787948,
+        "p_top3": 0.4926,
+        "p_top5": 0.762,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "maestria-du-plain",
+        "number": 5,
+        "name": "MAESTRIA DU PLAIN",
+        "odds": 5.0,
+        "p_win": 0.17037088398780034,
+        "p_top3": 0.47615,
+        "p_top5": 0.74475,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "mevoila-vivanciere",
+        "number": 1,
+        "name": "MEVOILA VIVANCIERE",
+        "odds": 6.0,
+        "p_win": 0.13981029488027844,
+        "p_top3": 0.4334,
+        "p_top5": 0.71335,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "maya-de-cahot",
+        "number": 3,
+        "name": "MAYA DE CAHOT",
+        "odds": 10.0,
+        "p_win": 0.08035049424358177,
+        "p_top3": 0.31905,
+        "p_top5": 0.597,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "merveille-du-gazon",
+            "number": 7,
+            "name": "MERVEILLE DU GAZON",
+            "odds": 2.9,
+            "p_win": 0.30754622695556244,
+            "p_top3": 0.62525,
+            "p_top5": 0.8547,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "mila-caal",
+            "number": 8,
+            "name": "MILA CAAL",
+            "odds": 4.7,
+            "p_win": 0.18219348584787948,
+            "p_top3": 0.4926,
+            "p_top5": 0.762,
+            "system_rank": 4
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "merveille-du-gazon",
+            "number": 7,
+            "name": "MERVEILLE DU GAZON",
+            "odds": 2.9,
+            "p_win": 0.30754622695556244,
+            "p_top3": 0.62525,
+            "p_top5": 0.8547,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "mila-caal",
+            "number": 8,
+            "name": "MILA CAAL",
+            "odds": 4.7,
+            "p_win": 0.18219348584787948,
+            "p_top3": 0.4926,
+            "p_top5": 0.762,
+            "system_rank": 4
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "MALAGA TURGOT",
+      "horse_id": "malaga-turgot"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "MAYA DE CAHOT",
+      "horse_id": "maya-de-cahot"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "MAESTRIA DU PLAIN",
+      "horse_id": "maestria-du-plain"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "MILA CAAL",
+      "horse_id": "mila-caal"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "MERVEILLE DU GAZON",
+      "horse_id": "merveille-du-gazon"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "MADONETTE",
+      "horse_id": "madonette"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "MARGOT DE BETAN",
+      "horse_id": "margot-de-betan"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "MEVOILA VIVANCIERE",
+      "horse_id": "mevoila-vivanciere"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "MALAGA TURGOT",
+      "score": 5.7988
+    },
+    {
+      "numero": 3,
+      "cheval": "MAYA DE CAHOT",
+      "score": 5.508
+    },
+    {
+      "numero": 5,
+      "cheval": "MAESTRIA DU PLAIN",
+      "score": 5.3981
+    },
+    {
+      "numero": 8,
+      "cheval": "MILA CAAL",
+      "score": 5.2023
+    },
+    {
+      "numero": 7,
+      "cheval": "MERVEILLE DU GAZON",
+      "score": 5.1725
+    },
+    {
+      "numero": 2,
+      "cheval": "MADONETTE",
+      "score": 4.0991
+    },
+    {
+      "numero": 4,
+      "cheval": "MARGOT DE BETAN",
+      "score": 3.9322
+    },
+    {
+      "numero": 1,
+      "cheval": "MEVOILA VIVANCIERE",
+      "score": 3.0236
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.3178,
+      "entropie_norm": 0.8807,
+      "p_favori": 0.3075,
+      "ratio_1_2": 1.688
+    },
+    "p_gagnant_dans_selection": 0.8775,
+    "nb_attendu_dans_top5": 3.672,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9628,
+      "4": 0.611,
+      "5": 0.0979
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-24T13:08:49+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 7,
+        "cheval": "MERVEILLE DU GAZON",
+        "cote": 2.9,
+        "p_gagne": 0.3075,
+        "p_top3": 0.6252,
+        "p_top5": 0.8547,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 8,
+        "cheval": "MILA CAAL",
+        "cote": 4.7,
+        "p_gagne": 0.1822,
+        "p_top3": 0.4926,
+        "p_top5": 0.762,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "MAESTRIA DU PLAIN",
+        "cote": 5.0,
+        "p_gagne": 0.1704,
+        "p_top3": 0.4762,
+        "p_top5": 0.7448,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "MEVOILA VIVANCIERE",
+        "cote": 6.0,
+        "p_gagne": 0.1398,
+        "p_top3": 0.4334,
+        "p_top5": 0.7134,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 3,
+        "cheval": "MAYA DE CAHOT",
+        "cote": 10.0,
+        "p_gagne": 0.0804,
+        "p_top3": 0.3191,
+        "p_top5": 0.597,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R1C5",
+  "stored_at": "2026-12-24T13:09:22.189557+00:00"
+}
