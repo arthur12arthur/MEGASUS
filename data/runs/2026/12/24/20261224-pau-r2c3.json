@@ -9,7 +9,7 @@
     "meeting": "R2",
     "hippodrome": "PAU",
     "date": "2026-12-24",
-    "start_time": "2026-12-24T12:05:00+00:00",
+    "start_time": "2026-12-24T12:10:00+00:00",
     "race_number": 3,
     "name": "PRIX DE L'ASSOCIATION DES PROPRIETAIRES DU SUD-OUEST",
     "distance_m": 3700,
@@ -35,29 +35,29 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-24T08:50:54.221066+00:00",
+    "as_of": "2026-12-24T13:07:18.134034+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
         "horse_id": "ivan-du-berry",
         "name": "IVAN DU BERRY",
         "number": 1,
-        "odds_pdf": 10.0,
-        "odds_latest": 6.5,
-        "delta": -0.35,
-        "implied_shift": -0.05384615384615385,
-        "direction": "raccourci",
+        "odds_pdf": 13.0,
+        "odds_latest": 12.0,
+        "delta": -0.07692307692307693,
+        "implied_shift": -0.006410256410256401,
+        "direction": "stable",
         "non_runner_alert": false,
-        "note": "cote fondue sans justification visible dans le journal"
+        "note": ""
       },
       {
         "horse_id": "juste-prix",
         "name": "JUSTE PRIX",
         "number": 2,
-        "odds_pdf": 11.0,
-        "odds_latest": 10.0,
-        "delta": -0.09090909090909091,
-        "implied_shift": -0.009090909090909094,
+        "odds_pdf": 16.0,
+        "odds_latest": 16.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
         "direction": "stable",
         "non_runner_alert": false,
         "note": ""
@@ -66,22 +66,22 @@
         "horse_id": "diabolo-vert",
         "name": "DIABOLO VERT",
         "number": 3,
-        "odds_pdf": 1.5,
-        "odds_latest": 1.7,
-        "delta": 0.1333333333333333,
-        "implied_shift": 0.07843137254901955,
-        "direction": "stable",
+        "odds_pdf": 1.3,
+        "odds_latest": 1.6,
+        "delta": 0.23076923076923078,
+        "implied_shift": 0.14423076923076916,
+        "direction": "derive",
         "non_runner_alert": false,
-        "note": ""
+        "note": "cote en dérive à la hausse"
       },
       {
         "horse_id": "just-happy",
         "name": "JUST HAPPY",
         "number": 4,
-        "odds_pdf": 20.0,
-        "odds_latest": 10.0,
-        "delta": -0.5,
-        "implied_shift": -0.05,
+        "odds_pdf": 10.0,
+        "odds_latest": 8.4,
+        "delta": -0.15999999999999998,
+        "implied_shift": -0.019047619047619035,
         "direction": "raccourci",
         "non_runner_alert": false,
         "note": "cote fondue sans justification visible dans le journal"
@@ -90,25 +90,25 @@
         "horse_id": "afleurdepeau",
         "name": "AFLEURDEPEAU",
         "number": 5,
-        "odds_pdf": 10.0,
+        "odds_pdf": 19.0,
         "odds_latest": 13.0,
-        "delta": 0.3,
-        "implied_shift": 0.023076923076923078,
-        "direction": "derive",
+        "delta": -0.3157894736842105,
+        "implied_shift": -0.02429149797570851,
+        "direction": "raccourci",
         "non_runner_alert": false,
-        "note": "cote en dérive à la hausse"
+        "note": "cote fondue sans justification visible dans le journal"
       },
       {
         "horse_id": "mention-speciale",
         "name": "MENTION SPECIALE",
         "number": 6,
-        "odds_pdf": 4.7,
-        "odds_latest": 6.0,
-        "delta": 0.276595744680851,
-        "implied_shift": 0.046099290780141855,
-        "direction": "derive",
+        "odds_pdf": 7.6,
+        "odds_latest": 4.8,
+        "delta": -0.3684210526315789,
+        "implied_shift": -0.0767543859649123,
+        "direction": "raccourci",
         "non_runner_alert": false,
-        "note": "cote en dérive à la hausse"
+        "note": "cote fondue sans justification visible dans le journal"
       },
       {
         "horse_id": "sameness",
@@ -612,16 +612,17 @@
         "horse_id": "ivan-du-berry",
         "name": "IVAN DU BERRY",
         "number": 1,
-        "signals": [
-          "cote fondue de -35% depuis le PDF, sans justification visible dans le journal"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
         "horse_id": "juste-prix",
         "name": "JUSTE PRIX",
         "number": 2,
-        "signals": [],
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
         "severity": "faible"
       },
       {
@@ -635,29 +636,32 @@
         "horse_id": "just-happy",
         "name": "JUST HAPPY",
         "number": 4,
-        "signals": [
-          "cote fondue de -50% depuis le PDF, sans justification visible dans le journal"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
         "horse_id": "afleurdepeau",
         "name": "AFLEURDEPEAU",
         "number": 5,
-        "signals": [],
+        "signals": [
+          "cote fondue de -32% depuis le PDF, sans justification visible dans le journal"
+        ],
         "severity": "faible"
       },
       {
         "horse_id": "mention-speciale",
         "name": "MENTION SPECIALE",
         "number": 6,
-        "signals": [],
+        "signals": [
+          "cote fondue de -37% depuis le PDF, sans justification visible dans le journal"
+        ],
         "severity": "faible"
       }
     ],
     "flagged": [
-      "ivan-du-berry",
-      "just-happy"
+      "juste-prix",
+      "afleurdepeau",
+      "mention-speciale"
     ],
     "notes": [
       "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
@@ -687,7 +691,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -696,7 +700,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -705,7 +709,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -714,7 +718,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -723,7 +727,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -732,23 +736,23 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
         "source": "ZEturf",
         "ranking": [
+          "afleurdepeau",
           "diabolo-vert",
-          "just-happy",
-          "mention-speciale",
-          "ivan-du-berry",
           "juste-prix",
-          "afleurdepeau"
+          "ivan-du-berry",
+          "mention-speciale",
+          "just-happy"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -757,7 +761,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -766,7 +770,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -775,7 +779,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -784,7 +788,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       },
       {
@@ -793,17 +797,17 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche refusée (HTTP 202)",
-        "fetched_at": "2026-12-24T08:50:41.724211+00:00",
+        "fetched_at": "2026-12-24T13:07:05.480472+00:00",
         "is_panel_member": true
       }
     ],
     "p_implicite": {
-      "ivan-du-berry": 0.129754,
-      "juste-prix": 0.08434,
-      "diabolo-vert": 0.49612,
-      "just-happy": 0.08434,
-      "afleurdepeau": 0.064877,
-      "mention-speciale": 0.140567
+      "ivan-du-berry": 0.070914,
+      "juste-prix": 0.053185,
+      "diabolo-vert": 0.531853,
+      "just-happy": 0.101305,
+      "afleurdepeau": 0.065459,
+      "mention-speciale": 0.177284
     },
     "consensus_ranking": [],
     "convergence": 0.0,
@@ -853,17 +857,17 @@
     ]
   },
   "delai": {
-    "is_late": false,
-    "race_start": "2026-12-24T12:05:00+00:00",
-    "betting_close": "2026-12-24T11:55:00+00:00",
-    "race_started": false,
-    "now": "2026-12-24T08:50:54.249336+00:00",
-    "minutes_late": 0.0,
-    "minutes_to_close": 184.1,
+    "is_late": true,
+    "race_start": "2026-12-24T12:10:00+00:00",
+    "betting_close": "2026-12-24T12:00:00+00:00",
+    "race_started": true,
+    "now": "2026-12-24T13:07:18.159512+00:00",
+    "minutes_late": 67.3,
+    "minutes_to_close": -67.3,
     "schedule": {
-      "start_ouagadougou": "2026-12-24T12:05:00+00:00",
-      "start_paris": "2026-12-24T13:05:00+01:00",
-      "close_lonab": "2026-12-24T11:55:00+00:00",
+      "start_ouagadougou": "2026-12-24T12:10:00+00:00",
+      "start_paris": "2026-12-24T13:10:00+01:00",
+      "close_lonab": "2026-12-24T12:00:00+00:00",
       "close_source": "départ − 10 min",
       "offset_hours": 1.0
     }
@@ -894,20 +898,20 @@
           "horse_id": "diabolo-vert",
           "number": 3,
           "name": "DIABOLO VERT",
-          "odds": 1.7,
-          "p_win": 0.52873116865046,
-          "p_top3": 0.83925,
-          "p_top5": 0.97885,
+          "odds": 1.6,
+          "p_win": 0.565774162426168,
+          "p_top3": 0.86415,
+          "p_top5": 0.98515,
           "system_rank": 1
         },
         {
           "horse_id": "mention-speciale",
           "number": 6,
           "name": "MENTION SPECIALE",
-          "odds": 6.0,
-          "p_win": 0.1346980403457463,
-          "p_top3": 0.52075,
-          "p_top5": 0.86835,
+          "odds": 4.8,
+          "p_win": 0.17190975994651478,
+          "p_top3": 0.60335,
+          "p_top5": 0.913,
           "system_rank": 3
         }
       ],
@@ -917,20 +921,20 @@
           "horse_id": "diabolo-vert",
           "number": 3,
           "name": "DIABOLO VERT",
-          "odds": 1.7,
-          "p_win": 0.52873116865046,
-          "p_top3": 0.83925,
-          "p_top5": 0.97885,
+          "odds": 1.6,
+          "p_win": 0.565774162426168,
+          "p_top3": 0.86415,
+          "p_top5": 0.98515,
           "system_rank": 1
         },
         {
           "horse_id": "mention-speciale",
           "number": 6,
           "name": "MENTION SPECIALE",
-          "odds": 6.0,
-          "p_win": 0.1346980403457463,
-          "p_top3": 0.52075,
-          "p_top5": 0.86835,
+          "odds": 4.8,
+          "p_win": 0.17190975994651478,
+          "p_top3": 0.60335,
+          "p_top5": 0.913,
           "system_rank": 3
         }
       ],
@@ -948,53 +952,53 @@
         "horse_id": "diabolo-vert",
         "number": 3,
         "name": "DIABOLO VERT",
-        "odds": 1.7,
-        "p_win": 0.52873116865046,
-        "p_top3": 0.83925,
-        "p_top5": 0.97885,
+        "odds": 1.6,
+        "p_win": 0.565774162426168,
+        "p_top3": 0.86415,
+        "p_top5": 0.98515,
         "system_rank": 1
       },
       {
         "horse_id": "mention-speciale",
         "number": 6,
         "name": "MENTION SPECIALE",
-        "odds": 6.0,
-        "p_win": 0.1346980403457463,
-        "p_top3": 0.52075,
-        "p_top5": 0.86835,
+        "odds": 4.8,
+        "p_win": 0.17190975994651478,
+        "p_top3": 0.60335,
+        "p_top5": 0.913,
         "system_rank": 3
       }
     ],
     "complements": [
       {
-        "horse_id": "ivan-du-berry",
-        "number": 1,
-        "name": "IVAN DU BERRY",
-        "odds": 6.5,
-        "p_win": 0.12350050277262106,
-        "p_top3": 0.49525,
-        "p_top5": 0.8577,
-        "system_rank": 4
-      },
-      {
-        "horse_id": "juste-prix",
-        "number": 2,
-        "name": "JUSTE PRIX",
-        "odds": 10.0,
-        "p_win": 0.07741242606412191,
-        "p_top3": 0.40295,
-        "p_top5": 0.7835,
-        "system_rank": 2
-      },
-      {
         "horse_id": "just-happy",
         "number": 4,
         "name": "JUST HAPPY",
-        "odds": 10.0,
-        "p_win": 0.07741242606412191,
-        "p_top3": 0.3939,
-        "p_top5": 0.78005,
+        "odds": 8.4,
+        "p_win": 0.09370750562929225,
+        "p_top3": 0.45475,
+        "p_top5": 0.8403,
         "system_rank": 6
+      },
+      {
+        "horse_id": "ivan-du-berry",
+        "number": 1,
+        "name": "IVAN DU BERRY",
+        "odds": 12.0,
+        "p_win": 0.06365231194284993,
+        "p_top3": 0.38195,
+        "p_top5": 0.7768,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "afleurdepeau",
+        "number": 5,
+        "name": "AFLEURDEPEAU",
+        "odds": 13.0,
+        "p_win": 0.05836085296715252,
+        "p_top3": 0.36575,
+        "p_top5": 0.76615,
+        "system_rank": 5
       }
     ],
     "outsiders": [],
@@ -1008,20 +1012,20 @@
             "horse_id": "diabolo-vert",
             "number": 3,
             "name": "DIABOLO VERT",
-            "odds": 1.7,
-            "p_win": 0.52873116865046,
-            "p_top3": 0.83925,
-            "p_top5": 0.97885,
+            "odds": 1.6,
+            "p_win": 0.565774162426168,
+            "p_top3": 0.86415,
+            "p_top5": 0.98515,
             "system_rank": 1
           },
           {
             "horse_id": "mention-speciale",
             "number": 6,
             "name": "MENTION SPECIALE",
-            "odds": 6.0,
-            "p_win": 0.1346980403457463,
-            "p_top3": 0.52075,
-            "p_top5": 0.86835,
+            "odds": 4.8,
+            "p_win": 0.17190975994651478,
+            "p_top3": 0.60335,
+            "p_top5": 0.913,
             "system_rank": 3
           }
         ],
@@ -1031,20 +1035,20 @@
             "horse_id": "diabolo-vert",
             "number": 3,
             "name": "DIABOLO VERT",
-            "odds": 1.7,
-            "p_win": 0.52873116865046,
-            "p_top3": 0.83925,
-            "p_top5": 0.97885,
+            "odds": 1.6,
+            "p_win": 0.565774162426168,
+            "p_top3": 0.86415,
+            "p_top5": 0.98515,
             "system_rank": 1
           },
           {
             "horse_id": "mention-speciale",
             "number": 6,
             "name": "MENTION SPECIALE",
-            "odds": 6.0,
-            "p_win": 0.1346980403457463,
-            "p_top3": 0.52075,
-            "p_top5": 0.86835,
+            "odds": 4.8,
+            "p_win": 0.17190975994651478,
+            "p_top3": 0.60335,
+            "p_top5": 0.913,
             "system_rank": 3
           }
         ],
@@ -1137,22 +1141,22 @@
   "decision": {
     "classe": "lisible",
     "ouverture": {
-      "n_eff": 3.0457,
-      "entropie_norm": 0.7964,
-      "p_favori": 0.5287,
-      "ratio_1_2": 3.9253
+      "n_eff": 2.7169,
+      "entropie_norm": 0.7427,
+      "p_favori": 0.5658,
+      "ratio_1_2": 3.2911
     },
-    "p_gagnant_dans_selection": 0.9407,
-    "nb_attendu_dans_top5": 4.268,
+    "p_gagnant_dans_selection": 0.9536,
+    "nb_attendu_dans_top5": 4.281,
     "p_au_moins": {
       "1": 1.0,
       "2": 1.0,
       "3": 1.0,
       "4": 1.0,
-      "5": 0.2685
+      "5": 0.2814
     },
     "cote_source": "cote directe PMU",
-    "cote_horodatage": "2026-12-24T08:45:46+00:00",
+    "cote_horodatage": "2026-12-24T12:13:00+00:00",
     "avertissements": [],
     "criteres": [
       {
@@ -1170,51 +1174,53 @@
       {
         "numero": 3,
         "cheval": "DIABOLO VERT",
-        "cote": 1.7,
-        "p_gagne": 0.5287,
-        "p_top3": 0.8393,
-        "p_top5": 0.9788,
+        "cote": 1.6,
+        "p_gagne": 0.5658,
+        "p_top3": 0.8641,
+        "p_top5": 0.9851,
         "rang_systeme": 1
       },
       {
         "numero": 6,
         "cheval": "MENTION SPECIALE",
-        "cote": 6.0,
-        "p_gagne": 0.1347,
-        "p_top3": 0.5208,
-        "p_top5": 0.8683,
+        "cote": 4.8,
+        "p_gagne": 0.1719,
+        "p_top3": 0.6034,
+        "p_top5": 0.913,
         "rang_systeme": 3
-      },
-      {
-        "numero": 1,
-        "cheval": "IVAN DU BERRY",
-        "cote": 6.5,
-        "p_gagne": 0.1235,
-        "p_top3": 0.4953,
-        "p_top5": 0.8577,
-        "rang_systeme": 4
-      },
-      {
-        "numero": 2,
-        "cheval": "JUSTE PRIX",
-        "cote": 10.0,
-        "p_gagne": 0.0774,
-        "p_top3": 0.4029,
-        "p_top5": 0.7835,
-        "rang_systeme": 2
       },
       {
         "numero": 4,
         "cheval": "JUST HAPPY",
-        "cote": 10.0,
-        "p_gagne": 0.0774,
-        "p_top3": 0.3939,
-        "p_top5": 0.7801,
+        "cote": 8.4,
+        "p_gagne": 0.0937,
+        "p_top3": 0.4547,
+        "p_top5": 0.8403,
         "rang_systeme": 6
+      },
+      {
+        "numero": 1,
+        "cheval": "IVAN DU BERRY",
+        "cote": 12.0,
+        "p_gagne": 0.0637,
+        "p_top3": 0.382,
+        "p_top5": 0.7768,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "AFLEURDEPEAU",
+        "cote": 13.0,
+        "p_gagne": 0.0584,
+        "p_top3": 0.3658,
+        "p_top5": 0.7661,
+        "rang_systeme": 5
       }
     ]
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-24T08:50:54.267655+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-24T13:07:18.169196+00:00"
 }
