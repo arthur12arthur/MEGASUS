@@ -1,0 +1,1549 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-mons-(ghlin)-r3c5",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T16:19:00+00:00",
+    "race_number": 5,
+    "name": "PRIX WWW.EUROTIERCE.BE                  BELGIQUE",
+    "distance_m": 2300,
+    "terrain": null,
+    "prize": 5000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T15:01:54.272058+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "keep-the-faith",
+        "name": "KEEP THE FAITH",
+        "number": 1,
+        "odds_pdf": 6.8,
+        "odds_latest": 6.7,
+        "delta": -0.014705882352941124,
+        "implied_shift": -0.0021949078138717992,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "josias",
+        "name": "JOSIAS",
+        "number": 2,
+        "odds_pdf": 25.0,
+        "odds_latest": 14.0,
+        "delta": -0.44,
+        "implied_shift": -0.031428571428571424,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "janice-de-jana",
+        "name": "JANICE DE JANA",
+        "number": 3,
+        "odds_pdf": 5.4,
+        "odds_latest": 3.8,
+        "delta": -0.2962962962962964,
+        "implied_shift": -0.07797270955165692,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kosak-piemont",
+        "name": "KOSAK PIEMONT",
+        "number": 4,
+        "odds_pdf": 81.0,
+        "odds_latest": 76.0,
+        "delta": -0.06172839506172839,
+        "implied_shift": -0.0008122157244964262,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lady-s-secret",
+        "name": "LADY'S SECRET",
+        "number": 5,
+        "odds_pdf": 14.0,
+        "odds_latest": 15.0,
+        "delta": 0.07142857142857142,
+        "implied_shift": 0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jumbo-star",
+        "name": "JUMBO STAR",
+        "number": 6,
+        "odds_pdf": 12.0,
+        "odds_latest": 8.3,
+        "delta": -0.3083333333333333,
+        "implied_shift": -0.03714859437751003,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "lumpini-park",
+        "name": "LUMPINI PARK",
+        "number": 7,
+        "odds_pdf": 1.6,
+        "odds_latest": 2.3,
+        "delta": 0.43749999999999983,
+        "implied_shift": 0.19021739130434778,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "kalou-de-lodeon",
+        "name": "KALOU DE LODEON",
+        "number": 8,
+        "odds_pdf": 34.0,
+        "odds_latest": 31.0,
+        "delta": -0.08823529411764706,
+        "implied_shift": -0.002846299810246679,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "intrepide-marceaux",
+        "name": "INTREPIDE MARCEAUX",
+        "number": 9,
+        "odds_pdf": 69.0,
+        "odds_latest": 27.0,
+        "delta": -0.6086956521739131,
+        "implied_shift": -0.022544283413848627,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "keep-the-faith",
+      "josias",
+      "janice-de-jana",
+      "kosak-piemont",
+      "lady-s-secret",
+      "jumbo-star",
+      "lumpini-park",
+      "kalou-de-lodeon",
+      "intrepide-marceaux"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lumpini-park",
+        "name": "LUMPINI PARK",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.837206653137251,
+          "forme": 6.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.3706,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "janice-de-jana",
+        "name": "JANICE DE JANA",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.347417840375588,
+          "forme": 5.76865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6457,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "keep-the-faith",
+        "name": "KEEP THE FAITH",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.822197967586168,
+          "forme": 6.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.1201,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jumbo-star",
+        "name": "JUMBO STAR",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.7148471371139635,
+          "forme": 5.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0655,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "josias",
+        "name": "JOSIAS",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.485188438397912,
+          "forme": 5.492537313432836,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.044,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lady-s-secret",
+        "name": "LADY'S SECRET",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.529349543545818,
+          "forme": 1.4328358208955225,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.9309,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "intrepide-marceaux",
+        "name": "INTREPIDE MARCEAUX",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.029083327603404,
+          "forme": 3.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.6895,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kalou-de-lodeon",
+        "name": "KALOU DE LODEON",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.455645238951885,
+          "forme": 1.7611940298507462,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.3692,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kosak-piemont",
+        "name": "KOSAK PIEMONT",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.396974378800353,
+          "forme": 0.11940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.0514,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lumpini-park",
+      "janice-de-jana",
+      "keep-the-faith",
+      "jumbo-star",
+      "josias",
+      "lady-s-secret",
+      "intrepide-marceaux",
+      "kalou-de-lodeon",
+      "kosak-piemont"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "keep-the-faith": {
+          "horse_id": "keep-the-faith",
+          "name": "KEEP THE FAITH",
+          "p_win": 0.1073,
+          "p_top3": 0.35628,
+          "p_top5": 0.62896,
+          "expected_position": 4.5779,
+          "position_distribution": {
+            "1": 0.1073,
+            "2": 0.12068,
+            "3": 0.1283,
+            "4": 0.13646,
+            "5": 0.13622,
+            "6": 0.13416,
+            "7": 0.1171,
+            "8": 0.0853,
+            "9": 0.03448
+          }
+        },
+        "josias": {
+          "horse_id": "josias",
+          "name": "JOSIAS",
+          "p_win": 0.10408,
+          "p_top3": 0.34678,
+          "p_top5": 0.61632,
+          "expected_position": 4.647,
+          "position_distribution": {
+            "1": 0.10408,
+            "2": 0.11602,
+            "3": 0.12668,
+            "4": 0.13226,
+            "5": 0.13728,
+            "6": 0.13536,
+            "7": 0.12084,
+            "8": 0.08996,
+            "9": 0.03752
+          }
+        },
+        "janice-de-jana": {
+          "horse_id": "janice-de-jana",
+          "name": "JANICE DE JANA",
+          "p_win": 0.137,
+          "p_top3": 0.43908,
+          "p_top5": 0.72416,
+          "expected_position": 4.0748,
+          "position_distribution": {
+            "1": 0.137,
+            "2": 0.14976,
+            "3": 0.15232,
+            "4": 0.147,
+            "5": 0.13808,
+            "6": 0.11608,
+            "7": 0.0892,
+            "8": 0.05296,
+            "9": 0.0176
+          }
+        },
+        "kosak-piemont": {
+          "horse_id": "kosak-piemont",
+          "name": "KOSAK PIEMONT",
+          "p_win": 0.02228,
+          "p_top3": 0.08312,
+          "p_top5": 0.1769,
+          "expected_position": 7.4293,
+          "position_distribution": {
+            "1": 0.02228,
+            "2": 0.02726,
+            "3": 0.03358,
+            "4": 0.0411,
+            "5": 0.05268,
+            "6": 0.06976,
+            "7": 0.10038,
+            "8": 0.17394,
+            "9": 0.47902
+          }
+        },
+        "lady-s-secret": {
+          "horse_id": "lady-s-secret",
+          "name": "LADY'S SECRET",
+          "p_win": 0.09582,
+          "p_top3": 0.32728,
+          "p_top5": 0.59732,
+          "expected_position": 4.7668,
+          "position_distribution": {
+            "1": 0.09582,
+            "2": 0.10928,
+            "3": 0.12218,
+            "4": 0.13196,
+            "5": 0.13808,
+            "6": 0.13564,
+            "7": 0.12586,
+            "8": 0.0978,
+            "9": 0.04338
+          }
+        },
+        "jumbo-star": {
+          "horse_id": "jumbo-star",
+          "name": "JUMBO STAR",
+          "p_win": 0.10484,
+          "p_top3": 0.34904,
+          "p_top5": 0.62192,
+          "expected_position": 4.6201,
+          "position_distribution": {
+            "1": 0.10484,
+            "2": 0.11856,
+            "3": 0.12564,
+            "4": 0.1356,
+            "5": 0.13728,
+            "6": 0.13306,
+            "7": 0.12214,
+            "8": 0.08688,
+            "9": 0.036
+          }
+        },
+        "lumpini-park": {
+          "horse_id": "lumpini-park",
+          "name": "LUMPINI PARK",
+          "p_win": 0.33186,
+          "p_top3": 0.75252,
+          "p_top5": 0.93816,
+          "expected_position": 2.5626,
+          "position_distribution": {
+            "1": 0.33186,
+            "2": 0.24488,
+            "3": 0.17578,
+            "4": 0.11532,
+            "5": 0.07032,
+            "6": 0.03888,
+            "7": 0.01694,
+            "8": 0.00524,
+            "9": 0.00078
+          }
+        },
+        "kalou-de-lodeon": {
+          "horse_id": "kalou-de-lodeon",
+          "name": "KALOU DE LODEON",
+          "p_win": 0.0443,
+          "p_top3": 0.1589,
+          "p_top5": 0.32388,
+          "expected_position": 6.3129,
+          "position_distribution": {
+            "1": 0.0443,
+            "2": 0.05148,
+            "3": 0.06312,
+            "4": 0.07488,
+            "5": 0.0901,
+            "6": 0.11454,
+            "7": 0.15048,
+            "8": 0.21426,
+            "9": 0.19684
+          }
+        },
+        "intrepide-marceaux": {
+          "horse_id": "intrepide-marceaux",
+          "name": "INTREPIDE MARCEAUX",
+          "p_win": 0.05252,
+          "p_top3": 0.187,
+          "p_top5": 0.37238,
+          "expected_position": 6.0086,
+          "position_distribution": {
+            "1": 0.05252,
+            "2": 0.06208,
+            "3": 0.0724,
+            "4": 0.08542,
+            "5": 0.09996,
+            "6": 0.12252,
+            "7": 0.15706,
+            "8": 0.19366,
+            "9": 0.15438
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lumpini-park",
+          "janice-de-jana",
+          "keep-the-faith"
+        ],
+        "23": [
+          "lumpini-park",
+          "janice-de-jana",
+          "keep-the-faith"
+        ],
+        "37": [
+          "lumpini-park",
+          "janice-de-jana",
+          "jumbo-star"
+        ],
+        "51": [
+          "lumpini-park",
+          "janice-de-jana",
+          "keep-the-faith"
+        ],
+        "73": [
+          "lumpini-park",
+          "janice-de-jana",
+          "keep-the-faith"
+        ]
+      },
+      "reference_top": [
+        "janice-de-jana",
+        "keep-the-faith",
+        "lumpini-park"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lumpini-park": 10.0,
+        "janice-de-jana": 5.0,
+        "keep-the-faith": 0.0,
+        "jumbo-star": 0.0
+      },
+      "order": [
+        "lumpini-park",
+        "janice-de-jana",
+        "jumbo-star",
+        "keep-the-faith"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lumpini-park": 8.0,
+        "janice-de-jana": 7.0,
+        "keep-the-faith": 6.0,
+        "jumbo-star": 5.0,
+        "josias": 4.0,
+        "lady-s-secret": 3.0,
+        "intrepide-marceaux": 2.0,
+        "kalou-de-lodeon": 1.0,
+        "kosak-piemont": 0.0
+      },
+      "order": [
+        "lumpini-park",
+        "janice-de-jana",
+        "keep-the-faith",
+        "jumbo-star",
+        "josias",
+        "lady-s-secret",
+        "intrepide-marceaux",
+        "kalou-de-lodeon",
+        "kosak-piemont"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lumpini-park",
+        "janice-de-jana",
+        "keep-the-faith",
+        "jumbo-star",
+        "josias",
+        "lady-s-secret",
+        "intrepide-marceaux",
+        "kalou-de-lodeon",
+        "kosak-piemont"
+      ],
+      "copeland": {
+        "lumpini-park": 8.0,
+        "janice-de-jana": 6.0,
+        "keep-the-faith": 4.0,
+        "jumbo-star": 2.0,
+        "josias": 0.0,
+        "lady-s-secret": -2.0,
+        "intrepide-marceaux": -4.0,
+        "kalou-de-lodeon": -6.0,
+        "kosak-piemont": -8.0
+      },
+      "normalized": {
+        "lumpini-park": 1.0,
+        "janice-de-jana": 0.875,
+        "keep-the-faith": 0.75,
+        "jumbo-star": 0.625,
+        "josias": 0.5,
+        "lady-s-secret": 0.375,
+        "intrepide-marceaux": 0.25,
+        "kalou-de-lodeon": 0.125,
+        "kosak-piemont": 0.0
+      },
+      "mean_rank": {
+        "lumpini-park": 0.0,
+        "janice-de-jana": 1.0,
+        "keep-the-faith": 2.3333,
+        "jumbo-star": 2.6667,
+        "josias": 4.0,
+        "lady-s-secret": 5.0,
+        "intrepide-marceaux": 6.0,
+        "kalou-de-lodeon": 7.0,
+        "kosak-piemont": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "keep-the-faith",
+        "name": "KEEP THE FAITH",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "josias",
+        "name": "JOSIAS",
+        "number": 2,
+        "signals": [
+          "cote fondue de -44% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "janice-de-jana",
+        "name": "JANICE DE JANA",
+        "number": 3,
+        "signals": [
+          "cote fondue de -30% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kosak-piemont",
+        "name": "KOSAK PIEMONT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lady-s-secret",
+        "name": "LADY'S SECRET",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jumbo-star",
+        "name": "JUMBO STAR",
+        "number": 6,
+        "signals": [
+          "cote fondue de -31% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lumpini-park",
+        "name": "LUMPINI PARK",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kalou-de-lodeon",
+        "name": "KALOU DE LODEON",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "intrepide-marceaux",
+        "name": "INTREPIDE MARCEAUX",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "josias",
+      "janice-de-jana",
+      "jumbo-star"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "janice-de-jana",
+          "lumpini-park",
+          "jumbo-star",
+          "keep-the-faith",
+          "josias",
+          "kosak-piemont",
+          "lady-s-secret",
+          "kalou-de-lodeon",
+          "intrepide-marceaux"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T15:01:36.548874+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "keep-the-faith": 0.125611,
+      "josias": 0.060114,
+      "janice-de-jana": 0.221472,
+      "kosak-piemont": 0.011074,
+      "lady-s-secret": 0.056106,
+      "jumbo-star": 0.101397,
+      "lumpini-park": 0.36591,
+      "kalou-de-lodeon": 0.027148,
+      "intrepide-marceaux": 0.03117
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lumpini-park",
+      "janice-de-jana",
+      "keep-the-faith",
+      "jumbo-star",
+      "josias"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 8.6242,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · KEEP THE FAITH : aptitude",
+      "n°1 · KEEP THE FAITH : shoeing",
+      "n°2 · JOSIAS : aptitude",
+      "n°2 · JOSIAS : shoeing",
+      "n°3 · JANICE DE JANA : aptitude",
+      "n°3 · JANICE DE JANA : shoeing",
+      "n°4 · KOSAK PIEMONT : aptitude",
+      "n°4 · KOSAK PIEMONT : shoeing",
+      "n°5 · LADY'S SECRET : aptitude",
+      "n°5 · LADY'S SECRET : shoeing",
+      "n°6 · JUMBO STAR : aptitude",
+      "n°6 · JUMBO STAR : shoeing",
+      "n°7 · LUMPINI PARK : aptitude",
+      "n°7 · LUMPINI PARK : shoeing",
+      "n°8 · KALOU DE LODEON : aptitude",
+      "n°8 · KALOU DE LODEON : shoeing",
+      "n°9 · INTREPIDE MARCEAUX : aptitude",
+      "n°9 · INTREPIDE MARCEAUX : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.72 (saturé à 2.0) → 8.6/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-24T16:19:00+00:00",
+    "betting_close": "2026-12-24T16:09:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T15:01:54.301271+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 67.09,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T16:19:00+00:00",
+      "start_paris": "2026-12-24T17:19:00+01:00",
+      "close_lonab": "2026-12-24T16:09:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "lumpini-park",
+          "number": 7,
+          "name": "LUMPINI PARK",
+          "odds": 2.3,
+          "p_win": 0.3897268419150813,
+          "p_top3": 0.69595,
+          "p_top5": 0.8923,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "janice-de-jana",
+          "number": 3,
+          "name": "JANICE DE JANA",
+          "odds": 3.8,
+          "p_win": 0.22611139899132818,
+          "p_top3": 0.5466,
+          "p_top5": 0.80075,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "lumpini-park",
+          "number": 7,
+          "name": "LUMPINI PARK",
+          "odds": 2.3,
+          "p_win": 0.3897268419150813,
+          "p_top3": 0.69595,
+          "p_top5": 0.8923,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "janice-de-jana",
+          "number": 3,
+          "name": "JANICE DE JANA",
+          "odds": 3.8,
+          "p_win": 0.22611139899132818,
+          "p_top3": 0.5466,
+          "p_top5": 0.80075,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "lumpini-park",
+        "number": 7,
+        "name": "LUMPINI PARK",
+        "odds": 2.3,
+        "p_win": 0.3897268419150813,
+        "p_top3": 0.69595,
+        "p_top5": 0.8923,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "janice-de-jana",
+        "number": 3,
+        "name": "JANICE DE JANA",
+        "odds": 3.8,
+        "p_win": 0.22611139899132818,
+        "p_top3": 0.5466,
+        "p_top5": 0.80075,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "keep-the-faith",
+        "number": 1,
+        "name": "KEEP THE FAITH",
+        "odds": 6.7,
+        "p_win": 0.12225563966325427,
+        "p_top3": 0.405,
+        "p_top5": 0.6823,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "jumbo-star",
+        "number": 6,
+        "name": "JUMBO STAR",
+        "odds": 8.3,
+        "p_win": 0.09692268469492983,
+        "p_top3": 0.3654,
+        "p_top5": 0.6348,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "josias",
+        "number": 2,
+        "name": "JOSIAS",
+        "odds": 14.0,
+        "p_win": 0.05498385451564793,
+        "p_top3": 0.26895,
+        "p_top5": 0.5173,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "lumpini-park",
+            "number": 7,
+            "name": "LUMPINI PARK",
+            "odds": 2.3,
+            "p_win": 0.3897268419150813,
+            "p_top3": 0.69595,
+            "p_top5": 0.8923,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "janice-de-jana",
+            "number": 3,
+            "name": "JANICE DE JANA",
+            "odds": 3.8,
+            "p_win": 0.22611139899132818,
+            "p_top3": 0.5466,
+            "p_top5": 0.80075,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "lumpini-park",
+            "number": 7,
+            "name": "LUMPINI PARK",
+            "odds": 2.3,
+            "p_win": 0.3897268419150813,
+            "p_top3": 0.69595,
+            "p_top5": 0.8923,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "janice-de-jana",
+            "number": 3,
+            "name": "JANICE DE JANA",
+            "odds": 3.8,
+            "p_win": 0.22611139899132818,
+            "p_top3": 0.5466,
+            "p_top5": 0.80075,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "LUMPINI PARK",
+      "horse_id": "lumpini-park"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "JANICE DE JANA",
+      "horse_id": "janice-de-jana"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "KEEP THE FAITH",
+      "horse_id": "keep-the-faith"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "JUMBO STAR",
+      "horse_id": "jumbo-star"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "JOSIAS",
+      "horse_id": "josias"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "LADY'S SECRET",
+      "horse_id": "lady-s-secret"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "INTREPIDE MARCEAUX",
+      "horse_id": "intrepide-marceaux"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "KALOU DE LODEON",
+      "horse_id": "kalou-de-lodeon"
+    },
+    {
+      "rang": 9,
+      "numero": 4,
+      "cheval": "KOSAK PIEMONT",
+      "horse_id": "kosak-piemont"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "LUMPINI PARK",
+      "score": 8.3706
+    },
+    {
+      "numero": 3,
+      "cheval": "JANICE DE JANA",
+      "score": 6.6457
+    },
+    {
+      "numero": 1,
+      "cheval": "KEEP THE FAITH",
+      "score": 6.1201
+    },
+    {
+      "numero": 6,
+      "cheval": "JUMBO STAR",
+      "score": 6.0655
+    },
+    {
+      "numero": 2,
+      "cheval": "JOSIAS",
+      "score": 6.044
+    },
+    {
+      "numero": 5,
+      "cheval": "LADY'S SECRET",
+      "score": 5.9309
+    },
+    {
+      "numero": 9,
+      "cheval": "INTREPIDE MARCEAUX",
+      "score": 4.6895
+    },
+    {
+      "numero": 8,
+      "cheval": "KALOU DE LODEON",
+      "score": 4.3692
+    },
+    {
+      "numero": 4,
+      "cheval": "KOSAK PIEMONT",
+      "score": 3.0514
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.2676,
+      "entropie_norm": 0.7847,
+      "p_favori": 0.3897,
+      "ratio_1_2": 1.7236
+    },
+    "p_gagnant_dans_selection": 0.8858,
+    "nb_attendu_dans_top5": 3.527,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9984,
+      "3": 0.9302,
+      "4": 0.5283,
+      "5": 0.0706
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-24T15:00:52+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "93 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 7,
+        "cheval": "LUMPINI PARK",
+        "cote": 2.3,
+        "p_gagne": 0.3897,
+        "p_top3": 0.6959,
+        "p_top5": 0.8923,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "JANICE DE JANA",
+        "cote": 3.8,
+        "p_gagne": 0.2261,
+        "p_top3": 0.5466,
+        "p_top5": 0.8007,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "KEEP THE FAITH",
+        "cote": 6.7,
+        "p_gagne": 0.1223,
+        "p_top3": 0.405,
+        "p_top5": 0.6823,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "JUMBO STAR",
+        "cote": 8.3,
+        "p_gagne": 0.0969,
+        "p_top3": 0.3654,
+        "p_top5": 0.6348,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 2,
+        "cheval": "JOSIAS",
+        "cote": 14.0,
+        "p_gagne": 0.055,
+        "p_top3": 0.269,
+        "p_top5": 0.5173,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R3C5",
+  "stored_at": "2026-12-24T15:01:54.308548+00:00"
+}
