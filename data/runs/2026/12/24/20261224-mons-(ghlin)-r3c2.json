@@ -1,0 +1,872 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-mons-(ghlin)-r3c2",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "MONS (GHLIN)",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T14:40:00+00:00",
+    "race_number": 2,
+    "name": "CRITERIUM DES 4 ANS                     BELGIQUE",
+    "distance_m": 2300,
+    "terrain": null,
+    "prize": 7000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T13:14:21.441055+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "tiquila-vibe",
+        "name": "TIQUILA VIBE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "twister-bolets-e",
+        "name": "TWISTER BOLETS E",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "trotter-pavillon",
+        "name": "TROTTER PAVILLON",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ti-amo-du-mot",
+        "name": "TI AMO DU MOT",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tulipe-oasis",
+        "name": "TULIPE OASIS",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "TIQUILA VIBE (tiquila-vibe) : aucune cote récente disponible",
+      "TWISTER BOLETS E (twister-bolets-e) : aucune cote récente disponible",
+      "TROTTER PAVILLON (trotter-pavillon) : aucune cote récente disponible",
+      "TI AMO DU MOT (ti-amo-du-mot) : aucune cote récente disponible",
+      "TULIPE OASIS (tulipe-oasis) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "tiquila-vibe",
+      "twister-bolets-e",
+      "trotter-pavillon",
+      "ti-amo-du-mot",
+      "tulipe-oasis"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "twister-bolets-e",
+        "name": "TWISTER BOLETS E",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.107726872319656,
+          "forme": 9.014925373134329,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.0665,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ti-amo-du-mot",
+        "name": "TI AMO DU MOT",
+        "number": 4,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 7.014925373134328,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.6733,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tiquila-vibe",
+        "name": "TIQUILA VIBE",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.606617735348646,
+          "forme": 4.8955223880597005,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.4017,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "trotter-pavillon",
+        "name": "TROTTER PAVILLON",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.832570805028635,
+          "forme": 7.2835820895522385,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.9219,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tulipe-oasis",
+        "name": "TULIPE OASIS",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.98749625241916,
+          "forme": 6.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.4773,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "twister-bolets-e",
+      "ti-amo-du-mot",
+      "tiquila-vibe",
+      "trotter-pavillon",
+      "tulipe-oasis"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "tiquila-vibe": {
+          "horse_id": "tiquila-vibe",
+          "name": "TIQUILA VIBE",
+          "p_win": 0.10682,
+          "p_top3": 0.4922,
+          "p_top5": 1.0,
+          "expected_position": 3.3778,
+          "position_distribution": {
+            "1": 0.10682,
+            "2": 0.14242,
+            "3": 0.24296,
+            "4": 0.28174,
+            "5": 0.22606
+          }
+        },
+        "twister-bolets-e": {
+          "horse_id": "twister-bolets-e",
+          "name": "TWISTER BOLETS E",
+          "p_win": 0.40732,
+          "p_top3": 0.91018,
+          "p_top5": 1.0,
+          "expected_position": 1.9726,
+          "position_distribution": {
+            "1": 0.40732,
+            "2": 0.31956,
+            "3": 0.1833,
+            "4": 0.0728,
+            "5": 0.01702
+          }
+        },
+        "trotter-pavillon": {
+          "horse_id": "trotter-pavillon",
+          "name": "TROTTER PAVILLON",
+          "p_win": 0.08356,
+          "p_top3": 0.3971,
+          "p_top5": 1.0,
+          "expected_position": 3.6355,
+          "position_distribution": {
+            "1": 0.08356,
+            "2": 0.11742,
+            "3": 0.19612,
+            "4": 0.28572,
+            "5": 0.31718
+          }
+        },
+        "ti-amo-du-mot": {
+          "horse_id": "ti-amo-du-mot",
+          "name": "TI AMO DU MOT",
+          "p_win": 0.33358,
+          "p_top3": 0.8734,
+          "p_top5": 1.0,
+          "expected_position": 2.1603,
+          "position_distribution": {
+            "1": 0.33358,
+            "2": 0.3264,
+            "3": 0.21342,
+            "4": 0.09936,
+            "5": 0.02724
+          }
+        },
+        "tulipe-oasis": {
+          "horse_id": "tulipe-oasis",
+          "name": "TULIPE OASIS",
+          "p_win": 0.06872,
+          "p_top3": 0.32712,
+          "p_top5": 1.0,
+          "expected_position": 3.8537,
+          "position_distribution": {
+            "1": 0.06872,
+            "2": 0.0942,
+            "3": 0.1642,
+            "4": 0.26038,
+            "5": 0.4125
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "twister-bolets-e",
+          "ti-amo-du-mot",
+          "tiquila-vibe"
+        ],
+        "23": [
+          "twister-bolets-e",
+          "ti-amo-du-mot",
+          "tiquila-vibe"
+        ],
+        "37": [
+          "twister-bolets-e",
+          "ti-amo-du-mot",
+          "tiquila-vibe"
+        ],
+        "51": [
+          "twister-bolets-e",
+          "ti-amo-du-mot",
+          "tiquila-vibe"
+        ],
+        "73": [
+          "twister-bolets-e",
+          "ti-amo-du-mot",
+          "tiquila-vibe"
+        ]
+      },
+      "reference_top": [
+        "ti-amo-du-mot",
+        "tiquila-vibe",
+        "twister-bolets-e"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "twister-bolets-e": 10.0,
+        "ti-amo-du-mot": 5.0,
+        "tiquila-vibe": 0.0
+      },
+      "order": [
+        "twister-bolets-e",
+        "ti-amo-du-mot",
+        "tiquila-vibe"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "twister-bolets-e": 4.0,
+        "ti-amo-du-mot": 3.0,
+        "tiquila-vibe": 2.0,
+        "trotter-pavillon": 1.0,
+        "tulipe-oasis": 0.0
+      },
+      "order": [
+        "twister-bolets-e",
+        "ti-amo-du-mot",
+        "tiquila-vibe",
+        "trotter-pavillon",
+        "tulipe-oasis"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "twister-bolets-e",
+        "ti-amo-du-mot",
+        "tiquila-vibe",
+        "trotter-pavillon",
+        "tulipe-oasis"
+      ],
+      "copeland": {
+        "twister-bolets-e": 4.0,
+        "ti-amo-du-mot": 2.0,
+        "tiquila-vibe": 0.0,
+        "trotter-pavillon": -2.0,
+        "tulipe-oasis": -4.0
+      },
+      "normalized": {
+        "twister-bolets-e": 1.0,
+        "ti-amo-du-mot": 0.75,
+        "tiquila-vibe": 0.5,
+        "trotter-pavillon": 0.25,
+        "tulipe-oasis": 0.0
+      },
+      "mean_rank": {
+        "twister-bolets-e": 0.0,
+        "ti-amo-du-mot": 1.0,
+        "tiquila-vibe": 2.0,
+        "trotter-pavillon": 3.0,
+        "tulipe-oasis": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "tiquila-vibe",
+        "name": "TIQUILA VIBE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "twister-bolets-e",
+        "name": "TWISTER BOLETS E",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "trotter-pavillon",
+        "name": "TROTTER PAVILLON",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ti-amo-du-mot",
+        "name": "TI AMO DU MOT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tulipe-oasis",
+        "name": "TULIPE OASIS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "ti-amo-du-mot",
+          "trotter-pavillon",
+          "twister-bolets-e",
+          "tulipe-oasis",
+          "tiquila-vibe"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-24T13:11:47.293272+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "twister-bolets-e",
+      "ti-amo-du-mot",
+      "tiquila-vibe",
+      "trotter-pavillon",
+      "tulipe-oasis"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.34,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9659,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · TIQUILA VIBE : odds",
+      "n°1 · TIQUILA VIBE : aptitude",
+      "n°1 · TIQUILA VIBE : shoeing",
+      "n°2 · TWISTER BOLETS E : odds",
+      "n°2 · TWISTER BOLETS E : aptitude",
+      "n°2 · TWISTER BOLETS E : shoeing",
+      "n°3 · TROTTER PAVILLON : odds",
+      "n°3 · TROTTER PAVILLON : aptitude",
+      "n°3 · TROTTER PAVILLON : shoeing",
+      "n°4 · TI AMO DU MOT : odds",
+      "n°4 · TI AMO DU MOT : aptitude",
+      "n°4 · TI AMO DU MOT : shoeing",
+      "n°5 · TULIPE OASIS : odds",
+      "n°5 · TULIPE OASIS : aptitude",
+      "n°5 · TULIPE OASIS : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.39 (saturé à 2.0) → 2.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (15 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-24T14:40:00+00:00",
+    "betting_close": "2026-12-24T14:30:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T13:14:21.465132+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 75.64,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T14:40:00+00:00",
+      "start_paris": "2026-12-24T15:40:00+01:00",
+      "close_lonab": "2026-12-24T14:30:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "TWISTER BOLETS E",
+      "horse_id": "twister-bolets-e"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "TI AMO DU MOT",
+      "horse_id": "ti-amo-du-mot"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "TIQUILA VIBE",
+      "horse_id": "tiquila-vibe"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "TROTTER PAVILLON",
+      "horse_id": "trotter-pavillon"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "TULIPE OASIS",
+      "horse_id": "tulipe-oasis"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "TWISTER BOLETS E",
+      "score": 9.0665
+    },
+    {
+      "numero": 4,
+      "cheval": "TI AMO DU MOT",
+      "score": 8.6733
+    },
+    {
+      "numero": 1,
+      "cheval": "TIQUILA VIBE",
+      "score": 6.4017
+    },
+    {
+      "numero": 3,
+      "cheval": "TROTTER PAVILLON",
+      "score": 5.9219
+    },
+    {
+      "numero": 5,
+      "cheval": "TULIPE OASIS",
+      "score": 5.4773
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R3C2",
+  "stored_at": "2026-12-24T13:14:21.466603+00:00"
+}
