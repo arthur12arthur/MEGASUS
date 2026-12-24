@@ -1,0 +1,1306 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261224-pau-r2c6",
+  "date": "2026-12-24",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2026-12-24",
+    "start_time": "2026-12-24T13:50:00+00:00",
+    "race_number": 6,
+    "name": "PRIX ALFONSO DE PORTAGO",
+    "distance_m": 3700,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/24122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-24T13:09:47.601107+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "kiss-kiss",
+        "name": "KISS KISS",
+        "number": 1,
+        "odds_pdf": 9.4,
+        "odds_latest": 9.1,
+        "delta": -0.03191489361702135,
+        "implied_shift": -0.003507131166705632,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "iltone",
+        "name": "ILTONE",
+        "number": 2,
+        "odds_pdf": 4.7,
+        "odds_latest": 4.2,
+        "delta": -0.10638297872340426,
+        "implied_shift": -0.02532928064842957,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jeriko-bouloise",
+        "name": "JERIKO BOULOISE",
+        "number": 3,
+        "odds_pdf": 6.8,
+        "odds_latest": 5.7,
+        "delta": -0.1617647058823529,
+        "implied_shift": -0.02837977296181629,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kirikoo",
+        "name": "KIRIKOO",
+        "number": 4,
+        "odds_pdf": 14.0,
+        "odds_latest": 15.0,
+        "delta": 0.07142857142857142,
+        "implied_shift": 0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kola-d-oudairies",
+        "name": "KOLA D'OUDAIRIES",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "klaire-secrete",
+        "name": "KLAIRE SECRETE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "kolombin-des-isles",
+        "name": "KOLOMBIN DES ISLES",
+        "number": 7,
+        "odds_pdf": 7.1,
+        "odds_latest": 9.0,
+        "delta": 0.267605633802817,
+        "implied_shift": 0.029733959311424113,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "lutece-d-arthel",
+        "name": "LUTECE D'ARTHEL",
+        "number": 8,
+        "odds_pdf": 3.7,
+        "odds_latest": 3.8,
+        "delta": 0.02702702702702693,
+        "implied_shift": 0.007112375533428139,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lunatique-d-ainay",
+        "name": "LUNATIQUE D'AINAY",
+        "number": 9,
+        "odds_pdf": 7.4,
+        "odds_latest": 8.3,
+        "delta": 0.12162162162162167,
+        "implied_shift": 0.014653207424291756,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "klaire-secrete"
+    ],
+    "warnings": [
+      "KLAIRE SECRETE (klaire-secrete) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "kiss-kiss",
+      "iltone",
+      "jeriko-bouloise",
+      "kirikoo",
+      "kola-d-oudairies",
+      "kolombin-des-isles",
+      "lutece-d-arthel",
+      "lunatique-d-ainay"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "iltone",
+        "name": "ILTONE",
+        "number": 2,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.1944,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lutece-d-arthel",
+        "name": "LUTECE D'ARTHEL",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.618012774855073,
+          "forme": 6.208955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.191,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kirikoo",
+        "name": "KIRIKOO",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.3483177579616665,
+          "forme": 6.477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.9838,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jeriko-bouloise",
+        "name": "JERIKO BOULOISE",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.967784862038052,
+          "forme": 5.313432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.8567,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lunatique-d-ainay",
+        "name": "LUNATIQUE D'AINAY",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.976838906952539,
+          "forme": 6.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.7304,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kiss-kiss",
+        "name": "KISS KISS",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.970599301925063,
+          "forme": 4.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0707,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kolombin-des-isles",
+        "name": "KOLOMBIN DES ISLES",
+        "number": 7,
+        "dimensions": {
+          "historique": 3.904624258741501,
+          "forme": 4.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.3507,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kola-d-oudairies",
+        "name": "KOLA D'OUDAIRIES",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.439284342993597,
+          "forme": 3.895522388059701,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.2117,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lutece-d-arthel",
+      "iltone",
+      "kirikoo",
+      "jeriko-bouloise",
+      "lunatique-d-ainay",
+      "kiss-kiss",
+      "kolombin-des-isles",
+      "kola-d-oudairies"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "kiss-kiss": {
+          "horse_id": "kiss-kiss",
+          "name": "KISS KISS",
+          "p_win": 0.08308,
+          "p_top3": 0.28258,
+          "p_top5": 0.55222,
+          "expected_position": 4.8627,
+          "position_distribution": {
+            "1": 0.08308,
+            "2": 0.09322,
+            "3": 0.10628,
+            "4": 0.12162,
+            "5": 0.14802,
+            "6": 0.1818,
+            "7": 0.17086,
+            "8": 0.09512
+          }
+        },
+        "iltone": {
+          "horse_id": "iltone",
+          "name": "ILTONE",
+          "p_win": 0.23708,
+          "p_top3": 0.63652,
+          "p_top5": 0.89536,
+          "expected_position": 3.0379,
+          "position_distribution": {
+            "1": 0.23708,
+            "2": 0.21442,
+            "3": 0.18502,
+            "4": 0.1503,
+            "5": 0.10854,
+            "6": 0.06668,
+            "7": 0.03078,
+            "8": 0.00718
+          }
+        },
+        "jeriko-bouloise": {
+          "horse_id": "jeriko-bouloise",
+          "name": "JERIKO BOULOISE",
+          "p_win": 0.1232,
+          "p_top3": 0.39584,
+          "p_top5": 0.70604,
+          "expected_position": 4.1588,
+          "position_distribution": {
+            "1": 0.1232,
+            "2": 0.13108,
+            "3": 0.14156,
+            "4": 0.15248,
+            "5": 0.15772,
+            "6": 0.14836,
+            "7": 0.10472,
+            "8": 0.04088
+          }
+        },
+        "kirikoo": {
+          "horse_id": "kirikoo",
+          "name": "KIRIKOO",
+          "p_win": 0.1323,
+          "p_top3": 0.42154,
+          "p_top5": 0.73264,
+          "expected_position": 4.0308,
+          "position_distribution": {
+            "1": 0.1323,
+            "2": 0.14022,
+            "3": 0.14902,
+            "4": 0.15454,
+            "5": 0.15656,
+            "6": 0.13816,
+            "7": 0.09252,
+            "8": 0.03668
+          }
+        },
+        "kola-d-oudairies": {
+          "horse_id": "kola-d-oudairies",
+          "name": "KOLA D'OUDAIRIES",
+          "p_win": 0.03218,
+          "p_top3": 0.11636,
+          "p_top5": 0.25698,
+          "expected_position": 6.3719,
+          "position_distribution": {
+            "1": 0.03218,
+            "2": 0.03776,
+            "3": 0.04642,
+            "4": 0.05944,
+            "5": 0.08118,
+            "6": 0.11906,
+            "7": 0.22476,
+            "8": 0.3992
+          }
+        },
+        "kolombin-des-isles": {
+          "horse_id": "kolombin-des-isles",
+          "name": "KOLOMBIN DES ISLES",
+          "p_win": 0.03492,
+          "p_top3": 0.12472,
+          "p_top5": 0.2739,
+          "expected_position": 6.2678,
+          "position_distribution": {
+            "1": 0.03492,
+            "2": 0.04122,
+            "3": 0.04858,
+            "4": 0.06412,
+            "5": 0.08506,
+            "6": 0.1247,
+            "7": 0.2365,
+            "8": 0.3649
+          }
+        },
+        "lutece-d-arthel": {
+          "horse_id": "lutece-d-arthel",
+          "name": "LUTECE D'ARTHEL",
+          "p_win": 0.2386,
+          "p_top3": 0.64238,
+          "p_top5": 0.898,
+          "expected_position": 3.0155,
+          "position_distribution": {
+            "1": 0.2386,
+            "2": 0.2166,
+            "3": 0.18718,
+            "4": 0.15006,
+            "5": 0.10556,
+            "6": 0.06678,
+            "7": 0.0283,
+            "8": 0.00692
+          }
+        },
+        "lunatique-d-ainay": {
+          "horse_id": "lunatique-d-ainay",
+          "name": "LUNATIQUE D'AINAY",
+          "p_win": 0.11864,
+          "p_top3": 0.38006,
+          "p_top5": 0.68486,
+          "expected_position": 4.2546,
+          "position_distribution": {
+            "1": 0.11864,
+            "2": 0.12548,
+            "3": 0.13594,
+            "4": 0.14744,
+            "5": 0.15736,
+            "6": 0.15446,
+            "7": 0.11156,
+            "8": 0.04912
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "iltone",
+          "lutece-d-arthel",
+          "kirikoo"
+        ],
+        "23": [
+          "lutece-d-arthel",
+          "iltone",
+          "kirikoo"
+        ],
+        "37": [
+          "lutece-d-arthel",
+          "iltone",
+          "kirikoo"
+        ],
+        "51": [
+          "lutece-d-arthel",
+          "iltone",
+          "kirikoo"
+        ],
+        "73": [
+          "lutece-d-arthel",
+          "iltone",
+          "kirikoo"
+        ]
+      },
+      "reference_top": [
+        "iltone",
+        "kirikoo",
+        "lutece-d-arthel"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "iltone": 6.0,
+        "lutece-d-arthel": 9.0,
+        "kirikoo": 0.0
+      },
+      "order": [
+        "lutece-d-arthel",
+        "iltone",
+        "kirikoo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "iltone": 7.0,
+        "lutece-d-arthel": 6.0,
+        "kirikoo": 5.0,
+        "jeriko-bouloise": 4.0,
+        "lunatique-d-ainay": 3.0,
+        "kiss-kiss": 2.0,
+        "kolombin-des-isles": 1.0,
+        "kola-d-oudairies": 0.0
+      },
+      "order": [
+        "iltone",
+        "lutece-d-arthel",
+        "kirikoo",
+        "jeriko-bouloise",
+        "lunatique-d-ainay",
+        "kiss-kiss",
+        "kolombin-des-isles",
+        "kola-d-oudairies"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lutece-d-arthel",
+        "iltone",
+        "kirikoo",
+        "jeriko-bouloise",
+        "lunatique-d-ainay",
+        "kiss-kiss",
+        "kolombin-des-isles",
+        "kola-d-oudairies"
+      ],
+      "copeland": {
+        "lutece-d-arthel": 7.0,
+        "iltone": 5.0,
+        "kirikoo": 3.0,
+        "jeriko-bouloise": 1.0,
+        "lunatique-d-ainay": -1.0,
+        "kiss-kiss": -3.0,
+        "kolombin-des-isles": -5.0,
+        "kola-d-oudairies": -7.0
+      },
+      "normalized": {
+        "lutece-d-arthel": 1.0,
+        "iltone": 0.8571,
+        "kirikoo": 0.7143,
+        "jeriko-bouloise": 0.5714,
+        "lunatique-d-ainay": 0.4286,
+        "kiss-kiss": 0.2857,
+        "kolombin-des-isles": 0.1429,
+        "kola-d-oudairies": 0.0
+      },
+      "mean_rank": {
+        "lutece-d-arthel": 0.3333,
+        "iltone": 0.6667,
+        "kirikoo": 2.0,
+        "jeriko-bouloise": 3.0,
+        "lunatique-d-ainay": 4.0,
+        "kiss-kiss": 5.0,
+        "kolombin-des-isles": 6.0,
+        "kola-d-oudairies": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "kiss-kiss",
+        "name": "KISS KISS",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iltone",
+        "name": "ILTONE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jeriko-bouloise",
+        "name": "JERIKO BOULOISE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kirikoo",
+        "name": "KIRIKOO",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kola-d-oudairies",
+        "name": "KOLA D'OUDAIRIES",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kolombin-des-isles",
+        "name": "KOLOMBIN DES ISLES",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lutece-d-arthel",
+        "name": "LUTECE D'ARTHEL",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lunatique-d-ainay",
+        "name": "LUNATIQUE D'AINAY",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "kirikoo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "lutece-d-arthel",
+          "iltone",
+          "kiss-kiss",
+          "lunatique-d-ainay",
+          "jeriko-bouloise",
+          "kirikoo",
+          "kola-d-oudairies",
+          "kolombin-des-isles"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-24T13:09:31.142217+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "kiss-kiss": 0.093464,
+      "iltone": 0.202505,
+      "jeriko-bouloise": 0.149214,
+      "kirikoo": 0.056701,
+      "kola-d-oudairies": 0.07732,
+      "kolombin-des-isles": 0.094502,
+      "lutece-d-arthel": 0.223821,
+      "lunatique-d-ainay": 0.102472
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lutece-d-arthel",
+      "iltone",
+      "kirikoo",
+      "jeriko-bouloise",
+      "lunatique-d-ainay"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.505,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.0171,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · KISS KISS : aptitude",
+      "n°2 · ILTONE : aptitude",
+      "n°3 · JERIKO BOULOISE : aptitude",
+      "n°4 · KIRIKOO : aptitude",
+      "n°5 · KOLA D'OUDAIRIES : aptitude",
+      "n°7 · KOLOMBIN DES ISLES : aptitude",
+      "n°8 · LUTECE D'ARTHEL : aptitude",
+      "n°9 · LUNATIQUE D'AINAY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-24T13:50:00+00:00",
+    "betting_close": "2026-12-24T13:40:00+00:00",
+    "race_started": false,
+    "now": "2026-12-24T13:09:47.631022+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 30.21,
+    "schedule": {
+      "start_ouagadougou": "2026-12-24T13:50:00+00:00",
+      "start_paris": "2026-12-24T14:50:00+01:00",
+      "close_lonab": "2026-12-24T13:40:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "lutece-d-arthel",
+        "number": 8,
+        "name": "LUTECE D'ARTHEL",
+        "odds": 3.8,
+        "p_win": 0.23298435699417977,
+        "p_top3": 0.5315,
+        "p_top5": 0.779,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "iltone",
+        "number": 2,
+        "name": "ILTONE",
+        "odds": 4.2,
+        "p_win": 0.20902436410477648,
+        "p_top3": 0.50425,
+        "p_top5": 0.75755,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "jeriko-bouloise",
+        "number": 3,
+        "name": "JERIKO BOULOISE",
+        "odds": 5.7,
+        "p_win": 0.1501035662062354,
+        "p_top3": 0.4257,
+        "p_top5": 0.6935,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "lunatique-d-ainay",
+        "number": 9,
+        "name": "LUNATIQUE D'AINAY",
+        "odds": 8.3,
+        "p_win": 0.09986877916165517,
+        "p_top3": 0.3488,
+        "p_top5": 0.603,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "kolombin-des-isles",
+        "number": 7,
+        "name": "KOLOMBIN DES ISLES",
+        "odds": 9.0,
+        "p_win": 0.09147469360452448,
+        "p_top3": 0.32445,
+        "p_top5": 0.5784,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "LUTECE D'ARTHEL",
+      "horse_id": "lutece-d-arthel"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "ILTONE",
+      "horse_id": "iltone"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "KIRIKOO",
+      "horse_id": "kirikoo"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "JERIKO BOULOISE",
+      "horse_id": "jeriko-bouloise"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "LUNATIQUE D'AINAY",
+      "horse_id": "lunatique-d-ainay"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "KISS KISS",
+      "horse_id": "kiss-kiss"
+    },
+    {
+      "rang": 7,
+      "numero": 7,
+      "cheval": "KOLOMBIN DES ISLES",
+      "horse_id": "kolombin-des-isles"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "KOLA D'OUDAIRIES",
+      "horse_id": "kola-d-oudairies"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "ILTONE",
+      "score": 8.1944
+    },
+    {
+      "numero": 8,
+      "cheval": "LUTECE D'ARTHEL",
+      "score": 8.191
+    },
+    {
+      "numero": 4,
+      "cheval": "KIRIKOO",
+      "score": 6.9838
+    },
+    {
+      "numero": 3,
+      "cheval": "JERIKO BOULOISE",
+      "score": 6.8567
+    },
+    {
+      "numero": 9,
+      "cheval": "LUNATIQUE D'AINAY",
+      "score": 6.7304
+    },
+    {
+      "numero": 1,
+      "cheval": "KISS KISS",
+      "score": 6.0707
+    },
+    {
+      "numero": 7,
+      "cheval": "KOLOMBIN DES ISLES",
+      "score": 4.3507
+    },
+    {
+      "numero": 5,
+      "cheval": "KOLA D'OUDAIRIES",
+      "score": 4.2117
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.4436,
+      "entropie_norm": 0.9446,
+      "p_favori": 0.233,
+      "ratio_1_2": 1.1146
+    },
+    "p_gagnant_dans_selection": 0.7901,
+    "nb_attendu_dans_top5": 3.411,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9152,
+      "4": 0.4521,
+      "5": 0.0442
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-24T13:00:29+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "92 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "LUTECE D'ARTHEL",
+        "cote": 3.8,
+        "p_gagne": 0.233,
+        "p_top3": 0.5315,
+        "p_top5": 0.779,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "ILTONE",
+        "cote": 4.2,
+        "p_gagne": 0.209,
+        "p_top3": 0.5042,
+        "p_top5": 0.7575,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "JERIKO BOULOISE",
+        "cote": 5.7,
+        "p_gagne": 0.1501,
+        "p_top3": 0.4257,
+        "p_top5": 0.6935,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 9,
+        "cheval": "LUNATIQUE D'AINAY",
+        "cote": 8.3,
+        "p_gagne": 0.0999,
+        "p_top3": 0.3488,
+        "p_top5": 0.603,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 7,
+        "cheval": "KOLOMBIN DES ISLES",
+        "cote": 9.0,
+        "p_gagne": 0.0915,
+        "p_top3": 0.3245,
+        "p_top5": 0.5784,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-24:R2C6",
+  "stored_at": "2026-12-24T13:09:47.641917+00:00"
+}
