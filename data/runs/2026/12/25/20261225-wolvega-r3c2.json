@@ -1,0 +1,1338 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-wolvega-r3c2",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T15:42:00+00:00",
+    "race_number": 2,
+    "name": "PRIX MODRIC RENKA                       PAYS BAS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 4400.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T14:43:21.532469+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "king-hazelaar",
+        "name": "KING HAZELAAR",
+        "number": 1,
+        "odds_pdf": 8.0,
+        "odds_latest": 8.3,
+        "delta": 0.03750000000000009,
+        "implied_shift": 0.004518072289156641,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "vikens-whoknow",
+        "name": "VIKENS WHOKNOW",
+        "number": 2,
+        "odds_pdf": 6.6,
+        "odds_latest": 6.4,
+        "delta": -0.030303030303030196,
+        "implied_shift": -0.004734848484848481,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "no-surrender",
+        "name": "NO SURRENDER",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "radinka-vrijthout",
+        "name": "RADINKA VRIJTHOUT",
+        "number": 4,
+        "odds_pdf": 7.8,
+        "odds_latest": 5.4,
+        "delta": -0.30769230769230765,
+        "implied_shift": -0.05698005698005695,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "novastar-draviet",
+        "name": "NOVASTAR DRAVIET",
+        "number": 5,
+        "odds_pdf": 4.5,
+        "odds_latest": 4.0,
+        "delta": -0.1111111111111111,
+        "implied_shift": -0.02777777777777779,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nirvana-fashion",
+        "name": "NIRVANA FASHION",
+        "number": 6,
+        "odds_pdf": 8.7,
+        "odds_latest": 12.0,
+        "delta": 0.3793103448275863,
+        "implied_shift": 0.03160919540229887,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "nervolo",
+        "name": "NERVOLO",
+        "number": 7,
+        "odds_pdf": 2.8,
+        "odds_latest": 3.1,
+        "delta": 0.10714285714285725,
+        "implied_shift": 0.03456221198156684,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nero-hollandia",
+        "name": "NERO HOLLANDIA",
+        "number": 8,
+        "odds_pdf": 12.0,
+        "odds_latest": 16.0,
+        "delta": 0.3333333333333333,
+        "implied_shift": 0.02083333333333333,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [
+      "no-surrender"
+    ],
+    "warnings": [
+      "NO SURRENDER (no-surrender) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "king-hazelaar",
+      "vikens-whoknow",
+      "radinka-vrijthout",
+      "novastar-draviet",
+      "nirvana-fashion",
+      "nervolo",
+      "nero-hollandia"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nervolo",
+        "name": "NERVOLO",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.710103915060772,
+          "forme": 8.119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.0031,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vikens-whoknow",
+        "name": "VIKENS WHOKNOW",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.918705138407102,
+          "forme": 6.865671641791044,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.5618,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "novastar-draviet",
+        "name": "NOVASTAR DRAVIET",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.631814414660123,
+          "forme": 7.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.4887,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "king-hazelaar",
+        "name": "KING HAZELAAR",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.839093592446416,
+          "forme": 5.164179104477612,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7614,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "radinka-vrijthout",
+        "name": "RADINKA VRIJTHOUT",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.620211029313326,
+          "forme": 1.9402985074626866,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2069,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nirvana-fashion",
+        "name": "NIRVANA FASHION",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.851932194780215,
+          "forme": 5.850746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.2958,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nero-hollandia",
+        "name": "NERO HOLLANDIA",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 3.477611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.3234,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nervolo",
+      "vikens-whoknow",
+      "novastar-draviet",
+      "king-hazelaar",
+      "radinka-vrijthout",
+      "nirvana-fashion",
+      "nero-hollandia"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "king-hazelaar": {
+          "horse_id": "king-hazelaar",
+          "name": "KING HAZELAAR",
+          "p_win": 0.14844,
+          "p_top3": 0.485,
+          "p_top5": 0.8629,
+          "expected_position": 3.539,
+          "position_distribution": {
+            "1": 0.14844,
+            "2": 0.16006,
+            "3": 0.1765,
+            "4": 0.20258,
+            "5": 0.17532,
+            "6": 0.1057,
+            "7": 0.0314
+          }
+        },
+        "vikens-whoknow": {
+          "horse_id": "vikens-whoknow",
+          "name": "VIKENS WHOKNOW",
+          "p_win": 0.22456,
+          "p_top3": 0.64602,
+          "p_top5": 0.93558,
+          "expected_position": 2.9452,
+          "position_distribution": {
+            "1": 0.22456,
+            "2": 0.21548,
+            "3": 0.20598,
+            "4": 0.17398,
+            "5": 0.11558,
+            "6": 0.05306,
+            "7": 0.01136
+          }
+        },
+        "radinka-vrijthout": {
+          "horse_id": "radinka-vrijthout",
+          "name": "RADINKA VRIJTHOUT",
+          "p_win": 0.06858,
+          "p_top3": 0.25352,
+          "p_top5": 0.61338,
+          "expected_position": 4.6691,
+          "position_distribution": {
+            "1": 0.06858,
+            "2": 0.0822,
+            "3": 0.10274,
+            "4": 0.13656,
+            "5": 0.2233,
+            "6": 0.2412,
+            "7": 0.14542
+          }
+        },
+        "novastar-draviet": {
+          "horse_id": "novastar-draviet",
+          "name": "NOVASTAR DRAVIET",
+          "p_win": 0.21346,
+          "p_top3": 0.6307,
+          "p_top5": 0.93152,
+          "expected_position": 3.0026,
+          "position_distribution": {
+            "1": 0.21346,
+            "2": 0.21206,
+            "3": 0.20518,
+            "4": 0.17852,
+            "5": 0.1223,
+            "6": 0.05548,
+            "7": 0.013
+          }
+        },
+        "nirvana-fashion": {
+          "horse_id": "nirvana-fashion",
+          "name": "NIRVANA FASHION",
+          "p_win": 0.04208,
+          "p_top3": 0.16014,
+          "p_top5": 0.42188,
+          "expected_position": 5.3101,
+          "position_distribution": {
+            "1": 0.04208,
+            "2": 0.05146,
+            "3": 0.0666,
+            "4": 0.09734,
+            "5": 0.1644,
+            "6": 0.29292,
+            "7": 0.2852
+          }
+        },
+        "nervolo": {
+          "horse_id": "nervolo",
+          "name": "NERVOLO",
+          "p_win": 0.27748,
+          "p_top3": 0.72242,
+          "p_top5": 0.96274,
+          "expected_position": 2.6473,
+          "position_distribution": {
+            "1": 0.27748,
+            "2": 0.24454,
+            "3": 0.2004,
+            "4": 0.15138,
+            "5": 0.08894,
+            "6": 0.03148,
+            "7": 0.00578
+          }
+        },
+        "nero-hollandia": {
+          "horse_id": "nero-hollandia",
+          "name": "NERO HOLLANDIA",
+          "p_win": 0.0254,
+          "p_top3": 0.1022,
+          "p_top5": 0.272,
+          "expected_position": 5.8868,
+          "position_distribution": {
+            "1": 0.0254,
+            "2": 0.0342,
+            "3": 0.0426,
+            "4": 0.05964,
+            "5": 0.11016,
+            "6": 0.22016,
+            "7": 0.50784
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nervolo",
+          "vikens-whoknow",
+          "novastar-draviet"
+        ],
+        "23": [
+          "nervolo",
+          "vikens-whoknow",
+          "novastar-draviet"
+        ],
+        "37": [
+          "nervolo",
+          "vikens-whoknow",
+          "novastar-draviet"
+        ],
+        "51": [
+          "nervolo",
+          "vikens-whoknow",
+          "novastar-draviet"
+        ],
+        "73": [
+          "nervolo",
+          "vikens-whoknow",
+          "novastar-draviet"
+        ]
+      },
+      "reference_top": [
+        "nervolo",
+        "novastar-draviet",
+        "vikens-whoknow"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nervolo": 10.0,
+        "vikens-whoknow": 5.0,
+        "novastar-draviet": 0.0
+      },
+      "order": [
+        "nervolo",
+        "vikens-whoknow",
+        "novastar-draviet"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nervolo": 6.0,
+        "vikens-whoknow": 5.0,
+        "novastar-draviet": 4.0,
+        "king-hazelaar": 3.0,
+        "radinka-vrijthout": 2.0,
+        "nirvana-fashion": 1.0,
+        "nero-hollandia": 0.0
+      },
+      "order": [
+        "nervolo",
+        "vikens-whoknow",
+        "novastar-draviet",
+        "king-hazelaar",
+        "radinka-vrijthout",
+        "nirvana-fashion",
+        "nero-hollandia"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nervolo",
+        "vikens-whoknow",
+        "novastar-draviet",
+        "king-hazelaar",
+        "radinka-vrijthout",
+        "nirvana-fashion",
+        "nero-hollandia"
+      ],
+      "copeland": {
+        "nervolo": 6.0,
+        "vikens-whoknow": 4.0,
+        "novastar-draviet": 2.0,
+        "king-hazelaar": 0.0,
+        "radinka-vrijthout": -2.0,
+        "nirvana-fashion": -4.0,
+        "nero-hollandia": -6.0
+      },
+      "normalized": {
+        "nervolo": 1.0,
+        "vikens-whoknow": 0.8333,
+        "novastar-draviet": 0.6667,
+        "king-hazelaar": 0.5,
+        "radinka-vrijthout": 0.3333,
+        "nirvana-fashion": 0.1667,
+        "nero-hollandia": 0.0
+      },
+      "mean_rank": {
+        "nervolo": 0.0,
+        "vikens-whoknow": 1.0,
+        "novastar-draviet": 2.0,
+        "king-hazelaar": 3.0,
+        "radinka-vrijthout": 4.0,
+        "nirvana-fashion": 5.0,
+        "nero-hollandia": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "king-hazelaar",
+        "name": "KING HAZELAAR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vikens-whoknow",
+        "name": "VIKENS WHOKNOW",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "radinka-vrijthout",
+        "name": "RADINKA VRIJTHOUT",
+        "number": 4,
+        "signals": [
+          "cote fondue de -31% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "novastar-draviet",
+        "name": "NOVASTAR DRAVIET",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nirvana-fashion",
+        "name": "NIRVANA FASHION",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nervolo",
+        "name": "NERVOLO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nero-hollandia",
+        "name": "NERO HOLLANDIA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "radinka-vrijthout"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "novastar-draviet",
+          "nervolo",
+          "vikens-whoknow",
+          "king-hazelaar",
+          "radinka-vrijthout",
+          "nirvana-fashion",
+          "nero-hollandia"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:43:09.158571+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "king-hazelaar": 0.102075,
+      "vikens-whoknow": 0.132378,
+      "radinka-vrijthout": 0.156893,
+      "novastar-draviet": 0.211805,
+      "nirvana-fashion": 0.070602,
+      "nervolo": 0.273297,
+      "nero-hollandia": 0.052951
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nervolo",
+      "vikens-whoknow",
+      "novastar-draviet",
+      "king-hazelaar",
+      "radinka-vrijthout"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.829,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.2066,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · KING HAZELAAR : aptitude",
+      "n°1 · KING HAZELAAR : shoeing",
+      "n°2 · VIKENS WHOKNOW : aptitude",
+      "n°2 · VIKENS WHOKNOW : shoeing",
+      "n°4 · RADINKA VRIJTHOUT : aptitude",
+      "n°4 · RADINKA VRIJTHOUT : shoeing",
+      "n°5 · NOVASTAR DRAVIET : aptitude",
+      "n°5 · NOVASTAR DRAVIET : shoeing",
+      "n°6 · NIRVANA FASHION : aptitude",
+      "n°6 · NIRVANA FASHION : shoeing",
+      "n°7 · NERVOLO : aptitude",
+      "n°7 · NERVOLO : shoeing",
+      "n°8 · NERO HOLLANDIA : aptitude",
+      "n°8 · NERO HOLLANDIA : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.44 (saturé à 2.0) → 2.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (14 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T15:42:00+00:00",
+    "betting_close": "2026-12-25T15:32:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T14:43:21.560184+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 48.64,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T15:42:00+00:00",
+      "start_paris": "2026-12-25T16:42:00+01:00",
+      "close_lonab": "2026-12-25T15:32:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nervolo",
+          "number": 7,
+          "name": "NERVOLO",
+          "odds": 3.1,
+          "p_win": 0.28531069467151843,
+          "p_top3": 0.6157,
+          "p_top5": 0.8723,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "novastar-draviet",
+          "number": 5,
+          "name": "NOVASTAR DRAVIET",
+          "odds": 4.0,
+          "p_win": 0.21641526322519725,
+          "p_top3": 0.5525,
+          "p_top5": 0.82965,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nervolo",
+          "number": 7,
+          "name": "NERVOLO",
+          "odds": 3.1,
+          "p_win": 0.28531069467151843,
+          "p_top3": 0.6157,
+          "p_top5": 0.8723,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "novastar-draviet",
+          "number": 5,
+          "name": "NOVASTAR DRAVIET",
+          "odds": 4.0,
+          "p_win": 0.21641526322519725,
+          "p_top3": 0.5525,
+          "p_top5": 0.82965,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nervolo",
+        "number": 7,
+        "name": "NERVOLO",
+        "odds": 3.1,
+        "p_win": 0.28531069467151843,
+        "p_top3": 0.6157,
+        "p_top5": 0.8723,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "novastar-draviet",
+        "number": 5,
+        "name": "NOVASTAR DRAVIET",
+        "odds": 4.0,
+        "p_win": 0.21641526322519725,
+        "p_top3": 0.5525,
+        "p_top5": 0.82965,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "radinka-vrijthout",
+        "number": 4,
+        "name": "RADINKA VRIJTHOUT",
+        "odds": 5.4,
+        "p_win": 0.15630288062423484,
+        "p_top3": 0.47385,
+        "p_top5": 0.7728,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "vikens-whoknow",
+        "number": 2,
+        "name": "VIKENS WHOKNOW",
+        "odds": 6.4,
+        "p_win": 0.13000515997169332,
+        "p_top3": 0.42925,
+        "p_top5": 0.72985,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "king-hazelaar",
+        "number": 1,
+        "name": "KING HAZELAAR",
+        "odds": 8.3,
+        "p_win": 0.09807202895264053,
+        "p_top3": 0.37665,
+        "p_top5": 0.6821,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nervolo",
+            "number": 7,
+            "name": "NERVOLO",
+            "odds": 3.1,
+            "p_win": 0.28531069467151843,
+            "p_top3": 0.6157,
+            "p_top5": 0.8723,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "novastar-draviet",
+            "number": 5,
+            "name": "NOVASTAR DRAVIET",
+            "odds": 4.0,
+            "p_win": 0.21641526322519725,
+            "p_top3": 0.5525,
+            "p_top5": 0.82965,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nervolo",
+            "number": 7,
+            "name": "NERVOLO",
+            "odds": 3.1,
+            "p_win": 0.28531069467151843,
+            "p_top3": 0.6157,
+            "p_top5": 0.8723,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "novastar-draviet",
+            "number": 5,
+            "name": "NOVASTAR DRAVIET",
+            "odds": 4.0,
+            "p_win": 0.21641526322519725,
+            "p_top3": 0.5525,
+            "p_top5": 0.82965,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "NERVOLO",
+      "horse_id": "nervolo"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "VIKENS WHOKNOW",
+      "horse_id": "vikens-whoknow"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "NOVASTAR DRAVIET",
+      "horse_id": "novastar-draviet"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "KING HAZELAAR",
+      "horse_id": "king-hazelaar"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "RADINKA VRIJTHOUT",
+      "horse_id": "radinka-vrijthout"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "NIRVANA FASHION",
+      "horse_id": "nirvana-fashion"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "NERO HOLLANDIA",
+      "horse_id": "nero-hollandia"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "NERVOLO",
+      "score": 9.0031
+    },
+    {
+      "numero": 2,
+      "cheval": "VIKENS WHOKNOW",
+      "score": 8.5618
+    },
+    {
+      "numero": 5,
+      "cheval": "NOVASTAR DRAVIET",
+      "score": 8.4887
+    },
+    {
+      "numero": 1,
+      "cheval": "KING HAZELAAR",
+      "score": 7.7614
+    },
+    {
+      "numero": 4,
+      "cheval": "RADINKA VRIJTHOUT",
+      "score": 6.2069
+    },
+    {
+      "numero": 6,
+      "cheval": "NIRVANA FASHION",
+      "score": 5.2958
+    },
+    {
+      "numero": 8,
+      "cheval": "NERO HOLLANDIA",
+      "score": 4.3234
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.3813,
+      "entropie_norm": 0.9235,
+      "p_favori": 0.2853,
+      "ratio_1_2": 1.3183
+    },
+    "p_gagnant_dans_selection": 0.8855,
+    "nb_attendu_dans_top5": 3.887,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7472,
+      "5": 0.1394
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T14:30:41+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 7,
+        "cheval": "NERVOLO",
+        "cote": 3.1,
+        "p_gagne": 0.2853,
+        "p_top3": 0.6157,
+        "p_top5": 0.8723,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "NOVASTAR DRAVIET",
+        "cote": 4.0,
+        "p_gagne": 0.2164,
+        "p_top3": 0.5525,
+        "p_top5": 0.8296,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "RADINKA VRIJTHOUT",
+        "cote": 5.4,
+        "p_gagne": 0.1563,
+        "p_top3": 0.4738,
+        "p_top5": 0.7728,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "VIKENS WHOKNOW",
+        "cote": 6.4,
+        "p_gagne": 0.13,
+        "p_top3": 0.4293,
+        "p_top5": 0.7298,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "KING HAZELAAR",
+        "cote": 8.3,
+        "p_gagne": 0.0981,
+        "p_top3": 0.3766,
+        "p_top5": 0.6821,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R3C2",
+  "stored_at": "2026-12-25T14:43:21.570322+00:00"
+}
