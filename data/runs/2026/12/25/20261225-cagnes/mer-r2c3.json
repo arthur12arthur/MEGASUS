@@ -1,0 +1,1299 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-cagnes/mer-r2c3",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T12:05:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE GLASGOW",
+    "distance_m": 3700,
+    "terrain": null,
+    "prize": 19000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T10:49:40.543751+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "tederino",
+        "name": "TEDERINO",
+        "number": 1,
+        "odds_pdf": 5.1,
+        "odds_latest": 5.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mindanao",
+        "name": "MINDANAO",
+        "number": 2,
+        "odds_pdf": 20.0,
+        "odds_latest": 21.0,
+        "delta": 0.05,
+        "implied_shift": 0.0023809523809523864,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nextobe-has",
+        "name": "NEXTOBE HAS",
+        "number": 3,
+        "odds_pdf": 2.6,
+        "odds_latest": 2.8,
+        "delta": 0.07692307692307682,
+        "implied_shift": 0.02747252747252743,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "name": "BORN TO DEFEAT",
+        "number": 4,
+        "odds_pdf": 9.6,
+        "odds_latest": 8.9,
+        "delta": -0.0729166666666666,
+        "implied_shift": -0.008192883895131078,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "crystal-tone",
+        "name": "CRYSTAL TONE",
+        "number": 5,
+        "odds_pdf": 8.4,
+        "odds_latest": 7.7,
+        "delta": -0.08333333333333336,
+        "implied_shift": -0.010822510822510817,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "no-pain-no-gain",
+        "name": "NO PAIN NO GAIN",
+        "number": 6,
+        "odds_pdf": 13.0,
+        "odds_latest": 13.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mailune",
+        "name": "MAILUNE",
+        "number": 7,
+        "odds_pdf": 4.0,
+        "odds_latest": 4.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "tederino",
+      "mindanao",
+      "nextobe-has",
+      "born-to-defeat",
+      "crystal-tone",
+      "no-pain-no-gain",
+      "mailune"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "tederino",
+        "name": "TEDERINO",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.703703703703704,
+          "forme": 7.194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.0717,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nextobe-has",
+        "name": "NEXTOBE HAS",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.082998960403023,
+          "forme": 4.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.4113,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mailune",
+        "name": "MAILUNE",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.5283384080934175,
+          "forme": 4.881355932203389,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.6761,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "no-pain-no-gain",
+        "name": "NO PAIN NO GAIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.878406197706878,
+          "forme": 3.358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.6606,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mindanao",
+        "name": "MINDANAO",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.235565736708407,
+          "forme": 1.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.181,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "name": "BORN TO DEFEAT",
+        "number": 4,
+        "dimensions": {
+          "historique": 3.369028964472464,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 2.4586,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "crystal-tone",
+        "name": "CRYSTAL TONE",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "tederino",
+      "nextobe-has",
+      "mailune",
+      "no-pain-no-gain",
+      "mindanao",
+      "born-to-defeat",
+      "crystal-tone"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "tederino": {
+          "horse_id": "tederino",
+          "name": "TEDERINO",
+          "p_win": 0.52706,
+          "p_top3": 0.94944,
+          "p_top5": 0.99882,
+          "expected_position": 1.7123,
+          "position_distribution": {
+            "1": 0.52706,
+            "2": 0.2962,
+            "3": 0.12618,
+            "4": 0.03978,
+            "5": 0.0096,
+            "6": 0.00112,
+            "7": 6e-05
+          }
+        },
+        "mindanao": {
+          "horse_id": "mindanao",
+          "name": "MINDANAO",
+          "p_win": 0.04494,
+          "p_top3": 0.2466,
+          "p_top5": 0.67188,
+          "expected_position": 4.5687,
+          "position_distribution": {
+            "1": 0.04494,
+            "2": 0.07516,
+            "3": 0.1265,
+            "4": 0.18778,
+            "5": 0.2375,
+            "6": 0.24148,
+            "7": 0.08664
+          }
+        },
+        "nextobe-has": {
+          "horse_id": "nextobe-has",
+          "name": "NEXTOBE HAS",
+          "p_win": 0.23408,
+          "p_top3": 0.79332,
+          "p_top5": 0.98392,
+          "expected_position": 2.5111,
+          "position_distribution": {
+            "1": 0.23408,
+            "2": 0.31556,
+            "3": 0.24368,
+            "4": 0.13594,
+            "5": 0.05466,
+            "6": 0.01476,
+            "7": 0.00132
+          }
+        },
+        "born-to-defeat": {
+          "horse_id": "born-to-defeat",
+          "name": "BORN TO DEFEAT",
+          "p_win": 0.03004,
+          "p_top3": 0.1748,
+          "p_top5": 0.52238,
+          "expected_position": 5.0331,
+          "position_distribution": {
+            "1": 0.03004,
+            "2": 0.05422,
+            "3": 0.09054,
+            "4": 0.14038,
+            "5": 0.2072,
+            "6": 0.31788,
+            "7": 0.15974
+          }
+        },
+        "crystal-tone": {
+          "horse_id": "crystal-tone",
+          "name": "CRYSTAL TONE",
+          "p_win": 0.00932,
+          "p_top3": 0.04968,
+          "p_top5": 0.17148,
+          "expected_position": 6.3305,
+          "position_distribution": {
+            "1": 0.00932,
+            "2": 0.01434,
+            "3": 0.02602,
+            "4": 0.04512,
+            "5": 0.07668,
+            "6": 0.14912,
+            "7": 0.6794
+          }
+        },
+        "no-pain-no-gain": {
+          "horse_id": "no-pain-no-gain",
+          "name": "NO PAIN NO GAIN",
+          "p_win": 0.0582,
+          "p_top3": 0.30626,
+          "p_top5": 0.76004,
+          "expected_position": 4.2561,
+          "position_distribution": {
+            "1": 0.0582,
+            "2": 0.09412,
+            "3": 0.15394,
+            "4": 0.21516,
+            "5": 0.23862,
+            "6": 0.18566,
+            "7": 0.0543
+          }
+        },
+        "mailune": {
+          "horse_id": "mailune",
+          "name": "MAILUNE",
+          "p_win": 0.09636,
+          "p_top3": 0.4799,
+          "p_top5": 0.89148,
+          "expected_position": 3.5883,
+          "position_distribution": {
+            "1": 0.09636,
+            "2": 0.1504,
+            "3": 0.23314,
+            "4": 0.23584,
+            "5": 0.17574,
+            "6": 0.08998,
+            "7": 0.01854
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "tederino",
+          "nextobe-has",
+          "mailune"
+        ],
+        "23": [
+          "tederino",
+          "nextobe-has",
+          "mailune"
+        ],
+        "37": [
+          "tederino",
+          "nextobe-has",
+          "mailune"
+        ],
+        "51": [
+          "tederino",
+          "nextobe-has",
+          "mailune"
+        ],
+        "73": [
+          "tederino",
+          "nextobe-has",
+          "mailune"
+        ]
+      },
+      "reference_top": [
+        "mailune",
+        "nextobe-has",
+        "tederino"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "tederino": 10.0,
+        "nextobe-has": 5.0,
+        "mailune": 0.0
+      },
+      "order": [
+        "tederino",
+        "nextobe-has",
+        "mailune"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "tederino": 6.0,
+        "nextobe-has": 5.0,
+        "mailune": 4.0,
+        "no-pain-no-gain": 3.0,
+        "mindanao": 2.0,
+        "born-to-defeat": 1.0,
+        "crystal-tone": 0.0
+      },
+      "order": [
+        "tederino",
+        "nextobe-has",
+        "mailune",
+        "no-pain-no-gain",
+        "mindanao",
+        "born-to-defeat",
+        "crystal-tone"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "tederino",
+        "nextobe-has",
+        "mailune",
+        "no-pain-no-gain",
+        "mindanao",
+        "born-to-defeat",
+        "crystal-tone"
+      ],
+      "copeland": {
+        "tederino": 6.0,
+        "nextobe-has": 4.0,
+        "mailune": 2.0,
+        "no-pain-no-gain": 0.0,
+        "mindanao": -2.0,
+        "born-to-defeat": -4.0,
+        "crystal-tone": -6.0
+      },
+      "normalized": {
+        "tederino": 1.0,
+        "nextobe-has": 0.8333,
+        "mailune": 0.6667,
+        "no-pain-no-gain": 0.5,
+        "mindanao": 0.3333,
+        "born-to-defeat": 0.1667,
+        "crystal-tone": 0.0
+      },
+      "mean_rank": {
+        "tederino": 0.0,
+        "nextobe-has": 1.0,
+        "mailune": 2.0,
+        "no-pain-no-gain": 3.0,
+        "mindanao": 4.0,
+        "born-to-defeat": 5.0,
+        "crystal-tone": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "tederino",
+        "name": "TEDERINO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mindanao",
+        "name": "MINDANAO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nextobe-has",
+        "name": "NEXTOBE HAS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "name": "BORN TO DEFEAT",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "crystal-tone",
+        "name": "CRYSTAL TONE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "no-pain-no-gain",
+        "name": "NO PAIN NO GAIN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mailune",
+        "name": "MAILUNE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nextobe-has",
+          "tederino",
+          "mailune",
+          "mindanao",
+          "crystal-tone",
+          "born-to-defeat",
+          "no-pain-no-gain"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:49:29.083601+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "tederino": 0.167589,
+      "mindanao": 0.0407,
+      "nextobe-has": 0.305252,
+      "born-to-defeat": 0.096034,
+      "crystal-tone": 0.111001,
+      "no-pain-no-gain": 0.065747,
+      "mailune": 0.213676
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "tederino",
+      "nextobe-has",
+      "mailune",
+      "no-pain-no-gain",
+      "mindanao"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 8.3021,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · TEDERINO : aptitude",
+      "n°2 · MINDANAO : aptitude",
+      "n°3 · NEXTOBE HAS : aptitude",
+      "n°4 · BORN TO DEFEAT : aptitude",
+      "n°5 · CRYSTAL TONE : aptitude",
+      "n°6 · NO PAIN NO GAIN : aptitude",
+      "n°7 · MAILUNE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.66 (saturé à 2.0) → 8.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T12:05:00+00:00",
+    "betting_close": "2026-12-25T11:55:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T10:49:40.570944+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 65.32,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T12:05:00+00:00",
+      "start_paris": "2026-12-25T13:05:00+01:00",
+      "close_lonab": "2026-12-25T11:55:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nextobe-has",
+          "number": 3,
+          "name": "NEXTOBE HAS",
+          "odds": 2.8,
+          "p_win": 0.32028078538836596,
+          "p_top3": 0.6634,
+          "p_top5": 0.8945,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "mailune",
+          "number": 7,
+          "name": "MAILUNE",
+          "odds": 4.0,
+          "p_win": 0.21755581182035583,
+          "p_top3": 0.558,
+          "p_top5": 0.8454,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nextobe-has",
+          "number": 3,
+          "name": "NEXTOBE HAS",
+          "odds": 2.8,
+          "p_win": 0.32028078538836596,
+          "p_top3": 0.6634,
+          "p_top5": 0.8945,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "mailune",
+          "number": 7,
+          "name": "MAILUNE",
+          "odds": 4.0,
+          "p_win": 0.21755581182035583,
+          "p_top3": 0.558,
+          "p_top5": 0.8454,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nextobe-has",
+        "number": 3,
+        "name": "NEXTOBE HAS",
+        "odds": 2.8,
+        "p_win": 0.32028078538836596,
+        "p_top3": 0.6634,
+        "p_top5": 0.8945,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "mailune",
+        "number": 7,
+        "name": "MAILUNE",
+        "odds": 4.0,
+        "p_win": 0.21755581182035583,
+        "p_top3": 0.558,
+        "p_top5": 0.8454,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "tederino",
+        "number": 1,
+        "name": "TEDERINO",
+        "odds": 5.1,
+        "p_win": 0.1671729461464304,
+        "p_top3": 0.4974,
+        "p_top5": 0.8006,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "crystal-tone",
+        "number": 5,
+        "name": "CRYSTAL TONE",
+        "odds": 7.7,
+        "p_win": 0.10694548266996917,
+        "p_top3": 0.39535,
+        "p_top5": 0.7066,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "born-to-defeat",
+        "number": 4,
+        "name": "BORN TO DEFEAT",
+        "odds": 8.9,
+        "p_win": 0.09140306392712101,
+        "p_top3": 0.362,
+        "p_top5": 0.6799,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nextobe-has",
+            "number": 3,
+            "name": "NEXTOBE HAS",
+            "odds": 2.8,
+            "p_win": 0.32028078538836596,
+            "p_top3": 0.6634,
+            "p_top5": 0.8945,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "mailune",
+            "number": 7,
+            "name": "MAILUNE",
+            "odds": 4.0,
+            "p_win": 0.21755581182035583,
+            "p_top3": 0.558,
+            "p_top5": 0.8454,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nextobe-has",
+            "number": 3,
+            "name": "NEXTOBE HAS",
+            "odds": 2.8,
+            "p_win": 0.32028078538836596,
+            "p_top3": 0.6634,
+            "p_top5": 0.8945,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "mailune",
+            "number": 7,
+            "name": "MAILUNE",
+            "odds": 4.0,
+            "p_win": 0.21755581182035583,
+            "p_top3": 0.558,
+            "p_top5": 0.8454,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "TEDERINO",
+      "horse_id": "tederino"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "NEXTOBE HAS",
+      "horse_id": "nextobe-has"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "MAILUNE",
+      "horse_id": "mailune"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "NO PAIN NO GAIN",
+      "horse_id": "no-pain-no-gain"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "MINDANAO",
+      "horse_id": "mindanao"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "BORN TO DEFEAT",
+      "horse_id": "born-to-defeat"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "CRYSTAL TONE",
+      "horse_id": "crystal-tone"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "TEDERINO",
+      "score": 8.0717
+    },
+    {
+      "numero": 3,
+      "cheval": "NEXTOBE HAS",
+      "score": 6.4113
+    },
+    {
+      "numero": 7,
+      "cheval": "MAILUNE",
+      "score": 4.6761
+    },
+    {
+      "numero": 6,
+      "cheval": "NO PAIN NO GAIN",
+      "score": 3.6606
+    },
+    {
+      "numero": 2,
+      "cheval": "MINDANAO",
+      "score": 3.181
+    },
+    {
+      "numero": 4,
+      "cheval": "BORN TO DEFEAT",
+      "score": 2.4586
+    },
+    {
+      "numero": 5,
+      "cheval": "CRYSTAL TONE",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 4.9353,
+      "entropie_norm": 0.8957,
+      "p_favori": 0.3203,
+      "ratio_1_2": 1.4722
+    },
+    "p_gagnant_dans_selection": 0.9007,
+    "nb_attendu_dans_top5": 3.927,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7722,
+      "5": 0.1547
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T10:45:46+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "NEXTOBE HAS",
+        "cote": 2.8,
+        "p_gagne": 0.3203,
+        "p_top3": 0.6634,
+        "p_top5": 0.8945,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "MAILUNE",
+        "cote": 4.0,
+        "p_gagne": 0.2176,
+        "p_top3": 0.558,
+        "p_top5": 0.8454,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "TEDERINO",
+        "cote": 5.1,
+        "p_gagne": 0.1672,
+        "p_top3": 0.4974,
+        "p_top5": 0.8006,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "CRYSTAL TONE",
+        "cote": 7.7,
+        "p_gagne": 0.1069,
+        "p_top3": 0.3953,
+        "p_top5": 0.7066,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "BORN TO DEFEAT",
+        "cote": 8.9,
+        "p_gagne": 0.0914,
+        "p_top3": 0.362,
+        "p_top5": 0.6799,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R2C3",
+  "stored_at": "2026-12-25T10:49:40.580475+00:00"
+}
