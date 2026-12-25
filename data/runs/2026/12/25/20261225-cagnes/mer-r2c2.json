@@ -1,0 +1,1304 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-cagnes/mer-r2c2",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T11:30:00+00:00",
+    "race_number": 2,
+    "name": "PRIX BERJOU",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 32000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T10:49:01.341889+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "another-world",
+        "name": "ANOTHER WORLD",
+        "number": 1,
+        "odds_pdf": 16.0,
+        "odds_latest": 15.0,
+        "delta": -0.0625,
+        "implied_shift": -0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gardien-de-musee",
+        "name": "GARDIEN DE MUSEE",
+        "number": 2,
+        "odds_pdf": 1.4,
+        "odds_latest": 1.5,
+        "delta": 0.0714285714285715,
+        "implied_shift": 0.04761904761904767,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kacou",
+        "name": "KACOU",
+        "number": 3,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "joli-cour",
+        "name": "JOLI COUR",
+        "number": 4,
+        "odds_pdf": 20.0,
+        "odds_latest": 21.0,
+        "delta": 0.05,
+        "implied_shift": 0.0023809523809523864,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "libre-arbitre",
+        "name": "LIBRE ARBITRE",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 8.6,
+        "delta": -0.14000000000000004,
+        "implied_shift": -0.016279069767441853,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "l-aziza-des-places",
+        "name": "L'AZIZA DES PLACES",
+        "number": 6,
+        "odds_pdf": 15.0,
+        "odds_latest": 16.0,
+        "delta": 0.06666666666666667,
+        "implied_shift": 0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "proud-lucy",
+        "name": "PROUD LUCY",
+        "number": 7,
+        "odds_pdf": 7.2,
+        "odds_latest": 7.1,
+        "delta": -0.013888888888888963,
+        "implied_shift": -0.001956181533646323,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "another-world",
+      "gardien-de-musee",
+      "kacou",
+      "joli-cour",
+      "libre-arbitre",
+      "l-aziza-des-places",
+      "proud-lucy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "joli-cour",
+        "name": "JOLI COUR",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.015032033347424,
+          "forme": 6.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4714,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "gardien-de-musee",
+        "name": "GARDIEN DE MUSEE",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.222222222222222,
+          "forme": 5.492537313432837,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.4982,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "proud-lucy",
+        "name": "PROUD LUCY",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.793576671893119,
+          "forme": 4.067164179104478,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2337,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "l-aziza-des-places",
+        "name": "L'AZIZA DES PLACES",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.50921704723046,
+          "forme": 2.9104477611940296,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.1655,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "libre-arbitre",
+        "name": "LIBRE ARBITRE",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.9347347019938255,
+          "forme": 4.843283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0592,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "another-world",
+        "name": "ANOTHER WORLD",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.742164790248425,
+          "forme": 4.537313432835821,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.8192,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kacou",
+        "name": "KACOU",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.221804305573602,
+          "forme": 4.246268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.232,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "joli-cour",
+      "gardien-de-musee",
+      "proud-lucy",
+      "l-aziza-des-places",
+      "libre-arbitre",
+      "another-world",
+      "kacou"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "another-world": {
+          "horse_id": "another-world",
+          "name": "ANOTHER WORLD",
+          "p_win": 0.11268,
+          "p_top3": 0.37104,
+          "p_top5": 0.67888,
+          "expected_position": 4.2278,
+          "position_distribution": {
+            "1": 0.11268,
+            "2": 0.12468,
+            "3": 0.13368,
+            "4": 0.14644,
+            "5": 0.1614,
+            "6": 0.17584,
+            "7": 0.14528
+          }
+        },
+        "gardien-de-musee": {
+          "horse_id": "gardien-de-musee",
+          "name": "GARDIEN DE MUSEE",
+          "p_win": 0.16256,
+          "p_top3": 0.48842,
+          "p_top5": 0.79856,
+          "expected_position": 3.6463,
+          "position_distribution": {
+            "1": 0.16256,
+            "2": 0.16408,
+            "3": 0.16178,
+            "4": 0.16034,
+            "5": 0.1498,
+            "6": 0.13018,
+            "7": 0.07126
+          }
+        },
+        "kacou": {
+          "horse_id": "kacou",
+          "name": "KACOU",
+          "p_win": 0.0534,
+          "p_top3": 0.18456,
+          "p_top5": 0.38422,
+          "expected_position": 5.4394,
+          "position_distribution": {
+            "1": 0.0534,
+            "2": 0.05974,
+            "3": 0.07142,
+            "4": 0.08708,
+            "5": 0.11258,
+            "6": 0.1694,
+            "7": 0.44638
+          }
+        },
+        "joli-cour": {
+          "horse_id": "joli-cour",
+          "name": "JOLI COUR",
+          "p_win": 0.26266,
+          "p_top3": 0.67368,
+          "p_top5": 0.91736,
+          "expected_position": 2.8649,
+          "position_distribution": {
+            "1": 0.26266,
+            "2": 0.22426,
+            "3": 0.18676,
+            "4": 0.14302,
+            "5": 0.10066,
+            "6": 0.06042,
+            "7": 0.02222
+          }
+        },
+        "libre-arbitre": {
+          "horse_id": "libre-arbitre",
+          "name": "LIBRE ARBITRE",
+          "p_win": 0.12746,
+          "p_top3": 0.41096,
+          "p_top5": 0.72414,
+          "expected_position": 4.0217,
+          "position_distribution": {
+            "1": 0.12746,
+            "2": 0.13972,
+            "3": 0.14378,
+            "4": 0.15238,
+            "5": 0.1608,
+            "6": 0.1611,
+            "7": 0.11476
+          }
+        },
+        "l-aziza-des-places": {
+          "horse_id": "l-aziza-des-places",
+          "name": "L'AZIZA DES PLACES",
+          "p_win": 0.13782,
+          "p_top3": 0.428,
+          "p_top5": 0.74104,
+          "expected_position": 3.931,
+          "position_distribution": {
+            "1": 0.13782,
+            "2": 0.14172,
+            "3": 0.14846,
+            "4": 0.15694,
+            "5": 0.1561,
+            "6": 0.1566,
+            "7": 0.10236
+          }
+        },
+        "proud-lucy": {
+          "horse_id": "proud-lucy",
+          "name": "PROUD LUCY",
+          "p_win": 0.14342,
+          "p_top3": 0.44334,
+          "p_top5": 0.7558,
+          "expected_position": 3.8688,
+          "position_distribution": {
+            "1": 0.14342,
+            "2": 0.1458,
+            "3": 0.15412,
+            "4": 0.1538,
+            "5": 0.15866,
+            "6": 0.14646,
+            "7": 0.09774
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "joli-cour",
+          "gardien-de-musee",
+          "proud-lucy"
+        ],
+        "23": [
+          "joli-cour",
+          "gardien-de-musee",
+          "proud-lucy"
+        ],
+        "37": [
+          "joli-cour",
+          "gardien-de-musee",
+          "proud-lucy"
+        ],
+        "51": [
+          "joli-cour",
+          "gardien-de-musee",
+          "proud-lucy"
+        ],
+        "73": [
+          "joli-cour",
+          "gardien-de-musee",
+          "proud-lucy"
+        ]
+      },
+      "reference_top": [
+        "gardien-de-musee",
+        "joli-cour",
+        "proud-lucy"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "joli-cour": 10.0,
+        "gardien-de-musee": 5.0,
+        "proud-lucy": 0.0
+      },
+      "order": [
+        "joli-cour",
+        "gardien-de-musee",
+        "proud-lucy"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "joli-cour": 6.0,
+        "gardien-de-musee": 5.0,
+        "proud-lucy": 4.0,
+        "l-aziza-des-places": 3.0,
+        "libre-arbitre": 2.0,
+        "another-world": 1.0,
+        "kacou": 0.0
+      },
+      "order": [
+        "joli-cour",
+        "gardien-de-musee",
+        "proud-lucy",
+        "l-aziza-des-places",
+        "libre-arbitre",
+        "another-world",
+        "kacou"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "joli-cour",
+        "gardien-de-musee",
+        "proud-lucy",
+        "l-aziza-des-places",
+        "libre-arbitre",
+        "another-world",
+        "kacou"
+      ],
+      "copeland": {
+        "joli-cour": 6.0,
+        "gardien-de-musee": 4.0,
+        "proud-lucy": 2.0,
+        "l-aziza-des-places": 0.0,
+        "libre-arbitre": -2.0,
+        "another-world": -4.0,
+        "kacou": -6.0
+      },
+      "normalized": {
+        "joli-cour": 1.0,
+        "gardien-de-musee": 0.8333,
+        "proud-lucy": 0.6667,
+        "l-aziza-des-places": 0.5,
+        "libre-arbitre": 0.3333,
+        "another-world": 0.1667,
+        "kacou": 0.0
+      },
+      "mean_rank": {
+        "joli-cour": 0.0,
+        "gardien-de-musee": 1.0,
+        "proud-lucy": 2.0,
+        "l-aziza-des-places": 3.0,
+        "libre-arbitre": 4.0,
+        "another-world": 5.0,
+        "kacou": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "another-world",
+        "name": "ANOTHER WORLD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gardien-de-musee",
+        "name": "GARDIEN DE MUSEE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kacou",
+        "name": "KACOU",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "joli-cour",
+        "name": "JOLI COUR",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "libre-arbitre",
+        "name": "LIBRE ARBITRE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "l-aziza-des-places",
+        "name": "L'AZIZA DES PLACES",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "proud-lucy",
+        "name": "PROUD LUCY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "joli-cour"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "gardien-de-musee",
+          "proud-lucy",
+          "libre-arbitre",
+          "l-aziza-des-places",
+          "another-world",
+          "kacou",
+          "joli-cour"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:49.540912+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "another-world": 0.055953,
+      "gardien-de-musee": 0.559526,
+      "kacou": 0.076299,
+      "joli-cour": 0.039966,
+      "libre-arbitre": 0.097592,
+      "l-aziza-des-places": 0.052456,
+      "proud-lucy": 0.11821
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "joli-cour",
+      "gardien-de-musee",
+      "proud-lucy",
+      "l-aziza-des-places",
+      "libre-arbitre"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.8663,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ANOTHER WORLD : aptitude",
+      "n°2 · GARDIEN DE MUSEE : aptitude",
+      "n°3 · KACOU : aptitude",
+      "n°4 · JOLI COUR : aptitude",
+      "n°5 · LIBRE ARBITRE : aptitude",
+      "n°6 · L'AZIZA DES PLACES : aptitude",
+      "n°7 · PROUD LUCY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.97 (saturé à 2.0) → 4.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T11:30:00+00:00",
+    "betting_close": "2026-12-25T11:20:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T10:49:01.369496+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 30.98,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T11:30:00+00:00",
+      "start_paris": "2026-12-25T12:30:00+01:00",
+      "close_lonab": "2026-12-25T11:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "gardien-de-musee",
+          "number": 2,
+          "name": "GARDIEN DE MUSEE",
+          "odds": 1.5,
+          "p_win": 0.5997114271052775,
+          "p_top3": 0.8572,
+          "p_top5": 0.97365,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "proud-lucy",
+          "number": 7,
+          "name": "PROUD LUCY",
+          "odds": 7.1,
+          "p_win": 0.11113699472869823,
+          "p_top3": 0.4681,
+          "p_top5": 0.787,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "gardien-de-musee",
+          "number": 2,
+          "name": "GARDIEN DE MUSEE",
+          "odds": 1.5,
+          "p_win": 0.5997114271052775,
+          "p_top3": 0.8572,
+          "p_top5": 0.97365,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "proud-lucy",
+          "number": 7,
+          "name": "PROUD LUCY",
+          "odds": 7.1,
+          "p_win": 0.11113699472869823,
+          "p_top3": 0.4681,
+          "p_top5": 0.787,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "gardien-de-musee",
+        "number": 2,
+        "name": "GARDIEN DE MUSEE",
+        "odds": 1.5,
+        "p_win": 0.5997114271052775,
+        "p_top3": 0.8572,
+        "p_top5": 0.97365,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "proud-lucy",
+        "number": 7,
+        "name": "PROUD LUCY",
+        "odds": 7.1,
+        "p_win": 0.11113699472869823,
+        "p_top3": 0.4681,
+        "p_top5": 0.787,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "libre-arbitre",
+        "number": 5,
+        "name": "LIBRE ARBITRE",
+        "odds": 8.6,
+        "p_win": 0.09028204869978435,
+        "p_top3": 0.4202,
+        "p_top5": 0.74375,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "kacou",
+        "number": 3,
+        "name": "KACOU",
+        "odds": 11.0,
+        "p_win": 0.06913468490285425,
+        "p_top3": 0.3769,
+        "p_top5": 0.699,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "another-world",
+        "number": 1,
+        "name": "ANOTHER WORLD",
+        "odds": 15.0,
+        "p_win": 0.04939037505968823,
+        "p_top3": 0.3169,
+        "p_top5": 0.63155,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "gardien-de-musee",
+            "number": 2,
+            "name": "GARDIEN DE MUSEE",
+            "odds": 1.5,
+            "p_win": 0.5997114271052775,
+            "p_top3": 0.8572,
+            "p_top5": 0.97365,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "proud-lucy",
+            "number": 7,
+            "name": "PROUD LUCY",
+            "odds": 7.1,
+            "p_win": 0.11113699472869823,
+            "p_top3": 0.4681,
+            "p_top5": 0.787,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "gardien-de-musee",
+            "number": 2,
+            "name": "GARDIEN DE MUSEE",
+            "odds": 1.5,
+            "p_win": 0.5997114271052775,
+            "p_top3": 0.8572,
+            "p_top5": 0.97365,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "proud-lucy",
+            "number": 7,
+            "name": "PROUD LUCY",
+            "odds": 7.1,
+            "p_win": 0.11113699472869823,
+            "p_top3": 0.4681,
+            "p_top5": 0.787,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "JOLI COUR",
+      "horse_id": "joli-cour"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "GARDIEN DE MUSEE",
+      "horse_id": "gardien-de-musee"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "PROUD LUCY",
+      "horse_id": "proud-lucy"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "L'AZIZA DES PLACES",
+      "horse_id": "l-aziza-des-places"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "LIBRE ARBITRE",
+      "horse_id": "libre-arbitre"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "ANOTHER WORLD",
+      "horse_id": "another-world"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "KACOU",
+      "horse_id": "kacou"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "JOLI COUR",
+      "score": 7.4714
+    },
+    {
+      "numero": 2,
+      "cheval": "GARDIEN DE MUSEE",
+      "score": 6.4982
+    },
+    {
+      "numero": 7,
+      "cheval": "PROUD LUCY",
+      "score": 6.2337
+    },
+    {
+      "numero": 6,
+      "cheval": "L'AZIZA DES PLACES",
+      "score": 6.1655
+    },
+    {
+      "numero": 5,
+      "cheval": "LIBRE ARBITRE",
+      "score": 6.0592
+    },
+    {
+      "numero": 1,
+      "cheval": "ANOTHER WORLD",
+      "score": 5.8192
+    },
+    {
+      "numero": 3,
+      "cheval": "KACOU",
+      "score": 4.232
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.5597,
+      "entropie_norm": 0.6982,
+      "p_favori": 0.5997,
+      "ratio_1_2": 5.3961
+    },
+    "p_gagnant_dans_selection": 0.9175,
+    "nb_attendu_dans_top5": 3.835,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7188,
+      "5": 0.1162
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T10:45:56+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "GARDIEN DE MUSEE",
+        "cote": 1.5,
+        "p_gagne": 0.5997,
+        "p_top3": 0.8572,
+        "p_top5": 0.9737,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "PROUD LUCY",
+        "cote": 7.1,
+        "p_gagne": 0.1111,
+        "p_top3": 0.4681,
+        "p_top5": 0.787,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 5,
+        "cheval": "LIBRE ARBITRE",
+        "cote": 8.6,
+        "p_gagne": 0.0903,
+        "p_top3": 0.4202,
+        "p_top5": 0.7438,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "KACOU",
+        "cote": 11.0,
+        "p_gagne": 0.0691,
+        "p_top3": 0.3769,
+        "p_top5": 0.699,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 1,
+        "cheval": "ANOTHER WORLD",
+        "cote": 15.0,
+        "p_gagne": 0.0494,
+        "p_top3": 0.3169,
+        "p_top5": 0.6315,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R2C2",
+  "stored_at": "2026-12-25T10:49:01.379068+00:00"
+}
