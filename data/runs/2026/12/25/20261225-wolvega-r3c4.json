@@ -1,0 +1,1438 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-wolvega-r3c4",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T16:53:00+00:00",
+    "race_number": 4,
+    "name": "PRIX HARRIE VAN DEN BOSCH               PAYS BAS",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 3300.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T15:58:51.604731+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "rascal-vredebest",
+        "name": "RASCAL VREDEBEST",
+        "number": 1,
+        "odds_pdf": 40.0,
+        "odds_latest": 6.2,
+        "delta": -0.845,
+        "implied_shift": -0.13629032258064516,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "rocky-aj",
+        "name": "ROCKY AJ",
+        "number": 2,
+        "odds_pdf": 271.0,
+        "odds_latest": 173.0,
+        "delta": -0.36162361623616235,
+        "implied_shift": -0.0020903099204402447,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "raldotu-lin",
+        "name": "RALDOTU LIN",
+        "number": 3,
+        "odds_pdf": 157.0,
+        "odds_latest": 204.0,
+        "delta": 0.29936305732484075,
+        "implied_shift": 0.0014674659672786316,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "roosmary-bm",
+        "name": "ROOSMARY BM",
+        "number": 4,
+        "odds_pdf": 102.0,
+        "odds_latest": 30.0,
+        "delta": -0.7058823529411765,
+        "implied_shift": -0.023529411764705882,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "poppy-schermer",
+        "name": "POPPY SCHERMER",
+        "number": 5,
+        "odds_pdf": 173.0,
+        "odds_latest": 86.0,
+        "delta": -0.5028901734104047,
+        "implied_shift": -0.005847560155934938,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "vasterbo-snowstorm-a",
+        "name": "VASTERBO SNOWSTORM A",
+        "number": 6,
+        "odds_pdf": 15.0,
+        "odds_latest": 11.0,
+        "delta": -0.26666666666666666,
+        "implied_shift": -0.024242424242424246,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "ucanwin-brigadoon",
+        "name": "UCANWIN BRIGADOON",
+        "number": 7,
+        "odds_pdf": 118.0,
+        "odds_latest": 106.0,
+        "delta": -0.1016949152542373,
+        "implied_shift": -0.0009593859929645024,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "iosef-jet",
+        "name": "IOSEF JET",
+        "number": 8,
+        "odds_pdf": 1.1,
+        "odds_latest": 1.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "rascal-vredebest",
+      "rocky-aj",
+      "raldotu-lin",
+      "roosmary-bm",
+      "poppy-schermer",
+      "vasterbo-snowstorm-a",
+      "ucanwin-brigadoon",
+      "iosef-jet"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "iosef-jet",
+        "name": "IOSEF JET",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.20408163265306,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.3129,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "vasterbo-snowstorm-a",
+        "name": "VASTERBO SNOWSTORM A",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.831852079002074,
+          "forme": 5.074626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7175,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ucanwin-brigadoon",
+        "name": "UCANWIN BRIGADOON",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.918553420124523,
+          "forme": 4.850746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.6662,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "poppy-schermer",
+        "name": "POPPY SCHERMER",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.618797723614108,
+          "forme": 3.343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.8297,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "roosmary-bm",
+        "name": "ROOSMARY BM",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.356808496808211,
+          "forme": 4.285714285714286,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.5474,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rocky-aj",
+        "name": "ROCKY AJ",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.427710766875246,
+          "forme": 2.0408163265306123,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.0335,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "raldotu-lin",
+        "name": "RALDOTU LIN",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.878489856658114,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.9076,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rascal-vredebest",
+        "name": "RASCAL VREDEBEST",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "iosef-jet",
+      "vasterbo-snowstorm-a",
+      "ucanwin-brigadoon",
+      "poppy-schermer",
+      "roosmary-bm",
+      "rocky-aj",
+      "raldotu-lin",
+      "rascal-vredebest"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "rascal-vredebest": {
+          "horse_id": "rascal-vredebest",
+          "name": "RASCAL VREDEBEST",
+          "p_win": 0.0041,
+          "p_top3": 0.0158,
+          "p_top5": 0.03846,
+          "expected_position": 7.7193,
+          "position_distribution": {
+            "1": 0.0041,
+            "2": 0.00512,
+            "3": 0.00658,
+            "4": 0.00868,
+            "5": 0.01398,
+            "6": 0.02566,
+            "7": 0.0604,
+            "8": 0.87548
+          }
+        },
+        "rocky-aj": {
+          "horse_id": "rocky-aj",
+          "name": "ROCKY AJ",
+          "p_win": 0.05184,
+          "p_top3": 0.18436,
+          "p_top5": 0.40942,
+          "expected_position": 5.3841,
+          "position_distribution": {
+            "1": 0.05184,
+            "2": 0.05862,
+            "3": 0.0739,
+            "4": 0.09328,
+            "5": 0.13178,
+            "6": 0.2215,
+            "7": 0.32032,
+            "8": 0.04876
+          }
+        },
+        "raldotu-lin": {
+          "horse_id": "raldotu-lin",
+          "name": "RALDOTU LIN",
+          "p_win": 0.0476,
+          "p_top3": 0.17398,
+          "p_top5": 0.39174,
+          "expected_position": 5.4686,
+          "position_distribution": {
+            "1": 0.0476,
+            "2": 0.05636,
+            "3": 0.07002,
+            "4": 0.09184,
+            "5": 0.12592,
+            "6": 0.21026,
+            "7": 0.34434,
+            "8": 0.05366
+          }
+        },
+        "roosmary-bm": {
+          "horse_id": "roosmary-bm",
+          "name": "ROOSMARY BM",
+          "p_win": 0.11148,
+          "p_top3": 0.37178,
+          "p_top5": 0.7121,
+          "expected_position": 4.1686,
+          "position_distribution": {
+            "1": 0.11148,
+            "2": 0.12226,
+            "3": 0.13804,
+            "4": 0.15908,
+            "5": 0.18124,
+            "6": 0.16896,
+            "7": 0.10928,
+            "8": 0.00966
+          }
+        },
+        "poppy-schermer": {
+          "horse_id": "poppy-schermer",
+          "name": "POPPY SCHERMER",
+          "p_win": 0.12562,
+          "p_top3": 0.4152,
+          "p_top5": 0.75908,
+          "expected_position": 3.955,
+          "position_distribution": {
+            "1": 0.12562,
+            "2": 0.13682,
+            "3": 0.15276,
+            "4": 0.16598,
+            "5": 0.1779,
+            "6": 0.15006,
+            "7": 0.08324,
+            "8": 0.00762
+          }
+        },
+        "vasterbo-snowstorm-a": {
+          "horse_id": "vasterbo-snowstorm-a",
+          "name": "VASTERBO SNOWSTORM A",
+          "p_win": 0.198,
+          "p_top3": 0.5792,
+          "p_top5": 0.8794,
+          "expected_position": 3.2385,
+          "position_distribution": {
+            "1": 0.198,
+            "2": 0.19634,
+            "3": 0.18486,
+            "4": 0.16786,
+            "5": 0.13234,
+            "6": 0.08586,
+            "7": 0.03296,
+            "8": 0.00178
+          }
+        },
+        "ucanwin-brigadoon": {
+          "horse_id": "ucanwin-brigadoon",
+          "name": "UCANWIN BRIGADOON",
+          "p_win": 0.1912,
+          "p_top3": 0.56686,
+          "p_top5": 0.87538,
+          "expected_position": 3.2828,
+          "position_distribution": {
+            "1": 0.1912,
+            "2": 0.19328,
+            "3": 0.18238,
+            "4": 0.17154,
+            "5": 0.13698,
+            "6": 0.08784,
+            "7": 0.03442,
+            "8": 0.00236
+          }
+        },
+        "iosef-jet": {
+          "horse_id": "iosef-jet",
+          "name": "IOSEF JET",
+          "p_win": 0.27016,
+          "p_top3": 0.69282,
+          "p_top5": 0.93442,
+          "expected_position": 2.7831,
+          "position_distribution": {
+            "1": 0.27016,
+            "2": 0.2312,
+            "3": 0.19146,
+            "4": 0.14174,
+            "5": 0.09986,
+            "6": 0.04986,
+            "7": 0.01504,
+            "8": 0.00068
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "iosef-jet",
+          "vasterbo-snowstorm-a",
+          "ucanwin-brigadoon"
+        ],
+        "23": [
+          "iosef-jet",
+          "vasterbo-snowstorm-a",
+          "ucanwin-brigadoon"
+        ],
+        "37": [
+          "iosef-jet",
+          "vasterbo-snowstorm-a",
+          "ucanwin-brigadoon"
+        ],
+        "51": [
+          "iosef-jet",
+          "vasterbo-snowstorm-a",
+          "ucanwin-brigadoon"
+        ],
+        "73": [
+          "iosef-jet",
+          "vasterbo-snowstorm-a",
+          "ucanwin-brigadoon"
+        ]
+      },
+      "reference_top": [
+        "iosef-jet",
+        "ucanwin-brigadoon",
+        "vasterbo-snowstorm-a"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "iosef-jet": 10.0,
+        "vasterbo-snowstorm-a": 5.0,
+        "ucanwin-brigadoon": 0.0
+      },
+      "order": [
+        "iosef-jet",
+        "vasterbo-snowstorm-a",
+        "ucanwin-brigadoon"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "iosef-jet": 7.0,
+        "vasterbo-snowstorm-a": 6.0,
+        "ucanwin-brigadoon": 5.0,
+        "poppy-schermer": 4.0,
+        "roosmary-bm": 3.0,
+        "rocky-aj": 2.0,
+        "raldotu-lin": 1.0,
+        "rascal-vredebest": 0.0
+      },
+      "order": [
+        "iosef-jet",
+        "vasterbo-snowstorm-a",
+        "ucanwin-brigadoon",
+        "poppy-schermer",
+        "roosmary-bm",
+        "rocky-aj",
+        "raldotu-lin",
+        "rascal-vredebest"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "iosef-jet",
+        "vasterbo-snowstorm-a",
+        "ucanwin-brigadoon",
+        "poppy-schermer",
+        "roosmary-bm",
+        "rocky-aj",
+        "raldotu-lin",
+        "rascal-vredebest"
+      ],
+      "copeland": {
+        "iosef-jet": 7.0,
+        "vasterbo-snowstorm-a": 5.0,
+        "ucanwin-brigadoon": 3.0,
+        "poppy-schermer": 1.0,
+        "roosmary-bm": -1.0,
+        "rocky-aj": -3.0,
+        "raldotu-lin": -5.0,
+        "rascal-vredebest": -7.0
+      },
+      "normalized": {
+        "iosef-jet": 1.0,
+        "vasterbo-snowstorm-a": 0.8571,
+        "ucanwin-brigadoon": 0.7143,
+        "poppy-schermer": 0.5714,
+        "roosmary-bm": 0.4286,
+        "rocky-aj": 0.2857,
+        "raldotu-lin": 0.1429,
+        "rascal-vredebest": 0.0
+      },
+      "mean_rank": {
+        "iosef-jet": 0.0,
+        "vasterbo-snowstorm-a": 1.0,
+        "ucanwin-brigadoon": 2.0,
+        "poppy-schermer": 3.0,
+        "roosmary-bm": 4.0,
+        "rocky-aj": 5.0,
+        "raldotu-lin": 6.0,
+        "rascal-vredebest": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "rascal-vredebest",
+        "name": "RASCAL VREDEBEST",
+        "number": 1,
+        "signals": [
+          "cote fondue de -84% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rocky-aj",
+        "name": "ROCKY AJ",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "raldotu-lin",
+        "name": "RALDOTU LIN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "roosmary-bm",
+        "name": "ROOSMARY BM",
+        "number": 4,
+        "signals": [
+          "cote fondue de -71% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "poppy-schermer",
+        "name": "POPPY SCHERMER",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "vasterbo-snowstorm-a",
+        "name": "VASTERBO SNOWSTORM A",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ucanwin-brigadoon",
+        "name": "UCANWIN BRIGADOON",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iosef-jet",
+        "name": "IOSEF JET",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "rascal-vredebest",
+      "roosmary-bm",
+      "ucanwin-brigadoon"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "iosef-jet",
+          "poppy-schermer",
+          "rascal-vredebest",
+          "rocky-aj",
+          "raldotu-lin",
+          "roosmary-bm",
+          "ucanwin-brigadoon"
+        ],
+        "coverage": 0.875,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:58:38.055241+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "rascal-vredebest": 0.131519,
+      "rocky-aj": 0.004713,
+      "raldotu-lin": 0.003997,
+      "roosmary-bm": 0.027181,
+      "poppy-schermer": 0.009482,
+      "vasterbo-snowstorm-a": 0.074129,
+      "ucanwin-brigadoon": 0.007693,
+      "iosef-jet": 0.741287
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "iosef-jet",
+      "vasterbo-snowstorm-a",
+      "ucanwin-brigadoon",
+      "poppy-schermer",
+      "roosmary-bm"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.977,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · RASCAL VREDEBEST : aptitude",
+      "n°1 · RASCAL VREDEBEST : shoeing",
+      "n°2 · ROCKY AJ : aptitude",
+      "n°2 · ROCKY AJ : shoeing",
+      "n°3 · RALDOTU LIN : aptitude",
+      "n°3 · RALDOTU LIN : shoeing",
+      "n°4 · ROOSMARY BM : aptitude",
+      "n°4 · ROOSMARY BM : shoeing",
+      "n°5 · POPPY SCHERMER : aptitude",
+      "n°5 · POPPY SCHERMER : shoeing",
+      "n°6 · VASTERBO SNOWSTORM A : aptitude",
+      "n°6 · VASTERBO SNOWSTORM A : shoeing",
+      "n°7 · UCANWIN BRIGADOON : aptitude",
+      "n°7 · UCANWIN BRIGADOON : shoeing",
+      "n°8 · IOSEF JET : aptitude",
+      "n°8 · IOSEF JET : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.60 (saturé à 2.0) → 3.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (16 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T16:53:00+00:00",
+    "betting_close": "2026-12-25T16:43:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T15:58:51.634087+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 44.14,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T16:53:00+00:00",
+      "start_paris": "2026-12-25T17:53:00+01:00",
+      "close_lonab": "2026-12-25T16:43:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "iosef-jet",
+          "number": 8,
+          "name": "IOSEF JET",
+          "odds": 1.1,
+          "p_win": 0.7770012921918663,
+          "p_top3": 0.96065,
+          "p_top5": 0.99745,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "rascal-vredebest",
+          "number": 1,
+          "name": "RASCAL VREDEBEST",
+          "odds": 6.2,
+          "p_win": 0.1191553428611907,
+          "p_top3": 0.64425,
+          "p_top5": 0.92425,
+          "system_rank": 8
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "iosef-jet",
+          "number": 8,
+          "name": "IOSEF JET",
+          "odds": 1.1,
+          "p_win": 0.7770012921918663,
+          "p_top3": 0.96065,
+          "p_top5": 0.99745,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "rascal-vredebest",
+          "number": 1,
+          "name": "RASCAL VREDEBEST",
+          "odds": 6.2,
+          "p_win": 0.1191553428611907,
+          "p_top3": 0.64425,
+          "p_top5": 0.92425,
+          "system_rank": 8
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "iosef-jet",
+        "number": 8,
+        "name": "IOSEF JET",
+        "odds": 1.1,
+        "p_win": 0.7770012921918663,
+        "p_top3": 0.96065,
+        "p_top5": 0.99745,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "rascal-vredebest",
+        "number": 1,
+        "name": "RASCAL VREDEBEST",
+        "odds": 6.2,
+        "p_win": 0.1191553428611907,
+        "p_top3": 0.64425,
+        "p_top5": 0.92425,
+        "system_rank": 8
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "vasterbo-snowstorm-a",
+        "number": 6,
+        "name": "VASTERBO SNOWSTORM A",
+        "odds": 11.0,
+        "p_win": 0.06399141905375402,
+        "p_top3": 0.50905,
+        "p_top5": 0.8584,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "roosmary-bm",
+        "number": 4,
+        "name": "ROOSMARY BM",
+        "odds": 30.0,
+        "p_win": 0.02156062038506755,
+        "p_top3": 0.3076,
+        "p_top5": 0.68645,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "poppy-schermer",
+        "number": 5,
+        "name": "POPPY SCHERMER",
+        "odds": 86.0,
+        "p_win": 0.006882197933830422,
+        "p_top3": 0.18265,
+        "p_top5": 0.45945,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "iosef-jet",
+            "number": 8,
+            "name": "IOSEF JET",
+            "odds": 1.1,
+            "p_win": 0.7770012921918663,
+            "p_top3": 0.96065,
+            "p_top5": 0.99745,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "rascal-vredebest",
+            "number": 1,
+            "name": "RASCAL VREDEBEST",
+            "odds": 6.2,
+            "p_win": 0.1191553428611907,
+            "p_top3": 0.64425,
+            "p_top5": 0.92425,
+            "system_rank": 8
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "iosef-jet",
+            "number": 8,
+            "name": "IOSEF JET",
+            "odds": 1.1,
+            "p_win": 0.7770012921918663,
+            "p_top3": 0.96065,
+            "p_top5": 0.99745,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "rascal-vredebest",
+            "number": 1,
+            "name": "RASCAL VREDEBEST",
+            "odds": 6.2,
+            "p_win": 0.1191553428611907,
+            "p_top3": 0.64425,
+            "p_top5": 0.92425,
+            "system_rank": 8
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "IOSEF JET",
+      "horse_id": "iosef-jet"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "VASTERBO SNOWSTORM A",
+      "horse_id": "vasterbo-snowstorm-a"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "UCANWIN BRIGADOON",
+      "horse_id": "ucanwin-brigadoon"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "POPPY SCHERMER",
+      "horse_id": "poppy-schermer"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "ROOSMARY BM",
+      "horse_id": "roosmary-bm"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "ROCKY AJ",
+      "horse_id": "rocky-aj"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "RALDOTU LIN",
+      "horse_id": "raldotu-lin"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "RASCAL VREDEBEST",
+      "horse_id": "rascal-vredebest"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "IOSEF JET",
+      "score": 8.3129
+    },
+    {
+      "numero": 6,
+      "cheval": "VASTERBO SNOWSTORM A",
+      "score": 7.7175
+    },
+    {
+      "numero": 7,
+      "cheval": "UCANWIN BRIGADOON",
+      "score": 7.6662
+    },
+    {
+      "numero": 5,
+      "cheval": "POPPY SCHERMER",
+      "score": 6.8297
+    },
+    {
+      "numero": 4,
+      "cheval": "ROOSMARY BM",
+      "score": 6.5474
+    },
+    {
+      "numero": 2,
+      "cheval": "ROCKY AJ",
+      "score": 5.0335
+    },
+    {
+      "numero": 3,
+      "cheval": "RALDOTU LIN",
+      "score": 4.9076
+    },
+    {
+      "numero": 1,
+      "cheval": "RASCAL VREDEBEST",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 1.6062,
+      "entropie_norm": 0.3873,
+      "p_favori": 0.777,
+      "ratio_1_2": 6.5209
+    },
+    "p_gagnant_dans_selection": 0.9878,
+    "nb_attendu_dans_top5": 3.926,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9913,
+      "4": 0.7716,
+      "5": 0.1631
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T15:45:08+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "99 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "IOSEF JET",
+        "cote": 1.1,
+        "p_gagne": 0.777,
+        "p_top3": 0.9607,
+        "p_top5": 0.9974,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "RASCAL VREDEBEST",
+        "cote": 6.2,
+        "p_gagne": 0.1192,
+        "p_top3": 0.6442,
+        "p_top5": 0.9243,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 6,
+        "cheval": "VASTERBO SNOWSTORM A",
+        "cote": 11.0,
+        "p_gagne": 0.064,
+        "p_top3": 0.5091,
+        "p_top5": 0.8584,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "ROOSMARY BM",
+        "cote": 30.0,
+        "p_gagne": 0.0216,
+        "p_top3": 0.3076,
+        "p_top5": 0.6865,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "POPPY SCHERMER",
+        "cote": 86.0,
+        "p_gagne": 0.0069,
+        "p_top3": 0.1827,
+        "p_top5": 0.4595,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R3C4",
+  "stored_at": "2026-12-25T15:58:51.644290+00:00"
+}
