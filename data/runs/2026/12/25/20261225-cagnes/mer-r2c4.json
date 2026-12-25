@@ -1,0 +1,1393 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-cagnes/mer-r2c4",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T12:40:00+00:00",
+    "race_number": 4,
+    "name": "PRIX DU BREIL",
+    "distance_m": 4000,
+    "terrain": null,
+    "prize": 60000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T11:06:08.129498+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "rock-and-roll",
+        "name": "ROCK AND ROLL",
+        "number": 1,
+        "odds_pdf": 7.8,
+        "odds_latest": 7.7,
+        "delta": -0.012820512820512775,
+        "implied_shift": -0.0016650016650016364,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "astorius",
+        "name": "ASTORIUS",
+        "number": 2,
+        "odds_pdf": 5.1,
+        "odds_latest": 5.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ange-pitou",
+        "name": "ANGE PITOU",
+        "number": 3,
+        "odds_pdf": 4.5,
+        "odds_latest": 4.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sopran-mistery",
+        "name": "SOPRAN MISTERY",
+        "number": 4,
+        "odds_pdf": 21.0,
+        "odds_latest": 22.0,
+        "delta": 0.047619047619047616,
+        "implied_shift": 0.0021645021645021606,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "dunstall-star",
+        "name": "DUNSTALL STAR",
+        "number": 5,
+        "odds_pdf": 11.0,
+        "odds_latest": 12.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "galiway-d-ange",
+        "name": "GALIWAY D'ANGE",
+        "number": 6,
+        "odds_pdf": 17.0,
+        "odds_latest": 17.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "brooks",
+        "name": "BROOKS",
+        "number": 7,
+        "odds_pdf": 9.1,
+        "odds_latest": 8.2,
+        "delta": -0.09890109890109894,
+        "implied_shift": -0.012061109622085245,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "madison-roque",
+        "name": "MADISON ROQUE",
+        "number": 8,
+        "odds_pdf": 4.0,
+        "odds_latest": 4.2,
+        "delta": 0.050000000000000044,
+        "implied_shift": 0.011904761904761918,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jigoro",
+        "name": "JIGORO",
+        "number": 9,
+        "odds_pdf": 13.0,
+        "odds_latest": 12.0,
+        "delta": -0.07692307692307693,
+        "implied_shift": -0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "rock-and-roll",
+      "astorius",
+      "ange-pitou",
+      "sopran-mistery",
+      "dunstall-star",
+      "galiway-d-ange",
+      "brooks",
+      "madison-roque",
+      "jigoro"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "madison-roque",
+        "name": "MADISON ROQUE",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.27823774411217,
+          "forme": 7.194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.4058,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "astorius",
+        "name": "ASTORIUS",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.434477608650651,
+          "forme": 7.402985074626865,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.4213,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ange-pitou",
+        "name": "ANGE PITOU",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.736739627071129,
+          "forme": 5.7611940298507465,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.9098,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "brooks",
+        "name": "BROOKS",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.993914801968158,
+          "forme": 6.6492537313432845,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.8496,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rock-and-roll",
+        "name": "ROCK AND ROLL",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.032520325203252,
+          "forme": 5.194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2629,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sopran-mistery",
+        "name": "SOPRAN MISTERY",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.033322173104052,
+          "forme": 3.529850746268657,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.1481,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jigoro",
+        "name": "JIGORO",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.051300352868612,
+          "forme": 4.462686567164178,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3863,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "dunstall-star",
+        "name": "DUNSTALL STAR",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.29417647586989,
+          "forme": 4.432835820895523,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.7708,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "galiway-d-ange",
+        "name": "GALIWAY D'ANGE",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.3987257252421363,
+          "forme": 3.4925373134328357,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.438,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "madison-roque",
+      "astorius",
+      "ange-pitou",
+      "brooks",
+      "rock-and-roll",
+      "sopran-mistery",
+      "jigoro",
+      "dunstall-star",
+      "galiway-d-ange"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "rock-and-roll": {
+          "horse_id": "rock-and-roll",
+          "name": "ROCK AND ROLL",
+          "p_win": 0.09424,
+          "p_top3": 0.31158,
+          "p_top5": 0.57558,
+          "expected_position": 4.8399,
+          "position_distribution": {
+            "1": 0.09424,
+            "2": 0.10388,
+            "3": 0.11346,
+            "4": 0.12678,
+            "5": 0.13722,
+            "6": 0.14534,
+            "7": 0.13952,
+            "8": 0.10044,
+            "9": 0.03912
+          }
+        },
+        "astorius": {
+          "horse_id": "astorius",
+          "name": "ASTORIUS",
+          "p_win": 0.17024,
+          "p_top3": 0.501,
+          "p_top5": 0.78418,
+          "expected_position": 3.7116,
+          "position_distribution": {
+            "1": 0.17024,
+            "2": 0.17036,
+            "3": 0.1604,
+            "4": 0.15036,
+            "5": 0.13282,
+            "6": 0.10574,
+            "7": 0.06968,
+            "8": 0.03188,
+            "9": 0.00852
+          }
+        },
+        "ange-pitou": {
+          "horse_id": "ange-pitou",
+          "name": "ANGE PITOU",
+          "p_win": 0.12926,
+          "p_top3": 0.41052,
+          "p_top5": 0.69338,
+          "expected_position": 4.2182,
+          "position_distribution": {
+            "1": 0.12926,
+            "2": 0.13598,
+            "3": 0.14528,
+            "4": 0.1425,
+            "5": 0.14036,
+            "6": 0.12828,
+            "7": 0.10442,
+            "8": 0.05658,
+            "9": 0.01734
+          }
+        },
+        "sopran-mistery": {
+          "horse_id": "sopran-mistery",
+          "name": "SOPRAN MISTERY",
+          "p_win": 0.08736,
+          "p_top3": 0.29662,
+          "p_top5": 0.5544,
+          "expected_position": 4.9572,
+          "position_distribution": {
+            "1": 0.08736,
+            "2": 0.09866,
+            "3": 0.1106,
+            "4": 0.12172,
+            "5": 0.13606,
+            "6": 0.14456,
+            "7": 0.1463,
+            "8": 0.11054,
+            "9": 0.0442
+          }
+        },
+        "dunstall-star": {
+          "horse_id": "dunstall-star",
+          "name": "DUNSTALL STAR",
+          "p_win": 0.0282,
+          "p_top3": 0.09698,
+          "p_top5": 0.20506,
+          "expected_position": 7.1171,
+          "position_distribution": {
+            "1": 0.0282,
+            "2": 0.03088,
+            "3": 0.0379,
+            "4": 0.04662,
+            "5": 0.06146,
+            "6": 0.08146,
+            "7": 0.1245,
+            "8": 0.24144,
+            "9": 0.34754
+          }
+        },
+        "galiway-d-ange": {
+          "horse_id": "galiway-d-ange",
+          "name": "GALIWAY D'ANGE",
+          "p_win": 0.02404,
+          "p_top3": 0.08472,
+          "p_top5": 0.17766,
+          "expected_position": 7.3539,
+          "position_distribution": {
+            "1": 0.02404,
+            "2": 0.0281,
+            "3": 0.03258,
+            "4": 0.04052,
+            "5": 0.05242,
+            "6": 0.07114,
+            "7": 0.10882,
+            "8": 0.21828,
+            "9": 0.4241
+          }
+        },
+        "brooks": {
+          "horse_id": "brooks",
+          "name": "BROOKS",
+          "p_win": 0.1278,
+          "p_top3": 0.40338,
+          "p_top5": 0.68702,
+          "expected_position": 4.2532,
+          "position_distribution": {
+            "1": 0.1278,
+            "2": 0.13568,
+            "3": 0.1399,
+            "4": 0.14168,
+            "5": 0.14196,
+            "6": 0.13032,
+            "7": 0.10374,
+            "8": 0.0606,
+            "9": 0.01832
+          }
+        },
+        "madison-roque": {
+          "horse_id": "madison-roque",
+          "name": "MADISON ROQUE",
+          "p_win": 0.27774,
+          "p_top3": 0.6841,
+          "p_top5": 0.90874,
+          "expected_position": 2.8549,
+          "position_distribution": {
+            "1": 0.27774,
+            "2": 0.22578,
+            "3": 0.18058,
+            "4": 0.13534,
+            "5": 0.0893,
+            "6": 0.0539,
+            "7": 0.02758,
+            "8": 0.00852,
+            "9": 0.00126
+          }
+        },
+        "jigoro": {
+          "horse_id": "jigoro",
+          "name": "JIGORO",
+          "p_win": 0.06112,
+          "p_top3": 0.2111,
+          "p_top5": 0.41398,
+          "expected_position": 5.6941,
+          "position_distribution": {
+            "1": 0.06112,
+            "2": 0.07068,
+            "3": 0.0793,
+            "4": 0.09448,
+            "5": 0.1084,
+            "6": 0.13926,
+            "7": 0.17544,
+            "8": 0.17172,
+            "9": 0.0996
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "madison-roque",
+          "astorius",
+          "ange-pitou"
+        ],
+        "23": [
+          "madison-roque",
+          "astorius",
+          "ange-pitou"
+        ],
+        "37": [
+          "madison-roque",
+          "astorius",
+          "brooks"
+        ],
+        "51": [
+          "madison-roque",
+          "astorius",
+          "ange-pitou"
+        ],
+        "73": [
+          "madison-roque",
+          "astorius",
+          "ange-pitou"
+        ]
+      },
+      "reference_top": [
+        "ange-pitou",
+        "astorius",
+        "madison-roque"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "madison-roque": 10.0,
+        "astorius": 5.0,
+        "ange-pitou": 0.0,
+        "brooks": 0.0
+      },
+      "order": [
+        "madison-roque",
+        "astorius",
+        "ange-pitou",
+        "brooks"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "madison-roque": 8.0,
+        "astorius": 7.0,
+        "ange-pitou": 6.0,
+        "brooks": 5.0,
+        "rock-and-roll": 4.0,
+        "sopran-mistery": 3.0,
+        "jigoro": 2.0,
+        "dunstall-star": 1.0,
+        "galiway-d-ange": 0.0
+      },
+      "order": [
+        "madison-roque",
+        "astorius",
+        "ange-pitou",
+        "brooks",
+        "rock-and-roll",
+        "sopran-mistery",
+        "jigoro",
+        "dunstall-star",
+        "galiway-d-ange"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "madison-roque",
+        "astorius",
+        "ange-pitou",
+        "brooks",
+        "rock-and-roll",
+        "sopran-mistery",
+        "jigoro",
+        "dunstall-star",
+        "galiway-d-ange"
+      ],
+      "copeland": {
+        "madison-roque": 8.0,
+        "astorius": 6.0,
+        "ange-pitou": 4.0,
+        "brooks": 2.0,
+        "rock-and-roll": 0.0,
+        "sopran-mistery": -2.0,
+        "jigoro": -4.0,
+        "dunstall-star": -6.0,
+        "galiway-d-ange": -8.0
+      },
+      "normalized": {
+        "madison-roque": 1.0,
+        "astorius": 0.875,
+        "ange-pitou": 0.75,
+        "brooks": 0.625,
+        "rock-and-roll": 0.5,
+        "sopran-mistery": 0.375,
+        "jigoro": 0.25,
+        "dunstall-star": 0.125,
+        "galiway-d-ange": 0.0
+      },
+      "mean_rank": {
+        "madison-roque": 0.0,
+        "astorius": 1.0,
+        "ange-pitou": 2.0,
+        "brooks": 3.0,
+        "rock-and-roll": 4.0,
+        "sopran-mistery": 5.0,
+        "jigoro": 6.0,
+        "dunstall-star": 7.0,
+        "galiway-d-ange": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "rock-and-roll",
+        "name": "ROCK AND ROLL",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "astorius",
+        "name": "ASTORIUS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ange-pitou",
+        "name": "ANGE PITOU",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sopran-mistery",
+        "name": "SOPRAN MISTERY",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "dunstall-star",
+        "name": "DUNSTALL STAR",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "galiway-d-ange",
+        "name": "GALIWAY D'ANGE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "brooks",
+        "name": "BROOKS",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "madison-roque",
+        "name": "MADISON ROQUE",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jigoro",
+        "name": "JIGORO",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "madison-roque",
+          "astorius",
+          "ange-pitou",
+          "brooks",
+          "rock-and-roll",
+          "sopran-mistery",
+          "dunstall-star",
+          "galiway-d-ange",
+          "jigoro"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T11:05:54.430603+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "rock-and-roll": 0.110138,
+      "astorius": 0.166286,
+      "ange-pitou": 0.188458,
+      "sopran-mistery": 0.038548,
+      "dunstall-star": 0.070672,
+      "galiway-d-ange": 0.049886,
+      "brooks": 0.103422,
+      "madison-roque": 0.201919,
+      "jigoro": 0.070672
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "madison-roque",
+      "astorius",
+      "ange-pitou",
+      "brooks",
+      "rock-and-roll"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.9224,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · ROCK AND ROLL : aptitude",
+      "n°2 · ASTORIUS : aptitude",
+      "n°3 · ANGE PITOU : aptitude",
+      "n°4 · SOPRAN MISTERY : aptitude",
+      "n°5 · DUNSTALL STAR : aptitude",
+      "n°6 · GALIWAY D'ANGE : aptitude",
+      "n°7 · BROOKS : aptitude",
+      "n°8 · MADISON ROQUE : aptitude",
+      "n°9 · JIGORO : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.98 (saturé à 2.0) → 4.9/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T12:40:00+00:00",
+    "betting_close": "2026-12-25T12:30:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T11:06:08.171223+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 83.86,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T12:40:00+00:00",
+      "start_paris": "2026-12-25T13:40:00+01:00",
+      "close_lonab": "2026-12-25T12:30:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "madison-roque",
+        "number": 8,
+        "name": "MADISON ROQUE",
+        "odds": 4.2,
+        "p_win": 0.20978396496112203,
+        "p_top3": 0.485,
+        "p_top5": 0.7251,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "ange-pitou",
+        "number": 3,
+        "name": "ANGE PITOU",
+        "odds": 4.5,
+        "p_win": 0.19466288982137644,
+        "p_top3": 0.4667,
+        "p_top5": 0.70595,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "astorius",
+        "number": 2,
+        "name": "ASTORIUS",
+        "odds": 5.1,
+        "p_win": 0.16995860314150837,
+        "p_top3": 0.4389,
+        "p_top5": 0.6779,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "rock-and-roll",
+        "number": 1,
+        "name": "ROCK AND ROLL",
+        "odds": 7.7,
+        "p_win": 0.10872754991684679,
+        "p_top3": 0.3402,
+        "p_top5": 0.58005,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "brooks",
+        "number": 7,
+        "name": "BROOKS",
+        "odds": 8.2,
+        "p_win": 0.10155776503249202,
+        "p_top3": 0.33285,
+        "p_top5": 0.5728,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "MADISON ROQUE",
+      "horse_id": "madison-roque"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "ASTORIUS",
+      "horse_id": "astorius"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "ANGE PITOU",
+      "horse_id": "ange-pitou"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "BROOKS",
+      "horse_id": "brooks"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "ROCK AND ROLL",
+      "horse_id": "rock-and-roll"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "SOPRAN MISTERY",
+      "horse_id": "sopran-mistery"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "JIGORO",
+      "horse_id": "jigoro"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "DUNSTALL STAR",
+      "horse_id": "dunstall-star"
+    },
+    {
+      "rang": 9,
+      "numero": 6,
+      "cheval": "GALIWAY D'ANGE",
+      "horse_id": "galiway-d-ange"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "MADISON ROQUE",
+      "score": 8.4058
+    },
+    {
+      "numero": 2,
+      "cheval": "ASTORIUS",
+      "score": 7.4213
+    },
+    {
+      "numero": 3,
+      "cheval": "ANGE PITOU",
+      "score": 6.9098
+    },
+    {
+      "numero": 7,
+      "cheval": "BROOKS",
+      "score": 6.8496
+    },
+    {
+      "numero": 1,
+      "cheval": "ROCK AND ROLL",
+      "score": 6.2629
+    },
+    {
+      "numero": 4,
+      "cheval": "SOPRAN MISTERY",
+      "score": 6.1481
+    },
+    {
+      "numero": 9,
+      "cheval": "JIGORO",
+      "score": 5.3863
+    },
+    {
+      "numero": 5,
+      "cheval": "DUNSTALL STAR",
+      "score": 3.7708
+    },
+    {
+      "numero": 6,
+      "cheval": "GALIWAY D'ANGE",
+      "score": 3.438
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.8826,
+      "entropie_norm": 0.9296,
+      "p_favori": 0.2098,
+      "ratio_1_2": 1.0777
+    },
+    "p_gagnant_dans_selection": 0.7851,
+    "nb_attendu_dans_top5": 3.262,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9922,
+      "3": 0.8545,
+      "4": 0.3797,
+      "5": 0.0355
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T11:00:55+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "85 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "MADISON ROQUE",
+        "cote": 4.2,
+        "p_gagne": 0.2098,
+        "p_top3": 0.485,
+        "p_top5": 0.7251,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "ANGE PITOU",
+        "cote": 4.5,
+        "p_gagne": 0.1947,
+        "p_top3": 0.4667,
+        "p_top5": 0.7059,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 2,
+        "cheval": "ASTORIUS",
+        "cote": 5.1,
+        "p_gagne": 0.17,
+        "p_top3": 0.4389,
+        "p_top5": 0.6779,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 1,
+        "cheval": "ROCK AND ROLL",
+        "cote": 7.7,
+        "p_gagne": 0.1087,
+        "p_top3": 0.3402,
+        "p_top5": 0.58,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 7,
+        "cheval": "BROOKS",
+        "cote": 8.2,
+        "p_gagne": 0.1016,
+        "p_top3": 0.3328,
+        "p_top5": 0.5728,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "stored_at": "2026-12-25T11:06:08.199805+00:00"
+}
