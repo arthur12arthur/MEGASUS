@@ -1,0 +1,1250 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-munich-daglfing-r4c7",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "MUNICH-DAGLFING",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T18:49:00+00:00",
+    "race_number": 7,
+    "name": "PRIX MICHAEL DIERMEIER                  ALLEMAGNE",
+    "distance_m": 2600,
+    "terrain": null,
+    "prize": 4000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T20:15:43.035131+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "kaptain-de-l-ocean-(fr)",
+        "name": "KAPTAIN DE L'OCEAN (FR)",
+        "number": 1,
+        "odds_pdf": 16.0,
+        "odds_latest": 24.0,
+        "delta": 0.5,
+        "implied_shift": 0.020833333333333336,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "king-des-ves",
+        "name": "KING DES VES",
+        "number": 2,
+        "odds_pdf": 3.3,
+        "odds_latest": 1.6,
+        "delta": -0.5151515151515151,
+        "implied_shift": -0.32196969696969696,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "iathenus-day",
+        "name": "IATHENUS DAY",
+        "number": 3,
+        "odds_pdf": 4.7,
+        "odds_latest": 5.2,
+        "delta": 0.10638297872340426,
+        "implied_shift": 0.020458265139116222,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "haka-dancer",
+        "name": "HAKA DANCER",
+        "number": 4,
+        "odds_pdf": 19.0,
+        "odds_latest": 39.0,
+        "delta": 1.0526315789473684,
+        "implied_shift": 0.026990553306342778,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "ideal-de-chahains-(fr)",
+        "name": "IDEAL DE CHAHAINS (FR)",
+        "number": 5,
+        "odds_pdf": 8.6,
+        "odds_latest": 23.0,
+        "delta": 1.6744186046511629,
+        "implied_shift": 0.07280080889787664,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "geronimo-fuego",
+        "name": "GERONIMO FUEGO",
+        "number": 6,
+        "odds_pdf": 17.0,
+        "odds_latest": 40.0,
+        "delta": 1.3529411764705883,
+        "implied_shift": 0.033823529411764704,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "here-we-go",
+        "name": "HERE WE GO",
+        "number": 7,
+        "odds_pdf": 2.6,
+        "odds_latest": 4.0,
+        "delta": 0.5384615384615384,
+        "implied_shift": 0.13461538461538458,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "kaptain-de-l-ocean-(fr)",
+      "king-des-ves",
+      "iathenus-day",
+      "haka-dancer",
+      "ideal-de-chahains-(fr)",
+      "here-we-go"
+    ],
+    "excluded": [
+      {
+        "horse_id": "geronimo-fuego",
+        "name": "GERONIMO FUEGO",
+        "number": 6,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "king-des-ves",
+        "name": "KING DES VES",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.04453398211518,
+          "forme": 9.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.0247,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "iathenus-day",
+        "name": "IATHENUS DAY",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.091549057767844,
+          "forme": 6.3059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.8535,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "here-we-go",
+        "name": "HERE WE GO",
+        "number": 7,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 1.1343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0597,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ideal-de-chahains-(fr)",
+        "name": "IDEAL DE CHAHAINS (FR)",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.850295823921977,
+          "forme": 1.4925373134328357,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.9135,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kaptain-de-l-ocean-(fr)",
+        "name": "KAPTAIN DE L'OCEAN (FR)",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.147216950089418,
+          "forme": 2.2164179104477615,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.8446,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "haka-dancer",
+        "name": "HAKA DANCER",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.836555608967059,
+          "forme": 1.2537313432835822,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.2442,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "king-des-ves",
+      "iathenus-day",
+      "here-we-go",
+      "ideal-de-chahains-(fr)",
+      "kaptain-de-l-ocean-(fr)",
+      "haka-dancer"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "kaptain-de-l-ocean-(fr)": {
+          "horse_id": "kaptain-de-l-ocean-(fr)",
+          "name": "KAPTAIN DE L'OCEAN (FR)",
+          "p_win": 0.03776,
+          "p_top3": 0.21284,
+          "p_top5": 0.7227,
+          "expected_position": 4.4959,
+          "position_distribution": {
+            "1": 0.03776,
+            "2": 0.05894,
+            "3": 0.11614,
+            "4": 0.22128,
+            "5": 0.28858,
+            "6": 0.2773
+          }
+        },
+        "king-des-ves": {
+          "horse_id": "king-des-ves",
+          "name": "KING DES VES",
+          "p_win": 0.50352,
+          "p_top3": 0.95344,
+          "p_top5": 0.99936,
+          "expected_position": 1.7338,
+          "position_distribution": {
+            "1": 0.50352,
+            "2": 0.3146,
+            "3": 0.13532,
+            "4": 0.03828,
+            "5": 0.00764,
+            "6": 0.00064
+          }
+        },
+        "iathenus-day": {
+          "horse_id": "iathenus-day",
+          "name": "IATHENUS DAY",
+          "p_win": 0.27798,
+          "p_top3": 0.86756,
+          "p_top5": 0.99594,
+          "expected_position": 2.2624,
+          "position_distribution": {
+            "1": 0.27798,
+            "2": 0.3502,
+            "3": 0.23938,
+            "4": 0.1004,
+            "5": 0.02798,
+            "6": 0.00406
+          }
+        },
+        "haka-dancer": {
+          "horse_id": "haka-dancer",
+          "name": "HAKA DANCER",
+          "p_win": 0.02788,
+          "p_top3": 0.15804,
+          "p_top5": 0.5887,
+          "expected_position": 4.8219,
+          "position_distribution": {
+            "1": 0.02788,
+            "2": 0.04424,
+            "3": 0.08592,
+            "4": 0.17332,
+            "5": 0.25734,
+            "6": 0.4113
+          }
+        },
+        "ideal-de-chahains-(fr)": {
+          "horse_id": "ideal-de-chahains-(fr)",
+          "name": "IDEAL DE CHAHAINS (FR)",
+          "p_win": 0.03848,
+          "p_top3": 0.21942,
+          "p_top5": 0.73398,
+          "expected_position": 4.4628,
+          "position_distribution": {
+            "1": 0.03848,
+            "2": 0.06128,
+            "3": 0.11966,
+            "4": 0.22614,
+            "5": 0.28842,
+            "6": 0.26602
+          }
+        },
+        "here-we-go": {
+          "horse_id": "here-we-go",
+          "name": "HERE WE GO",
+          "p_win": 0.11438,
+          "p_top3": 0.5887,
+          "p_top5": 0.95932,
+          "expected_position": 3.2232,
+          "position_distribution": {
+            "1": 0.11438,
+            "2": 0.17074,
+            "3": 0.30358,
+            "4": 0.24058,
+            "5": 0.13004,
+            "6": 0.04068
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "king-des-ves",
+          "iathenus-day",
+          "here-we-go"
+        ],
+        "23": [
+          "king-des-ves",
+          "iathenus-day",
+          "here-we-go"
+        ],
+        "37": [
+          "king-des-ves",
+          "iathenus-day",
+          "here-we-go"
+        ],
+        "51": [
+          "king-des-ves",
+          "iathenus-day",
+          "here-we-go"
+        ],
+        "73": [
+          "king-des-ves",
+          "iathenus-day",
+          "here-we-go"
+        ]
+      },
+      "reference_top": [
+        "here-we-go",
+        "iathenus-day",
+        "king-des-ves"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "king-des-ves": 10.0,
+        "iathenus-day": 5.0,
+        "here-we-go": 0.0
+      },
+      "order": [
+        "king-des-ves",
+        "iathenus-day",
+        "here-we-go"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "king-des-ves": 5.0,
+        "iathenus-day": 4.0,
+        "here-we-go": 3.0,
+        "ideal-de-chahains-(fr)": 2.0,
+        "kaptain-de-l-ocean-(fr)": 1.0,
+        "haka-dancer": 0.0
+      },
+      "order": [
+        "king-des-ves",
+        "iathenus-day",
+        "here-we-go",
+        "ideal-de-chahains-(fr)",
+        "kaptain-de-l-ocean-(fr)",
+        "haka-dancer"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "king-des-ves",
+        "iathenus-day",
+        "here-we-go",
+        "ideal-de-chahains-(fr)",
+        "kaptain-de-l-ocean-(fr)",
+        "haka-dancer"
+      ],
+      "copeland": {
+        "king-des-ves": 5.0,
+        "iathenus-day": 3.0,
+        "here-we-go": 1.0,
+        "ideal-de-chahains-(fr)": -1.0,
+        "kaptain-de-l-ocean-(fr)": -3.0,
+        "haka-dancer": -5.0
+      },
+      "normalized": {
+        "king-des-ves": 1.0,
+        "iathenus-day": 0.8,
+        "here-we-go": 0.6,
+        "ideal-de-chahains-(fr)": 0.4,
+        "kaptain-de-l-ocean-(fr)": 0.2,
+        "haka-dancer": 0.0
+      },
+      "mean_rank": {
+        "king-des-ves": 0.0,
+        "iathenus-day": 1.0,
+        "here-we-go": 2.0,
+        "ideal-de-chahains-(fr)": 3.0,
+        "kaptain-de-l-ocean-(fr)": 4.0,
+        "haka-dancer": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "kaptain-de-l-ocean-(fr)",
+        "name": "KAPTAIN DE L'OCEAN (FR)",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "king-des-ves",
+        "name": "KING DES VES",
+        "number": 2,
+        "signals": [
+          "cote fondue de -52% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iathenus-day",
+        "name": "IATHENUS DAY",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "haka-dancer",
+        "name": "HAKA DANCER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ideal-de-chahains-(fr)",
+        "name": "IDEAL DE CHAHAINS (FR)",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "geronimo-fuego",
+        "name": "GERONIMO FUEGO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "here-we-go",
+        "name": "HERE WE GO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "king-des-ves"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "king-des-ves",
+          "iathenus-day",
+          "geronimo-fuego",
+          "here-we-go",
+          "haka-dancer"
+        ],
+        "coverage": 0.714,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T20:15:28.595693+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "kaptain-de-l-ocean-(fr)": 0.034633,
+      "king-des-ves": 0.519494,
+      "iathenus-day": 0.159844,
+      "haka-dancer": 0.021313,
+      "ideal-de-chahains-(fr)": 0.036139,
+      "geronimo-fuego": 0.02078,
+      "here-we-go": 0.207798
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "king-des-ves",
+      "iathenus-day",
+      "here-we-go",
+      "ideal-de-chahains-(fr)",
+      "kaptain-de-l-ocean-(fr)"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 5.8561,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · KAPTAIN DE L'OCEAN (FR) : aptitude",
+      "n°1 · KAPTAIN DE L'OCEAN (FR) : shoeing",
+      "n°2 · KING DES VES : aptitude",
+      "n°2 · KING DES VES : shoeing",
+      "n°3 · IATHENUS DAY : aptitude",
+      "n°3 · IATHENUS DAY : shoeing",
+      "n°4 · HAKA DANCER : aptitude",
+      "n°4 · HAKA DANCER : shoeing",
+      "n°5 · IDEAL DE CHAHAINS (FR) : aptitude",
+      "n°5 · IDEAL DE CHAHAINS (FR) : shoeing",
+      "n°6 · GERONIMO FUEGO : aptitude",
+      "n°6 · GERONIMO FUEGO : shoeing",
+      "n°7 · HERE WE GO : aptitude",
+      "n°7 · HERE WE GO : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.17 (saturé à 2.0) → 5.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (14 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-25T18:49:00+00:00",
+    "betting_close": "2026-12-25T18:39:00+00:00",
+    "race_started": true,
+    "now": "2026-12-25T20:15:43.054727+00:00",
+    "minutes_late": 96.72,
+    "minutes_to_close": -96.72,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T18:49:00+00:00",
+      "start_paris": "2026-12-25T19:49:00+01:00",
+      "close_lonab": "2026-12-25T18:39:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "king-des-ves",
+          "number": 2,
+          "name": "KING DES VES",
+          "odds": 1.6,
+          "p_win": 0.5496567476150416,
+          "p_top3": 0.8585,
+          "p_top5": 0.98025,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "here-we-go",
+          "number": 7,
+          "name": "HERE WE GO",
+          "odds": 4.0,
+          "p_win": 0.20351911823720903,
+          "p_top3": 0.64275,
+          "p_top5": 0.9175,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "king-des-ves",
+          "number": 2,
+          "name": "KING DES VES",
+          "odds": 1.6,
+          "p_win": 0.5496567476150416,
+          "p_top3": 0.8585,
+          "p_top5": 0.98025,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "here-we-go",
+          "number": 7,
+          "name": "HERE WE GO",
+          "odds": 4.0,
+          "p_win": 0.20351911823720903,
+          "p_top3": 0.64275,
+          "p_top5": 0.9175,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "king-des-ves",
+        "number": 2,
+        "name": "KING DES VES",
+        "odds": 1.6,
+        "p_win": 0.5496567476150416,
+        "p_top3": 0.8585,
+        "p_top5": 0.98025,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "here-we-go",
+        "number": 7,
+        "name": "HERE WE GO",
+        "odds": 4.0,
+        "p_win": 0.20351911823720903,
+        "p_top3": 0.64275,
+        "p_top5": 0.9175,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "iathenus-day",
+        "number": 3,
+        "name": "IATHENUS DAY",
+        "odds": 5.2,
+        "p_win": 0.1531286435486584,
+        "p_top3": 0.5747,
+        "p_top5": 0.8871,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "ideal-de-chahains-(fr)",
+        "number": 5,
+        "name": "IDEAL DE CHAHAINS (FR)",
+        "odds": 23.0,
+        "p_win": 0.030541992654064057,
+        "p_top3": 0.26445,
+        "p_top5": 0.6116,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "kaptain-de-l-ocean-(fr)",
+        "number": 1,
+        "name": "KAPTAIN DE L'OCEAN (FR)",
+        "odds": 24.0,
+        "p_win": 0.029164585710964995,
+        "p_top3": 0.26485,
+        "p_top5": 0.608,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "king-des-ves",
+            "number": 2,
+            "name": "KING DES VES",
+            "odds": 1.6,
+            "p_win": 0.5496567476150416,
+            "p_top3": 0.8585,
+            "p_top5": 0.98025,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "here-we-go",
+            "number": 7,
+            "name": "HERE WE GO",
+            "odds": 4.0,
+            "p_win": 0.20351911823720903,
+            "p_top3": 0.64275,
+            "p_top5": 0.9175,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "king-des-ves",
+            "number": 2,
+            "name": "KING DES VES",
+            "odds": 1.6,
+            "p_win": 0.5496567476150416,
+            "p_top3": 0.8585,
+            "p_top5": 0.98025,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "here-we-go",
+            "number": 7,
+            "name": "HERE WE GO",
+            "odds": 4.0,
+            "p_win": 0.20351911823720903,
+            "p_top3": 0.64275,
+            "p_top5": 0.9175,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "KING DES VES",
+      "horse_id": "king-des-ves"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "IATHENUS DAY",
+      "horse_id": "iathenus-day"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "HERE WE GO",
+      "horse_id": "here-we-go"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "IDEAL DE CHAHAINS (FR)",
+      "horse_id": "ideal-de-chahains-(fr)"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "KAPTAIN DE L'OCEAN (FR)",
+      "horse_id": "kaptain-de-l-ocean-(fr)"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "HAKA DANCER",
+      "horse_id": "haka-dancer"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "KING DES VES",
+      "score": 9.0247
+    },
+    {
+      "numero": 3,
+      "cheval": "IATHENUS DAY",
+      "score": 7.8535
+    },
+    {
+      "numero": 7,
+      "cheval": "HERE WE GO",
+      "score": 6.0597
+    },
+    {
+      "numero": 5,
+      "cheval": "IDEAL DE CHAHAINS (FR)",
+      "score": 3.9135
+    },
+    {
+      "numero": 1,
+      "cheval": "KAPTAIN DE L'OCEAN (FR)",
+      "score": 3.8446
+    },
+    {
+      "numero": 4,
+      "cheval": "HAKA DANCER",
+      "score": 3.2442
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.7074,
+      "entropie_norm": 0.6621,
+      "p_favori": 0.5497,
+      "ratio_1_2": 2.7008
+    },
+    "p_gagnant_dans_selection": 0.9642,
+    "nb_attendu_dans_top5": 4.004,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.8209,
+      "5": 0.1835
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T18:52:40+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "KING DES VES",
+        "cote": 1.6,
+        "p_gagne": 0.5497,
+        "p_top3": 0.8585,
+        "p_top5": 0.9802,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "HERE WE GO",
+        "cote": 4.0,
+        "p_gagne": 0.2035,
+        "p_top3": 0.6428,
+        "p_top5": 0.9175,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "IATHENUS DAY",
+        "cote": 5.2,
+        "p_gagne": 0.1531,
+        "p_top3": 0.5747,
+        "p_top5": 0.8871,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "IDEAL DE CHAHAINS (FR)",
+        "cote": 23.0,
+        "p_gagne": 0.0305,
+        "p_top3": 0.2645,
+        "p_top5": 0.6116,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "KAPTAIN DE L'OCEAN (FR)",
+        "cote": 24.0,
+        "p_gagne": 0.0292,
+        "p_top3": 0.2648,
+        "p_top5": 0.608,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R4C7",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-25T20:15:43.061922+00:00"
+}
