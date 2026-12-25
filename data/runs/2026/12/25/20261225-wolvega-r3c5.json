@@ -1,0 +1,1132 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-wolvega-r3c5",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "WOLVEGA",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T17:28:00+00:00",
+    "race_number": 5,
+    "name": "GRAND PRIX DE NOËL                      PAYS BAS",
+    "distance_m": 2600,
+    "terrain": null,
+    "prize": 6600.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T15:59:39.586574+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "pasha-newport",
+        "name": "PASHA NEWPORT",
+        "number": 1,
+        "odds_pdf": 23.0,
+        "odds_latest": 11.0,
+        "delta": -0.5217391304347826,
+        "implied_shift": -0.047430830039525695,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jaguar-v-assum",
+        "name": "JAGUAR V ASSUM",
+        "number": 2,
+        "odds_pdf": 9.4,
+        "odds_latest": 9.1,
+        "delta": -0.03191489361702135,
+        "implied_shift": -0.003507131166705632,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "velten-red-red-red",
+        "name": "VELTEN RED RED RED",
+        "number": 3,
+        "odds_pdf": 29.0,
+        "odds_latest": 26.0,
+        "delta": -0.10344827586206896,
+        "implied_shift": -0.003978779840848809,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mercedes-star",
+        "name": "MERCEDES STAR",
+        "number": 4,
+        "odds_pdf": 5.4,
+        "odds_latest": 4.5,
+        "delta": -0.1666666666666667,
+        "implied_shift": -0.037037037037037035,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "jos-maza",
+        "name": "JOS MAZA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "hades-de-vandel",
+        "name": "HADES DE VANDEL",
+        "number": 6,
+        "odds_pdf": 1.2,
+        "odds_latest": 1.4,
+        "delta": 0.16666666666666663,
+        "implied_shift": 0.11904761904761907,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "jos-maza"
+    ],
+    "warnings": [
+      "JOS MAZA (jos-maza) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "pasha-newport",
+      "jaguar-v-assum",
+      "velten-red-red-red",
+      "mercedes-star",
+      "hades-de-vandel"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "jaguar-v-assum",
+        "name": "JAGUAR V ASSUM",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.591812118315516,
+          "forme": 5.746268656716417,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.3271,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "hades-de-vandel",
+        "name": "HADES DE VANDEL",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.102564102564104,
+          "forme": 3.947761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.8115,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mercedes-star",
+        "name": "MERCEDES STAR",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.170042135088027,
+          "forme": 6.029850746268656,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6633,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pasha-newport",
+        "name": "PASHA NEWPORT",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.484694156946603,
+          "forme": 4.059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.518,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "velten-red-red-red",
+        "name": "VELTEN RED RED RED",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.447176661695254,
+          "forme": 3.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.0992,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "jaguar-v-assum",
+      "hades-de-vandel",
+      "mercedes-star",
+      "pasha-newport",
+      "velten-red-red-red"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "pasha-newport": {
+          "horse_id": "pasha-newport",
+          "name": "PASHA NEWPORT",
+          "p_win": 0.17978,
+          "p_top3": 0.57044,
+          "p_top5": 1.0,
+          "expected_position": 3.1012,
+          "position_distribution": {
+            "1": 0.17978,
+            "2": 0.18812,
+            "3": 0.20254,
+            "4": 0.21026,
+            "5": 0.2193
+          }
+        },
+        "jaguar-v-assum": {
+          "horse_id": "jaguar-v-assum",
+          "name": "JAGUAR V ASSUM",
+          "p_win": 0.26946,
+          "p_top3": 0.72078,
+          "p_top5": 1.0,
+          "expected_position": 2.6091,
+          "position_distribution": {
+            "1": 0.26946,
+            "2": 0.24222,
+            "3": 0.2091,
+            "4": 0.16818,
+            "5": 0.11104
+          }
+        },
+        "velten-red-red-red": {
+          "horse_id": "velten-red-red-red",
+          "name": "VELTEN RED RED RED",
+          "p_win": 0.14718,
+          "p_top3": 0.48596,
+          "p_top5": 1.0,
+          "expected_position": 3.3595,
+          "position_distribution": {
+            "1": 0.14718,
+            "2": 0.15816,
+            "3": 0.18062,
+            "4": 0.21608,
+            "5": 0.29796
+          }
+        },
+        "mercedes-star": {
+          "horse_id": "mercedes-star",
+          "name": "MERCEDES STAR",
+          "p_win": 0.19414,
+          "p_top3": 0.59442,
+          "p_top5": 1.0,
+          "expected_position": 3.0163,
+          "position_distribution": {
+            "1": 0.19414,
+            "2": 0.19968,
+            "3": 0.2006,
+            "4": 0.20686,
+            "5": 0.19872
+          }
+        },
+        "hades-de-vandel": {
+          "horse_id": "hades-de-vandel",
+          "name": "HADES DE VANDEL",
+          "p_win": 0.20944,
+          "p_top3": 0.6284,
+          "p_top5": 1.0,
+          "expected_position": 2.9139,
+          "position_distribution": {
+            "1": 0.20944,
+            "2": 0.21182,
+            "3": 0.20714,
+            "4": 0.19862,
+            "5": 0.17298
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "jaguar-v-assum",
+          "hades-de-vandel",
+          "mercedes-star"
+        ],
+        "23": [
+          "jaguar-v-assum",
+          "hades-de-vandel",
+          "mercedes-star"
+        ],
+        "37": [
+          "jaguar-v-assum",
+          "hades-de-vandel",
+          "mercedes-star"
+        ],
+        "51": [
+          "jaguar-v-assum",
+          "hades-de-vandel",
+          "mercedes-star"
+        ],
+        "73": [
+          "jaguar-v-assum",
+          "hades-de-vandel",
+          "mercedes-star"
+        ]
+      },
+      "reference_top": [
+        "hades-de-vandel",
+        "jaguar-v-assum",
+        "mercedes-star"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "jaguar-v-assum": 10.0,
+        "hades-de-vandel": 5.0,
+        "mercedes-star": 0.0
+      },
+      "order": [
+        "jaguar-v-assum",
+        "hades-de-vandel",
+        "mercedes-star"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "jaguar-v-assum": 4.0,
+        "hades-de-vandel": 3.0,
+        "mercedes-star": 2.0,
+        "pasha-newport": 1.0,
+        "velten-red-red-red": 0.0
+      },
+      "order": [
+        "jaguar-v-assum",
+        "hades-de-vandel",
+        "mercedes-star",
+        "pasha-newport",
+        "velten-red-red-red"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "jaguar-v-assum",
+        "hades-de-vandel",
+        "mercedes-star",
+        "pasha-newport",
+        "velten-red-red-red"
+      ],
+      "copeland": {
+        "jaguar-v-assum": 4.0,
+        "hades-de-vandel": 2.0,
+        "mercedes-star": 0.0,
+        "pasha-newport": -2.0,
+        "velten-red-red-red": -4.0
+      },
+      "normalized": {
+        "jaguar-v-assum": 1.0,
+        "hades-de-vandel": 0.75,
+        "mercedes-star": 0.5,
+        "pasha-newport": 0.25,
+        "velten-red-red-red": 0.0
+      },
+      "mean_rank": {
+        "jaguar-v-assum": 0.0,
+        "hades-de-vandel": 1.0,
+        "mercedes-star": 2.0,
+        "pasha-newport": 3.0,
+        "velten-red-red-red": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "pasha-newport",
+        "name": "PASHA NEWPORT",
+        "number": 1,
+        "signals": [
+          "cote fondue de -52% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jaguar-v-assum",
+        "name": "JAGUAR V ASSUM",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "velten-red-red-red",
+        "name": "VELTEN RED RED RED",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mercedes-star",
+        "name": "MERCEDES STAR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "hades-de-vandel",
+        "name": "HADES DE VANDEL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "pasha-newport"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "hades-de-vandel",
+          "pasha-newport",
+          "mercedes-star",
+          "jaguar-v-assum",
+          "velten-red-red-red"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T15:59:25.842959+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "pasha-newport": 0.077319,
+      "jaguar-v-assum": 0.093462,
+      "velten-red-red-red": 0.032712,
+      "mercedes-star": 0.189002,
+      "hades-de-vandel": 0.607505
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "jaguar-v-assum",
+      "hades-de-vandel",
+      "mercedes-star",
+      "pasha-newport",
+      "velten-red-red-red"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.5779,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · PASHA NEWPORT : aptitude",
+      "n°1 · PASHA NEWPORT : shoeing",
+      "n°2 · JAGUAR V ASSUM : aptitude",
+      "n°2 · JAGUAR V ASSUM : shoeing",
+      "n°3 · VELTEN RED RED RED : aptitude",
+      "n°3 · VELTEN RED RED RED : shoeing",
+      "n°4 · MERCEDES STAR : aptitude",
+      "n°4 · MERCEDES STAR : shoeing",
+      "n°6 · HADES DE VANDEL : aptitude",
+      "n°6 · HADES DE VANDEL : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.52 (saturé à 2.0) → 2.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (10 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T17:28:00+00:00",
+    "betting_close": "2026-12-25T17:18:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T15:59:39.610459+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 78.34,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T17:28:00+00:00",
+      "start_paris": "2026-12-25T18:28:00+01:00",
+      "close_lonab": "2026-12-25T17:18:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "hades-de-vandel",
+          "number": 6,
+          "name": "HADES DE VANDEL",
+          "odds": 1.4,
+          "p_win": 0.6400417642016732,
+          "p_top3": 0.9292,
+          "p_top5": 1.0,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "mercedes-star",
+          "number": 4,
+          "name": "MERCEDES STAR",
+          "odds": 4.5,
+          "p_win": 0.18045819704527846,
+          "p_top3": 0.71275,
+          "p_top5": 1.0,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "hades-de-vandel",
+          "number": 6,
+          "name": "HADES DE VANDEL",
+          "odds": 1.4,
+          "p_win": 0.6400417642016732,
+          "p_top3": 0.9292,
+          "p_top5": 1.0,
+          "system_rank": 2
+        },
+        {
+          "horse_id": "mercedes-star",
+          "number": 4,
+          "name": "MERCEDES STAR",
+          "odds": 4.5,
+          "p_win": 0.18045819704527846,
+          "p_top3": 0.71275,
+          "p_top5": 1.0,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "hades-de-vandel",
+        "number": 6,
+        "name": "HADES DE VANDEL",
+        "odds": 1.4,
+        "p_win": 0.6400417642016732,
+        "p_top3": 0.9292,
+        "p_top5": 1.0,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "mercedes-star",
+        "number": 4,
+        "name": "MERCEDES STAR",
+        "odds": 4.5,
+        "p_win": 0.18045819704527846,
+        "p_top3": 0.71275,
+        "p_top5": 1.0,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "jaguar-v-assum",
+        "number": 2,
+        "name": "JAGUAR V ASSUM",
+        "odds": 9.1,
+        "p_win": 0.08409426149742885,
+        "p_top3": 0.54135,
+        "p_top5": 1.0,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "pasha-newport",
+        "number": 1,
+        "name": "PASHA NEWPORT",
+        "odds": 11.0,
+        "p_win": 0.06846566869261063,
+        "p_top3": 0.4954,
+        "p_top5": 1.0,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "velten-red-red-red",
+        "number": 3,
+        "name": "VELTEN RED RED RED",
+        "odds": 26.0,
+        "p_win": 0.026940108563008786,
+        "p_top3": 0.3213,
+        "p_top5": 1.0,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "hades-de-vandel",
+            "number": 6,
+            "name": "HADES DE VANDEL",
+            "odds": 1.4,
+            "p_win": 0.6400417642016732,
+            "p_top3": 0.9292,
+            "p_top5": 1.0,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "mercedes-star",
+            "number": 4,
+            "name": "MERCEDES STAR",
+            "odds": 4.5,
+            "p_win": 0.18045819704527846,
+            "p_top3": 0.71275,
+            "p_top5": 1.0,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "hades-de-vandel",
+            "number": 6,
+            "name": "HADES DE VANDEL",
+            "odds": 1.4,
+            "p_win": 0.6400417642016732,
+            "p_top3": 0.9292,
+            "p_top5": 1.0,
+            "system_rank": 2
+          },
+          {
+            "horse_id": "mercedes-star",
+            "number": 4,
+            "name": "MERCEDES STAR",
+            "odds": 4.5,
+            "p_win": 0.18045819704527846,
+            "p_top3": 0.71275,
+            "p_top5": 1.0,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "JAGUAR V ASSUM",
+      "horse_id": "jaguar-v-assum"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "HADES DE VANDEL",
+      "horse_id": "hades-de-vandel"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "MERCEDES STAR",
+      "horse_id": "mercedes-star"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "PASHA NEWPORT",
+      "horse_id": "pasha-newport"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "VELTEN RED RED RED",
+      "horse_id": "velten-red-red-red"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "JAGUAR V ASSUM",
+      "score": 7.3271
+    },
+    {
+      "numero": 6,
+      "cheval": "HADES DE VANDEL",
+      "score": 6.8115
+    },
+    {
+      "numero": 4,
+      "cheval": "MERCEDES STAR",
+      "score": 6.6633
+    },
+    {
+      "numero": 1,
+      "cheval": "PASHA NEWPORT",
+      "score": 6.518
+    },
+    {
+      "numero": 3,
+      "cheval": "VELTEN RED RED RED",
+      "score": 6.0992
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.1992,
+      "entropie_norm": 0.6734,
+      "p_favori": 0.64,
+      "ratio_1_2": 3.5468
+    },
+    "p_gagnant_dans_selection": 1.0,
+    "nb_attendu_dans_top5": 5.0,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T15:45:44+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "HADES DE VANDEL",
+        "cote": 1.4,
+        "p_gagne": 0.64,
+        "p_top3": 0.9292,
+        "p_top5": 1.0,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "MERCEDES STAR",
+        "cote": 4.5,
+        "p_gagne": 0.1805,
+        "p_top3": 0.7127,
+        "p_top5": 1.0,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 2,
+        "cheval": "JAGUAR V ASSUM",
+        "cote": 9.1,
+        "p_gagne": 0.0841,
+        "p_top3": 0.5413,
+        "p_top5": 1.0,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "PASHA NEWPORT",
+        "cote": 11.0,
+        "p_gagne": 0.0685,
+        "p_top3": 0.4954,
+        "p_top5": 1.0,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "VELTEN RED RED RED",
+        "cote": 26.0,
+        "p_gagne": 0.0269,
+        "p_top3": 0.3213,
+        "p_top5": 1.0,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R3C5",
+  "stored_at": "2026-12-25T15:59:39.619229+00:00"
+}
