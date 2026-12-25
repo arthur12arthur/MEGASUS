@@ -1,0 +1,983 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-munich-daglfing-r4c2",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "MUNICH-DAGLFING",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T16:10:00+00:00",
+    "race_number": 2,
+    "name": "PREIS RUDI HALLER - RENNEN              ALLEMAGNE",
+    "distance_m": 2100,
+    "terrain": null,
+    "prize": 1600.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T14:44:31.015883+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mountain-affair",
+        "name": "MOUNTAIN AFFAIR",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "wilcox",
+        "name": "WILCOX",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ma-jolie",
+        "name": "MA JOLIE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pete-s-boko",
+        "name": "PETE S BOKO",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "senna",
+        "name": "SENNA",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ophelia",
+        "name": "OPHELIA",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "MOUNTAIN AFFAIR (mountain-affair) : aucune cote récente disponible",
+      "WILCOX (wilcox) : aucune cote récente disponible",
+      "MA JOLIE (ma-jolie) : aucune cote récente disponible",
+      "PETE S BOKO (pete-s-boko) : aucune cote récente disponible",
+      "SENNA (senna) : aucune cote récente disponible",
+      "OPHELIA (ophelia) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "mountain-affair",
+      "wilcox",
+      "ma-jolie",
+      "pete-s-boko",
+      "senna",
+      "ophelia"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "senna",
+        "name": "SENNA",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.875104822865879,
+          "forme": 8.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.0683,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "wilcox",
+        "name": "WILCOX",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.758556811000213,
+          "forme": 7.346938775510203,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.1312,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mountain-affair",
+        "name": "MOUNTAIN AFFAIR",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 5.149253731343284,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.8441,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pete-s-boko",
+        "name": "PETE S BOKO",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.588384461579512,
+          "forme": 5.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.7813,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ma-jolie",
+        "name": "MA JOLIE",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.847797517239618,
+          "forme": 3.2238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.3483,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ophelia",
+        "name": "OPHELIA",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.904550474261942,
+          "forme": 0.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.7612,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "senna",
+      "wilcox",
+      "mountain-affair",
+      "pete-s-boko",
+      "ma-jolie",
+      "ophelia"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mountain-affair": {
+          "horse_id": "mountain-affair",
+          "name": "MOUNTAIN AFFAIR",
+          "p_win": 0.17074,
+          "p_top3": 0.55006,
+          "p_top5": 0.9137,
+          "expected_position": 3.2633,
+          "position_distribution": {
+            "1": 0.17074,
+            "2": 0.18382,
+            "3": 0.1955,
+            "4": 0.19756,
+            "5": 0.16608,
+            "6": 0.0863
+          }
+        },
+        "wilcox": {
+          "horse_id": "wilcox",
+          "name": "WILCOX",
+          "p_win": 0.19992,
+          "p_top3": 0.607,
+          "p_top5": 0.93496,
+          "expected_position": 3.0583,
+          "position_distribution": {
+            "1": 0.19992,
+            "2": 0.20448,
+            "3": 0.2026,
+            "4": 0.18842,
+            "5": 0.13954,
+            "6": 0.06504
+          }
+        },
+        "ma-jolie": {
+          "horse_id": "ma-jolie",
+          "name": "MA JOLIE",
+          "p_win": 0.08102,
+          "p_top3": 0.29574,
+          "p_top5": 0.7005,
+          "expected_position": 4.2904,
+          "position_distribution": {
+            "1": 0.08102,
+            "2": 0.09562,
+            "3": 0.1191,
+            "4": 0.15994,
+            "5": 0.24482,
+            "6": 0.2995
+          }
+        },
+        "pete-s-boko": {
+          "horse_id": "pete-s-boko",
+          "name": "PETE S BOKO",
+          "p_win": 0.16602,
+          "p_top3": 0.5395,
+          "p_top5": 0.90536,
+          "expected_position": 3.3035,
+          "position_distribution": {
+            "1": 0.16602,
+            "2": 0.18236,
+            "3": 0.19112,
+            "4": 0.19778,
+            "5": 0.16808,
+            "6": 0.09464
+          }
+        },
+        "senna": {
+          "horse_id": "senna",
+          "name": "SENNA",
+          "p_win": 0.32,
+          "p_top3": 0.77694,
+          "p_top5": 0.9773,
+          "expected_position": 2.4365,
+          "position_distribution": {
+            "1": 0.32,
+            "2": 0.26104,
+            "3": 0.1959,
+            "4": 0.1313,
+            "5": 0.06906,
+            "6": 0.0227
+          }
+        },
+        "ophelia": {
+          "horse_id": "ophelia",
+          "name": "OPHELIA",
+          "p_win": 0.0623,
+          "p_top3": 0.23076,
+          "p_top5": 0.56818,
+          "expected_position": 4.648,
+          "position_distribution": {
+            "1": 0.0623,
+            "2": 0.07268,
+            "3": 0.09578,
+            "4": 0.125,
+            "5": 0.21242,
+            "6": 0.43182
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "senna",
+          "wilcox",
+          "mountain-affair"
+        ],
+        "23": [
+          "senna",
+          "wilcox",
+          "mountain-affair"
+        ],
+        "37": [
+          "senna",
+          "wilcox",
+          "mountain-affair"
+        ],
+        "51": [
+          "senna",
+          "wilcox",
+          "mountain-affair"
+        ],
+        "73": [
+          "senna",
+          "wilcox",
+          "mountain-affair"
+        ]
+      },
+      "reference_top": [
+        "mountain-affair",
+        "senna",
+        "wilcox"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "senna": 10.0,
+        "wilcox": 5.0,
+        "mountain-affair": 0.0
+      },
+      "order": [
+        "senna",
+        "wilcox",
+        "mountain-affair"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "senna": 5.0,
+        "wilcox": 4.0,
+        "mountain-affair": 3.0,
+        "pete-s-boko": 2.0,
+        "ma-jolie": 1.0,
+        "ophelia": 0.0
+      },
+      "order": [
+        "senna",
+        "wilcox",
+        "mountain-affair",
+        "pete-s-boko",
+        "ma-jolie",
+        "ophelia"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "senna",
+        "wilcox",
+        "mountain-affair",
+        "pete-s-boko",
+        "ma-jolie",
+        "ophelia"
+      ],
+      "copeland": {
+        "senna": 5.0,
+        "wilcox": 3.0,
+        "mountain-affair": 1.0,
+        "pete-s-boko": -1.0,
+        "ma-jolie": -3.0,
+        "ophelia": -5.0
+      },
+      "normalized": {
+        "senna": 1.0,
+        "wilcox": 0.8,
+        "mountain-affair": 0.6,
+        "pete-s-boko": 0.4,
+        "ma-jolie": 0.2,
+        "ophelia": 0.0
+      },
+      "mean_rank": {
+        "senna": 0.0,
+        "wilcox": 1.0,
+        "mountain-affair": 2.0,
+        "pete-s-boko": 3.0,
+        "ma-jolie": 4.0,
+        "ophelia": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mountain-affair",
+        "name": "MOUNTAIN AFFAIR",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "wilcox",
+        "name": "WILCOX",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ma-jolie",
+        "name": "MA JOLIE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pete-s-boko",
+        "name": "PETE S BOKO",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "senna",
+        "name": "SENNA",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ophelia",
+        "name": "OPHELIA",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "senna"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "wilcox",
+          "senna",
+          "mountain-affair",
+          "pete-s-boko",
+          "ma-jolie",
+          "ophelia"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T14:44:18.048252+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "senna",
+      "wilcox",
+      "mountain-affair",
+      "pete-s-boko",
+      "ma-jolie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.6854,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 5.0
+    },
+    "missing_data": [
+      "n°1 · MOUNTAIN AFFAIR : odds",
+      "n°1 · MOUNTAIN AFFAIR : aptitude",
+      "n°1 · MOUNTAIN AFFAIR : shoeing",
+      "n°2 · WILCOX : odds",
+      "n°2 · WILCOX : aptitude",
+      "n°2 · WILCOX : shoeing",
+      "n°3 · MA JOLIE : odds",
+      "n°3 · MA JOLIE : aptitude",
+      "n°3 · MA JOLIE : shoeing",
+      "n°4 · PETE S BOKO : odds",
+      "n°4 · PETE S BOKO : aptitude",
+      "n°4 · PETE S BOKO : shoeing",
+      "n°5 · SENNA : odds",
+      "n°5 · SENNA : aptitude",
+      "n°5 · SENNA : shoeing",
+      "n°6 · OPHELIA : odds",
+      "n°6 · OPHELIA : aptitude",
+      "n°6 · OPHELIA : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.94 (saturé à 2.0) → 4.7/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 50% (18 champ(s) manquant(s)) → 5.0/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T16:10:00+00:00",
+    "betting_close": "2026-12-25T16:00:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T14:44:31.042112+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 75.48,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T16:10:00+00:00",
+      "start_paris": "2026-12-25T17:10:00+01:00",
+      "close_lonab": "2026-12-25T16:00:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "SENNA",
+      "horse_id": "senna"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "WILCOX",
+      "horse_id": "wilcox"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "MOUNTAIN AFFAIR",
+      "horse_id": "mountain-affair"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "PETE S BOKO",
+      "horse_id": "pete-s-boko"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "MA JOLIE",
+      "horse_id": "ma-jolie"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "OPHELIA",
+      "horse_id": "ophelia"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "SENNA",
+      "score": 9.0683
+    },
+    {
+      "numero": 2,
+      "cheval": "WILCOX",
+      "score": 8.1312
+    },
+    {
+      "numero": 1,
+      "cheval": "MOUNTAIN AFFAIR",
+      "score": 7.8441
+    },
+    {
+      "numero": 4,
+      "cheval": "PETE S BOKO",
+      "score": 7.7813
+    },
+    {
+      "numero": 3,
+      "cheval": "MA JOLIE",
+      "score": 6.3483
+    },
+    {
+      "numero": 6,
+      "cheval": "OPHELIA",
+      "score": 5.7612
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R4C2",
+  "stored_at": "2026-12-25T14:44:31.043636+00:00"
+}
