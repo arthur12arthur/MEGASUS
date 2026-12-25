@@ -1,0 +1,1197 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261225-cagnes/mer-r2c1",
+  "date": "2026-12-25",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-25",
+    "start_time": "2026-12-25T11:00:00+00:00",
+    "race_number": 1,
+    "name": "PRIX LOIC AUDON",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 45000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-25T10:48:43.364933+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "pascialella",
+        "name": "PASCIALELLA",
+        "number": 1,
+        "odds_pdf": 3.8,
+        "odds_latest": 3.7,
+        "delta": -0.02631578947368412,
+        "implied_shift": -0.007112375533428139,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "woods",
+        "name": "WOODS",
+        "number": 2,
+        "odds_pdf": 3.7,
+        "odds_latest": 3.5,
+        "delta": -0.0540540540540541,
+        "implied_shift": -0.015444015444015469,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fanfaron",
+        "name": "FANFARON",
+        "number": 3,
+        "odds_pdf": 4.3,
+        "odds_latest": 4.3,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "my-gemme",
+        "name": "MY GEMME",
+        "number": 4,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.5,
+        "delta": 0.15384615384615388,
+        "implied_shift": 0.03418803418803423,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "miki-billy",
+        "name": "MIKI BILLY",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 9.6,
+        "delta": -0.040000000000000036,
+        "implied_shift": -0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "brun-de-tzar",
+        "name": "BRUN DE TZAR",
+        "number": 6,
+        "odds_pdf": 16.0,
+        "odds_latest": 15.0,
+        "delta": -0.0625,
+        "implied_shift": -0.004166666666666666,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "pascialella",
+      "woods",
+      "fanfaron",
+      "my-gemme",
+      "miki-billy",
+      "brun-de-tzar"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "woods",
+        "name": "WOODS",
+        "number": 2,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 10.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "my-gemme",
+        "name": "MY GEMME",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.551845575823343,
+          "forme": 8.432835820895523,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.0834,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pascialella",
+        "name": "PASCIALELLA",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.710177091000423,
+          "forme": 7.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.7694,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "brun-de-tzar",
+        "name": "BRUN DE TZAR",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.025289844789125,
+          "forme": 6.119402985074626,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8089,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fanfaron",
+        "name": "FANFARON",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.893009795912873,
+          "forme": 6.544776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.7472,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "miki-billy",
+        "name": "MIKI BILLY",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.115509285119959,
+          "forme": 2.7313432835820897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2803,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "woods",
+      "my-gemme",
+      "pascialella",
+      "brun-de-tzar",
+      "fanfaron",
+      "miki-billy"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "pascialella": {
+          "horse_id": "pascialella",
+          "name": "PASCIALELLA",
+          "p_win": 0.19262,
+          "p_top3": 0.62568,
+          "p_top5": 0.9595,
+          "expected_position": 2.9876,
+          "position_distribution": {
+            "1": 0.19262,
+            "2": 0.21116,
+            "3": 0.2219,
+            "4": 0.2051,
+            "5": 0.12872,
+            "6": 0.0405
+          }
+        },
+        "woods": {
+          "horse_id": "woods",
+          "name": "WOODS",
+          "p_win": 0.35922,
+          "p_top3": 0.8344,
+          "p_top5": 0.9918,
+          "expected_position": 2.2314,
+          "position_distribution": {
+            "1": 0.35922,
+            "2": 0.27792,
+            "3": 0.19726,
+            "4": 0.11168,
+            "5": 0.04572,
+            "6": 0.0082
+          }
+        },
+        "fanfaron": {
+          "horse_id": "fanfaron",
+          "name": "FANFARON",
+          "p_win": 0.06934,
+          "p_top3": 0.27504,
+          "p_top5": 0.75624,
+          "expected_position": 4.294,
+          "position_distribution": {
+            "1": 0.06934,
+            "2": 0.08718,
+            "3": 0.11852,
+            "4": 0.1738,
+            "5": 0.3074,
+            "6": 0.24376
+          }
+        },
+        "my-gemme": {
+          "horse_id": "my-gemme",
+          "name": "MY GEMME",
+          "p_win": 0.22492,
+          "p_top3": 0.68804,
+          "p_top5": 0.97156,
+          "expected_position": 2.7875,
+          "position_distribution": {
+            "1": 0.22492,
+            "2": 0.23582,
+            "3": 0.2273,
+            "4": 0.17924,
+            "5": 0.10428,
+            "6": 0.02844
+          }
+        },
+        "miki-billy": {
+          "horse_id": "miki-billy",
+          "name": "MIKI BILLY",
+          "p_win": 0.03316,
+          "p_top3": 0.137,
+          "p_top5": 0.42532,
+          "expected_position": 5.0923,
+          "position_distribution": {
+            "1": 0.03316,
+            "2": 0.04386,
+            "3": 0.05998,
+            "4": 0.09822,
+            "5": 0.1901,
+            "6": 0.57468
+          }
+        },
+        "brun-de-tzar": {
+          "horse_id": "brun-de-tzar",
+          "name": "BRUN DE TZAR",
+          "p_win": 0.12074,
+          "p_top3": 0.43984,
+          "p_top5": 0.89558,
+          "expected_position": 3.6072,
+          "position_distribution": {
+            "1": 0.12074,
+            "2": 0.14406,
+            "3": 0.17504,
+            "4": 0.23196,
+            "5": 0.22378,
+            "6": 0.10442
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "woods",
+          "my-gemme",
+          "pascialella"
+        ],
+        "23": [
+          "woods",
+          "my-gemme",
+          "pascialella"
+        ],
+        "37": [
+          "woods",
+          "my-gemme",
+          "pascialella"
+        ],
+        "51": [
+          "woods",
+          "my-gemme",
+          "pascialella"
+        ],
+        "73": [
+          "woods",
+          "my-gemme",
+          "pascialella"
+        ]
+      },
+      "reference_top": [
+        "my-gemme",
+        "pascialella",
+        "woods"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "woods": 10.0,
+        "my-gemme": 5.0,
+        "pascialella": 0.0
+      },
+      "order": [
+        "woods",
+        "my-gemme",
+        "pascialella"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "woods": 5.0,
+        "my-gemme": 4.0,
+        "pascialella": 3.0,
+        "brun-de-tzar": 2.0,
+        "fanfaron": 1.0,
+        "miki-billy": 0.0
+      },
+      "order": [
+        "woods",
+        "my-gemme",
+        "pascialella",
+        "brun-de-tzar",
+        "fanfaron",
+        "miki-billy"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "woods",
+        "my-gemme",
+        "pascialella",
+        "brun-de-tzar",
+        "fanfaron",
+        "miki-billy"
+      ],
+      "copeland": {
+        "woods": 5.0,
+        "my-gemme": 3.0,
+        "pascialella": 1.0,
+        "brun-de-tzar": -1.0,
+        "fanfaron": -3.0,
+        "miki-billy": -5.0
+      },
+      "normalized": {
+        "woods": 1.0,
+        "my-gemme": 0.8,
+        "pascialella": 0.6,
+        "brun-de-tzar": 0.4,
+        "fanfaron": 0.2,
+        "miki-billy": 0.0
+      },
+      "mean_rank": {
+        "woods": 0.0,
+        "my-gemme": 1.0,
+        "pascialella": 2.0,
+        "brun-de-tzar": 3.0,
+        "fanfaron": 4.0,
+        "miki-billy": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "pascialella",
+        "name": "PASCIALELLA",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "woods",
+        "name": "WOODS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fanfaron",
+        "name": "FANFARON",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "my-gemme",
+        "name": "MY GEMME",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "miki-billy",
+        "name": "MIKI BILLY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "brun-de-tzar",
+        "name": "BRUN DE TZAR",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "woods",
+          "my-gemme",
+          "fanfaron",
+          "pascialella",
+          "miki-billy",
+          "brun-de-tzar"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-25T10:48:29.778064+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "pascialella": 0.228733,
+      "woods": 0.241803,
+      "fanfaron": 0.196817,
+      "my-gemme": 0.188069,
+      "miki-billy": 0.088157,
+      "brun-de-tzar": 0.056421
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "woods",
+      "my-gemme",
+      "pascialella",
+      "brun-de-tzar",
+      "fanfaron"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.5829,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · PASCIALELLA : aptitude",
+      "n°2 · WOODS : aptitude",
+      "n°3 · FANFARON : aptitude",
+      "n°4 · MY GEMME : aptitude",
+      "n°5 · MIKI BILLY : aptitude",
+      "n°6 · BRUN DE TZAR : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.92 (saturé à 2.0) → 4.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (6 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-25T11:00:00+00:00",
+    "betting_close": "2026-12-25T10:50:00+00:00",
+    "race_started": false,
+    "now": "2026-12-25T10:48:43.405303+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 1.28,
+    "schedule": {
+      "start_ouagadougou": "2026-12-25T11:00:00+00:00",
+      "start_paris": "2026-12-25T12:00:00+01:00",
+      "close_lonab": "2026-12-25T10:50:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "woods",
+          "number": 2,
+          "name": "WOODS",
+          "odds": 3.5,
+          "p_win": 0.24726784714800623,
+          "p_top3": 0.6209,
+          "p_top5": 0.91675,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "pascialella",
+          "number": 1,
+          "name": "PASCIALELLA",
+          "odds": 3.7,
+          "p_win": 0.2328088570523907,
+          "p_top3": 0.5984,
+          "p_top5": 0.90765,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "woods",
+          "number": 2,
+          "name": "WOODS",
+          "odds": 3.5,
+          "p_win": 0.24726784714800623,
+          "p_top3": 0.6209,
+          "p_top5": 0.91675,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "pascialella",
+          "number": 1,
+          "name": "PASCIALELLA",
+          "odds": 3.7,
+          "p_win": 0.2328088570523907,
+          "p_top3": 0.5984,
+          "p_top5": 0.90765,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "woods",
+        "number": 2,
+        "name": "WOODS",
+        "odds": 3.5,
+        "p_win": 0.24726784714800623,
+        "p_top3": 0.6209,
+        "p_top5": 0.91675,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "pascialella",
+        "number": 1,
+        "name": "PASCIALELLA",
+        "odds": 3.7,
+        "p_win": 0.2328088570523907,
+        "p_top3": 0.5984,
+        "p_top5": 0.90765,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "fanfaron",
+        "number": 3,
+        "name": "FANFARON",
+        "odds": 4.3,
+        "p_win": 0.19780204703018148,
+        "p_top3": 0.56555,
+        "p_top5": 0.8901,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "my-gemme",
+        "number": 4,
+        "name": "MY GEMME",
+        "odds": 4.5,
+        "p_win": 0.1882878513230546,
+        "p_top3": 0.54735,
+        "p_top5": 0.88185,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "miki-billy",
+        "number": 5,
+        "name": "MIKI BILLY",
+        "odds": 9.6,
+        "p_win": 0.08279877855761754,
+        "p_top3": 0.37325,
+        "p_top5": 0.75145,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "woods",
+            "number": 2,
+            "name": "WOODS",
+            "odds": 3.5,
+            "p_win": 0.24726784714800623,
+            "p_top3": 0.6209,
+            "p_top5": 0.91675,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "pascialella",
+            "number": 1,
+            "name": "PASCIALELLA",
+            "odds": 3.7,
+            "p_win": 0.2328088570523907,
+            "p_top3": 0.5984,
+            "p_top5": 0.90765,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "woods",
+            "number": 2,
+            "name": "WOODS",
+            "odds": 3.5,
+            "p_win": 0.24726784714800623,
+            "p_top3": 0.6209,
+            "p_top5": 0.91675,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "pascialella",
+            "number": 1,
+            "name": "PASCIALELLA",
+            "odds": 3.7,
+            "p_win": 0.2328088570523907,
+            "p_top3": 0.5984,
+            "p_top5": 0.90765,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "WOODS",
+      "horse_id": "woods"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "MY GEMME",
+      "horse_id": "my-gemme"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "PASCIALELLA",
+      "horse_id": "pascialella"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "BRUN DE TZAR",
+      "horse_id": "brun-de-tzar"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "FANFARON",
+      "horse_id": "fanfaron"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "MIKI BILLY",
+      "horse_id": "miki-billy"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "WOODS",
+      "score": 10.0
+    },
+    {
+      "numero": 4,
+      "cheval": "MY GEMME",
+      "score": 9.0834
+    },
+    {
+      "numero": 1,
+      "cheval": "PASCIALELLA",
+      "score": 8.7694
+    },
+    {
+      "numero": 6,
+      "cheval": "BRUN DE TZAR",
+      "score": 7.8089
+    },
+    {
+      "numero": 3,
+      "cheval": "FANFARON",
+      "score": 6.7472
+    },
+    {
+      "numero": 5,
+      "cheval": "MIKI BILLY",
+      "score": 5.2803
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.0156,
+      "entropie_norm": 0.9364,
+      "p_favori": 0.2473,
+      "ratio_1_2": 1.0621
+    },
+    "p_gagnant_dans_selection": 0.9466,
+    "nb_attendu_dans_top5": 4.348,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.3478
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-25T10:48:27+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "WOODS",
+        "cote": 3.5,
+        "p_gagne": 0.2473,
+        "p_top3": 0.6209,
+        "p_top5": 0.9167,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "PASCIALELLA",
+        "cote": 3.7,
+        "p_gagne": 0.2328,
+        "p_top3": 0.5984,
+        "p_top5": 0.9076,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "FANFARON",
+        "cote": 4.3,
+        "p_gagne": 0.1978,
+        "p_top3": 0.5655,
+        "p_top5": 0.8901,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 4,
+        "cheval": "MY GEMME",
+        "cote": 4.5,
+        "p_gagne": 0.1883,
+        "p_top3": 0.5474,
+        "p_top5": 0.8819,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "MIKI BILLY",
+        "cote": 9.6,
+        "p_gagne": 0.0828,
+        "p_top3": 0.3733,
+        "p_top5": 0.7514,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-25:R2C1",
+  "stored_at": "2026-12-25T10:48:43.433181+00:00"
+}
