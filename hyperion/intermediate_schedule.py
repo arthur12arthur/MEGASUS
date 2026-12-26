@@ -35,10 +35,14 @@ def build_schedule(payload: Mapping[str, Any], date: dt.date) -> list[dict[str, 
         if not isinstance(reunion, Mapping) or not isinstance(reunion.get("numOfficiel"), int):
             continue
         meeting = int(reunion["numOfficiel"])
+        # Courses françaises seulement (la course nationale est toujours gardée).
+        etrangere = (reunion.get("pays") or {}).get("code") not in (None, "FRA")
         hippo = reunion.get("hippodrome") or {}
         hippodrome = str(hippo.get("libelleCourt") or hippo.get("libelleLong") or "")
         for course in reunion.get("courses", []):
             if not isinstance(course, Mapping) or not isinstance(course.get("numOrdre"), int):
+                continue
+            if etrangere and not _is_reference(course):
                 continue
             start = _start(course.get("heureDepart"))
             if start is None or start.date() != date:
