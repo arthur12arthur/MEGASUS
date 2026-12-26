@@ -1,0 +1,965 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-gulfstream-park-r7c9",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T21:20:00+00:00",
+    "race_number": 9,
+    "name": "HARLAN'S HOLIDAY S. (GRADE III)",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 144269.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T13:15:37.314775+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "full-screen",
+        "name": "FULL SCREEN",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "johny-s-rendezvous",
+        "name": "JOHNY'S RENDEZVOUS",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "forged-steel",
+        "name": "FORGED STEEL",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "poster",
+        "name": "POSTER",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "emerging-market",
+        "name": "EMERGING MARKET",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bartholdy",
+        "name": "BARTHOLDY",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "FULL SCREEN (full-screen) : aucune cote récente disponible",
+      "JOHNY'S RENDEZVOUS (johny-s-rendezvous) : aucune cote récente disponible",
+      "FORGED STEEL (forged-steel) : aucune cote récente disponible",
+      "POSTER (poster) : aucune cote récente disponible",
+      "EMERGING MARKET (emerging-market) : aucune cote récente disponible",
+      "BARTHOLDY (bartholdy) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "full-screen",
+      "johny-s-rendezvous",
+      "forged-steel",
+      "poster",
+      "emerging-market",
+      "bartholdy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "forged-steel",
+        "name": "FORGED STEEL",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.639194849516032,
+          "forme": 6.925373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.4451,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "emerging-market",
+        "name": "EMERGING MARKET",
+        "number": 5,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 6.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.2794,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "poster",
+        "name": "POSTER",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.815889588583605,
+          "forme": 5.5593220338983045,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.943,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "johny-s-rendezvous",
+        "name": "JOHNY'S RENDEZVOUS",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.429891938086184,
+          "forme": 7.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.8401,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "bartholdy",
+        "name": "BARTHOLDY",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.660091816120708,
+          "forme": 6.074626865671642,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9625,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "full-screen",
+        "name": "FULL SCREEN",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.789921317292372,
+          "forme": 4.544776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3621,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "forged-steel",
+      "emerging-market",
+      "poster",
+      "johny-s-rendezvous",
+      "bartholdy",
+      "full-screen"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "full-screen": {
+          "horse_id": "full-screen",
+          "name": "FULL SCREEN",
+          "p_win": 0.0831,
+          "p_top3": 0.28584,
+          "p_top5": 0.6221,
+          "expected_position": 4.4075,
+          "position_distribution": {
+            "1": 0.0831,
+            "2": 0.09344,
+            "3": 0.1093,
+            "4": 0.13912,
+            "5": 0.19714,
+            "6": 0.3779
+          }
+        },
+        "johny-s-rendezvous": {
+          "horse_id": "johny-s-rendezvous",
+          "name": "JOHNY'S RENDEZVOUS",
+          "p_win": 0.17346,
+          "p_top3": 0.53196,
+          "p_top5": 0.87916,
+          "expected_position": 3.3511,
+          "position_distribution": {
+            "1": 0.17346,
+            "2": 0.17824,
+            "3": 0.18026,
+            "4": 0.18066,
+            "5": 0.16654,
+            "6": 0.12084
+          }
+        },
+        "forged-steel": {
+          "horse_id": "forged-steel",
+          "name": "FORGED STEEL",
+          "p_win": 0.23374,
+          "p_top3": 0.64374,
+          "p_top5": 0.93362,
+          "expected_position": 2.9309,
+          "position_distribution": {
+            "1": 0.23374,
+            "2": 0.2133,
+            "3": 0.1967,
+            "4": 0.16722,
+            "5": 0.12266,
+            "6": 0.06638
+          }
+        },
+        "poster": {
+          "horse_id": "poster",
+          "name": "POSTER",
+          "p_win": 0.18134,
+          "p_top3": 0.54964,
+          "p_top5": 0.89044,
+          "expected_position": 3.2864,
+          "position_distribution": {
+            "1": 0.18134,
+            "2": 0.18384,
+            "3": 0.18446,
+            "4": 0.17732,
+            "5": 0.16348,
+            "6": 0.10956
+          }
+        },
+        "emerging-market": {
+          "horse_id": "emerging-market",
+          "name": "EMERGING MARKET",
+          "p_win": 0.21496,
+          "p_top3": 0.61464,
+          "p_top5": 0.9227,
+          "expected_position": 3.039,
+          "position_distribution": {
+            "1": 0.21496,
+            "2": 0.20708,
+            "3": 0.1926,
+            "4": 0.17206,
+            "5": 0.136,
+            "6": 0.0773
+          }
+        },
+        "bartholdy": {
+          "horse_id": "bartholdy",
+          "name": "BARTHOLDY",
+          "p_win": 0.1134,
+          "p_top3": 0.37418,
+          "p_top5": 0.75198,
+          "expected_position": 3.9851,
+          "position_distribution": {
+            "1": 0.1134,
+            "2": 0.1241,
+            "3": 0.13668,
+            "4": 0.16362,
+            "5": 0.21418,
+            "6": 0.24802
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "forged-steel",
+          "emerging-market",
+          "poster"
+        ],
+        "23": [
+          "forged-steel",
+          "emerging-market",
+          "poster"
+        ],
+        "37": [
+          "forged-steel",
+          "emerging-market",
+          "poster"
+        ],
+        "51": [
+          "forged-steel",
+          "emerging-market",
+          "poster"
+        ],
+        "73": [
+          "forged-steel",
+          "emerging-market",
+          "poster"
+        ]
+      },
+      "reference_top": [
+        "emerging-market",
+        "forged-steel",
+        "poster"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "forged-steel": 10.0,
+        "emerging-market": 5.0,
+        "poster": 0.0
+      },
+      "order": [
+        "forged-steel",
+        "emerging-market",
+        "poster"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "forged-steel": 5.0,
+        "emerging-market": 4.0,
+        "poster": 3.0,
+        "johny-s-rendezvous": 2.0,
+        "bartholdy": 1.0,
+        "full-screen": 0.0
+      },
+      "order": [
+        "forged-steel",
+        "emerging-market",
+        "poster",
+        "johny-s-rendezvous",
+        "bartholdy",
+        "full-screen"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "forged-steel",
+        "emerging-market",
+        "poster",
+        "johny-s-rendezvous",
+        "bartholdy",
+        "full-screen"
+      ],
+      "copeland": {
+        "forged-steel": 5.0,
+        "emerging-market": 3.0,
+        "poster": 1.0,
+        "johny-s-rendezvous": -1.0,
+        "bartholdy": -3.0,
+        "full-screen": -5.0
+      },
+      "normalized": {
+        "forged-steel": 1.0,
+        "emerging-market": 0.8,
+        "poster": 0.6,
+        "johny-s-rendezvous": 0.4,
+        "bartholdy": 0.2,
+        "full-screen": 0.0
+      },
+      "mean_rank": {
+        "forged-steel": 0.0,
+        "emerging-market": 1.0,
+        "poster": 2.0,
+        "johny-s-rendezvous": 3.0,
+        "bartholdy": 4.0,
+        "full-screen": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "full-screen",
+        "name": "FULL SCREEN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "johny-s-rendezvous",
+        "name": "JOHNY'S RENDEZVOUS",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "forged-steel",
+        "name": "FORGED STEEL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "poster",
+        "name": "POSTER",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "emerging-market",
+        "name": "EMERGING MARKET",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bartholdy",
+        "name": "BARTHOLDY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "emerging-market"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [
+          "poster"
+        ],
+        "coverage": 0.167,
+        "usable": false,
+        "note": "couverture insuffisante (17%)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "forged-steel",
+          "emerging-market",
+          "poster",
+          "full-screen",
+          "johny-s-rendezvous",
+          "bartholdy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T13:12:58.209697+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "forged-steel",
+      "emerging-market",
+      "poster",
+      "johny-s-rendezvous",
+      "bartholdy"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.249,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.8286,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · FULL SCREEN : odds",
+      "n°1 · FULL SCREEN : aptitude",
+      "n°2 · JOHNY'S RENDEZVOUS : odds",
+      "n°2 · JOHNY'S RENDEZVOUS : aptitude",
+      "n°3 · FORGED STEEL : odds",
+      "n°3 · FORGED STEEL : aptitude",
+      "n°4 · POSTER : odds",
+      "n°4 · POSTER : aptitude",
+      "n°5 · EMERGING MARKET : odds",
+      "n°5 · EMERGING MARKET : aptitude",
+      "n°6 · BARTHOLDY : odds",
+      "n°6 · BARTHOLDY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.17 (saturé à 2.0) → 0.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T21:20:00+00:00",
+    "betting_close": "2026-12-26T21:10:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T13:15:37.328567+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 474.38,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T21:20:00+00:00",
+      "start_paris": "2026-12-26T22:20:00+01:00",
+      "close_lonab": "2026-12-26T21:10:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "FORGED STEEL",
+      "horse_id": "forged-steel"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "EMERGING MARKET",
+      "horse_id": "emerging-market"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "POSTER",
+      "horse_id": "poster"
+    },
+    {
+      "rang": 4,
+      "numero": 2,
+      "cheval": "JOHNY'S RENDEZVOUS",
+      "horse_id": "johny-s-rendezvous"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "BARTHOLDY",
+      "horse_id": "bartholdy"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "FULL SCREEN",
+      "horse_id": "full-screen"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "FORGED STEEL",
+      "score": 8.4451
+    },
+    {
+      "numero": 5,
+      "cheval": "EMERGING MARKET",
+      "score": 8.2794
+    },
+    {
+      "numero": 4,
+      "cheval": "POSTER",
+      "score": 7.943
+    },
+    {
+      "numero": 2,
+      "cheval": "JOHNY'S RENDEZVOUS",
+      "score": 7.8401
+    },
+    {
+      "numero": 6,
+      "cheval": "BARTHOLDY",
+      "score": 6.9625
+    },
+    {
+      "numero": 1,
+      "cheval": "FULL SCREEN",
+      "score": 6.3621
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-26T13:15:37.329486+00:00"
+}
