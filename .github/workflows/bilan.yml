@@ -1,0 +1,40 @@
+name: Bilan financier (rapports LONAB)
+
+on:
+  schedule:
+    - cron: "23 20 * * *"
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hyperion-bilan
+  cancel-in-progress: false
+
+jobs:
+  bilan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Installer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+          python -m pip install -e .
+      - name: Calculer le bilan
+        run: python -m hyperion.evaluation.bilan
+      - name: Enregistrer
+        run: |
+          git config user.name "hyperion-bot"
+          git config user.email "hyperion-bot@users.noreply.github.com"
+          for d in data/payments data/metrics/bilan_financier.md data/metrics/bilan_financier.json; do [ -e "$d" ] && git add "$d"; done; true
+          if git diff --cached --quiet; then echo "Rien a committer."; else
+            git commit -m "chore(bilan): $(date -u +%F)"
+            git pull --rebase -q origin main
+            git push
+          fi
