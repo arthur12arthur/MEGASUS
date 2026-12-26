@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "hyperion-bot"
           git config user.email "hyperion-bot@users.noreply.github.com"
-          for d in data/payments data/metrics/bilan_financier.md data/metrics/bilan_financier.json; do [ -e "$d" ] && git add "$d"; done; true
+          for d in data/payments data/metrics/bilan_financier.md data/metrics/bilan_financier.json data/metrics/bilan_tendance.json; do [ -e "$d" ] && git add "$d"; done; true
           if git diff --cached --quiet; then echo "Rien a committer."; else
             git commit -m "chore(bilan): $(date -u +%F)"
             git pull --rebase -q origin main

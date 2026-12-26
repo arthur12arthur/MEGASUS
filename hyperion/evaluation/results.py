@@ -32,6 +32,41 @@ def is_analysis(record: Mapping[str, Any], include_after_course: bool = False) -
     )
 
 
+def instantane(record: Mapping[str, Any]) -> dict[str, Any]:
+    """Copie réduite d'une tendance, gardée dans la fiche quand une autre analyse la remplace."""
+    return {k: record.get(k) for k in ("decision", "classement", "stored_at")}
+
+
+def conserver_tendance(ancien: Mapping[str, Any] | None, nouveau: dict[str, Any]) -> None:
+    """Reporte la tendance du matin de l'ancienne fiche dans la nouvelle."""
+    if not ancien or nouveau.get("provisoire"):
+        return
+    tendance = ancien.get("tendance")
+    if not tendance and ancien.get("provisoire") and not ancien.get("apres_course"):
+        tendance = instantane(ancien)
+    if tendance:
+        nouveau["tendance"] = tendance
+
+
+def noter_tendance(tendance: Mapping[str, Any], numbers: Sequence[int]) -> dict[str, Any]:
+    """Note la tendance sur la même arrivée que le pronostic final."""
+    dec = tendance.get("decision") or {}
+    selection = [s.get("numero") for s in dec.get("selection") or [] if s.get("numero") is not None]
+    ranking = [r.get("numero") for r in tendance.get("classement") or []]
+    out: dict[str, Any] = {
+        "systeme_gagnant_en_tete": bool(ranking and ranking[0] == numbers[0]),
+        "systeme_gagnant_dans_top5": numbers[0] in ranking[:5],
+    }
+    if selection:
+        out.update({
+            "selection": selection, "classe": dec.get("classe"),
+            "bons_dans_top5": len(set(numbers[:5]) & set(selection)),
+            "gagnant_dans_selection": numbers[0] in selection,
+            "attendu_bons": dec.get("nb_attendu_dans_top5"),
+        })
+    return out
+
+
 def _numbers_to_ids(record: Mapping[str, Any]) -> dict[int, str]:
     out: dict[int, str] = {}
     for sig in (record.get("marketwatch") or {}).get("signals", []):
@@ -191,6 +226,7 @@ def evaluate_record(record: Mapping[str, Any], official: Mapping[str, Any]) -> d
     out: dict[str, Any] = {
         "race_id": record.get("race_id"), "date": record.get("date"),
         "course": (record.get("meta") or {}).get("name"),
+        "type": "tendance" if record.get("provisoire") else "final",
         "apres_course": bool(record.get("apres_course")),
         "exclu_des_statistiques": bool(record.get("apres_course")),
         "arrivee_top5": numbers[:5],
@@ -214,6 +250,8 @@ def evaluate_record(record: Mapping[str, Any], official: Mapping[str, Any]) -> d
     payments = official.get("payments")
     if official.get("payment_source") and not str(official.get("payment_source")).startswith("LONAB"):
         payments = None
+    if record.get("tendance"):
+        out["tendance"] = noter_tendance(record["tendance"], numbers)
     out["tickets"] = evaluate_tickets(record, numbers, payments)
     return out
 
@@ -231,7 +269,10 @@ def load_evaluations(root: Path = EVAL_DIR) -> list[dict[str, Any]]:
 
 
 def cumulative(evs: Sequence[Mapping[str, Any]]) -> dict[str, Any]:
-    eligible = [e for e in evs if not e.get("exclu_des_statistiques")]
+    valides = [e for e in evs if not e.get("exclu_des_statistiques")]
+    eligible = [e for e in valides if e.get("type") != "tendance"]
+    tendances = [e for e in valides if e.get("type") == "tendance"] + [e["tendance"] for e in evs if e.get("tendance")]
+    tendances = [t for t in tendances if "selection" in t]
     with_dec = [e for e in eligible if "selection" in e]
     def avg(key, rows):
         vals = [e[key] for e in rows if e.get(key) is not None]
@@ -244,6 +285,10 @@ def cumulative(evs: Sequence[Mapping[str, Any]]) -> dict[str, Any]:
         "au_moins_3_reel": avg("au_moins_3_reel", with_dec), "au_moins_3_attendu": avg("attendu_au_moins_3", with_dec),
         "systeme_en_tete": avg("systeme_gagnant_en_tete", eligible),
         "dans_criteres": sum(1 for e in with_dec if e.get("criteres_respectes")),
+        "tendance": {
+            "courses": len(tendances), "bons_reels": avg("bons_dans_top5", tendances),
+            "gagnant_inclus_reel": avg("gagnant_dans_selection", tendances),
+        },
     }
 
 
@@ -254,6 +299,8 @@ def _num(n: Any) -> str:
 def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     lines = [f"RÉSULTAT — {ev.get('course') or ev.get('race_id')}",
              "Arrivée : " + " · ".join(_num(n) for n in ev["arrivee_top5"])]
+    nom = "Tendance du matin (pas de final publié)" if ev.get("type") == "tendance" else "Pronostic final"
+    lines.append(f"Version notée : {nom}")
     if ev.get("exclu_des_statistiques"):
         lines.append("⚠ Analyse réalisée après le départ : résultat rattrapé, exclu des statistiques.")
     if "selection" in ev:
@@ -264,6 +311,12 @@ def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     if ev.get("favori_marche_place"):
         lines.append(f"Favori du marché {_num(ev['favori_marche'])} : arrivé {ev['favori_marche_place']}ᵉ")
     lines.append("Système : gagnant " + ("en tête" if ev["systeme_gagnant_en_tete"] else "dans le top 5" if ev["systeme_gagnant_dans_top5"] else "hors top 5"))
+    matin = ev.get("tendance") or {}
+    if "selection" in matin:
+        lines.append(
+            f"Tendance du matin ({', '.join(_num(n) for n in matin['selection'])}) : {matin['bons_dans_top5']} bons sur 5 "
+            f"· gagnant {'inclus' if matin['gagnant_dans_selection'] else 'absent'}"
+        )
     tickets = ev.get("tickets") or {}
     if tickets:
         advice = ev.get("conseiller_tickets") or {}
@@ -293,11 +346,15 @@ def render_evening(ev: Mapping[str, Any], cum: Mapping[str, Any]) -> str:
     elif tickets:
         lines.append(f"  Aucune mise engagée ; statut financier : {tickets.get('statut', 'indisponible')}")
     if cum.get("courses_avec_decision"):
-        lines += ["", f"Cumul ({cum['courses_avec_decision']} course(s) avec décision) :",
+        lines += ["", f"Cumul des finaux ({cum['courses_avec_decision']} course(s) avec décision) :",
                   f"  bons chevaux {cum['bons_reels']:.2f}/5 réel contre {cum['bons_attendus']:.2f} attendu",
                   f"  gagnant inclus {cum['gagnant_inclus_reel'] * 100:.0f} % réel contre {cum['gagnant_inclus_attendu'] * 100:.0f} % attendu"]
         if cum["courses_avec_decision"] < 30:
             lines.append("  (trop peu de courses : à lire comme une tendance, pas comme une preuve)")
+    matin = cum.get("tendance") or {}
+    if matin.get("courses"):
+        lines += ["", f"Cumul des tendances du matin ({matin['courses']} course(s)) :",
+                  f"  bons chevaux {matin['bons_reels']:.2f}/5 · gagnant inclus {matin['gagnant_inclus_reel'] * 100:.0f} %"]
     return "\n".join(lines)
 
 

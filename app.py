@@ -10,7 +10,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import parse_qs
 
-from hyperion.evaluation.bilan import JEUX, formules, jouer, lignes, sans_doublons
+from hyperion.evaluation.bilan import JEUX, comparaison, formules, jouer, lignes, sans_doublons
 
 RACINE = Path(__file__).resolve().parent
 DEPOT = "arthur12arthur/MEGASUS"
@@ -58,8 +58,8 @@ def code_course(race_id, date):
     return f"C{m[1]}"
 
 
-def evaluations(depuis=""):
-    return [e for e in sans_doublons(RACINE) if e["date"] >= depuis and len(e.get("arrivee_top5") or []) >= 3]
+def evaluations(depuis="", version="final"):
+    return [e for e in sans_doublons(RACINE, version) if e["date"] >= depuis and len(e.get("arrivee_top5") or []) >= 3]
 
 
 def reussites(evs):
@@ -93,8 +93,9 @@ def pronostics(q):
     html = (f"<form><select name=date>{options}</select><input name=course size=10 value='{filtre}' "
             "placeholder='R1 ou R1C3'><button>Rechercher</button></form>")
     stats, courses = {}, []
-    for e in evaluations():
-        stats.setdefault(e.get("classe"), []).append(e)
+    for version in ("final", "tendance"):
+        for e in evaluations(version=version):
+            stats.setdefault((version, e.get("classe")), []).append(e)
     for f in glob.glob(str(RACINE / f"data/runs/{date.replace('-', '/')}/*.json")):
         rec = lire(f) or {}
         code = code_course(Path(f).stem, date)
@@ -108,7 +109,10 @@ def pronostics(q):
         if len(sel) < 5:
             continue
         classe = dec.get("classe")
-        taux = cache.setdefault(classe, reussites(stats.get(classe, [])))
+        cle = ("tendance" if rec.get("provisoire") else "final", classe)
+        if cle not in cache:
+            cache[cle] = reussites(stats.get(cle, []))
+        taux = cache[cle]
         rangs = []
         simples = (("Simple gagnant (1er choix)", sel[:1]), ("Simple placé (1er choix)", sel[:1]),
                    ("Couplé placé (2 premiers choix)", sel[:2]))
@@ -124,6 +128,9 @@ def pronostics(q):
         if rec.get("apres_course"):
             etat = "Analyse faite après le départ"
         boules = "".join(f"<span class=n>{n}</span>" for n in sel[:5])
+        matin = ((rec.get("tendance") or {}).get("decision") or {}).get("selection") or []
+        if matin:
+            boules += f"<br><small>Tendance du matin : {'-'.join(str(s.get('numero')) for s in matin[:5])}</small>"
         html += (f"<section><h3>{code} · {escape(str(meta.get('hippodrome')))}</h3>"
                  f"<p>{escape(str(meta.get('name')))}<br>Course {escape(str(classe or '?'))} · <b>{etat}</b></p><p>{boules}</p>"
                  f"<details><summary>Tickets possibles et réussite passée</summary>"
@@ -133,8 +140,11 @@ def pronostics(q):
 
 def statistiques(q):
     depuis = q.get("depuis", "") if re.fullmatch(r"\d{4}-\d\d-\d\d", q.get("depuis", "")) else ""
-    evs = evaluations(depuis)
-    html = (f"<form>Depuis le <input type=date name=depuis value='{depuis}'><button>Calculer</button></form>"
+    version = "tendance" if q.get("version") == "tendance" else "final"
+    evs = evaluations(depuis, version)
+    choix = "".join(f"<option value={v}{' selected' if v == version else ''}>{t}</option>"
+                    for v, t in (("final", "Pronostic final"), ("tendance", "Tendance du matin")))
+    html = (f"<form><select name=version>{choix}</select> Depuis le <input type=date name=depuis value='{depuis}'><button>Calculer</button></form>"
             f"<p>{len(evs)} course(s) avec résultat. Vide = tout l’historique.</p>")
     for classe in ["toutes"] + sorted({str(e.get("classe")) for e in evs}):
         groupe = [e for e in evs if classe in ("toutes", str(e.get("classe")))]
@@ -144,9 +154,9 @@ def statistiques(q):
     return html + "<p>Réussir souvent ne veut pas dire gagner de l’argent : voir le Bilan.</p>"
 
 
-def bilan(q):
+def bilan_version(fichier):
     total, detail = {}, []
-    for c in reversed(lire(RACINE / "data/metrics/bilan_financier.json") or []):
+    for c in reversed(lire(RACINE / "data/metrics" / fichier) or []):
         for p in c.get("paris", []):
             t = total.setdefault((p["jeu"], p["formule"]), [0, 0, 0])
             t[0] += 1
@@ -154,9 +164,16 @@ def bilan(q):
             t[2] += p["gain"]
             detail.append((c["date"], c["course"], p["jeu"], p["formule"], p["mise"], p["gain"], p["net"]))
     resume = [(f"{j}, {f}", n, m, g, g - m) for (j, f), (n, m, g) in sorted(total.items())]
-    return ("<h2>Bilan (FCFA, si le ticket avait été joué)</h2>"
-            + tableau(("Ticket", "Courses", "Misé", "Gagné", "Net"), resume) + "<h2>Dernières courses</h2>"
+    return (tableau(("Ticket", "Courses", "Misé", "Gagné", "Net"), resume) + "<h3>Dernières courses</h3>"
             + tableau(("Date", "Course", "Jeu", "Formule", "Mise", "Gain", "Net"), detail[:80]))
+
+
+def bilan(q):
+    rangs = [(d, n, t, "pas publié" if f is None else f) for d, n, t, f in comparaison(RACINE)[:80]]
+    return ("<p>FCFA, si le ticket avait été joué. Les deux versions ne sont jamais additionnées.</p>"
+            "<h2>Pronostic final</h2>" + bilan_version("bilan_financier.json")
+            + "<h2>Tendance du matin</h2>" + bilan_version("bilan_tendance.json")
+            + "<h2>Tendance contre final (bons sur 5)</h2>" + tableau(("Date", "Course", "Tendance", "Final"), rangs))
 
 
 def diagnostic(q):
@@ -164,7 +181,7 @@ def diagnostic(q):
     for date in jours()[:10]:
         prevues = (lire(RACINE / f"data/schedules/{date}.json") or {}).get("courses", [])
         runs = [lire(f) or {} for f in glob.glob(str(RACINE / f"data/runs/{date.replace('-', '/')}/*.json"))]
-        tendances = sum(bool(r.get("provisoire")) for r in runs)
+        tendances = sum(bool(r.get("provisoire") or r.get("tendance")) for r in runs)
         rangs.append((date, len(prevues) or "—", len(runs), tendances, sum(bool(r.get("apres_course")) for r in runs)))
     evs = evaluations()
     return ("<h2>Diagnostic</h2>" + tableau(("Date", "Prévues", "Analysées", "Tendances", "Après départ"), rangs)
