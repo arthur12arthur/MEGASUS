@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T13:23:18.232462+00:00",
+    "as_of": "2026-12-26T21:11:53.457878+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -71,8 +71,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "cayetana-maja",
@@ -111,7 +111,9 @@
         "note": ""
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "de-escapada"
+    ],
     "warnings": [
       "THUNDER TIME (thunder-time) : aucune cote récente disponible",
       "ALBALINA (albalina) : aucune cote récente disponible",
@@ -125,7 +127,6 @@
     "selected": [
       "thunder-time",
       "albalina",
-      "de-escapada",
       "cayetana-maja",
       "give-it-all",
       "ciudad-animal"
@@ -332,44 +333,6 @@
             }
           }
         }
-      },
-      {
-        "horse_id": "de-escapada",
-        "name": "DE ESCAPADA",
-        "number": 3,
-        "dimensions": {
-          "historique": 4.456320624440124,
-          "forme": 3.552238805970149,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 4.0585,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
       }
     ]
   },
@@ -379,8 +342,7 @@
       "ciudad-animal",
       "albalina",
       "give-it-all",
-      "thunder-time",
-      "de-escapada"
+      "thunder-time"
     ],
     "stability": 1.0,
     "is_stable": true,
@@ -398,97 +360,76 @@
         "thunder-time": {
           "horse_id": "thunder-time",
           "name": "THUNDER TIME",
-          "p_win": 0.07144,
-          "p_top3": 0.3091,
-          "p_top5": 0.77286,
-          "expected_position": 4.1779,
+          "p_win": 0.07232,
+          "p_top3": 0.336,
+          "p_top5": 1.0,
+          "expected_position": 3.8373,
           "position_distribution": {
-            "1": 0.07144,
-            "2": 0.09596,
-            "3": 0.1417,
-            "4": 0.19222,
-            "5": 0.27154,
-            "6": 0.22714
+            "1": 0.07232,
+            "2": 0.1033,
+            "3": 0.16038,
+            "4": 0.24272,
+            "5": 0.42128
           }
         },
         "albalina": {
           "horse_id": "albalina",
           "name": "ALBALINA",
-          "p_win": 0.10884,
-          "p_top3": 0.4585,
-          "p_top5": 0.8903,
-          "expected_position": 3.6012,
+          "p_win": 0.1122,
+          "p_top3": 0.4982,
+          "p_top5": 1.0,
+          "expected_position": 3.3516,
           "position_distribution": {
-            "1": 0.10884,
-            "2": 0.14888,
-            "3": 0.20078,
-            "4": 0.22492,
-            "5": 0.20688,
-            "6": 0.1097
-          }
-        },
-        "de-escapada": {
-          "horse_id": "de-escapada",
-          "name": "DE ESCAPADA",
-          "p_win": 0.0363,
-          "p_top3": 0.16682,
-          "p_top5": 0.48416,
-          "expected_position": 4.9379,
-          "position_distribution": {
-            "1": 0.0363,
-            "2": 0.052,
-            "3": 0.07852,
-            "4": 0.11966,
-            "5": 0.19768,
-            "6": 0.51584
+            "1": 0.1122,
+            "2": 0.16162,
+            "3": 0.22438,
+            "4": 0.266,
+            "5": 0.2358
           }
         },
         "cayetana-maja": {
           "horse_id": "cayetana-maja",
           "name": "CAYETANA MAJA",
-          "p_win": 0.45662,
-          "p_top3": 0.90574,
-          "p_top5": 0.99688,
-          "expected_position": 1.915,
+          "p_win": 0.47276,
+          "p_top3": 0.92648,
+          "p_top5": 1.0,
+          "expected_position": 1.8431,
           "position_distribution": {
-            "1": 0.45662,
-            "2": 0.29366,
-            "3": 0.15546,
-            "4": 0.0697,
-            "5": 0.02144,
-            "6": 0.00312
+            "1": 0.47276,
+            "2": 0.29844,
+            "3": 0.15528,
+            "4": 0.05994,
+            "5": 0.01358
           }
         },
         "give-it-all": {
           "horse_id": "give-it-all",
           "name": "GIVE IT ALL",
-          "p_win": 0.10164,
-          "p_top3": 0.43438,
-          "p_top5": 0.87996,
-          "expected_position": 3.6776,
+          "p_win": 0.10822,
+          "p_top3": 0.47166,
+          "p_top5": 1.0,
+          "expected_position": 3.4211,
           "position_distribution": {
-            "1": 0.10164,
-            "2": 0.14186,
-            "3": 0.19088,
-            "4": 0.22858,
-            "5": 0.217,
-            "6": 0.12004
+            "1": 0.10822,
+            "2": 0.14942,
+            "3": 0.21402,
+            "4": 0.26976,
+            "5": 0.25858
           }
         },
         "ciudad-animal": {
           "horse_id": "ciudad-animal",
           "name": "CIUDAD ANIMAL",
-          "p_win": 0.22516,
-          "p_top3": 0.72546,
-          "p_top5": 0.97584,
-          "expected_position": 2.6904,
+          "p_win": 0.2345,
+          "p_top3": 0.76766,
+          "p_top5": 1.0,
+          "expected_position": 2.5469,
           "position_distribution": {
-            "1": 0.22516,
-            "2": 0.26764,
-            "3": 0.23266,
-            "4": 0.16492,
-            "5": 0.08546,
-            "6": 0.02416
+            "1": 0.2345,
+            "2": 0.28722,
+            "3": 0.24594,
+            "4": 0.16158,
+            "5": 0.07076
           }
         }
       },
@@ -543,20 +484,18 @@
     },
     "borda_scores": {
       "points": {
-        "cayetana-maja": 5.0,
-        "ciudad-animal": 4.0,
-        "albalina": 3.0,
-        "give-it-all": 2.0,
-        "thunder-time": 1.0,
-        "de-escapada": 0.0
+        "cayetana-maja": 4.0,
+        "ciudad-animal": 3.0,
+        "albalina": 2.0,
+        "give-it-all": 1.0,
+        "thunder-time": 0.0
       },
       "order": [
         "cayetana-maja",
         "ciudad-animal",
         "albalina",
         "give-it-all",
-        "thunder-time",
-        "de-escapada"
+        "thunder-time"
       ],
       "rankings_used": 1
     },
@@ -566,32 +505,28 @@
         "ciudad-animal",
         "albalina",
         "give-it-all",
-        "thunder-time",
-        "de-escapada"
+        "thunder-time"
       ],
       "copeland": {
-        "cayetana-maja": 5.0,
-        "ciudad-animal": 3.0,
-        "albalina": 1.0,
-        "give-it-all": -1.0,
-        "thunder-time": -3.0,
-        "de-escapada": -5.0
+        "cayetana-maja": 4.0,
+        "ciudad-animal": 2.0,
+        "albalina": 0.0,
+        "give-it-all": -2.0,
+        "thunder-time": -4.0
       },
       "normalized": {
         "cayetana-maja": 1.0,
-        "ciudad-animal": 0.8,
-        "albalina": 0.6,
-        "give-it-all": 0.4,
-        "thunder-time": 0.2,
-        "de-escapada": 0.0
+        "ciudad-animal": 0.75,
+        "albalina": 0.5,
+        "give-it-all": 0.25,
+        "thunder-time": 0.0
       },
       "mean_rank": {
         "cayetana-maja": 0.0,
         "ciudad-animal": 1.0,
         "albalina": 2.0,
         "give-it-all": 3.0,
-        "thunder-time": 4.0,
-        "de-escapada": 5.0
+        "thunder-time": 4.0
       },
       "rankings_used": 3
     },
@@ -614,19 +549,10 @@
         "severity": "faible"
       },
       {
-        "horse_id": "de-escapada",
-        "name": "DE ESCAPADA",
-        "number": 3,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
         "horse_id": "cayetana-maja",
         "name": "CAYETANA MAJA",
         "number": 4,
-        "signals": [
-          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
@@ -641,14 +567,13 @@
         "name": "CIUDAD ANIMAL",
         "number": 6,
         "signals": [
-          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
       }
     ],
     "flagged": [
-      "cayetana-maja",
       "ciudad-animal"
     ],
     "notes": [
@@ -680,7 +605,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -689,7 +614,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -698,7 +623,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -706,8 +631,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -715,8 +640,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -724,8 +649,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -735,13 +660,12 @@
           "give-it-all",
           "thunder-time",
           "cayetana-maja",
-          "de-escapada",
           "ciudad-animal"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -749,8 +673,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -758,8 +682,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -767,8 +691,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -777,7 +701,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       },
       {
@@ -785,8 +709,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:20:46.166728+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:11:40.231854+00:00",
         "is_panel_member": true
       }
     ],
@@ -824,8 +748,6 @@
       "n°1 · THUNDER TIME : aptitude",
       "n°2 · ALBALINA : odds",
       "n°2 · ALBALINA : aptitude",
-      "n°3 · DE ESCAPADA : odds",
-      "n°3 · DE ESCAPADA : aptitude",
       "n°4 · CAYETANA MAJA : odds",
       "n°4 · CAYETANA MAJA : aptitude",
       "n°5 · GIVE IT ALL : odds",
@@ -837,7 +759,7 @@
       "écart de score rang 1 / rang 2 = 1.43 (saturé à 2.0) → 7.1/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
+      "complétude des données = 60% (10 champ(s) manquant(s)) → 6.0/10",
       "couverture du score = 50% du poids du modèle"
     ],
     "caps": []
@@ -847,9 +769,9 @@
     "race_start": "2026-12-26T22:20:00+00:00",
     "betting_close": "2026-12-26T22:10:00+00:00",
     "race_started": false,
-    "now": "2026-12-26T13:23:18.246432+00:00",
+    "now": "2026-12-26T21:11:53.478164+00:00",
     "minutes_late": 0.0,
-    "minutes_to_close": 526.7,
+    "minutes_to_close": 58.11,
     "schedule": {
       "start_ouagadougou": "2026-12-26T22:20:00+00:00",
       "start_paris": "2026-12-26T23:20:00+01:00",
@@ -916,12 +838,6 @@
       "numero": 1,
       "cheval": "THUNDER TIME",
       "horse_id": "thunder-time"
-    },
-    {
-      "rang": 6,
-      "numero": 3,
-      "cheval": "DE ESCAPADA",
-      "horse_id": "de-escapada"
     }
   ],
   "competitivite": [
@@ -949,18 +865,58 @@
       "numero": 1,
       "cheval": "THUNDER TIME",
       "score": 5.3624
-    },
-    {
-      "numero": 3,
-      "cheval": "DE ESCAPADA",
-      "score": 4.0585
     }
   ],
   "decision": {
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T13:23:18.247351+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R5C11",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 4,
+        "cheval": "CAYETANA MAJA",
+        "horse_id": "cayetana-maja"
+      },
+      {
+        "rang": 2,
+        "numero": 6,
+        "cheval": "CIUDAD ANIMAL",
+        "horse_id": "ciudad-animal"
+      },
+      {
+        "rang": 3,
+        "numero": 2,
+        "cheval": "ALBALINA",
+        "horse_id": "albalina"
+      },
+      {
+        "rang": 4,
+        "numero": 5,
+        "cheval": "GIVE IT ALL",
+        "horse_id": "give-it-all"
+      },
+      {
+        "rang": 5,
+        "numero": 1,
+        "cheval": "THUNDER TIME",
+        "horse_id": "thunder-time"
+      },
+      {
+        "rang": 6,
+        "numero": 3,
+        "cheval": "DE ESCAPADA",
+        "horse_id": "de-escapada"
+      }
+    ],
+    "stored_at": "2026-12-26T13:23:18.247351+00:00"
+  },
+  "stored_at": "2026-12-26T21:11:53.483051+00:00"
 }
