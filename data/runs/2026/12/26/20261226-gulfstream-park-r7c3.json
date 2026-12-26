@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T12:37:02.882091+00:00",
+    "as_of": "2026-12-26T17:54:28.868341+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -119,8 +119,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "cathedral-sun",
@@ -159,7 +159,9 @@
         "note": ""
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "i-m-hot"
+    ],
     "warnings": [
       "ST MARGARET'S BAY (st-margaret-s-bay) : aucune cote récente disponible",
       "ONE MORE ROUND (one-more-round) : aucune cote récente disponible",
@@ -181,7 +183,6 @@
       "gold-glitters",
       "rubi-cube",
       "dorothy",
-      "i-m-hot",
       "cathedral-sun",
       "inflame",
       "swell"
@@ -428,44 +429,6 @@
         }
       },
       {
-        "horse_id": "i-m-hot",
-        "name": "I'M HOT",
-        "number": 7,
-        "dimensions": {
-          "historique": 3.5809733038032516,
-          "forme": 2.836734693877551,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 3.2535,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
         "horse_id": "one-more-round",
         "name": "ONE MORE ROUND",
         "number": 2,
@@ -589,7 +552,6 @@
       "gold-glitters",
       "st-margaret-s-bay",
       "inflame",
-      "i-m-hot",
       "one-more-round",
       "athena-s-grace",
       "rubi-cube"
@@ -610,201 +572,172 @@
         "st-margaret-s-bay": {
           "horse_id": "st-margaret-s-bay",
           "name": "ST MARGARET'S BAY",
-          "p_win": 0.06994,
-          "p_top3": 0.23226,
-          "p_top5": 0.42622,
-          "expected_position": 5.9631,
+          "p_win": 0.07816,
+          "p_top3": 0.25484,
+          "p_top5": 0.47274,
+          "expected_position": 5.4821,
           "position_distribution": {
-            "1": 0.06994,
-            "2": 0.07876,
-            "3": 0.08356,
-            "4": 0.09336,
-            "5": 0.1006,
-            "6": 0.10654,
-            "7": 0.1154,
-            "8": 0.1181,
-            "9": 0.1207,
-            "10": 0.11304
+            "1": 0.07816,
+            "2": 0.08494,
+            "3": 0.09174,
+            "4": 0.10396,
+            "5": 0.11394,
+            "6": 0.12282,
+            "7": 0.13262,
+            "8": 0.1383,
+            "9": 0.13352
           }
         },
         "one-more-round": {
           "horse_id": "one-more-round",
           "name": "ONE MORE ROUND",
-          "p_win": 0.06422,
-          "p_top3": 0.20906,
-          "p_top5": 0.38372,
-          "expected_position": 6.2675,
+          "p_win": 0.06766,
+          "p_top3": 0.22668,
+          "p_top5": 0.4238,
+          "expected_position": 5.7686,
           "position_distribution": {
-            "1": 0.06422,
-            "2": 0.06914,
-            "3": 0.0757,
-            "4": 0.08302,
-            "5": 0.09164,
-            "6": 0.10078,
-            "7": 0.11254,
-            "8": 0.12162,
-            "9": 0.13122,
-            "10": 0.15012
+            "1": 0.06766,
+            "2": 0.07616,
+            "3": 0.08286,
+            "4": 0.09442,
+            "5": 0.1027,
+            "6": 0.11854,
+            "7": 0.1366,
+            "8": 0.14808,
+            "9": 0.17298
           }
         },
         "athena-s-grace": {
           "horse_id": "athena-s-grace",
           "name": "ATHENA'S GRACE",
-          "p_win": 0.06412,
-          "p_top3": 0.20824,
-          "p_top5": 0.38356,
-          "expected_position": 6.2748,
+          "p_win": 0.06708,
+          "p_top3": 0.22252,
+          "p_top5": 0.41918,
+          "expected_position": 5.7985,
           "position_distribution": {
-            "1": 0.06412,
-            "2": 0.06872,
-            "3": 0.0754,
-            "4": 0.08388,
-            "5": 0.09144,
-            "6": 0.10002,
-            "7": 0.1108,
-            "8": 0.12112,
-            "9": 0.13538,
-            "10": 0.14912
+            "1": 0.06708,
+            "2": 0.07482,
+            "3": 0.08062,
+            "4": 0.09248,
+            "5": 0.10418,
+            "6": 0.11894,
+            "7": 0.13352,
+            "8": 0.15446,
+            "9": 0.1739
           }
         },
         "gold-glitters": {
           "horse_id": "gold-glitters",
           "name": "GOLD GLITTERS",
-          "p_win": 0.07782,
-          "p_top3": 0.24702,
-          "p_top5": 0.4435,
-          "expected_position": 5.8252,
+          "p_win": 0.08032,
+          "p_top3": 0.26586,
+          "p_top5": 0.49002,
+          "expected_position": 5.3873,
           "position_distribution": {
-            "1": 0.07782,
-            "2": 0.08124,
-            "3": 0.08796,
-            "4": 0.09516,
-            "5": 0.10132,
-            "6": 0.1104,
-            "7": 0.11416,
-            "8": 0.11622,
-            "9": 0.11466,
-            "10": 0.10106
+            "1": 0.08032,
+            "2": 0.08826,
+            "3": 0.09728,
+            "4": 0.10674,
+            "5": 0.11742,
+            "6": 0.12274,
+            "7": 0.13128,
+            "8": 0.13446,
+            "9": 0.1215
           }
         },
         "rubi-cube": {
           "horse_id": "rubi-cube",
           "name": "RUBI CUBE",
-          "p_win": 0.05758,
-          "p_top3": 0.1916,
-          "p_top5": 0.35474,
-          "expected_position": 6.4737,
+          "p_win": 0.0611,
+          "p_top3": 0.20872,
+          "p_top5": 0.3966,
+          "expected_position": 5.9466,
           "position_distribution": {
-            "1": 0.05758,
-            "2": 0.06476,
-            "3": 0.06926,
-            "4": 0.07702,
-            "5": 0.08612,
-            "6": 0.09876,
-            "7": 0.10904,
-            "8": 0.12374,
-            "9": 0.14278,
-            "10": 0.17094
+            "1": 0.0611,
+            "2": 0.06796,
+            "3": 0.07966,
+            "4": 0.08738,
+            "5": 0.1005,
+            "6": 0.11478,
+            "7": 0.13478,
+            "8": 0.15812,
+            "9": 0.19572
           }
         },
         "dorothy": {
           "horse_id": "dorothy",
           "name": "DOROTHY",
-          "p_win": 0.20694,
-          "p_top3": 0.54944,
-          "p_top5": 0.7926,
-          "expected_position": 3.599,
+          "p_win": 0.22006,
+          "p_top3": 0.5856,
+          "p_top5": 0.83406,
+          "expected_position": 3.3504,
           "position_distribution": {
-            "1": 0.20694,
-            "2": 0.18412,
-            "3": 0.15838,
-            "4": 0.13434,
-            "5": 0.10882,
-            "6": 0.08236,
-            "7": 0.061,
-            "8": 0.03726,
-            "9": 0.01986,
-            "10": 0.00692
-          }
-        },
-        "i-m-hot": {
-          "horse_id": "i-m-hot",
-          "name": "I'M HOT",
-          "p_win": 0.06394,
-          "p_top3": 0.2099,
-          "p_top5": 0.3863,
-          "expected_position": 6.2562,
-          "position_distribution": {
-            "1": 0.06394,
-            "2": 0.06886,
-            "3": 0.0771,
-            "4": 0.08412,
-            "5": 0.09228,
-            "6": 0.1013,
-            "7": 0.10996,
-            "8": 0.1226,
-            "9": 0.13136,
-            "10": 0.14848
+            "1": 0.22006,
+            "2": 0.19752,
+            "3": 0.16802,
+            "4": 0.13976,
+            "5": 0.1087,
+            "6": 0.07972,
+            "7": 0.04974,
+            "8": 0.02614,
+            "9": 0.01034
           }
         },
         "cathedral-sun": {
           "horse_id": "cathedral-sun",
           "name": "CATHEDRAL SUN",
-          "p_win": 0.19414,
-          "p_top3": 0.52988,
-          "p_top5": 0.77858,
-          "expected_position": 3.7081,
+          "p_win": 0.21018,
+          "p_top3": 0.56638,
+          "p_top5": 0.81916,
+          "expected_position": 3.4495,
           "position_distribution": {
-            "1": 0.19414,
-            "2": 0.17746,
-            "3": 0.15828,
-            "4": 0.13538,
-            "5": 0.11332,
-            "6": 0.08636,
-            "7": 0.06164,
-            "8": 0.04274,
-            "9": 0.02228,
-            "10": 0.0084
+            "1": 0.21018,
+            "2": 0.18924,
+            "3": 0.16696,
+            "4": 0.1391,
+            "5": 0.11368,
+            "6": 0.08286,
+            "7": 0.05686,
+            "8": 0.03006,
+            "9": 0.01106
           }
         },
         "inflame": {
           "horse_id": "inflame",
           "name": "INFLAME",
-          "p_win": 0.07036,
-          "p_top3": 0.22998,
-          "p_top5": 0.41486,
-          "expected_position": 6.0421,
+          "p_win": 0.07564,
+          "p_top3": 0.2484,
+          "p_top5": 0.45882,
+          "expected_position": 5.5616,
           "position_distribution": {
-            "1": 0.07036,
-            "2": 0.07628,
-            "3": 0.08334,
-            "4": 0.08834,
-            "5": 0.09654,
-            "6": 0.10494,
-            "7": 0.11076,
-            "8": 0.11964,
-            "9": 0.12696,
-            "10": 0.12284
+            "1": 0.07564,
+            "2": 0.08078,
+            "3": 0.09198,
+            "4": 0.0991,
+            "5": 0.11132,
+            "6": 0.12322,
+            "7": 0.13182,
+            "8": 0.14188,
+            "9": 0.14426
           }
         },
         "swell": {
           "horse_id": "swell",
           "name": "SWELL",
-          "p_win": 0.13094,
-          "p_top3": 0.39262,
-          "p_top5": 0.63592,
-          "expected_position": 4.5903,
+          "p_win": 0.1398,
+          "p_top3": 0.421,
+          "p_top5": 0.68562,
+          "expected_position": 4.2553,
           "position_distribution": {
-            "1": 0.13094,
-            "2": 0.13066,
-            "3": 0.13102,
-            "4": 0.12538,
-            "5": 0.11792,
-            "6": 0.10854,
-            "7": 0.0947,
-            "8": 0.07696,
-            "9": 0.0548,
-            "10": 0.02908
+            "1": 0.1398,
+            "2": 0.14032,
+            "3": 0.14088,
+            "4": 0.13706,
+            "5": 0.12756,
+            "6": 0.11638,
+            "7": 0.09278,
+            "8": 0.0685,
+            "9": 0.03672
           }
         }
       },
@@ -859,13 +792,12 @@
     },
     "borda_scores": {
       "points": {
-        "dorothy": 9.0,
-        "cathedral-sun": 8.0,
-        "swell": 7.0,
-        "gold-glitters": 6.0,
-        "st-margaret-s-bay": 5.0,
-        "inflame": 4.0,
-        "i-m-hot": 3.0,
+        "dorothy": 8.0,
+        "cathedral-sun": 7.0,
+        "swell": 6.0,
+        "gold-glitters": 5.0,
+        "st-margaret-s-bay": 4.0,
+        "inflame": 3.0,
         "one-more-round": 2.0,
         "athena-s-grace": 1.0,
         "rubi-cube": 0.0
@@ -877,7 +809,6 @@
         "gold-glitters",
         "st-margaret-s-bay",
         "inflame",
-        "i-m-hot",
         "one-more-round",
         "athena-s-grace",
         "rubi-cube"
@@ -892,33 +823,30 @@
         "gold-glitters",
         "st-margaret-s-bay",
         "inflame",
-        "i-m-hot",
         "one-more-round",
         "athena-s-grace",
         "rubi-cube"
       ],
       "copeland": {
-        "dorothy": 9.0,
-        "cathedral-sun": 7.0,
-        "swell": 5.0,
-        "gold-glitters": 3.0,
-        "st-margaret-s-bay": 1.0,
-        "inflame": -1.0,
-        "i-m-hot": -3.0,
-        "one-more-round": -5.0,
-        "athena-s-grace": -7.0,
-        "rubi-cube": -9.0
+        "dorothy": 8.0,
+        "cathedral-sun": 6.0,
+        "swell": 4.0,
+        "gold-glitters": 2.0,
+        "st-margaret-s-bay": 0.0,
+        "inflame": -2.0,
+        "one-more-round": -4.0,
+        "athena-s-grace": -6.0,
+        "rubi-cube": -8.0
       },
       "normalized": {
         "dorothy": 1.0,
-        "cathedral-sun": 0.8889,
-        "swell": 0.7778,
-        "gold-glitters": 0.6667,
-        "st-margaret-s-bay": 0.5556,
-        "inflame": 0.4444,
-        "i-m-hot": 0.3333,
-        "one-more-round": 0.2222,
-        "athena-s-grace": 0.1111,
+        "cathedral-sun": 0.875,
+        "swell": 0.75,
+        "gold-glitters": 0.625,
+        "st-margaret-s-bay": 0.5,
+        "inflame": 0.375,
+        "one-more-round": 0.25,
+        "athena-s-grace": 0.125,
         "rubi-cube": 0.0
       },
       "mean_rank": {
@@ -928,10 +856,9 @@
         "gold-glitters": 3.0,
         "st-margaret-s-bay": 4.0,
         "inflame": 5.0,
-        "i-m-hot": 6.0,
-        "one-more-round": 7.0,
-        "athena-s-grace": 8.0,
-        "rubi-cube": 9.0
+        "one-more-round": 6.0,
+        "athena-s-grace": 7.0,
+        "rubi-cube": 8.0
       },
       "rankings_used": 3
     },
@@ -985,18 +912,11 @@
         "severity": "faible"
       },
       {
-        "horse_id": "i-m-hot",
-        "name": "I'M HOT",
-        "number": 7,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
         "horse_id": "cathedral-sun",
         "name": "CATHEDRAL SUN",
         "number": 8,
         "signals": [
-          "l'analyse interne le place 6 rangs plus haut que le marché (interne 2 vs marché 8)",
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
@@ -1013,7 +933,7 @@
         "name": "SWELL",
         "number": 10,
         "signals": [
-          "l'analyse interne le place 7 rangs plus haut que le marché (interne 3 vs marché 10)",
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 3 vs marché 9)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
@@ -1053,7 +973,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1062,7 +982,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1071,7 +991,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1079,8 +999,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1088,8 +1008,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1097,8 +1017,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1112,13 +1032,12 @@
           "one-more-round",
           "athena-s-grace",
           "rubi-cube",
-          "i-m-hot",
           "inflame"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1126,8 +1045,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1135,8 +1054,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1144,8 +1063,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1154,7 +1073,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       },
       {
@@ -1162,8 +1081,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:34:30.075050+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:54:11.024213+00:00",
         "is_panel_member": true
       }
     ],
@@ -1209,8 +1128,6 @@
       "n°5 · RUBI CUBE : aptitude",
       "n°6 · DOROTHY : odds",
       "n°6 · DOROTHY : aptitude",
-      "n°7 · I'M HOT : odds",
-      "n°7 · I'M HOT : aptitude",
       "n°8 · CATHEDRAL SUN : odds",
       "n°8 · CATHEDRAL SUN : aptitude",
       "n°9 · INFLAME : odds",
@@ -1222,7 +1139,7 @@
       "écart de score rang 1 / rang 2 = 0.10 (saturé à 2.0) → 0.5/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 60% (20 champ(s) manquant(s)) → 6.0/10",
+      "complétude des données = 60% (18 champ(s) manquant(s)) → 6.0/10",
       "couverture du score = 50% du poids du modèle"
     ],
     "caps": []
@@ -1232,9 +1149,9 @@
     "race_start": "2026-12-26T18:19:00+00:00",
     "betting_close": "2026-12-26T18:09:00+00:00",
     "race_started": false,
-    "now": "2026-12-26T12:37:02.900447+00:00",
+    "now": "2026-12-26T17:54:28.898252+00:00",
     "minutes_late": 0.0,
-    "minutes_to_close": 331.95,
+    "minutes_to_close": 14.52,
     "schedule": {
       "start_ouagadougou": "2026-12-26T18:19:00+00:00",
       "start_paris": "2026-12-26T19:19:00+01:00",
@@ -1310,24 +1227,18 @@
     },
     {
       "rang": 7,
-      "numero": 7,
-      "cheval": "I'M HOT",
-      "horse_id": "i-m-hot"
-    },
-    {
-      "rang": 8,
       "numero": 2,
       "cheval": "ONE MORE ROUND",
       "horse_id": "one-more-round"
     },
     {
-      "rang": 9,
+      "rang": 8,
       "numero": 3,
       "cheval": "ATHENA'S GRACE",
       "horse_id": "athena-s-grace"
     },
     {
-      "rang": 10,
+      "rang": 9,
       "numero": 5,
       "cheval": "RUBI CUBE",
       "horse_id": "rubi-cube"
@@ -1365,11 +1276,6 @@
       "score": 3.4415
     },
     {
-      "numero": 7,
-      "cheval": "I'M HOT",
-      "score": 3.2535
-    },
-    {
       "numero": 2,
       "cheval": "ONE MORE ROUND",
       "score": 3.2386
@@ -1389,7 +1295,76 @@
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T12:37:02.901426+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R7C3",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 6,
+        "cheval": "DOROTHY",
+        "horse_id": "dorothy"
+      },
+      {
+        "rang": 2,
+        "numero": 8,
+        "cheval": "CATHEDRAL SUN",
+        "horse_id": "cathedral-sun"
+      },
+      {
+        "rang": 3,
+        "numero": 10,
+        "cheval": "SWELL",
+        "horse_id": "swell"
+      },
+      {
+        "rang": 4,
+        "numero": 4,
+        "cheval": "GOLD GLITTERS",
+        "horse_id": "gold-glitters"
+      },
+      {
+        "rang": 5,
+        "numero": 1,
+        "cheval": "ST MARGARET'S BAY",
+        "horse_id": "st-margaret-s-bay"
+      },
+      {
+        "rang": 6,
+        "numero": 9,
+        "cheval": "INFLAME",
+        "horse_id": "inflame"
+      },
+      {
+        "rang": 7,
+        "numero": 7,
+        "cheval": "I'M HOT",
+        "horse_id": "i-m-hot"
+      },
+      {
+        "rang": 8,
+        "numero": 2,
+        "cheval": "ONE MORE ROUND",
+        "horse_id": "one-more-round"
+      },
+      {
+        "rang": 9,
+        "numero": 3,
+        "cheval": "ATHENA'S GRACE",
+        "horse_id": "athena-s-grace"
+      },
+      {
+        "rang": 10,
+        "numero": 5,
+        "cheval": "RUBI CUBE",
+        "horse_id": "rubi-cube"
+      }
+    ],
+    "stored_at": "2026-12-26T12:37:02.901426+00:00"
+  },
+  "stored_at": "2026-12-26T17:54:28.902564+00:00"
 }
