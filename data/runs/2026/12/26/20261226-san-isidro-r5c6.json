@@ -1,0 +1,1066 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-san-isidro-r5c6",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T19:50:00+00:00",
+    "race_number": 6,
+    "name": "PREMIO EL ATLANTICO 2017",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 6412.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T13:00:07.338476+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "polaris-e",
+        "name": "POLARIS E",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "amarroto",
+        "name": "AMARROTO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "iskender",
+        "name": "ISKENDER",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "blue-dollar",
+        "name": "BLUE DOLLAR",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "midnight-runner",
+        "name": "MIDNIGHT RUNNER",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "el-gran-roman",
+        "name": "EL GRAN ROMAN",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "celebrate-hat",
+        "name": "CELEBRATE HAT",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "POLARIS E (polaris-e) : aucune cote récente disponible",
+      "AMARROTO (amarroto) : aucune cote récente disponible",
+      "ISKENDER (iskender) : aucune cote récente disponible",
+      "BLUE DOLLAR (blue-dollar) : aucune cote récente disponible",
+      "MIDNIGHT RUNNER (midnight-runner) : aucune cote récente disponible",
+      "EL GRAN ROMAN (el-gran-roman) : aucune cote récente disponible",
+      "CELEBRATE HAT (celebrate-hat) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "polaris-e",
+      "amarroto",
+      "iskender",
+      "blue-dollar",
+      "midnight-runner",
+      "el-gran-roman",
+      "celebrate-hat"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "celebrate-hat",
+        "name": "CELEBRATE HAT",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.187905653205409,
+          "forme": 6.888059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.616,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "amarroto",
+        "name": "AMARROTO",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.987525527742461,
+          "forme": 6.26865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.2312,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "blue-dollar",
+        "name": "BLUE DOLLAR",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.025198241881562,
+          "forme": 3.5970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6368,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "polaris-e",
+        "name": "POLARIS E",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.7857142857142865,
+          "forme": 4.8059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9146,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "midnight-runner",
+        "name": "MIDNIGHT RUNNER",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.101668291665985,
+          "forme": 4.358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8945,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "iskender",
+        "name": "ISKENDER",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.078756519205898,
+          "forme": 4.3059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2987,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "el-gran-roman",
+        "name": "EL GRAN ROMAN",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.779660366844501,
+          "forme": 3.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.156,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "celebrate-hat",
+      "amarroto",
+      "blue-dollar",
+      "polaris-e",
+      "midnight-runner",
+      "iskender",
+      "el-gran-roman"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "polaris-e": {
+          "horse_id": "polaris-e",
+          "name": "POLARIS E",
+          "p_win": 0.10784,
+          "p_top3": 0.35786,
+          "p_top5": 0.67062,
+          "expected_position": 4.2843,
+          "position_distribution": {
+            "1": 0.10784,
+            "2": 0.12026,
+            "3": 0.12976,
+            "4": 0.15188,
+            "5": 0.16088,
+            "6": 0.17092,
+            "7": 0.15846
+          }
+        },
+        "amarroto": {
+          "horse_id": "amarroto",
+          "name": "AMARROTO",
+          "p_win": 0.21318,
+          "p_top3": 0.59508,
+          "p_top5": 0.87882,
+          "expected_position": 3.1844,
+          "position_distribution": {
+            "1": 0.21318,
+            "2": 0.19944,
+            "3": 0.18246,
+            "4": 0.15912,
+            "5": 0.12462,
+            "6": 0.08284,
+            "7": 0.03834
+          }
+        },
+        "iskender": {
+          "horse_id": "iskender",
+          "name": "ISKENDER",
+          "p_win": 0.08154,
+          "p_top3": 0.27804,
+          "p_top5": 0.55294,
+          "expected_position": 4.7714,
+          "position_distribution": {
+            "1": 0.08154,
+            "2": 0.0907,
+            "3": 0.1058,
+            "4": 0.12194,
+            "5": 0.15296,
+            "6": 0.19092,
+            "7": 0.25614
+          }
+        },
+        "blue-dollar": {
+          "horse_id": "blue-dollar",
+          "name": "BLUE DOLLAR",
+          "p_win": 0.15612,
+          "p_top3": 0.48446,
+          "p_top5": 0.79754,
+          "expected_position": 3.6698,
+          "position_distribution": {
+            "1": 0.15612,
+            "2": 0.16396,
+            "3": 0.16438,
+            "4": 0.16386,
+            "5": 0.14922,
+            "6": 0.1261,
+            "7": 0.07636
+          }
+        },
+        "midnight-runner": {
+          "horse_id": "midnight-runner",
+          "name": "MIDNIGHT RUNNER",
+          "p_win": 0.10586,
+          "p_top3": 0.36038,
+          "p_top5": 0.66568,
+          "expected_position": 4.2975,
+          "position_distribution": {
+            "1": 0.10586,
+            "2": 0.1203,
+            "3": 0.13422,
+            "4": 0.14336,
+            "5": 0.16194,
+            "6": 0.17498,
+            "7": 0.15934
+          }
+        },
+        "el-gran-roman": {
+          "horse_id": "el-gran-roman",
+          "name": "EL GRAN ROMAN",
+          "p_win": 0.07588,
+          "p_top3": 0.2585,
+          "p_top5": 0.5203,
+          "expected_position": 4.8989,
+          "position_distribution": {
+            "1": 0.07588,
+            "2": 0.08398,
+            "3": 0.09864,
+            "4": 0.11444,
+            "5": 0.14736,
+            "6": 0.19332,
+            "7": 0.28638
+          }
+        },
+        "celebrate-hat": {
+          "horse_id": "celebrate-hat",
+          "name": "CELEBRATE HAT",
+          "p_win": 0.25958,
+          "p_top3": 0.66568,
+          "p_top5": 0.9141,
+          "expected_position": 2.8936,
+          "position_distribution": {
+            "1": 0.25958,
+            "2": 0.22136,
+            "3": 0.18474,
+            "4": 0.1454,
+            "5": 0.10302,
+            "6": 0.06092,
+            "7": 0.02498
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "celebrate-hat",
+          "amarroto",
+          "blue-dollar"
+        ],
+        "23": [
+          "celebrate-hat",
+          "amarroto",
+          "blue-dollar"
+        ],
+        "37": [
+          "celebrate-hat",
+          "amarroto",
+          "blue-dollar"
+        ],
+        "51": [
+          "celebrate-hat",
+          "amarroto",
+          "blue-dollar"
+        ],
+        "73": [
+          "celebrate-hat",
+          "amarroto",
+          "blue-dollar"
+        ]
+      },
+      "reference_top": [
+        "amarroto",
+        "blue-dollar",
+        "celebrate-hat"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "celebrate-hat": 10.0,
+        "amarroto": 5.0,
+        "blue-dollar": 0.0
+      },
+      "order": [
+        "celebrate-hat",
+        "amarroto",
+        "blue-dollar"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "celebrate-hat": 6.0,
+        "amarroto": 5.0,
+        "blue-dollar": 4.0,
+        "polaris-e": 3.0,
+        "midnight-runner": 2.0,
+        "iskender": 1.0,
+        "el-gran-roman": 0.0
+      },
+      "order": [
+        "celebrate-hat",
+        "amarroto",
+        "blue-dollar",
+        "polaris-e",
+        "midnight-runner",
+        "iskender",
+        "el-gran-roman"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "celebrate-hat",
+        "amarroto",
+        "blue-dollar",
+        "polaris-e",
+        "midnight-runner",
+        "iskender",
+        "el-gran-roman"
+      ],
+      "copeland": {
+        "celebrate-hat": 6.0,
+        "amarroto": 4.0,
+        "blue-dollar": 2.0,
+        "polaris-e": 0.0,
+        "midnight-runner": -2.0,
+        "iskender": -4.0,
+        "el-gran-roman": -6.0
+      },
+      "normalized": {
+        "celebrate-hat": 1.0,
+        "amarroto": 0.8333,
+        "blue-dollar": 0.6667,
+        "polaris-e": 0.5,
+        "midnight-runner": 0.3333,
+        "iskender": 0.1667,
+        "el-gran-roman": 0.0
+      },
+      "mean_rank": {
+        "celebrate-hat": 0.0,
+        "amarroto": 1.0,
+        "blue-dollar": 2.0,
+        "polaris-e": 3.0,
+        "midnight-runner": 4.0,
+        "iskender": 5.0,
+        "el-gran-roman": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "polaris-e",
+        "name": "POLARIS E",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "amarroto",
+        "name": "AMARROTO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "iskender",
+        "name": "ISKENDER",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "blue-dollar",
+        "name": "BLUE DOLLAR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "midnight-runner",
+        "name": "MIDNIGHT RUNNER",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "el-gran-roman",
+        "name": "EL GRAN ROMAN",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "celebrate-hat",
+        "name": "CELEBRATE HAT",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "celebrate-hat"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "amarroto",
+          "blue-dollar",
+          "midnight-runner",
+          "iskender",
+          "polaris-e",
+          "el-gran-roman",
+          "celebrate-hat"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:57:31.747045+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "celebrate-hat",
+      "amarroto",
+      "blue-dollar",
+      "polaris-e",
+      "midnight-runner"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.577,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.9238,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · POLARIS E : odds",
+      "n°1 · POLARIS E : aptitude",
+      "n°2 · AMARROTO : odds",
+      "n°2 · AMARROTO : aptitude",
+      "n°3 · ISKENDER : odds",
+      "n°3 · ISKENDER : aptitude",
+      "n°4 · BLUE DOLLAR : odds",
+      "n°4 · BLUE DOLLAR : aptitude",
+      "n°5 · MIDNIGHT RUNNER : odds",
+      "n°5 · MIDNIGHT RUNNER : aptitude",
+      "n°6 · EL GRAN ROMAN : odds",
+      "n°6 · EL GRAN ROMAN : aptitude",
+      "n°7 · CELEBRATE HAT : odds",
+      "n°7 · CELEBRATE HAT : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.38 (saturé à 2.0) → 1.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T19:50:00+00:00",
+    "betting_close": "2026-12-26T19:40:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T13:00:07.353362+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 399.88,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T19:50:00+00:00",
+      "start_paris": "2026-12-26T20:50:00+01:00",
+      "close_lonab": "2026-12-26T19:40:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 7,
+      "cheval": "CELEBRATE HAT",
+      "horse_id": "celebrate-hat"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "AMARROTO",
+      "horse_id": "amarroto"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "BLUE DOLLAR",
+      "horse_id": "blue-dollar"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "POLARIS E",
+      "horse_id": "polaris-e"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "MIDNIGHT RUNNER",
+      "horse_id": "midnight-runner"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "ISKENDER",
+      "horse_id": "iskender"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "EL GRAN ROMAN",
+      "horse_id": "el-gran-roman"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 7,
+      "cheval": "CELEBRATE HAT",
+      "score": 7.616
+    },
+    {
+      "numero": 2,
+      "cheval": "AMARROTO",
+      "score": 7.2312
+    },
+    {
+      "numero": 4,
+      "cheval": "BLUE DOLLAR",
+      "score": 6.6368
+    },
+    {
+      "numero": 1,
+      "cheval": "POLARIS E",
+      "score": 5.9146
+    },
+    {
+      "numero": 5,
+      "cheval": "MIDNIGHT RUNNER",
+      "score": 5.8945
+    },
+    {
+      "numero": 3,
+      "cheval": "ISKENDER",
+      "score": 5.2987
+    },
+    {
+      "numero": 6,
+      "cheval": "EL GRAN ROMAN",
+      "score": 5.156
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-26T13:00:07.354266+00:00"
+}
