@@ -1,0 +1,655 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-kempton-park-r6c2",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "KEMPTON PARK",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T13:20:00+00:00",
+    "race_number": 2,
+    "name": "WAYWARD LAD NOVICES' CHASE (CLASS 1) (GRADE 2)",
+    "distance_m": 3200,
+    "terrain": null,
+    "prize": 90359.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": null
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T12:34:46.342396+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "klub-de-reve",
+        "name": "KLUB DE REVE",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sinnatra",
+        "name": "SINNATRA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "spectacularsunrise",
+        "name": "SPECTACULARSUNRISE",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "KLUB DE REVE (klub-de-reve) : aucune cote récente disponible",
+      "SINNATRA (sinnatra) : aucune cote récente disponible",
+      "SPECTACULARSUNRISE (spectacularsunrise) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "klub-de-reve",
+      "sinnatra",
+      "spectacularsunrise"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "klub-de-reve",
+        "name": "KLUB DE REVE",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 9.661016949152541,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.8581,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sinnatra",
+        "name": "SINNATRA",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.945785207743054,
+          "forme": 8.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.4312,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "spectacularsunrise",
+        "name": "SPECTACULARSUNRISE",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.954691543931766,
+          "forme": 4.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8119,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "klub-de-reve",
+      "sinnatra",
+      "spectacularsunrise"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "klub-de-reve": {
+          "horse_id": "klub-de-reve",
+          "name": "KLUB DE REVE",
+          "p_win": 0.46208,
+          "p_top3": 1.0,
+          "p_top5": 1.0,
+          "expected_position": 1.7099,
+          "position_distribution": {
+            "1": 0.46208,
+            "2": 0.36596,
+            "3": 0.17196
+          }
+        },
+        "sinnatra": {
+          "horse_id": "sinnatra",
+          "name": "SINNATRA",
+          "p_win": 0.3739,
+          "p_top3": 1.0,
+          "p_top5": 1.0,
+          "expected_position": 1.859,
+          "position_distribution": {
+            "1": 0.3739,
+            "2": 0.39316,
+            "3": 0.23294
+          }
+        },
+        "spectacularsunrise": {
+          "horse_id": "spectacularsunrise",
+          "name": "SPECTACULARSUNRISE",
+          "p_win": 0.16402,
+          "p_top3": 1.0,
+          "p_top5": 1.0,
+          "expected_position": 2.4311,
+          "position_distribution": {
+            "1": 0.16402,
+            "2": 0.24088,
+            "3": 0.5951
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "klub-de-reve",
+          "sinnatra",
+          "spectacularsunrise"
+        ],
+        "23": [
+          "klub-de-reve",
+          "sinnatra",
+          "spectacularsunrise"
+        ],
+        "37": [
+          "klub-de-reve",
+          "sinnatra",
+          "spectacularsunrise"
+        ],
+        "51": [
+          "klub-de-reve",
+          "sinnatra",
+          "spectacularsunrise"
+        ],
+        "73": [
+          "klub-de-reve",
+          "sinnatra",
+          "spectacularsunrise"
+        ]
+      },
+      "reference_top": [
+        "klub-de-reve",
+        "sinnatra",
+        "spectacularsunrise"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "klub-de-reve": 10.0,
+        "sinnatra": 5.0,
+        "spectacularsunrise": 0.0
+      },
+      "order": [
+        "klub-de-reve",
+        "sinnatra",
+        "spectacularsunrise"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "klub-de-reve": 2.0,
+        "sinnatra": 1.0,
+        "spectacularsunrise": 0.0
+      },
+      "order": [
+        "klub-de-reve",
+        "sinnatra",
+        "spectacularsunrise"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "klub-de-reve",
+        "sinnatra",
+        "spectacularsunrise"
+      ],
+      "copeland": {
+        "klub-de-reve": 2.0,
+        "sinnatra": 0.0,
+        "spectacularsunrise": -2.0
+      },
+      "normalized": {
+        "klub-de-reve": 1.0,
+        "sinnatra": 0.5,
+        "spectacularsunrise": 0.0
+      },
+      "mean_rank": {
+        "klub-de-reve": 0.0,
+        "sinnatra": 1.0,
+        "spectacularsunrise": 2.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "klub-de-reve",
+        "name": "KLUB DE REVE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sinnatra",
+        "name": "SINNATRA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "spectacularsunrise",
+        "name": "SPECTACULARSUNRISE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "sinnatra",
+          "klub-de-reve",
+          "spectacularsunrise"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:34:33.904524+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "klub-de-reve",
+      "sinnatra",
+      "spectacularsunrise"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.64,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.1347,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · KLUB DE REVE : odds",
+      "n°1 · KLUB DE REVE : aptitude",
+      "n°2 · SINNATRA : odds",
+      "n°2 · SINNATRA : aptitude",
+      "n°3 · SPECTACULARSUNRISE : odds",
+      "n°3 · SPECTACULARSUNRISE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.43 (saturé à 2.0) → 2.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (6 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T13:20:00+00:00",
+    "betting_close": "2026-12-26T13:10:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T12:34:46.354111+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 35.23,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T13:20:00+00:00",
+      "start_paris": "2026-12-26T14:20:00+01:00",
+      "close_lonab": "2026-12-26T13:10:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": null,
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": null,
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "KLUB DE REVE",
+      "horse_id": "klub-de-reve"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "SINNATRA",
+      "horse_id": "sinnatra"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "SPECTACULARSUNRISE",
+      "horse_id": "spectacularsunrise"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "KLUB DE REVE",
+      "score": 9.8581
+    },
+    {
+      "numero": 2,
+      "cheval": "SINNATRA",
+      "score": 9.4312
+    },
+    {
+      "numero": 3,
+      "cheval": "SPECTACULARSUNRISE",
+      "score": 7.8119
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R6C2",
+  "stored_at": "2026-12-26T12:34:46.355016+00:00"
+}
