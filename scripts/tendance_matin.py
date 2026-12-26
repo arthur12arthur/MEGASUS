@@ -34,21 +34,29 @@ def resume(date, racine: Path = Path(".")):
     lignes = []
     for f in glob.glob(str(racine / f"data/runs/{date:%Y/%m/%d}/*.json")):
         r = json.loads(Path(f).read_text(encoding="utf-8"))
-        sel = [str(s.get("numero")) for s in (r.get("decision") or {}).get("selection") or []]
+        # sans cotes, pas de sélection : on donne alors le classement du système
+        choix = (r.get("decision") or {}).get("selection") or r.get("classement") or []
+        sel = [str(s.get("numero")) for s in choix]
         if r.get("provisoire") and sel:
             code = Path(f).stem.rsplit("-", 1)[-1].upper()
             lignes.append(f"{code} {(r.get('meta') or {}).get('hippodrome', '')} : {'-'.join(sel[:5])}")
     return sorted(lignes)
 
 
-def envoyer(date, lignes):
+def envoyer(date, lignes) -> bool:
+    """Envoie sur Telegram et Gmail. False si l'un des deux canaux échoue."""
     from hyperion.config import Settings
     from hyperion.delivery import Delivery
 
     titre = f"⏳ Tendance du matin {date} (provisoire) : {len(lignes)} course(s)"
     messages = [titre + "\n" + "\n".join(lignes[i:i + 60]) for i in range(0, len(lignes), 60)]
+    tout_ok = True
     for r in Delivery(Settings()).deliver(subject=titre, messages=messages or [titre]):
-        print(f"[{r.channel}] {r.ok} : {r.detail}")
+        print(f"[{r.channel}] {r.ok} : {r.detail}", flush=True)
+        if not r.ok:
+            tout_ok = False
+            print(f"::error title=Envoi {r.channel} échoué::{r.detail}", flush=True)
+    return tout_ok
 
 
 def main():
@@ -59,6 +67,17 @@ def main():
                         "--out", str(tableau)], check=True)
     courses = json.loads(tableau.read_text(encoding="utf-8"))["courses"]
     faites = echecs = 0
+    envoyees: set[str] = set()
+    livraison_ok = True
+
+    def publier():
+        nonlocal livraison_ok
+        nouvelles = [l for l in resume(date) if l not in envoyees]
+        if nouvelles:
+            livraison_ok &= envoyer(date, nouvelles)
+            envoyees.update(nouvelles)
+
+    envoyees.update(resume(date))
     for c in courses:
         # recalculé à chaque tour : l'heure avance pendant les analyses
         if not list(a_analyser([c], date, dt.datetime.now(dt.timezone.utc))):
@@ -71,12 +90,12 @@ def main():
         faites += ok
         echecs += not ok
         if ok and faites % 10 == 0:  # par lots, pour limiter les redéploiements Vercel
+            publier()  # un envoi par lot : sans attendre la fin (plus d'une heure)
             enregistrer(date)
+    publier()
     enregistrer(date)
     print(f"{faites} analyse(s), {echecs} échec(s)")
-    if faites:
-        envoyer(date, resume(date))
-    return 1 if echecs and not faites else 0
+    return 1 if (echecs and not faites) or not livraison_ok else 0
 
 
 if __name__ == "__main__":
