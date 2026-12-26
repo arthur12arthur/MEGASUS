@@ -1,0 +1,45 @@
+name: Tendance du matin (toutes les courses)
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+    - cron: "47 6 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date AAAA-MM-JJ (vide = aujourd'hui)"
+        required: false
+        default: ""
+
+concurrency:
+  group: hyperion-tendance
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tendance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Installer
+        run: python -m pip install -e .
+      - name: Analyser toutes les courses du jour
+        env:
+          HYPERION_PLATFORM_NAME: "Hyperion — tendance du matin"
+          HYPERION_TELEGRAM_TOKEN: ${{ secrets.HYPERION_TELEGRAM_TOKEN }}
+          HYPERION_TELEGRAM_CHAT_ID: ${{ secrets.HYPERION_TELEGRAM_CHAT_ID }}
+          HYPERION_SMTP_HOST: ${{ secrets.HYPERION_SMTP_HOST }}
+          HYPERION_SMTP_USER: ${{ secrets.HYPERION_SMTP_USER }}
+          HYPERION_SMTP_PASSWORD: ${{ secrets.HYPERION_SMTP_PASSWORD }}
+          HYPERION_MAIL_FROM: ${{ secrets.HYPERION_MAIL_FROM }}
+          HYPERION_MAIL_TO: ${{ secrets.HYPERION_MAIL_TO }}
+          HYPERION_GEMINI_KEYS: ${{ secrets.HYPERION_GEMINI_KEYS }}
+          HYPERION_EXTERNAL_URLS: ${{ secrets.HYPERION_EXTERNAL_URLS }}
+        run: python scripts/tendance_matin.py "${{ github.event.inputs.date }}"
