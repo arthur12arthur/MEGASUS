@@ -348,6 +348,27 @@ class Delivery:
             reports.append(DeliveryReport("email", False, f"exception {exc}"))
         return reports
 
+    def send_photo(self, image: bytes, caption: str = "") -> DeliveryReport:
+        """Envoie une image sur Telegram (visuels à publier)."""
+        import requests
+
+        if self.settings.dry_run:
+            return DeliveryReport("dry-run", True, "visuel non envoyé")
+        token, chat_id = self.settings.telegram_bot_token, self.settings.telegram_chat_id
+        if not token or not chat_id:
+            return DeliveryReport("telegram", False, "canal non configuré (secret manquant)")
+        try:
+            response = requests.post(
+                f"https://api.telegram.org/bot{token}/sendPhoto",
+                data={"chat_id": chat_id, "caption": caption},
+                files={"photo": ("pronostic.png", image, "image/png")},
+                timeout=30,
+            )
+        except requests.RequestException as exc:
+            # ne jamais afficher l'exception : son URL contient le jeton
+            return DeliveryReport("telegram", False, type(exc).__name__)
+        return DeliveryReport("telegram", response.status_code == 200, f"HTTP {response.status_code}")
+
     def deliver(self, subject: str, messages: Sequence[str]) -> list[DeliveryReport]:
         """Envoie sur tous les canaux configurés."""
         if self.settings.dry_run:
