@@ -1,0 +1,857 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-kempton-park-r6c3",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "KEMPTON PARK",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T13:55:00+00:00",
+    "race_number": 3,
+    "name": "CHRISTMAS HURDLE (CLASS 1) (GRADE 1)",
+    "distance_m": 3200,
+    "terrain": null,
+    "prize": 156621.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T12:35:55.286781+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "alexei",
+        "name": "ALEXEI",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ebony-king",
+        "name": "EBONY KING",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "minella-study",
+        "name": "MINELLA STUDY",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mydaddypaddy",
+        "name": "MYDADDYPADDY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "storming-george",
+        "name": "STORMING GEORGE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "ALEXEI (alexei) : aucune cote récente disponible",
+      "EBONY KING (ebony-king) : aucune cote récente disponible",
+      "MINELLA STUDY (minella-study) : aucune cote récente disponible",
+      "MYDADDYPADDY (mydaddypaddy) : aucune cote récente disponible",
+      "STORMING GEORGE (storming-george) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "alexei",
+      "ebony-king",
+      "minella-study",
+      "mydaddypaddy",
+      "storming-george"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "alexei",
+        "name": "ALEXEI",
+        "number": 1,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 8.574626865671641,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.4033,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mydaddypaddy",
+        "name": "MYDADDYPADDY",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.439951488938165,
+          "forme": 7.932203389830508,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.8088,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "storming-george",
+        "name": "STORMING GEORGE",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.446890354915881,
+          "forme": 7.898305084745762,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.7986,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "minella-study",
+        "name": "MINELLA STUDY",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.392211074991133,
+          "forme": 5.601694915254236,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8055,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ebony-king",
+        "name": "EBONY KING",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.900312041281895,
+          "forme": 5.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.5988,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "alexei",
+      "mydaddypaddy",
+      "storming-george",
+      "minella-study",
+      "ebony-king"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "alexei": {
+          "horse_id": "alexei",
+          "name": "ALEXEI",
+          "p_win": 0.30054,
+          "p_top3": 0.77048,
+          "p_top5": 1.0,
+          "expected_position": 2.4451,
+          "position_distribution": {
+            "1": 0.30054,
+            "2": 0.26016,
+            "3": 0.20978,
+            "4": 0.15268,
+            "5": 0.07684
+          }
+        },
+        "ebony-king": {
+          "horse_id": "ebony-king",
+          "name": "EBONY KING",
+          "p_win": 0.11992,
+          "p_top3": 0.43008,
+          "p_top5": 1.0,
+          "expected_position": 3.5357,
+          "position_distribution": {
+            "1": 0.11992,
+            "2": 0.14034,
+            "3": 0.16982,
+            "4": 0.22392,
+            "5": 0.346
+          }
+        },
+        "minella-study": {
+          "horse_id": "minella-study",
+          "name": "MINELLA STUDY",
+          "p_win": 0.13576,
+          "p_top3": 0.46708,
+          "p_top5": 1.0,
+          "expected_position": 3.4109,
+          "position_distribution": {
+            "1": 0.13576,
+            "2": 0.14978,
+            "3": 0.18154,
+            "4": 0.23368,
+            "5": 0.29924
+          }
+        },
+        "mydaddypaddy": {
+          "horse_id": "mydaddypaddy",
+          "name": "MYDADDYPADDY",
+          "p_win": 0.22262,
+          "p_top3": 0.66526,
+          "p_top5": 1.0,
+          "expected_position": 2.8058,
+          "position_distribution": {
+            "1": 0.22262,
+            "2": 0.2225,
+            "3": 0.22014,
+            "4": 0.19594,
+            "5": 0.1388
+          }
+        },
+        "storming-george": {
+          "horse_id": "storming-george",
+          "name": "STORMING GEORGE",
+          "p_win": 0.22116,
+          "p_top3": 0.6671,
+          "p_top5": 1.0,
+          "expected_position": 2.8025,
+          "position_distribution": {
+            "1": 0.22116,
+            "2": 0.22722,
+            "3": 0.21872,
+            "4": 0.19378,
+            "5": 0.13912
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "alexei",
+          "storming-george",
+          "mydaddypaddy"
+        ],
+        "23": [
+          "alexei",
+          "storming-george",
+          "mydaddypaddy"
+        ],
+        "37": [
+          "alexei",
+          "mydaddypaddy",
+          "storming-george"
+        ],
+        "51": [
+          "alexei",
+          "mydaddypaddy",
+          "storming-george"
+        ],
+        "73": [
+          "alexei",
+          "mydaddypaddy",
+          "storming-george"
+        ]
+      },
+      "reference_top": [
+        "alexei",
+        "mydaddypaddy",
+        "storming-george"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "alexei": 10.0,
+        "storming-george": 2.0,
+        "mydaddypaddy": 3.0
+      },
+      "order": [
+        "alexei",
+        "mydaddypaddy",
+        "storming-george"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "alexei": 4.0,
+        "mydaddypaddy": 3.0,
+        "storming-george": 2.0,
+        "minella-study": 1.0,
+        "ebony-king": 0.0
+      },
+      "order": [
+        "alexei",
+        "mydaddypaddy",
+        "storming-george",
+        "minella-study",
+        "ebony-king"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "alexei",
+        "mydaddypaddy",
+        "storming-george",
+        "minella-study",
+        "ebony-king"
+      ],
+      "copeland": {
+        "alexei": 4.0,
+        "storming-george": 0.0,
+        "mydaddypaddy": 2.0,
+        "minella-study": -2.0,
+        "ebony-king": -4.0
+      },
+      "normalized": {
+        "alexei": 1.0,
+        "storming-george": 0.5,
+        "mydaddypaddy": 0.75,
+        "minella-study": 0.25,
+        "ebony-king": 0.0
+      },
+      "mean_rank": {
+        "alexei": 0.0,
+        "storming-george": 1.6667,
+        "mydaddypaddy": 1.3333,
+        "minella-study": 3.0,
+        "ebony-king": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "alexei",
+        "name": "ALEXEI",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ebony-king",
+        "name": "EBONY KING",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "minella-study",
+        "name": "MINELLA STUDY",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mydaddypaddy",
+        "name": "MYDADDYPADDY",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "storming-george",
+        "name": "STORMING GEORGE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "mydaddypaddy",
+          "alexei",
+          "minella-study",
+          "storming-george",
+          "ebony-king"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:35:42.947545+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "alexei",
+      "mydaddypaddy",
+      "storming-george",
+      "minella-study",
+      "ebony-king"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.892,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 2.9727,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · ALEXEI : odds",
+      "n°1 · ALEXEI : aptitude",
+      "n°2 · EBONY KING : odds",
+      "n°2 · EBONY KING : aptitude",
+      "n°3 · MINELLA STUDY : odds",
+      "n°3 · MINELLA STUDY : aptitude",
+      "n°4 · MYDADDYPADDY : odds",
+      "n°4 · MYDADDYPADDY : aptitude",
+      "n°5 · STORMING GEORGE : odds",
+      "n°5 · STORMING GEORGE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.59 (saturé à 2.0) → 3.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (10 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T13:55:00+00:00",
+    "betting_close": "2026-12-26T13:45:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T12:35:55.300568+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 69.08,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T13:55:00+00:00",
+      "start_paris": "2026-12-26T14:55:00+01:00",
+      "close_lonab": "2026-12-26T13:45:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "ALEXEI",
+      "horse_id": "alexei"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "MYDADDYPADDY",
+      "horse_id": "mydaddypaddy"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "STORMING GEORGE",
+      "horse_id": "storming-george"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "MINELLA STUDY",
+      "horse_id": "minella-study"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "EBONY KING",
+      "horse_id": "ebony-king"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "ALEXEI",
+      "score": 9.4033
+    },
+    {
+      "numero": 4,
+      "cheval": "MYDADDYPADDY",
+      "score": 8.8088
+    },
+    {
+      "numero": 5,
+      "cheval": "STORMING GEORGE",
+      "score": 8.7986
+    },
+    {
+      "numero": 3,
+      "cheval": "MINELLA STUDY",
+      "score": 7.8055
+    },
+    {
+      "numero": 2,
+      "cheval": "EBONY KING",
+      "score": 7.5988
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R6C3",
+  "stored_at": "2026-12-26T12:35:55.301585+00:00"
+}
