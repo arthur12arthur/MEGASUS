@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T12:42:11.127790+00:00",
+    "as_of": "2026-12-26T17:56:00.810149+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -83,8 +83,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "mcravin",
@@ -135,7 +135,9 @@
         "note": ""
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "iron-hand"
+    ],
     "warnings": [
       "HIGHLANDS WAY (highlands-way) : aucune cote récente disponible",
       "VERSUS (versus) : aucune cote récente disponible",
@@ -152,7 +154,6 @@
       "highlands-way",
       "versus",
       "our-starry-night",
-      "iron-hand",
       "mcravin",
       "tenacious-leader",
       "concord-green",
@@ -324,44 +325,6 @@
         }
       },
       {
-        "horse_id": "iron-hand",
-        "name": "IRON HAND",
-        "number": 4,
-        "dimensions": {
-          "historique": 9.815810017864434,
-          "forme": 4.542372881355932,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 7.4955,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
         "horse_id": "versus",
         "name": "VERSUS",
         "number": 2,
@@ -483,7 +446,6 @@
       "mcravin",
       "tenacious-leader",
       "pitkin",
-      "iron-hand",
       "versus",
       "concord-green",
       "our-starry-night"
@@ -504,153 +466,128 @@
         "highlands-way": {
           "horse_id": "highlands-way",
           "name": "HIGHLANDS WAY",
-          "p_win": 0.25654,
-          "p_top3": 0.65834,
-          "p_top5": 0.90302,
-          "expected_position": 2.9476,
+          "p_win": 0.28424,
+          "p_top3": 0.72406,
+          "p_top5": 0.95036,
+          "expected_position": 2.659,
           "position_distribution": {
-            "1": 0.25654,
-            "2": 0.21916,
-            "3": 0.18264,
-            "4": 0.14402,
-            "5": 0.10066,
-            "6": 0.06094,
-            "7": 0.0285,
-            "8": 0.00754
+            "1": 0.28424,
+            "2": 0.24428,
+            "3": 0.19554,
+            "4": 0.13962,
+            "5": 0.08668,
+            "6": 0.03976,
+            "7": 0.00988
           }
         },
         "versus": {
           "horse_id": "versus",
           "name": "VERSUS",
-          "p_win": 0.06028,
-          "p_top3": 0.21208,
-          "p_top5": 0.42796,
-          "expected_position": 5.4849,
+          "p_win": 0.0687,
+          "p_top3": 0.24986,
+          "p_top5": 0.54998,
+          "expected_position": 4.8319,
           "position_distribution": {
-            "1": 0.06028,
-            "2": 0.07082,
-            "3": 0.08098,
-            "4": 0.0966,
-            "5": 0.11928,
-            "6": 0.16106,
-            "7": 0.19698,
-            "8": 0.214
+            "1": 0.0687,
+            "2": 0.08282,
+            "3": 0.09834,
+            "4": 0.12686,
+            "5": 0.17326,
+            "6": 0.22136,
+            "7": 0.22866
           }
         },
         "our-starry-night": {
           "horse_id": "our-starry-night",
           "name": "OUR STARRY NIGHT",
-          "p_win": 0.04534,
-          "p_top3": 0.16044,
-          "p_top5": 0.33634,
-          "expected_position": 5.9758,
+          "p_win": 0.0532,
+          "p_top3": 0.19036,
+          "p_top5": 0.43718,
+          "expected_position": 5.2569,
           "position_distribution": {
-            "1": 0.04534,
-            "2": 0.0519,
-            "3": 0.0632,
-            "4": 0.07778,
-            "5": 0.09812,
-            "6": 0.13722,
-            "7": 0.19952,
-            "8": 0.32692
-          }
-        },
-        "iron-hand": {
-          "horse_id": "iron-hand",
-          "name": "IRON HAND",
-          "p_win": 0.10714,
-          "p_top3": 0.34994,
-          "p_top5": 0.63806,
-          "expected_position": 4.4809,
-          "position_distribution": {
-            "1": 0.10714,
-            "2": 0.11688,
-            "3": 0.12592,
-            "4": 0.1389,
-            "5": 0.14922,
-            "6": 0.15184,
-            "7": 0.13132,
-            "8": 0.07878
+            "1": 0.0532,
+            "2": 0.0614,
+            "3": 0.07576,
+            "4": 0.10096,
+            "5": 0.14586,
+            "6": 0.21924,
+            "7": 0.34358
           }
         },
         "mcravin": {
           "horse_id": "mcravin",
           "name": "MCRAVIN",
-          "p_win": 0.1815,
-          "p_top3": 0.5332,
-          "p_top5": 0.82356,
-          "expected_position": 3.5126,
+          "p_win": 0.20376,
+          "p_top3": 0.59902,
+          "p_top5": 0.89866,
+          "expected_position": 3.147,
           "position_distribution": {
-            "1": 0.1815,
-            "2": 0.1801,
-            "3": 0.1716,
-            "4": 0.15644,
-            "5": 0.13392,
-            "6": 0.09688,
-            "7": 0.05702,
-            "8": 0.02254
+            "1": 0.20376,
+            "2": 0.20192,
+            "3": 0.19334,
+            "4": 0.17406,
+            "5": 0.12558,
+            "6": 0.07418,
+            "7": 0.02716
           }
         },
         "tenacious-leader": {
           "horse_id": "tenacious-leader",
           "name": "TENACIOUS LEADER",
-          "p_win": 0.1754,
-          "p_top3": 0.52088,
-          "p_top5": 0.80942,
-          "expected_position": 3.5818,
+          "p_win": 0.1949,
+          "p_top3": 0.58324,
+          "p_top5": 0.8883,
+          "expected_position": 3.2177,
           "position_distribution": {
-            "1": 0.1754,
-            "2": 0.1754,
-            "3": 0.17008,
-            "4": 0.15202,
-            "5": 0.13652,
-            "6": 0.10234,
-            "7": 0.06524,
-            "8": 0.023
+            "1": 0.1949,
+            "2": 0.19712,
+            "3": 0.19122,
+            "4": 0.17098,
+            "5": 0.13408,
+            "6": 0.08128,
+            "7": 0.03042
           }
         },
         "concord-green": {
           "horse_id": "concord-green",
           "name": "CONCORD GREEN",
-          "p_win": 0.05216,
-          "p_top3": 0.18432,
-          "p_top5": 0.38376,
-          "expected_position": 5.7235,
+          "p_win": 0.06088,
+          "p_top3": 0.21786,
+          "p_top5": 0.4889,
+          "expected_position": 5.0568,
           "position_distribution": {
-            "1": 0.05216,
-            "2": 0.06138,
-            "3": 0.07078,
-            "4": 0.09076,
-            "5": 0.10868,
-            "6": 0.14714,
-            "7": 0.20586,
-            "8": 0.26324
+            "1": 0.06088,
+            "2": 0.07044,
+            "3": 0.08654,
+            "4": 0.11228,
+            "5": 0.15876,
+            "6": 0.22518,
+            "7": 0.28592
           }
         },
         "pitkin": {
           "horse_id": "pitkin",
           "name": "PITKIN",
-          "p_win": 0.12164,
-          "p_top3": 0.3808,
-          "p_top5": 0.67788,
-          "expected_position": 4.2929,
+          "p_win": 0.13432,
+          "p_top3": 0.4356,
+          "p_top5": 0.78662,
+          "expected_position": 3.8307,
           "position_distribution": {
-            "1": 0.12164,
-            "2": 0.12436,
-            "3": 0.1348,
-            "4": 0.14348,
-            "5": 0.1536,
-            "6": 0.14258,
-            "7": 0.11556,
-            "8": 0.06398
+            "1": 0.13432,
+            "2": 0.14202,
+            "3": 0.15926,
+            "4": 0.17524,
+            "5": 0.17578,
+            "6": 0.139,
+            "7": 0.07438
           }
         }
       },
       "per_seed_top": {
         "11": [
           "highlands-way",
-          "tenacious-leader",
-          "mcravin"
+          "mcravin",
+          "tenacious-leader"
         ],
         "23": [
           "highlands-way",
@@ -685,8 +622,8 @@
     "borda_seeds": {
       "points": {
         "highlands-way": 10.0,
-        "tenacious-leader": 1.0,
-        "mcravin": 4.0
+        "mcravin": 5.0,
+        "tenacious-leader": 0.0
       },
       "order": [
         "highlands-way",
@@ -697,11 +634,10 @@
     },
     "borda_scores": {
       "points": {
-        "highlands-way": 7.0,
-        "mcravin": 6.0,
-        "tenacious-leader": 5.0,
-        "pitkin": 4.0,
-        "iron-hand": 3.0,
+        "highlands-way": 6.0,
+        "mcravin": 5.0,
+        "tenacious-leader": 4.0,
+        "pitkin": 3.0,
         "versus": 2.0,
         "concord-green": 1.0,
         "our-starry-night": 0.0
@@ -711,7 +647,6 @@
         "mcravin",
         "tenacious-leader",
         "pitkin",
-        "iron-hand",
         "versus",
         "concord-green",
         "our-starry-night"
@@ -724,29 +659,26 @@
         "mcravin",
         "tenacious-leader",
         "pitkin",
-        "iron-hand",
         "versus",
         "concord-green",
         "our-starry-night"
       ],
       "copeland": {
-        "highlands-way": 7.0,
-        "mcravin": 5.0,
-        "tenacious-leader": 3.0,
-        "pitkin": 1.0,
-        "iron-hand": -1.0,
-        "versus": -3.0,
-        "concord-green": -5.0,
-        "our-starry-night": -7.0
+        "highlands-way": 6.0,
+        "mcravin": 4.0,
+        "tenacious-leader": 2.0,
+        "pitkin": 0.0,
+        "versus": -2.0,
+        "concord-green": -4.0,
+        "our-starry-night": -6.0
       },
       "normalized": {
         "highlands-way": 1.0,
-        "mcravin": 0.8571,
-        "tenacious-leader": 0.7143,
-        "pitkin": 0.5714,
-        "iron-hand": 0.4286,
-        "versus": 0.2857,
-        "concord-green": 0.1429,
+        "mcravin": 0.8333,
+        "tenacious-leader": 0.6667,
+        "pitkin": 0.5,
+        "versus": 0.3333,
+        "concord-green": 0.1667,
         "our-starry-night": 0.0
       },
       "mean_rank": {
@@ -754,10 +686,9 @@
         "mcravin": 1.0,
         "tenacious-leader": 2.0,
         "pitkin": 3.0,
-        "iron-hand": 4.0,
-        "versus": 5.0,
-        "concord-green": 6.0,
-        "our-starry-night": 7.0
+        "versus": 4.0,
+        "concord-green": 5.0,
+        "our-starry-night": 6.0
       },
       "rankings_used": 3
     },
@@ -787,30 +718,17 @@
         "severity": "faible"
       },
       {
-        "horse_id": "iron-hand",
-        "name": "IRON HAND",
-        "number": 4,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
         "horse_id": "mcravin",
         "name": "MCRAVIN",
         "number": 5,
-        "signals": [
-          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
-          "aucune mise en avant dans le journal malgré des critères internes favorables"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
         "horse_id": "tenacious-leader",
         "name": "TENACIOUS LEADER",
         "number": 6,
-        "signals": [
-          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
-          "aucune mise en avant dans le journal malgré des critères internes favorables"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
@@ -825,14 +743,12 @@
         "name": "PITKIN",
         "number": 8,
         "signals": [
-          "l'analyse interne le place 4 rangs plus haut que le marché (interne 4 vs marché 8)"
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
         ],
         "severity": "faible"
       }
     ],
     "flagged": [
-      "mcravin",
-      "tenacious-leader",
       "pitkin"
     ],
     "notes": [
@@ -864,7 +780,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -873,7 +789,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -882,7 +798,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -890,8 +806,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -899,8 +815,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -908,8 +824,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -921,13 +837,12 @@
           "tenacious-leader",
           "versus",
           "our-starry-night",
-          "iron-hand",
           "concord-green"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -935,8 +850,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "note": "recherche impossible (ConnectionError)",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -944,8 +859,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "note": "recherche impossible (ConnectionError)",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -954,7 +869,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -963,7 +878,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       },
       {
@@ -972,7 +887,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:39:38.579216+00:00",
+        "fetched_at": "2026-12-26T17:55:06.049041+00:00",
         "is_panel_member": true
       }
     ],
@@ -991,7 +906,7 @@
       "mcravin",
       "tenacious-leader",
       "pitkin",
-      "iron-hand"
+      "versus"
     ],
     "externe_seulement": []
   },
@@ -1012,8 +927,6 @@
       "n°2 · VERSUS : aptitude",
       "n°3 · OUR STARRY NIGHT : odds",
       "n°3 · OUR STARRY NIGHT : aptitude",
-      "n°4 · IRON HAND : odds",
-      "n°4 · IRON HAND : aptitude",
       "n°5 · MCRAVIN : odds",
       "n°5 · MCRAVIN : aptitude",
       "n°6 · TENACIOUS LEADER : odds",
@@ -1027,7 +940,7 @@
       "écart de score rang 1 / rang 2 = 0.69 (saturé à 2.0) → 3.4/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
       "couverture du score = 50% du poids du modèle"
     ],
     "caps": []
@@ -1037,9 +950,9 @@
     "race_start": "2026-12-26T18:48:00+00:00",
     "betting_close": "2026-12-26T18:38:00+00:00",
     "race_started": false,
-    "now": "2026-12-26T12:42:11.143183+00:00",
+    "now": "2026-12-26T17:56:00.834914+00:00",
     "minutes_late": 0.0,
-    "minutes_to_close": 355.81,
+    "minutes_to_close": 41.99,
     "schedule": {
       "start_ouagadougou": "2026-12-26T18:48:00+00:00",
       "start_paris": "2026-12-26T19:48:00+01:00",
@@ -1103,24 +1016,18 @@
     },
     {
       "rang": 5,
-      "numero": 4,
-      "cheval": "IRON HAND",
-      "horse_id": "iron-hand"
-    },
-    {
-      "rang": 6,
       "numero": 2,
       "cheval": "VERSUS",
       "horse_id": "versus"
     },
     {
-      "rang": 7,
+      "rang": 6,
       "numero": 7,
       "cheval": "CONCORD GREEN",
       "horse_id": "concord-green"
     },
     {
-      "rang": 8,
+      "rang": 7,
       "numero": 3,
       "cheval": "OUR STARRY NIGHT",
       "horse_id": "our-starry-night"
@@ -1148,11 +1055,6 @@
       "score": 7.7127
     },
     {
-      "numero": 4,
-      "cheval": "IRON HAND",
-      "score": 7.4955
-    },
-    {
       "numero": 2,
       "cheval": "VERSUS",
       "score": 6.4302
@@ -1172,7 +1074,64 @@
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T12:42:11.144131+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R7C4",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 1,
+        "cheval": "HIGHLANDS WAY",
+        "horse_id": "highlands-way"
+      },
+      {
+        "rang": 2,
+        "numero": 5,
+        "cheval": "MCRAVIN",
+        "horse_id": "mcravin"
+      },
+      {
+        "rang": 3,
+        "numero": 6,
+        "cheval": "TENACIOUS LEADER",
+        "horse_id": "tenacious-leader"
+      },
+      {
+        "rang": 4,
+        "numero": 8,
+        "cheval": "PITKIN",
+        "horse_id": "pitkin"
+      },
+      {
+        "rang": 5,
+        "numero": 4,
+        "cheval": "IRON HAND",
+        "horse_id": "iron-hand"
+      },
+      {
+        "rang": 6,
+        "numero": 2,
+        "cheval": "VERSUS",
+        "horse_id": "versus"
+      },
+      {
+        "rang": 7,
+        "numero": 7,
+        "cheval": "CONCORD GREEN",
+        "horse_id": "concord-green"
+      },
+      {
+        "rang": 8,
+        "numero": 3,
+        "cheval": "OUR STARRY NIGHT",
+        "horse_id": "our-starry-night"
+      }
+    ],
+    "stored_at": "2026-12-26T12:42:11.144131+00:00"
+  },
+  "stored_at": "2026-12-26T17:56:00.838847+00:00"
 }
