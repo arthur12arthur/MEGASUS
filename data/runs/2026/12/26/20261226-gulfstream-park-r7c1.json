@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T12:21:43.941245+00:00",
+    "as_of": "2026-12-26T17:51:49.426582+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -83,8 +83,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "cornichiwa",
@@ -131,8 +131,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "starship-patriot",
@@ -191,8 +191,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "promenade-queen",
@@ -207,7 +207,11 @@
         "note": ""
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "thegovernor-swife",
+      "golden-verdict",
+      "cat-s-meow"
+    ],
     "warnings": [
       "STARTER CASTLE (starter-castle) : aucune cote récente disponible",
       "SPECIAL BUTTERFLY (special-butterfly) : aucune cote récente disponible",
@@ -230,16 +234,13 @@
       "starter-castle",
       "special-butterfly",
       "cyber-gal",
-      "thegovernor-swife",
       "cornichiwa",
       "peaceably",
       "glassing",
-      "golden-verdict",
       "starship-patriot",
       "sogno",
       "vekomax",
       "anywhere-with-you",
-      "cat-s-meow",
       "promenade-queen"
     ],
     "excluded": [],
@@ -522,44 +523,6 @@
         }
       },
       {
-        "horse_id": "cat-s-meow",
-        "name": "CAT'S MEOW",
-        "number": 13,
-        "dimensions": {
-          "historique": 4.342781494609074,
-          "forme": 5.040816326530613,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 4.6499,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
         "horse_id": "glassing",
         "name": "GLASSING",
         "number": 7,
@@ -575,82 +538,6 @@
           "forme": 0.44
         },
         "competitiveness": 3.8878,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
-        "horse_id": "thegovernor-swife",
-        "name": "THEGOVERNOR'SWIFE",
-        "number": 4,
-        "dimensions": {
-          "historique": 3.5881481918794407,
-          "forme": 3.333333333333333,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 3.476,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
-        "horse_id": "golden-verdict",
-        "name": "GOLDEN VERDICT",
-        "number": 8,
-        "dimensions": {
-          "historique": 2.8566337287117447,
-          "forme": 4.0,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 3.3597,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -798,10 +685,7 @@
       "sogno",
       "promenade-queen",
       "cyber-gal",
-      "cat-s-meow",
       "glassing",
-      "thegovernor-swife",
-      "golden-verdict",
       "vekomax",
       "special-butterfly",
       "starter-castle"
@@ -822,337 +706,232 @@
         "starter-castle": {
           "horse_id": "starter-castle",
           "name": "STARTER CASTLE",
-          "p_win": 0.00682,
-          "p_top3": 0.02266,
-          "p_top5": 0.0419,
-          "expected_position": 12.7204,
+          "p_win": 0.00798,
+          "p_top3": 0.0272,
+          "p_top5": 0.05364,
+          "expected_position": 10.103,
           "position_distribution": {
-            "1": 0.00682,
-            "2": 0.00798,
-            "3": 0.00786,
-            "4": 0.00924,
-            "5": 0.01,
-            "6": 0.01184,
-            "7": 0.01376,
-            "8": 0.01668,
-            "9": 0.02106,
-            "10": 0.02546,
-            "11": 0.03542,
-            "12": 0.05698,
-            "13": 0.10786,
-            "14": 0.66904
+            "1": 0.00798,
+            "2": 0.00884,
+            "3": 0.01038,
+            "4": 0.01196,
+            "5": 0.01448,
+            "6": 0.01722,
+            "7": 0.0223,
+            "8": 0.03286,
+            "9": 0.0522,
+            "10": 0.10576,
+            "11": 0.71602
           }
         },
         "special-butterfly": {
           "horse_id": "special-butterfly",
           "name": "SPECIAL BUTTERFLY",
-          "p_win": 0.03372,
-          "p_top3": 0.10984,
-          "p_top5": 0.19858,
-          "expected_position": 9.2126,
+          "p_win": 0.04006,
+          "p_top3": 0.13222,
+          "p_top5": 0.25006,
+          "expected_position": 7.4682,
           "position_distribution": {
-            "1": 0.03372,
-            "2": 0.03592,
-            "3": 0.0402,
-            "4": 0.04226,
-            "5": 0.04648,
-            "6": 0.0493,
-            "7": 0.05698,
-            "8": 0.06492,
-            "9": 0.07358,
-            "10": 0.08606,
-            "11": 0.10608,
-            "12": 0.12924,
-            "13": 0.16322,
-            "14": 0.07204
+            "1": 0.04006,
+            "2": 0.04364,
+            "3": 0.04852,
+            "4": 0.05522,
+            "5": 0.06262,
+            "6": 0.07114,
+            "7": 0.08632,
+            "8": 0.11452,
+            "9": 0.15702,
+            "10": 0.22946,
+            "11": 0.09148
           }
         },
         "cyber-gal": {
           "horse_id": "cyber-gal",
           "name": "CYBER GAL",
-          "p_win": 0.0762,
-          "p_top3": 0.23096,
-          "p_top5": 0.3958,
-          "expected_position": 6.76,
+          "p_win": 0.08836,
+          "p_top3": 0.2748,
+          "p_top5": 0.47586,
+          "expected_position": 5.6221,
           "position_distribution": {
-            "1": 0.0762,
-            "2": 0.07718,
-            "3": 0.07758,
-            "4": 0.08312,
-            "5": 0.08172,
-            "6": 0.08222,
-            "7": 0.08494,
-            "8": 0.08478,
-            "9": 0.08594,
-            "10": 0.08192,
-            "11": 0.0745,
-            "12": 0.0606,
-            "13": 0.04004,
-            "14": 0.00926
-          }
-        },
-        "thegovernor-swife": {
-          "horse_id": "thegovernor-swife",
-          "name": "THEGOVERNOR'SWIFE",
-          "p_win": 0.03942,
-          "p_top3": 0.12558,
-          "p_top5": 0.22534,
-          "expected_position": 8.8068,
-          "position_distribution": {
-            "1": 0.03942,
-            "2": 0.0414,
-            "3": 0.04476,
-            "4": 0.04822,
-            "5": 0.05154,
-            "6": 0.0565,
-            "7": 0.0613,
-            "8": 0.06854,
-            "9": 0.07804,
-            "10": 0.09164,
-            "11": 0.10618,
-            "12": 0.12168,
-            "13": 0.13454,
-            "14": 0.05624
+            "1": 0.08836,
+            "2": 0.0901,
+            "3": 0.09634,
+            "4": 0.09954,
+            "5": 0.10152,
+            "6": 0.10902,
+            "7": 0.11242,
+            "8": 0.11266,
+            "9": 0.1007,
+            "10": 0.07264,
+            "11": 0.0167
           }
         },
         "cornichiwa": {
           "horse_id": "cornichiwa",
           "name": "CORNICHIWA",
-          "p_win": 0.0903,
-          "p_top3": 0.27588,
-          "p_top5": 0.45762,
-          "expected_position": 6.1559,
+          "p_win": 0.10758,
+          "p_top3": 0.32792,
+          "p_top5": 0.5523,
+          "expected_position": 5.1247,
           "position_distribution": {
-            "1": 0.0903,
-            "2": 0.09342,
-            "3": 0.09216,
-            "4": 0.09152,
-            "5": 0.09022,
-            "6": 0.0901,
-            "7": 0.0885,
-            "8": 0.08526,
-            "9": 0.07696,
-            "10": 0.07208,
-            "11": 0.05782,
-            "12": 0.04296,
-            "13": 0.02382,
-            "14": 0.00488
+            "1": 0.10758,
+            "2": 0.11032,
+            "3": 0.11002,
+            "4": 0.11152,
+            "5": 0.11286,
+            "6": 0.111,
+            "7": 0.10404,
+            "8": 0.09754,
+            "9": 0.07896,
+            "10": 0.04696,
+            "11": 0.0092
           }
         },
         "peaceably": {
           "horse_id": "peaceably",
           "name": "PEACEABLY",
-          "p_win": 0.11228,
-          "p_top3": 0.32834,
-          "p_top5": 0.52998,
-          "expected_position": 5.5538,
+          "p_win": 0.1306,
+          "p_top3": 0.38798,
+          "p_top5": 0.62596,
+          "expected_position": 4.6442,
           "position_distribution": {
-            "1": 0.11228,
-            "2": 0.11056,
-            "3": 0.1055,
-            "4": 0.10448,
-            "5": 0.09716,
-            "6": 0.09294,
-            "7": 0.08426,
-            "8": 0.0782,
-            "9": 0.06998,
-            "10": 0.0564,
-            "11": 0.04434,
-            "12": 0.02788,
-            "13": 0.01328,
-            "14": 0.00274
+            "1": 0.1306,
+            "2": 0.1318,
+            "3": 0.12558,
+            "4": 0.12128,
+            "5": 0.1167,
+            "6": 0.10928,
+            "7": 0.09454,
+            "8": 0.08064,
+            "9": 0.05808,
+            "10": 0.02718,
+            "11": 0.00432
           }
         },
         "glassing": {
           "horse_id": "glassing",
           "name": "GLASSING",
-          "p_win": 0.04712,
-          "p_top3": 0.1525,
-          "p_top5": 0.26932,
-          "expected_position": 8.1981,
+          "p_win": 0.05534,
+          "p_top3": 0.18172,
+          "p_top5": 0.33444,
+          "expected_position": 6.7144,
           "position_distribution": {
-            "1": 0.04712,
-            "2": 0.05178,
-            "3": 0.0536,
-            "4": 0.05414,
-            "5": 0.06268,
-            "6": 0.06514,
-            "7": 0.06994,
-            "8": 0.07524,
-            "9": 0.08446,
-            "10": 0.09246,
-            "11": 0.10228,
-            "12": 0.10534,
-            "13": 0.10108,
-            "14": 0.03474
-          }
-        },
-        "golden-verdict": {
-          "horse_id": "golden-verdict",
-          "name": "GOLDEN VERDICT",
-          "p_win": 0.03572,
-          "p_top3": 0.11844,
-          "p_top5": 0.21338,
-          "expected_position": 8.989,
-          "position_distribution": {
-            "1": 0.03572,
-            "2": 0.03984,
-            "3": 0.04288,
-            "4": 0.04278,
-            "5": 0.05216,
-            "6": 0.05582,
-            "7": 0.05852,
-            "8": 0.06662,
-            "9": 0.0762,
-            "10": 0.08816,
-            "11": 0.10282,
-            "12": 0.12644,
-            "13": 0.14876,
-            "14": 0.06328
+            "1": 0.05534,
+            "2": 0.06004,
+            "3": 0.06634,
+            "4": 0.07292,
+            "5": 0.0798,
+            "6": 0.08798,
+            "7": 0.10274,
+            "8": 0.12356,
+            "9": 0.14802,
+            "10": 0.15432,
+            "11": 0.04894
           }
         },
         "starship-patriot": {
           "horse_id": "starship-patriot",
           "name": "STARSHIP PATRIOT",
-          "p_win": 0.15196,
-          "p_top3": 0.42474,
-          "p_top5": 0.6463,
-          "expected_position": 4.6547,
+          "p_win": 0.1806,
+          "p_top3": 0.49292,
+          "p_top5": 0.73524,
+          "expected_position": 3.9526,
           "position_distribution": {
-            "1": 0.15196,
-            "2": 0.14202,
-            "3": 0.13076,
-            "4": 0.11472,
-            "5": 0.10684,
-            "6": 0.08932,
-            "7": 0.0765,
-            "8": 0.0649,
-            "9": 0.04834,
-            "10": 0.03582,
-            "11": 0.02196,
-            "12": 0.01184,
-            "13": 0.00446,
-            "14": 0.00056
+            "1": 0.1806,
+            "2": 0.16284,
+            "3": 0.14948,
+            "4": 0.13104,
+            "5": 0.11128,
+            "6": 0.09334,
+            "7": 0.07532,
+            "8": 0.0514,
+            "9": 0.03002,
+            "10": 0.01284,
+            "11": 0.00184
           }
         },
         "sogno": {
           "horse_id": "sogno",
           "name": "SOGNO",
-          "p_win": 0.08964,
-          "p_top3": 0.2643,
-          "p_top5": 0.44214,
-          "expected_position": 6.3002,
+          "p_win": 0.1017,
+          "p_top3": 0.31006,
+          "p_top5": 0.52856,
+          "expected_position": 5.2744,
           "position_distribution": {
-            "1": 0.08964,
-            "2": 0.08532,
-            "3": 0.08934,
-            "4": 0.08916,
-            "5": 0.08868,
-            "6": 0.08866,
-            "7": 0.08804,
-            "8": 0.08556,
-            "9": 0.08012,
-            "10": 0.07222,
-            "11": 0.06162,
-            "12": 0.04886,
-            "13": 0.02718,
-            "14": 0.0056
+            "1": 0.1017,
+            "2": 0.10454,
+            "3": 0.10382,
+            "4": 0.10914,
+            "5": 0.10936,
+            "6": 0.11006,
+            "7": 0.10976,
+            "8": 0.1009,
+            "9": 0.08532,
+            "10": 0.05434,
+            "11": 0.01106
           }
         },
         "vekomax": {
           "horse_id": "vekomax",
           "name": "VEKOMAX",
-          "p_win": 0.03662,
-          "p_top3": 0.11782,
-          "p_top5": 0.21036,
-          "expected_position": 8.9958,
+          "p_win": 0.04326,
+          "p_top3": 0.13794,
+          "p_top5": 0.2591,
+          "expected_position": 7.3482,
           "position_distribution": {
-            "1": 0.03662,
-            "2": 0.0398,
-            "3": 0.0414,
-            "4": 0.04552,
-            "5": 0.04702,
-            "6": 0.0552,
-            "7": 0.06066,
-            "8": 0.06508,
-            "9": 0.07576,
-            "10": 0.08898,
-            "11": 0.108,
-            "12": 0.12578,
-            "13": 0.14978,
-            "14": 0.0604
+            "1": 0.04326,
+            "2": 0.04646,
+            "3": 0.04822,
+            "4": 0.05634,
+            "5": 0.06482,
+            "6": 0.07716,
+            "7": 0.09378,
+            "8": 0.11476,
+            "9": 0.1557,
+            "10": 0.21544,
+            "11": 0.08406
           }
         },
         "anywhere-with-you": {
           "horse_id": "anywhere-with-you",
           "name": "ANYWHERE WITH YOU",
-          "p_win": 0.12566,
-          "p_top3": 0.3617,
-          "p_top5": 0.5727,
-          "expected_position": 5.2074,
+          "p_win": 0.14624,
+          "p_top3": 0.42372,
+          "p_top5": 0.66784,
+          "expected_position": 4.3858,
           "position_distribution": {
-            "1": 0.12566,
-            "2": 0.1193,
-            "3": 0.11674,
-            "4": 0.11042,
-            "5": 0.10058,
-            "6": 0.09266,
-            "7": 0.08526,
-            "8": 0.07274,
-            "9": 0.06152,
-            "10": 0.04912,
-            "11": 0.03486,
-            "12": 0.02092,
-            "13": 0.00878,
-            "14": 0.00144
-          }
-        },
-        "cat-s-meow": {
-          "horse_id": "cat-s-meow",
-          "name": "CAT'S MEOW",
-          "p_win": 0.0704,
-          "p_top3": 0.21542,
-          "p_top5": 0.37358,
-          "expected_position": 6.9806,
-          "position_distribution": {
-            "1": 0.0704,
-            "2": 0.07224,
-            "3": 0.07278,
-            "4": 0.07814,
-            "5": 0.08002,
-            "6": 0.08192,
-            "7": 0.08374,
-            "8": 0.08462,
-            "9": 0.0861,
-            "10": 0.0833,
-            "11": 0.07942,
-            "12": 0.06878,
-            "13": 0.04638,
-            "14": 0.01216
+            "1": 0.14624,
+            "2": 0.14244,
+            "3": 0.13504,
+            "4": 0.12692,
+            "5": 0.1172,
+            "6": 0.10444,
+            "7": 0.09008,
+            "8": 0.0681,
+            "9": 0.04502,
+            "10": 0.02104,
+            "11": 0.00348
           }
         },
         "promenade-queen": {
           "horse_id": "promenade-queen",
           "name": "PROMENADE QUEEN",
-          "p_win": 0.08414,
-          "p_top3": 0.25182,
-          "p_top5": 0.423,
-          "expected_position": 6.4646,
+          "p_win": 0.09828,
+          "p_top3": 0.30352,
+          "p_top5": 0.517,
+          "expected_position": 5.3626,
           "position_distribution": {
-            "1": 0.08414,
-            "2": 0.08324,
-            "3": 0.08444,
-            "4": 0.08628,
-            "5": 0.0849,
-            "6": 0.08838,
-            "7": 0.0876,
-            "8": 0.08686,
-            "9": 0.08194,
-            "10": 0.07638,
-            "11": 0.0647,
-            "12": 0.0527,
-            "13": 0.03082,
-            "14": 0.00762
+            "1": 0.09828,
+            "2": 0.09898,
+            "3": 0.10626,
+            "4": 0.10412,
+            "5": 0.10936,
+            "6": 0.10936,
+            "7": 0.1087,
+            "8": 0.10306,
+            "9": 0.08896,
+            "10": 0.06002,
+            "11": 0.0129
           }
         }
       },
@@ -1207,17 +986,14 @@
     },
     "borda_scores": {
       "points": {
-        "starship-patriot": 13.0,
-        "anywhere-with-you": 12.0,
-        "peaceably": 11.0,
-        "cornichiwa": 10.0,
-        "sogno": 9.0,
-        "promenade-queen": 8.0,
-        "cyber-gal": 7.0,
-        "cat-s-meow": 6.0,
-        "glassing": 5.0,
-        "thegovernor-swife": 4.0,
-        "golden-verdict": 3.0,
+        "starship-patriot": 10.0,
+        "anywhere-with-you": 9.0,
+        "peaceably": 8.0,
+        "cornichiwa": 7.0,
+        "sogno": 6.0,
+        "promenade-queen": 5.0,
+        "cyber-gal": 4.0,
+        "glassing": 3.0,
         "vekomax": 2.0,
         "special-butterfly": 1.0,
         "starter-castle": 0.0
@@ -1230,10 +1006,7 @@
         "sogno",
         "promenade-queen",
         "cyber-gal",
-        "cat-s-meow",
         "glassing",
-        "thegovernor-swife",
-        "golden-verdict",
         "vekomax",
         "special-butterfly",
         "starter-castle"
@@ -1249,44 +1022,35 @@
         "sogno",
         "promenade-queen",
         "cyber-gal",
-        "cat-s-meow",
         "glassing",
-        "thegovernor-swife",
-        "golden-verdict",
         "vekomax",
         "special-butterfly",
         "starter-castle"
       ],
       "copeland": {
-        "starship-patriot": 13.0,
-        "anywhere-with-you": 11.0,
-        "peaceably": 9.0,
-        "cornichiwa": 7.0,
-        "sogno": 5.0,
-        "promenade-queen": 3.0,
-        "cyber-gal": 1.0,
-        "cat-s-meow": -1.0,
-        "glassing": -3.0,
-        "thegovernor-swife": -5.0,
-        "golden-verdict": -7.0,
-        "vekomax": -9.0,
-        "special-butterfly": -11.0,
-        "starter-castle": -13.0
+        "starship-patriot": 10.0,
+        "anywhere-with-you": 8.0,
+        "peaceably": 6.0,
+        "cornichiwa": 4.0,
+        "sogno": 2.0,
+        "promenade-queen": 0.0,
+        "cyber-gal": -2.0,
+        "glassing": -4.0,
+        "vekomax": -6.0,
+        "special-butterfly": -8.0,
+        "starter-castle": -10.0
       },
       "normalized": {
         "starship-patriot": 1.0,
-        "anywhere-with-you": 0.9231,
-        "peaceably": 0.8462,
-        "cornichiwa": 0.7692,
-        "sogno": 0.6923,
-        "promenade-queen": 0.6154,
-        "cyber-gal": 0.5385,
-        "cat-s-meow": 0.4615,
-        "glassing": 0.3846,
-        "thegovernor-swife": 0.3077,
-        "golden-verdict": 0.2308,
-        "vekomax": 0.1538,
-        "special-butterfly": 0.0769,
+        "anywhere-with-you": 0.9,
+        "peaceably": 0.8,
+        "cornichiwa": 0.7,
+        "sogno": 0.6,
+        "promenade-queen": 0.5,
+        "cyber-gal": 0.4,
+        "glassing": 0.3,
+        "vekomax": 0.2,
+        "special-butterfly": 0.1,
         "starter-castle": 0.0
       },
       "mean_rank": {
@@ -1297,13 +1061,10 @@
         "sogno": 4.0,
         "promenade-queen": 5.0,
         "cyber-gal": 6.0,
-        "cat-s-meow": 7.0,
-        "glassing": 8.0,
-        "thegovernor-swife": 9.0,
-        "golden-verdict": 10.0,
-        "vekomax": 11.0,
-        "special-butterfly": 12.0,
-        "starter-castle": 13.0
+        "glassing": 7.0,
+        "vekomax": 8.0,
+        "special-butterfly": 9.0,
+        "starter-castle": 10.0
       },
       "rankings_used": 3
     },
@@ -1333,13 +1094,6 @@
         "severity": "faible"
       },
       {
-        "horse_id": "thegovernor-swife",
-        "name": "THEGOVERNOR'SWIFE",
-        "number": 4,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
         "horse_id": "cornichiwa",
         "name": "CORNICHIWA",
         "number": 5,
@@ -1350,10 +1104,7 @@
         "horse_id": "peaceably",
         "name": "PEACEABLY",
         "number": 6,
-        "signals": [
-          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
-          "aucune mise en avant dans le journal malgré des critères internes favorables"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
@@ -1364,18 +1115,11 @@
         "severity": "faible"
       },
       {
-        "horse_id": "golden-verdict",
-        "name": "GOLDEN VERDICT",
-        "number": 8,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
         "horse_id": "starship-patriot",
         "name": "STARSHIP PATRIOT",
         "number": 9,
         "signals": [
-          "l'analyse interne le place 8 rangs plus haut que le marché (interne 1 vs marché 9)",
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
@@ -1399,16 +1143,9 @@
         "name": "ANYWHERE WITH YOU",
         "number": 12,
         "signals": [
-          "l'analyse interne le place 10 rangs plus haut que le marché (interne 2 vs marché 12)",
+          "l'analyse interne le place 8 rangs plus haut que le marché (interne 2 vs marché 10)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
-        "severity": "faible"
-      },
-      {
-        "horse_id": "cat-s-meow",
-        "name": "CAT'S MEOW",
-        "number": 13,
-        "signals": [],
         "severity": "faible"
       },
       {
@@ -1420,7 +1157,6 @@
       }
     ],
     "flagged": [
-      "peaceably",
       "starship-patriot",
       "anywhere-with-you"
     ],
@@ -1453,7 +1189,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1462,7 +1198,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1471,7 +1207,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1479,8 +1215,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1488,8 +1224,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1497,32 +1233,29 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
         "source": "ZEturf",
         "ranking": [
-          "anywhere-with-you",
-          "peaceably",
-          "starship-patriot",
-          "cyber-gal",
           "cornichiwa",
-          "sogno",
+          "peaceably",
           "special-butterfly",
+          "starship-patriot",
+          "anywhere-with-you",
           "starter-castle",
-          "thegovernor-swife",
+          "cyber-gal",
           "glassing",
-          "golden-verdict",
+          "sogno",
           "vekomax",
-          "cat-s-meow",
           "promenade-queen"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1530,8 +1263,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1539,8 +1272,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1548,8 +1281,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1558,7 +1291,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       },
       {
@@ -1566,8 +1299,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:19:11.582599+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T17:51:35.337545+00:00",
         "is_panel_member": true
       }
     ],
@@ -1592,13 +1325,13 @@
   },
   "identification": [],
   "confiance": {
-    "index": 4.535,
+    "index": 4.525,
     "level": "faible",
     "components": {
       "ecart_scores": 1.9024,
       "stabilite_seeds": 10.0,
       "convergence_externe": 0.0,
-      "completude_donnees": 5.8571
+      "completude_donnees": 5.8182
     },
     "missing_data": [
       "n°1 · STARTER CASTLE : odds",
@@ -1608,16 +1341,12 @@
       "n°2 · SPECIAL BUTTERFLY : aptitude",
       "n°3 · CYBER GAL : odds",
       "n°3 · CYBER GAL : aptitude",
-      "n°4 · THEGOVERNOR'SWIFE : odds",
-      "n°4 · THEGOVERNOR'SWIFE : aptitude",
       "n°5 · CORNICHIWA : odds",
       "n°5 · CORNICHIWA : aptitude",
       "n°6 · PEACEABLY : odds",
       "n°6 · PEACEABLY : aptitude",
       "n°7 · GLASSING : odds",
       "n°7 · GLASSING : aptitude",
-      "n°8 · GOLDEN VERDICT : odds",
-      "n°8 · GOLDEN VERDICT : aptitude",
       "n°9 · STARSHIP PATRIOT : odds",
       "n°9 · STARSHIP PATRIOT : aptitude",
       "n°10 · SOGNO : odds",
@@ -1626,8 +1355,6 @@
       "n°11 · VEKOMAX : aptitude",
       "n°12 · ANYWHERE WITH YOU : odds",
       "n°12 · ANYWHERE WITH YOU : aptitude",
-      "n°13 · CAT'S MEOW : odds",
-      "n°13 · CAT'S MEOW : aptitude",
       "n°14 · PROMENADE QUEEN : odds",
       "n°14 · PROMENADE QUEEN : aptitude"
     ],
@@ -1635,19 +1362,19 @@
       "écart de score rang 1 / rang 2 = 0.38 (saturé à 2.0) → 1.9/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 59% (29 champ(s) manquant(s)) → 5.9/10",
+      "complétude des données = 58% (23 champ(s) manquant(s)) → 5.8/10",
       "couverture du score = 48% du poids du modèle"
     ],
     "caps": []
   },
   "delai": {
-    "is_late": false,
+    "is_late": true,
     "race_start": "2026-12-26T17:23:00+00:00",
     "betting_close": "2026-12-26T17:13:00+00:00",
-    "race_started": false,
-    "now": "2026-12-26T12:21:43.963423+00:00",
-    "minutes_late": 0.0,
-    "minutes_to_close": 291.27,
+    "race_started": true,
+    "now": "2026-12-26T17:51:49.460744+00:00",
+    "minutes_late": 38.82,
+    "minutes_to_close": -38.82,
     "schedule": {
       "start_ouagadougou": "2026-12-26T17:23:00+00:00",
       "start_paris": "2026-12-26T18:23:00+01:00",
@@ -1729,42 +1456,24 @@
     },
     {
       "rang": 8,
-      "numero": 13,
-      "cheval": "CAT'S MEOW",
-      "horse_id": "cat-s-meow"
-    },
-    {
-      "rang": 9,
       "numero": 7,
       "cheval": "GLASSING",
       "horse_id": "glassing"
     },
     {
-      "rang": 10,
-      "numero": 4,
-      "cheval": "THEGOVERNOR'SWIFE",
-      "horse_id": "thegovernor-swife"
-    },
-    {
-      "rang": 11,
-      "numero": 8,
-      "cheval": "GOLDEN VERDICT",
-      "horse_id": "golden-verdict"
-    },
-    {
-      "rang": 12,
+      "rang": 9,
       "numero": 11,
       "cheval": "VEKOMAX",
       "horse_id": "vekomax"
     },
     {
-      "rang": 13,
+      "rang": 10,
       "numero": 2,
       "cheval": "SPECIAL BUTTERFLY",
       "horse_id": "special-butterfly"
     },
     {
-      "rang": 14,
+      "rang": 11,
       "numero": 1,
       "cheval": "STARTER CASTLE",
       "horse_id": "starter-castle"
@@ -1807,24 +1516,9 @@
       "score": 4.781
     },
     {
-      "numero": 13,
-      "cheval": "CAT'S MEOW",
-      "score": 4.6499
-    },
-    {
       "numero": 7,
       "cheval": "GLASSING",
       "score": 3.8878
-    },
-    {
-      "numero": 4,
-      "cheval": "THEGOVERNOR'SWIFE",
-      "score": 3.476
-    },
-    {
-      "numero": 8,
-      "cheval": "GOLDEN VERDICT",
-      "score": 3.3597
     },
     {
       "numero": 11,
@@ -1846,7 +1540,102 @@
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T12:21:43.964456+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R7C1",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 9,
+        "cheval": "STARSHIP PATRIOT",
+        "horse_id": "starship-patriot"
+      },
+      {
+        "rang": 2,
+        "numero": 12,
+        "cheval": "ANYWHERE WITH YOU",
+        "horse_id": "anywhere-with-you"
+      },
+      {
+        "rang": 3,
+        "numero": 6,
+        "cheval": "PEACEABLY",
+        "horse_id": "peaceably"
+      },
+      {
+        "rang": 4,
+        "numero": 5,
+        "cheval": "CORNICHIWA",
+        "horse_id": "cornichiwa"
+      },
+      {
+        "rang": 5,
+        "numero": 10,
+        "cheval": "SOGNO",
+        "horse_id": "sogno"
+      },
+      {
+        "rang": 6,
+        "numero": 14,
+        "cheval": "PROMENADE QUEEN",
+        "horse_id": "promenade-queen"
+      },
+      {
+        "rang": 7,
+        "numero": 3,
+        "cheval": "CYBER GAL",
+        "horse_id": "cyber-gal"
+      },
+      {
+        "rang": 8,
+        "numero": 13,
+        "cheval": "CAT'S MEOW",
+        "horse_id": "cat-s-meow"
+      },
+      {
+        "rang": 9,
+        "numero": 7,
+        "cheval": "GLASSING",
+        "horse_id": "glassing"
+      },
+      {
+        "rang": 10,
+        "numero": 4,
+        "cheval": "THEGOVERNOR'SWIFE",
+        "horse_id": "thegovernor-swife"
+      },
+      {
+        "rang": 11,
+        "numero": 8,
+        "cheval": "GOLDEN VERDICT",
+        "horse_id": "golden-verdict"
+      },
+      {
+        "rang": 12,
+        "numero": 11,
+        "cheval": "VEKOMAX",
+        "horse_id": "vekomax"
+      },
+      {
+        "rang": 13,
+        "numero": 2,
+        "cheval": "SPECIAL BUTTERFLY",
+        "horse_id": "special-butterfly"
+      },
+      {
+        "rang": 14,
+        "numero": 1,
+        "cheval": "STARTER CASTLE",
+        "horse_id": "starter-castle"
+      }
+    ],
+    "stored_at": "2026-12-26T12:21:43.964456+00:00"
+  },
+  "stored_at": "2026-12-26T17:51:49.465439+00:00"
 }
