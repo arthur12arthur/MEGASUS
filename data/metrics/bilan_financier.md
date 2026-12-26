@@ -30,9 +30,9 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 | lisible | Tiercé | 2 bases + 3 | 63 | 22% | 2 700 | 0 | — | — | — |
 | lisible | Tiercé | 5 chevaux combinés | 63 | 43% | 4 667 | 0 | — | — | — |
 | ouverte | 4+1 | 5 chevaux combinés | 163 | 9% | 3 260 | 23 | 6900 | 2500 | -4400 |
-| ouverte | Couplé | 1 base + 4 | 166 | 38% | 3 648 | 38 | 76000 | 69500 | -6500 |
-| ouverte | Couplé | 2 bases + 3 | 166 | 19% | 2 677 | 39 | 19500 | 21000 | 1500 |
-| ouverte | Couplé | 5 chevaux combinés | 166 | 67% | 4 486 | 37 | 185000 | 172500 | -12500 |
+| ouverte | Couplé | 1 base + 4 | 166 | 38% | 3 648 | 41 | 82000 | 89500 | 7500 |
+| ouverte | Couplé | 2 bases + 3 | 166 | 19% | 2 677 | 41 | 20500 | 23000 | 2500 |
+| ouverte | Couplé | 5 chevaux combinés | 166 | 67% | 4 486 | 41 | 205000 | 219500 | 14500 |
 | ouverte | Quarté | 1 base + 4 | 166 | 6% | 13 280 | 10 | 8000 | 0 | -8000 |
 | ouverte | Quarté | 2 bases + 3 | 166 | 5% | 12 450 | 10 | 6000 | 0 | -6000 |
 | ouverte | Quarté | 5 chevaux combinés | 166 | 9% | 11 067 | 10 | 10000 | 0 | -10000 |
@@ -40,9 +40,9 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 | ouverte | Tiercé | 2 bases + 3 | 166 | 9% | 6 640 | 8 | 4800 | 4500 | -300 |
 | ouverte | Tiercé | 5 chevaux combinés | 166 | 22% | 8 973 | 8 | 16000 | 5500 | -10500 |
 | toutes | 4+1 | 5 chevaux combinés | 296 | 14% | 2 166 | 26 | 7800 | 2500 | -5300 |
-| toutes | Couplé | 1 base + 4 | 305 | 48% | 2 824 | 42 | 84000 | 91500 | 7500 |
-| toutes | Couplé | 2 bases + 3 | 305 | 21% | 2 346 | 43 | 21500 | 21000 | -500 |
-| toutes | Couplé | 5 chevaux combinés | 305 | 76% | 3 784 | 41 | 205000 | 205500 | 500 |
+| toutes | Couplé | 1 base + 4 | 305 | 48% | 2 824 | 45 | 90000 | 111500 | 21500 |
+| toutes | Couplé | 2 bases + 3 | 305 | 21% | 2 346 | 45 | 22500 | 23000 | 500 |
+| toutes | Couplé | 5 chevaux combinés | 305 | 76% | 3 784 | 45 | 225000 | 252500 | 27500 |
 | toutes | Quarté | 1 base + 4 | 304 | 12% | 6 573 | 11 | 8800 | 0 | -8800 |
 | toutes | Quarté | 2 bases + 3 | 304 | 10% | 6 290 | 11 | 6600 | 0 | -6600 |
 | toutes | Quarté | 5 chevaux combinés | 304 | 14% | 7 070 | 11 | 11000 | 0 | -11000 |
@@ -84,6 +84,8 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 | 2026-12-20 | PRIX DE BRIARE | lisible | 14-3-7-12-15 | 7-8-14-16-1 | Couplé | 1 base + 4 | 2000 | 1000 | -1000 |
 | 2026-12-20 | PRIX DE BRIARE | lisible | 14-3-7-12-15 | 7-8-14-16-1 | Couplé | 2 bases + 3 | 500 | 0 | -500 |
 | 2026-12-20 | PRIX DE BRIARE | lisible | 14-3-7-12-15 | 7-8-14-16-1 | 4+1 | 5 chevaux combinés | 300 | 0 | -300 |
+| 2026-12-19 | PRIX D'EVRECY | ouverte | 9-16-12-15-10 | 16-9-15-8-10 | Couplé | 5 chevaux combinés | 5000 | 11000 | 6000 |
+| 2026-12-19 | PRIX D'EVRECY | ouverte | 9-16-12-15-10 | 16-9-15-8-10 | Couplé | 1 base + 4 | 2000 | 8000 | 6000 |
 | 2026-12-19 | PRIX D'EVRECY | ouverte | 9-16-12-15-10 | 16-9-15-8-10 | Couplé | 2 bases + 3 | 500 | 4000 | 3500 |
 | 2026-12-19 | PRIX D'EVRECY | ouverte | 9-16-12-15-10 | 16-9-15-8-10 | Tiercé | 5 chevaux combinés | 2000 | 2500 | 500 |
 | 2026-12-19 | PRIX D'EVRECY | ouverte | 9-16-12-15-10 | 16-9-15-8-10 | Tiercé | 1 base + 4 | 1200 | 2500 | 1300 |
@@ -118,6 +120,7 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 | 2026-12-13 | PRIX DU BOURBONNAIS-AMERIQUE RACES Q2 | ouverte | 18-10-1-5-9 | 18-10-3-7-2 | Couplé | 1 base + 4 | 2000 | 3500 | 1500 |
 | 2026-12-13 | PRIX DU BOURBONNAIS-AMERIQUE RACES Q2 | ouverte | 18-10-1-5-9 | 18-10-3-7-2 | Couplé | 2 bases + 3 | 500 | 3500 | 3000 |
 | 2026-12-13 | PRIX DU BOURBONNAIS-AMERIQUE RACES Q2 | ouverte | 18-10-1-5-9 | 18-10-3-7-2 | 4+1 | 5 chevaux combinés | 300 | 0 | -300 |
+| 2026-12-12 | PRIX OCTAVE DOUESNEL | ouverte | 13-15-14-8-11 | 14-11-15-16-8 | Couplé | 5 chevaux combinés | 5000 | 14000 | 9000 |
 | 2026-12-12 | PRIX OCTAVE DOUESNEL | ouverte | 13-15-14-8-11 | 14-11-15-16-8 | Couplé | 1 base + 4 | 2000 | 0 | -2000 |
 | 2026-12-12 | PRIX OCTAVE DOUESNEL | ouverte | 13-15-14-8-11 | 14-11-15-16-8 | Couplé | 2 bases + 3 | 500 | 0 | -500 |
 | 2026-12-12 | PRIX OCTAVE DOUESNEL | ouverte | 13-15-14-8-11 | 14-11-15-16-8 | Tiercé | 5 chevaux combinés | 2000 | 1000 | -1000 |
@@ -153,6 +156,9 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 | 2026-12-06 | FINALE DU GRAND NATIONAL DU TROT | ouverte | 3-9-4-1-10 | 4-6-2-1-7 | Couplé | 1 base + 4 | 2000 | 0 | -2000 |
 | 2026-12-06 | FINALE DU GRAND NATIONAL DU TROT | ouverte | 3-9-4-1-10 | 4-6-2-1-7 | Couplé | 2 bases + 3 | 500 | 0 | -500 |
 | 2026-12-06 | FINALE DU GRAND NATIONAL DU TROT | ouverte | 3-9-4-1-10 | 4-6-2-1-7 | 4+1 | 5 chevaux combinés | 300 | 0 | -300 |
+| 2026-12-05 | PRIX DE SAINT-GEORGES DE DIDONNE | ouverte | 15-13-6-5-11 | 11-15-13-1-6 | Couplé | 5 chevaux combinés | 5000 | 10000 | 5000 |
+| 2026-12-05 | PRIX DE SAINT-GEORGES DE DIDONNE | ouverte | 15-13-6-5-11 | 11-15-13-1-6 | Couplé | 1 base + 4 | 2000 | 8000 | 6000 |
+| 2026-12-05 | PRIX DE SAINT-GEORGES DE DIDONNE | ouverte | 15-13-6-5-11 | 11-15-13-1-6 | Couplé | 2 bases + 3 | 500 | 1000 | 500 |
 | 2026-12-05 | PRIX DE SAINT-GEORGES DE DIDONNE | ouverte | 15-13-6-5-11 | 11-15-13-1-6 | Tiercé | 5 chevaux combinés | 2000 | 1000 | -1000 |
 | 2026-12-05 | PRIX DE SAINT-GEORGES DE DIDONNE | ouverte | 15-13-6-5-11 | 11-15-13-1-6 | Tiercé | 1 base + 4 | 1200 | 1000 | -200 |
 | 2026-12-05 | PRIX DE SAINT-GEORGES DE DIDONNE | ouverte | 15-13-6-5-11 | 11-15-13-1-6 | Tiercé | 2 bases + 3 | 600 | 1000 | 400 |
@@ -250,6 +256,9 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 | 2026-10-25 | PRIX DE L'ELEVAGE | ouverte | 2-3-15-13-8 | 9-13-10-3-4 | Couplé | 1 base + 4 | 2000 | 0 | -2000 |
 | 2026-10-25 | PRIX DE L'ELEVAGE | ouverte | 2-3-15-13-8 | 9-13-10-3-4 | Couplé | 2 bases + 3 | 500 | 0 | -500 |
 | 2026-10-25 | PRIX DE L'ELEVAGE | ouverte | 2-3-15-13-8 | 9-13-10-3-4 | 4+1 | 5 chevaux combinés | 300 | 0 | -300 |
+| 2026-10-24 | PRIX DE BEAUNE | ouverte | 7-4-9-2-8 | 9-4-7-13-11 | Couplé | 5 chevaux combinés | 5000 | 12000 | 7000 |
+| 2026-10-24 | PRIX DE BEAUNE | ouverte | 7-4-9-2-8 | 9-4-7-13-11 | Couplé | 1 base + 4 | 2000 | 4000 | 2000 |
+| 2026-10-24 | PRIX DE BEAUNE | ouverte | 7-4-9-2-8 | 9-4-7-13-11 | Couplé | 2 bases + 3 | 500 | 1000 | 500 |
 | 2026-10-24 | PRIX DE BEAUNE | ouverte | 7-4-9-2-8 | 9-4-7-13-11 | Tiercé | 5 chevaux combinés | 2000 | 1000 | -1000 |
 | 2026-10-24 | PRIX DE BEAUNE | ouverte | 7-4-9-2-8 | 9-4-7-13-11 | Tiercé | 1 base + 4 | 1200 | 1000 | -200 |
 | 2026-10-24 | PRIX DE BEAUNE | ouverte | 7-4-9-2-8 | 9-4-7-13-11 | Tiercé | 2 bases + 3 | 600 | 1000 | 400 |
