@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T13:10:24.398056+00:00",
+    "as_of": "2026-12-26T21:10:06.230469+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -107,8 +107,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "earth-day",
@@ -159,7 +159,9 @@
         "note": ""
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "roy-rim"
+    ],
     "warnings": [
       "THE GREAT TERMS (the-great-terms) : aucune cote récente disponible",
       "BABY DADDY (baby-daddy) : aucune cote récente disponible",
@@ -180,7 +182,6 @@
       "sargento-morris",
       "concord",
       "talented-hit",
-      "roy-rim",
       "earth-day",
       "el-ernesto",
       "joy-conquistador",
@@ -199,44 +200,6 @@
       "fraicheur": 0.15
     },
     "scores": [
-      {
-        "horse_id": "roy-rim",
-        "name": "ROY RIM",
-        "number": 6,
-        "dimensions": {
-          "historique": 9.727837784490621,
-          "forme": 9.559322033898304,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 9.6537,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
       {
         "horse_id": "the-great-terms",
         "name": "THE GREAT TERMS",
@@ -583,7 +546,6 @@
   },
   "consensusinterne": {
     "ranking": [
-      "roy-rim",
       "the-great-terms",
       "el-ernesto",
       "lunfardo",
@@ -610,234 +572,205 @@
         "the-great-terms": {
           "horse_id": "the-great-terms",
           "name": "THE GREAT TERMS",
-          "p_win": 0.14366,
-          "p_top3": 0.41986,
-          "p_top5": 0.6635,
-          "expected_position": 4.4127,
+          "p_win": 0.18248,
+          "p_top3": 0.50268,
+          "p_top5": 0.75342,
+          "expected_position": 3.8252,
           "position_distribution": {
-            "1": 0.14366,
-            "2": 0.14102,
-            "3": 0.13518,
-            "4": 0.12682,
-            "5": 0.11682,
-            "6": 0.10476,
-            "7": 0.08864,
-            "8": 0.07082,
-            "9": 0.04834,
-            "10": 0.02394
+            "1": 0.18248,
+            "2": 0.16846,
+            "3": 0.15174,
+            "4": 0.13498,
+            "5": 0.11576,
+            "6": 0.0958,
+            "7": 0.07448,
+            "8": 0.051,
+            "9": 0.0253
           }
         },
         "baby-daddy": {
           "horse_id": "baby-daddy",
           "name": "BABY DADDY",
-          "p_win": 0.08232,
-          "p_top3": 0.26002,
-          "p_top5": 0.45802,
-          "expected_position": 5.7583,
+          "p_win": 0.10456,
+          "p_top3": 0.31736,
+          "p_top5": 0.54446,
+          "expected_position": 5.0557,
           "position_distribution": {
-            "1": 0.08232,
-            "2": 0.0879,
-            "3": 0.0898,
-            "4": 0.09646,
-            "5": 0.10154,
-            "6": 0.10416,
-            "7": 0.10888,
-            "8": 0.1115,
-            "9": 0.11632,
-            "10": 0.10112
+            "1": 0.10456,
+            "2": 0.10648,
+            "3": 0.10632,
+            "4": 0.11308,
+            "5": 0.11402,
+            "6": 0.11612,
+            "7": 0.11852,
+            "8": 0.11768,
+            "9": 0.10322
           }
         },
         "sargento-morris": {
           "horse_id": "sargento-morris",
           "name": "SARGENTO MORRIS",
-          "p_win": 0.07308,
-          "p_top3": 0.23062,
-          "p_top5": 0.41054,
-          "expected_position": 6.0896,
+          "p_win": 0.08992,
+          "p_top3": 0.27856,
+          "p_top5": 0.48778,
+          "expected_position": 5.3843,
           "position_distribution": {
-            "1": 0.07308,
-            "2": 0.07652,
-            "3": 0.08102,
-            "4": 0.08564,
-            "5": 0.09428,
-            "6": 0.09876,
-            "7": 0.10786,
-            "8": 0.11802,
-            "9": 0.13352,
-            "10": 0.1313
+            "1": 0.08992,
+            "2": 0.09164,
+            "3": 0.097,
+            "4": 0.10066,
+            "5": 0.10856,
+            "6": 0.11596,
+            "7": 0.12598,
+            "8": 0.13552,
+            "9": 0.13476
           }
         },
         "concord": {
           "horse_id": "concord",
           "name": "CONCORD",
-          "p_win": 0.0876,
-          "p_top3": 0.27062,
-          "p_top5": 0.47082,
-          "expected_position": 5.6538,
+          "p_win": 0.1061,
+          "p_top3": 0.32868,
+          "p_top5": 0.56092,
+          "expected_position": 4.9711,
           "position_distribution": {
-            "1": 0.0876,
-            "2": 0.08898,
-            "3": 0.09404,
-            "4": 0.09628,
-            "5": 0.10392,
-            "6": 0.10586,
-            "7": 0.1102,
-            "8": 0.11394,
-            "9": 0.10848,
-            "10": 0.0907
+            "1": 0.1061,
+            "2": 0.10794,
+            "3": 0.11464,
+            "4": 0.11474,
+            "5": 0.1175,
+            "6": 0.1154,
+            "7": 0.11594,
+            "8": 0.11486,
+            "9": 0.09288
           }
         },
         "talented-hit": {
           "horse_id": "talented-hit",
           "name": "TALENTED HIT",
-          "p_win": 0.08084,
-          "p_top3": 0.2564,
-          "p_top5": 0.44778,
-          "expected_position": 5.7993,
+          "p_win": 0.1005,
+          "p_top3": 0.31548,
+          "p_top5": 0.54098,
+          "expected_position": 5.0811,
           "position_distribution": {
-            "1": 0.08084,
-            "2": 0.0844,
-            "3": 0.09116,
-            "4": 0.09338,
-            "5": 0.098,
-            "6": 0.1061,
-            "7": 0.111,
-            "8": 0.1173,
-            "9": 0.1175,
-            "10": 0.10032
-          }
-        },
-        "roy-rim": {
-          "horse_id": "roy-rim",
-          "name": "ROY RIM",
-          "p_win": 0.2019,
-          "p_top3": 0.5326,
-          "p_top5": 0.77216,
-          "expected_position": 3.7138,
-          "position_distribution": {
-            "1": 0.2019,
-            "2": 0.17854,
-            "3": 0.15216,
-            "4": 0.1303,
-            "5": 0.10926,
-            "6": 0.08598,
-            "7": 0.06336,
-            "8": 0.0441,
-            "9": 0.02534,
-            "10": 0.00906
+            "1": 0.1005,
+            "2": 0.10496,
+            "3": 0.11002,
+            "4": 0.11126,
+            "5": 0.11424,
+            "6": 0.11694,
+            "7": 0.11882,
+            "8": 0.11834,
+            "9": 0.10492
           }
         },
         "earth-day": {
           "horse_id": "earth-day",
           "name": "EARTH DAY",
-          "p_win": 0.04408,
-          "p_top3": 0.14456,
-          "p_top5": 0.26938,
-          "expected_position": 7.2197,
+          "p_win": 0.0563,
+          "p_top3": 0.18178,
+          "p_top5": 0.33362,
+          "expected_position": 6.3846,
           "position_distribution": {
-            "1": 0.04408,
-            "2": 0.04754,
-            "3": 0.05294,
-            "4": 0.05934,
-            "5": 0.06548,
-            "6": 0.07632,
-            "7": 0.0898,
-            "8": 0.111,
-            "9": 0.1526,
-            "10": 0.3009
+            "1": 0.0563,
+            "2": 0.0605,
+            "3": 0.06498,
+            "4": 0.07116,
+            "5": 0.08068,
+            "6": 0.09406,
+            "7": 0.11774,
+            "8": 0.15542,
+            "9": 0.29916
           }
         },
         "el-ernesto": {
           "horse_id": "el-ernesto",
           "name": "EL ERNESTO",
-          "p_win": 0.11056,
-          "p_top3": 0.33678,
-          "p_top5": 0.56492,
-          "expected_position": 5.0426,
+          "p_win": 0.14102,
+          "p_top3": 0.4097,
+          "p_top5": 0.65534,
+          "expected_position": 4.3927,
           "position_distribution": {
-            "1": 0.11056,
-            "2": 0.11304,
-            "3": 0.11318,
-            "4": 0.11568,
-            "5": 0.11246,
-            "6": 0.1075,
-            "7": 0.10476,
-            "8": 0.0934,
-            "9": 0.07834,
-            "10": 0.05108
+            "1": 0.14102,
+            "2": 0.13702,
+            "3": 0.13166,
+            "4": 0.1261,
+            "5": 0.11954,
+            "6": 0.11318,
+            "7": 0.10054,
+            "8": 0.08078,
+            "9": 0.05016
           }
         },
         "joy-conquistador": {
           "horse_id": "joy-conquistador",
           "name": "JOY CONQUISTADOR",
-          "p_win": 0.07408,
-          "p_top3": 0.23702,
-          "p_top5": 0.41732,
-          "expected_position": 6.0302,
+          "p_win": 0.09156,
+          "p_top3": 0.28888,
+          "p_top5": 0.50312,
+          "expected_position": 5.2969,
           "position_distribution": {
-            "1": 0.07408,
-            "2": 0.07814,
-            "3": 0.0848,
-            "4": 0.08768,
-            "5": 0.09262,
-            "6": 0.10092,
-            "7": 0.10868,
-            "8": 0.11794,
-            "9": 0.12962,
-            "10": 0.12552
+            "1": 0.09156,
+            "2": 0.09628,
+            "3": 0.10104,
+            "4": 0.1044,
+            "5": 0.10984,
+            "6": 0.11714,
+            "7": 0.12282,
+            "8": 0.13204,
+            "9": 0.12488
           }
         },
         "lunfardo": {
           "horse_id": "lunfardo",
           "name": "LUNFARDO",
-          "p_win": 0.10188,
-          "p_top3": 0.31152,
-          "p_top5": 0.52556,
-          "expected_position": 5.2801,
+          "p_win": 0.12756,
+          "p_top3": 0.37688,
+          "p_top5": 0.62036,
+          "expected_position": 4.6085,
           "position_distribution": {
-            "1": 0.10188,
-            "2": 0.10392,
-            "3": 0.10572,
-            "4": 0.10842,
-            "5": 0.10562,
-            "6": 0.10964,
-            "7": 0.10682,
-            "8": 0.10198,
-            "9": 0.08994,
-            "10": 0.06606
+            "1": 0.12756,
+            "2": 0.12672,
+            "3": 0.1226,
+            "4": 0.12362,
+            "5": 0.11986,
+            "6": 0.1154,
+            "7": 0.10516,
+            "8": 0.09436,
+            "9": 0.06472
           }
         }
       },
       "per_seed_top": {
         "11": [
-          "roy-rim",
           "the-great-terms",
-          "el-ernesto"
+          "el-ernesto",
+          "lunfardo"
         ],
         "23": [
-          "roy-rim",
           "the-great-terms",
-          "el-ernesto"
+          "el-ernesto",
+          "lunfardo"
         ],
         "37": [
-          "roy-rim",
           "the-great-terms",
-          "el-ernesto"
+          "el-ernesto",
+          "lunfardo"
         ],
         "51": [
-          "roy-rim",
           "the-great-terms",
-          "el-ernesto"
+          "el-ernesto",
+          "lunfardo"
         ],
         "73": [
-          "roy-rim",
           "the-great-terms",
-          "el-ernesto"
+          "el-ernesto",
+          "lunfardo"
         ]
       },
       "reference_top": [
         "el-ernesto",
-        "roy-rim",
+        "lunfardo",
         "the-great-terms"
       ],
       "stable_seeds": 5,
@@ -846,20 +779,19 @@
     },
     "borda_seeds": {
       "points": {
-        "roy-rim": 10.0,
-        "the-great-terms": 5.0,
-        "el-ernesto": 0.0
+        "the-great-terms": 10.0,
+        "el-ernesto": 5.0,
+        "lunfardo": 0.0
       },
       "order": [
-        "roy-rim",
         "the-great-terms",
-        "el-ernesto"
+        "el-ernesto",
+        "lunfardo"
       ],
       "rankings_used": 5
     },
     "borda_scores": {
       "points": {
-        "roy-rim": 9.0,
         "the-great-terms": 8.0,
         "el-ernesto": 7.0,
         "lunfardo": 6.0,
@@ -871,7 +803,6 @@
         "earth-day": 0.0
       },
       "order": [
-        "roy-rim",
         "the-great-terms",
         "el-ernesto",
         "lunfardo",
@@ -886,7 +817,6 @@
     },
     "fusion": {
       "order": [
-        "roy-rim",
         "the-great-terms",
         "el-ernesto",
         "lunfardo",
@@ -898,40 +828,37 @@
         "earth-day"
       ],
       "copeland": {
-        "roy-rim": 9.0,
-        "the-great-terms": 7.0,
-        "el-ernesto": 5.0,
-        "lunfardo": 3.0,
-        "concord": 1.0,
-        "baby-daddy": -1.0,
-        "talented-hit": -3.0,
-        "joy-conquistador": -5.0,
-        "sargento-morris": -7.0,
-        "earth-day": -9.0
+        "the-great-terms": 8.0,
+        "el-ernesto": 6.0,
+        "lunfardo": 4.0,
+        "concord": 2.0,
+        "baby-daddy": 0.0,
+        "talented-hit": -2.0,
+        "joy-conquistador": -4.0,
+        "sargento-morris": -6.0,
+        "earth-day": -8.0
       },
       "normalized": {
-        "roy-rim": 1.0,
-        "the-great-terms": 0.8889,
-        "el-ernesto": 0.7778,
-        "lunfardo": 0.6667,
-        "concord": 0.5556,
-        "baby-daddy": 0.4444,
-        "talented-hit": 0.3333,
-        "joy-conquistador": 0.2222,
-        "sargento-morris": 0.1111,
+        "the-great-terms": 1.0,
+        "el-ernesto": 0.875,
+        "lunfardo": 0.75,
+        "concord": 0.625,
+        "baby-daddy": 0.5,
+        "talented-hit": 0.375,
+        "joy-conquistador": 0.25,
+        "sargento-morris": 0.125,
         "earth-day": 0.0
       },
       "mean_rank": {
-        "roy-rim": 0.0,
-        "the-great-terms": 1.0,
-        "el-ernesto": 2.0,
-        "lunfardo": 3.0,
-        "concord": 4.0,
-        "baby-daddy": 5.0,
-        "talented-hit": 6.0,
-        "joy-conquistador": 7.0,
-        "sargento-morris": 8.0,
-        "earth-day": 9.0
+        "the-great-terms": 0.0,
+        "el-ernesto": 1.0,
+        "lunfardo": 2.0,
+        "concord": 3.0,
+        "baby-daddy": 4.0,
+        "talented-hit": 5.0,
+        "joy-conquistador": 6.0,
+        "sargento-morris": 7.0,
+        "earth-day": 8.0
       },
       "rankings_used": 3
     },
@@ -975,16 +902,6 @@
         "severity": "faible"
       },
       {
-        "horse_id": "roy-rim",
-        "name": "ROY RIM",
-        "number": 6,
-        "signals": [
-          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
-          "aucune mise en avant dans le journal malgré des critères internes favorables"
-        ],
-        "severity": "faible"
-      },
-      {
         "horse_id": "earth-day",
         "name": "EARTH DAY",
         "number": 7,
@@ -996,7 +913,7 @@
         "name": "EL ERNESTO",
         "number": 8,
         "signals": [
-          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
@@ -1013,13 +930,13 @@
         "name": "LUNFARDO",
         "number": 10,
         "signals": [
-          "l'analyse interne le place 6 rangs plus haut que le marché (interne 4 vs marché 10)"
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 3 vs marché 9)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
       }
     ],
     "flagged": [
-      "roy-rim",
       "el-ernesto",
       "lunfardo"
     ],
@@ -1052,7 +969,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1061,7 +978,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1070,7 +987,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1078,8 +995,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1087,8 +1004,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1096,28 +1013,27 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
         "source": "ZEturf",
         "ranking": [
-          "roy-rim",
-          "el-ernesto",
-          "lunfardo",
-          "concord",
-          "talented-hit",
-          "the-great-terms",
-          "baby-daddy",
           "sargento-morris",
+          "the-great-terms",
           "earth-day",
+          "concord",
+          "el-ernesto",
+          "talented-hit",
+          "lunfardo",
+          "baby-daddy",
           "joy-conquistador"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1125,8 +1041,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1134,8 +1050,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1143,8 +1059,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1153,7 +1069,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       },
       {
@@ -1161,8 +1077,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:07:50.932306+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:53.785058+00:00",
         "is_panel_member": true
       }
     ],
@@ -1177,20 +1093,20 @@
   },
   "divergences": {
     "interne_seulement": [
-      "roy-rim",
       "the-great-terms",
       "el-ernesto",
       "lunfardo",
-      "concord"
+      "concord",
+      "baby-daddy"
     ],
     "externe_seulement": []
   },
   "identification": [],
   "confiance": {
-    "index": 4.93,
+    "index": 4.807,
     "level": "faible",
     "components": {
-      "ecart_scores": 3.1004,
+      "ecart_scores": 2.6905,
       "stabilite_seeds": 10.0,
       "convergence_externe": 0.0,
       "completude_donnees": 6.0
@@ -1206,8 +1122,6 @@
       "n°4 · CONCORD : aptitude",
       "n°5 · TALENTED HIT : odds",
       "n°5 · TALENTED HIT : aptitude",
-      "n°6 · ROY RIM : odds",
-      "n°6 · ROY RIM : aptitude",
       "n°7 · EARTH DAY : odds",
       "n°7 · EARTH DAY : aptitude",
       "n°8 · EL ERNESTO : odds",
@@ -1218,22 +1132,22 @@
       "n°10 · LUNFARDO : aptitude"
     ],
     "justification": [
-      "écart de score rang 1 / rang 2 = 0.62 (saturé à 2.0) → 3.1/10",
+      "écart de score rang 1 / rang 2 = 0.54 (saturé à 2.0) → 2.7/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 60% (20 champ(s) manquant(s)) → 6.0/10",
+      "complétude des données = 60% (18 champ(s) manquant(s)) → 6.0/10",
       "couverture du score = 50% du poids du modèle"
     ],
     "caps": []
   },
   "delai": {
-    "is_late": false,
+    "is_late": true,
     "race_start": "2026-12-26T20:50:00+00:00",
     "betting_close": "2026-12-26T20:40:00+00:00",
-    "race_started": false,
-    "now": "2026-12-26T13:10:24.416556+00:00",
-    "minutes_late": 0.0,
-    "minutes_to_close": 449.59,
+    "race_started": true,
+    "now": "2026-12-26T21:10:06.259505+00:00",
+    "minutes_late": 30.1,
+    "minutes_to_close": -30.1,
     "schedule": {
       "start_ouagadougou": "2026-12-26T20:50:00+00:00",
       "start_paris": "2026-12-26T21:50:00+01:00",
@@ -1273,71 +1187,60 @@
   "classement": [
     {
       "rang": 1,
-      "numero": 6,
-      "cheval": "ROY RIM",
-      "horse_id": "roy-rim"
-    },
-    {
-      "rang": 2,
       "numero": 1,
       "cheval": "THE GREAT TERMS",
       "horse_id": "the-great-terms"
     },
     {
-      "rang": 3,
+      "rang": 2,
       "numero": 8,
       "cheval": "EL ERNESTO",
       "horse_id": "el-ernesto"
     },
     {
-      "rang": 4,
+      "rang": 3,
       "numero": 10,
       "cheval": "LUNFARDO",
       "horse_id": "lunfardo"
     },
     {
-      "rang": 5,
+      "rang": 4,
       "numero": 4,
       "cheval": "CONCORD",
       "horse_id": "concord"
     },
     {
-      "rang": 6,
+      "rang": 5,
       "numero": 2,
       "cheval": "BABY DADDY",
       "horse_id": "baby-daddy"
     },
     {
-      "rang": 7,
+      "rang": 6,
       "numero": 5,
       "cheval": "TALENTED HIT",
       "horse_id": "talented-hit"
     },
     {
-      "rang": 8,
+      "rang": 7,
       "numero": 9,
       "cheval": "JOY CONQUISTADOR",
       "horse_id": "joy-conquistador"
     },
     {
-      "rang": 9,
+      "rang": 8,
       "numero": 3,
       "cheval": "SARGENTO MORRIS",
       "horse_id": "sargento-morris"
     },
     {
-      "rang": 10,
+      "rang": 9,
       "numero": 7,
       "cheval": "EARTH DAY",
       "horse_id": "earth-day"
     }
   ],
   "competitivite": [
-    {
-      "numero": 6,
-      "cheval": "ROY RIM",
-      "score": 9.6537
-    },
     {
       "numero": 1,
       "cheval": "THE GREAT TERMS",
@@ -1388,7 +1291,78 @@
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T13:10:24.417522+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R5C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 6,
+        "cheval": "ROY RIM",
+        "horse_id": "roy-rim"
+      },
+      {
+        "rang": 2,
+        "numero": 1,
+        "cheval": "THE GREAT TERMS",
+        "horse_id": "the-great-terms"
+      },
+      {
+        "rang": 3,
+        "numero": 8,
+        "cheval": "EL ERNESTO",
+        "horse_id": "el-ernesto"
+      },
+      {
+        "rang": 4,
+        "numero": 10,
+        "cheval": "LUNFARDO",
+        "horse_id": "lunfardo"
+      },
+      {
+        "rang": 5,
+        "numero": 4,
+        "cheval": "CONCORD",
+        "horse_id": "concord"
+      },
+      {
+        "rang": 6,
+        "numero": 2,
+        "cheval": "BABY DADDY",
+        "horse_id": "baby-daddy"
+      },
+      {
+        "rang": 7,
+        "numero": 5,
+        "cheval": "TALENTED HIT",
+        "horse_id": "talented-hit"
+      },
+      {
+        "rang": 8,
+        "numero": 9,
+        "cheval": "JOY CONQUISTADOR",
+        "horse_id": "joy-conquistador"
+      },
+      {
+        "rang": 9,
+        "numero": 3,
+        "cheval": "SARGENTO MORRIS",
+        "horse_id": "sargento-morris"
+      },
+      {
+        "rang": 10,
+        "numero": 7,
+        "cheval": "EARTH DAY",
+        "horse_id": "earth-day"
+      }
+    ],
+    "stored_at": "2026-12-26T13:10:24.417522+00:00"
+  },
+  "stored_at": "2026-12-26T21:10:06.264957+00:00"
 }
