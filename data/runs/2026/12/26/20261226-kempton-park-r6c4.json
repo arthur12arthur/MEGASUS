@@ -1,0 +1,1521 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-kempton-park-r6c4",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R6",
+    "hippodrome": "KEMPTON PARK",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T14:30:00+00:00",
+    "race_number": 4,
+    "name": "KING GEORGE VI CHASE (CLASS 1) (GRADE 1)",
+    "distance_m": 4800,
+    "terrain": null,
+    "prize": 301195.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T12:12:58.096056+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "banbridge",
+        "name": "BANBRIDGE",
+        "number": 1,
+        "odds_pdf": 4.5,
+        "odds_latest": 4.9,
+        "delta": 0.08888888888888896,
+        "implied_shift": 0.01814058956916101,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "djelo",
+        "name": "DJELO",
+        "number": 2,
+        "odds_pdf": 35.0,
+        "odds_latest": 39.0,
+        "delta": 0.11428571428571428,
+        "implied_shift": 0.0029304029304029304,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fleur-in-the-park",
+        "name": "FLEUR IN THE PARK",
+        "number": 3,
+        "odds_pdf": 23.0,
+        "odds_latest": 25.0,
+        "delta": 0.08695652173913043,
+        "implied_shift": 0.0034782608695652154,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "jagwar",
+        "name": "JAGWAR",
+        "number": 4,
+        "odds_pdf": 48.0,
+        "odds_latest": 49.0,
+        "delta": 0.020833333333333332,
+        "implied_shift": 0.00042517006802721136,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kitzbuhel",
+        "name": "KITZBUHEL",
+        "number": 5,
+        "odds_pdf": 2.7,
+        "odds_latest": 2.7,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "koktail-divin",
+        "name": "KOKTAIL DIVIN",
+        "number": 6,
+        "odds_pdf": 9.9,
+        "odds_latest": 7.5,
+        "delta": -0.24242424242424246,
+        "implied_shift": -0.03232323232323232,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kolokico",
+        "name": "KOLOKICO",
+        "number": 7,
+        "odds_pdf": 3.9,
+        "odds_latest": 4.0,
+        "delta": 0.025641025641025664,
+        "implied_shift": 0.006410256410256443,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lulamba",
+        "name": "LULAMBA",
+        "number": 8,
+        "odds_pdf": 8.6,
+        "odds_latest": 9.2,
+        "delta": 0.06976744186046507,
+        "implied_shift": 0.0075834175935288045,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pic-d-orhy",
+        "name": "PIC D'ORHY",
+        "number": 9,
+        "odds_pdf": 55.0,
+        "odds_latest": 58.0,
+        "delta": 0.05454545454545454,
+        "implied_shift": 0.0009404388714733536,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "banbridge",
+      "djelo",
+      "fleur-in-the-park",
+      "jagwar",
+      "kitzbuhel",
+      "koktail-divin",
+      "kolokico",
+      "lulamba",
+      "pic-d-orhy"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "pic-d-orhy",
+        "name": "PIC D'ORHY",
+        "number": 9,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 8.016949152542372,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.1699,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "koktail-divin",
+        "name": "KOKTAIL DIVIN",
+        "number": 6,
+        "dimensions": {
+          "historique": 9.28065082556984,
+          "forme": 8.677966101694915,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.0284,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "djelo",
+        "name": "DJELO",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.639052153899843,
+          "forme": 6.779661016949152,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.4421,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fleur-in-the-park",
+        "name": "FLEUR IN THE PARK",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.544606411419586,
+          "forme": 8.298507462686567,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.4416,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lulamba",
+        "name": "LULAMBA",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.545652020759318,
+          "forme": 6.516949152542373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2778,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "banbridge",
+        "name": "BANBRIDGE",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.826650587168555,
+          "forme": 6.016949152542373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.2319,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jagwar",
+        "name": "JAGWAR",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.471991724065742,
+          "forme": 5.830508474576271,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.9476,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kolokico",
+        "name": "KOLOKICO",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.853644560489485,
+          "forme": 6.44776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8465,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kitzbuhel",
+        "name": "KITZBUHEL",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.462639725121274,
+          "forme": 3.8983050847457625,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.1334,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "pic-d-orhy",
+      "koktail-divin",
+      "djelo",
+      "fleur-in-the-park",
+      "lulamba",
+      "banbridge",
+      "jagwar",
+      "kolokico",
+      "kitzbuhel"
+    ],
+    "stability": 0.8,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "banbridge": {
+          "horse_id": "banbridge",
+          "name": "BANBRIDGE",
+          "p_win": 0.10382,
+          "p_top3": 0.31732,
+          "p_top5": 0.5449,
+          "expected_position": 5.056,
+          "position_distribution": {
+            "1": 0.10382,
+            "2": 0.10626,
+            "3": 0.10724,
+            "4": 0.11196,
+            "5": 0.11562,
+            "6": 0.11736,
+            "7": 0.118,
+            "8": 0.11578,
+            "9": 0.10396
+          }
+        },
+        "djelo": {
+          "horse_id": "djelo",
+          "name": "DJELO",
+          "p_win": 0.11644,
+          "p_top3": 0.34962,
+          "p_top5": 0.58272,
+          "expected_position": 4.8202,
+          "position_distribution": {
+            "1": 0.11644,
+            "2": 0.11786,
+            "3": 0.11532,
+            "4": 0.11678,
+            "5": 0.11632,
+            "6": 0.11748,
+            "7": 0.11234,
+            "8": 0.10504,
+            "9": 0.08242
+          }
+        },
+        "fleur-in-the-park": {
+          "horse_id": "fleur-in-the-park",
+          "name": "FLEUR IN THE PARK",
+          "p_win": 0.11422,
+          "p_top3": 0.34572,
+          "p_top5": 0.57958,
+          "expected_position": 4.8442,
+          "position_distribution": {
+            "1": 0.11422,
+            "2": 0.11598,
+            "3": 0.11552,
+            "4": 0.11676,
+            "5": 0.1171,
+            "6": 0.11694,
+            "7": 0.1133,
+            "8": 0.10748,
+            "9": 0.0827
+          }
+        },
+        "jagwar": {
+          "horse_id": "jagwar",
+          "name": "JAGWAR",
+          "p_win": 0.08912,
+          "p_top3": 0.27914,
+          "p_top5": 0.49242,
+          "expected_position": 5.3761,
+          "position_distribution": {
+            "1": 0.08912,
+            "2": 0.0922,
+            "3": 0.09782,
+            "4": 0.10484,
+            "5": 0.10844,
+            "6": 0.11416,
+            "7": 0.12234,
+            "8": 0.13348,
+            "9": 0.1376
+          }
+        },
+        "kitzbuhel": {
+          "horse_id": "kitzbuhel",
+          "name": "KITZBUHEL",
+          "p_win": 0.06018,
+          "p_top3": 0.19346,
+          "p_top5": 0.35866,
+          "expected_position": 6.2301,
+          "position_distribution": {
+            "1": 0.06018,
+            "2": 0.0627,
+            "3": 0.07058,
+            "4": 0.07922,
+            "5": 0.08598,
+            "6": 0.09904,
+            "7": 0.11818,
+            "8": 0.15262,
+            "9": 0.2715
+          }
+        },
+        "koktail-divin": {
+          "horse_id": "koktail-divin",
+          "name": "KOKTAIL DIVIN",
+          "p_win": 0.15588,
+          "p_top3": 0.44592,
+          "p_top5": 0.69482,
+          "expected_position": 4.1732,
+          "position_distribution": {
+            "1": 0.15588,
+            "2": 0.14942,
+            "3": 0.14062,
+            "4": 0.12888,
+            "5": 0.12002,
+            "6": 0.10498,
+            "7": 0.09162,
+            "8": 0.06744,
+            "9": 0.04114
+          }
+        },
+        "kolokico": {
+          "horse_id": "kolokico",
+          "name": "KOLOKICO",
+          "p_win": 0.08636,
+          "p_top3": 0.27214,
+          "p_top5": 0.47558,
+          "expected_position": 5.472,
+          "position_distribution": {
+            "1": 0.08636,
+            "2": 0.0906,
+            "3": 0.09518,
+            "4": 0.09768,
+            "5": 0.10576,
+            "6": 0.11112,
+            "7": 0.12226,
+            "8": 0.1425,
+            "9": 0.14854
+          }
+        },
+        "lulamba": {
+          "horse_id": "lulamba",
+          "name": "LULAMBA",
+          "p_win": 0.10716,
+          "p_top3": 0.3259,
+          "p_top5": 0.5531,
+          "expected_position": 5.0012,
+          "position_distribution": {
+            "1": 0.10716,
+            "2": 0.1075,
+            "3": 0.11124,
+            "4": 0.11288,
+            "5": 0.11432,
+            "6": 0.11614,
+            "7": 0.11844,
+            "8": 0.11464,
+            "9": 0.09768
+          }
+        },
+        "pic-d-orhy": {
+          "horse_id": "pic-d-orhy",
+          "name": "PIC D'ORHY",
+          "p_win": 0.16682,
+          "p_top3": 0.47078,
+          "p_top5": 0.71822,
+          "expected_position": 4.027,
+          "position_distribution": {
+            "1": 0.16682,
+            "2": 0.15748,
+            "3": 0.14648,
+            "4": 0.131,
+            "5": 0.11644,
+            "6": 0.10278,
+            "7": 0.08352,
+            "8": 0.06102,
+            "9": 0.03446
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "pic-d-orhy",
+          "koktail-divin",
+          "djelo"
+        ],
+        "23": [
+          "pic-d-orhy",
+          "koktail-divin",
+          "djelo"
+        ],
+        "37": [
+          "pic-d-orhy",
+          "koktail-divin",
+          "djelo"
+        ],
+        "51": [
+          "pic-d-orhy",
+          "koktail-divin",
+          "djelo"
+        ],
+        "73": [
+          "pic-d-orhy",
+          "koktail-divin",
+          "fleur-in-the-park"
+        ]
+      },
+      "reference_top": [
+        "djelo",
+        "koktail-divin",
+        "pic-d-orhy"
+      ],
+      "stable_seeds": 4,
+      "stability": 0.8,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "pic-d-orhy": 10.0,
+        "koktail-divin": 5.0,
+        "djelo": 0.0,
+        "fleur-in-the-park": 0.0
+      },
+      "order": [
+        "pic-d-orhy",
+        "koktail-divin",
+        "djelo",
+        "fleur-in-the-park"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "pic-d-orhy": 8.0,
+        "koktail-divin": 7.0,
+        "djelo": 6.0,
+        "fleur-in-the-park": 5.0,
+        "lulamba": 4.0,
+        "banbridge": 3.0,
+        "jagwar": 2.0,
+        "kolokico": 1.0,
+        "kitzbuhel": 0.0
+      },
+      "order": [
+        "pic-d-orhy",
+        "koktail-divin",
+        "djelo",
+        "fleur-in-the-park",
+        "lulamba",
+        "banbridge",
+        "jagwar",
+        "kolokico",
+        "kitzbuhel"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "pic-d-orhy",
+        "koktail-divin",
+        "djelo",
+        "fleur-in-the-park",
+        "lulamba",
+        "banbridge",
+        "jagwar",
+        "kolokico",
+        "kitzbuhel"
+      ],
+      "copeland": {
+        "pic-d-orhy": 8.0,
+        "koktail-divin": 6.0,
+        "djelo": 4.0,
+        "fleur-in-the-park": 2.0,
+        "lulamba": 0.0,
+        "banbridge": -2.0,
+        "jagwar": -4.0,
+        "kolokico": -6.0,
+        "kitzbuhel": -8.0
+      },
+      "normalized": {
+        "pic-d-orhy": 1.0,
+        "koktail-divin": 0.875,
+        "djelo": 0.75,
+        "fleur-in-the-park": 0.625,
+        "lulamba": 0.5,
+        "banbridge": 0.375,
+        "jagwar": 0.25,
+        "kolokico": 0.125,
+        "kitzbuhel": 0.0
+      },
+      "mean_rank": {
+        "pic-d-orhy": 0.0,
+        "koktail-divin": 1.0,
+        "djelo": 2.0,
+        "fleur-in-the-park": 3.0,
+        "lulamba": 4.0,
+        "banbridge": 5.0,
+        "jagwar": 6.0,
+        "kolokico": 7.0,
+        "kitzbuhel": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "banbridge",
+        "name": "BANBRIDGE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "djelo",
+        "name": "DJELO",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fleur-in-the-park",
+        "name": "FLEUR IN THE PARK",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jagwar",
+        "name": "JAGWAR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kitzbuhel",
+        "name": "KITZBUHEL",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "koktail-divin",
+        "name": "KOKTAIL DIVIN",
+        "number": 6,
+        "signals": [
+          "cote fondue de -24% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kolokico",
+        "name": "KOLOKICO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lulamba",
+        "name": "LULAMBA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pic-d-orhy",
+        "name": "PIC D'ORHY",
+        "number": 9,
+        "signals": [
+          "l'analyse interne le place 8 rangs plus haut que le marché (interne 1 vs marché 9)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "djelo",
+      "koktail-divin",
+      "pic-d-orhy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "kolokico",
+          "lulamba",
+          "kitzbuhel",
+          "koktail-divin",
+          "jagwar",
+          "banbridge",
+          "djelo",
+          "fleur-in-the-park",
+          "pic-d-orhy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T12:12:43.613221+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "banbridge": 0.174463,
+      "djelo": 0.02192,
+      "fleur-in-the-park": 0.034195,
+      "jagwar": 0.017446,
+      "kitzbuhel": 0.316618,
+      "koktail-divin": 0.113982,
+      "kolokico": 0.213717,
+      "lulamba": 0.09292,
+      "pic-d-orhy": 0.014739
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "pic-d-orhy",
+      "koktail-divin",
+      "djelo",
+      "fleur-in-the-park",
+      "lulamba"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.212,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.7076,
+      "stabilite_seeds": 8.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · BANBRIDGE : aptitude",
+      "n°2 · DJELO : aptitude",
+      "n°3 · FLEUR IN THE PARK : aptitude",
+      "n°4 · JAGWAR : aptitude",
+      "n°5 · KITZBUHEL : aptitude",
+      "n°6 · KOKTAIL DIVIN : aptitude",
+      "n°7 · KOLOKICO : aptitude",
+      "n°8 · LULAMBA : aptitude",
+      "n°9 · PIC D'ORHY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.14 (saturé à 2.0) → 0.7/10",
+      "stabilité inter-seeds = 80% → 8.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T14:30:00+00:00",
+    "betting_close": "2026-12-26T14:20:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T12:12:58.128035+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 127.03,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T14:30:00+00:00",
+      "start_paris": "2026-12-26T15:30:00+01:00",
+      "close_lonab": "2026-12-26T14:20:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "kitzbuhel",
+          "number": 5,
+          "name": "KITZBUHEL",
+          "odds": 2.7,
+          "p_win": 0.33379182492971354,
+          "p_top3": 0.65095,
+          "p_top5": 0.8687,
+          "system_rank": 9
+        },
+        {
+          "horse_id": "kolokico",
+          "number": 7,
+          "name": "KOLOKICO",
+          "odds": 4.0,
+          "p_win": 0.21796651317849416,
+          "p_top3": 0.54405,
+          "p_top5": 0.80405,
+          "system_rank": 8
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "kitzbuhel",
+          "number": 5,
+          "name": "KITZBUHEL",
+          "odds": 2.7,
+          "p_win": 0.33379182492971354,
+          "p_top3": 0.65095,
+          "p_top5": 0.8687,
+          "system_rank": 9
+        },
+        {
+          "horse_id": "kolokico",
+          "number": 7,
+          "name": "KOLOKICO",
+          "odds": 4.0,
+          "p_win": 0.21796651317849416,
+          "p_top3": 0.54405,
+          "p_top5": 0.80405,
+          "system_rank": 8
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "kitzbuhel",
+        "number": 5,
+        "name": "KITZBUHEL",
+        "odds": 2.7,
+        "p_win": 0.33379182492971354,
+        "p_top3": 0.65095,
+        "p_top5": 0.8687,
+        "system_rank": 9
+      },
+      {
+        "horse_id": "kolokico",
+        "number": 7,
+        "name": "KOLOKICO",
+        "odds": 4.0,
+        "p_win": 0.21796651317849416,
+        "p_top3": 0.54405,
+        "p_top5": 0.80405,
+        "system_rank": 8
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "banbridge",
+        "number": 1,
+        "name": "BANBRIDGE",
+        "odds": 4.9,
+        "p_win": 0.17491369565163858,
+        "p_top3": 0.4826,
+        "p_top5": 0.75885,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "koktail-divin",
+        "number": 6,
+        "name": "KOKTAIL DIVIN",
+        "odds": 7.5,
+        "p_win": 0.11024895902203068,
+        "p_top3": 0.3875,
+        "p_top5": 0.6618,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "lulamba",
+        "number": 8,
+        "name": "LULAMBA",
+        "odds": 9.2,
+        "p_win": 0.08834221502518501,
+        "p_top3": 0.34335,
+        "p_top5": 0.6172,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "kitzbuhel",
+            "number": 5,
+            "name": "KITZBUHEL",
+            "odds": 2.7,
+            "p_win": 0.33379182492971354,
+            "p_top3": 0.65095,
+            "p_top5": 0.8687,
+            "system_rank": 9
+          },
+          {
+            "horse_id": "kolokico",
+            "number": 7,
+            "name": "KOLOKICO",
+            "odds": 4.0,
+            "p_win": 0.21796651317849416,
+            "p_top3": 0.54405,
+            "p_top5": 0.80405,
+            "system_rank": 8
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "kitzbuhel",
+            "number": 5,
+            "name": "KITZBUHEL",
+            "odds": 2.7,
+            "p_win": 0.33379182492971354,
+            "p_top3": 0.65095,
+            "p_top5": 0.8687,
+            "system_rank": 9
+          },
+          {
+            "horse_id": "kolokico",
+            "number": 7,
+            "name": "KOLOKICO",
+            "odds": 4.0,
+            "p_win": 0.21796651317849416,
+            "p_top3": 0.54405,
+            "p_top5": 0.80405,
+            "system_rank": 8
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 9,
+      "cheval": "PIC D'ORHY",
+      "horse_id": "pic-d-orhy"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "KOKTAIL DIVIN",
+      "horse_id": "koktail-divin"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "DJELO",
+      "horse_id": "djelo"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "FLEUR IN THE PARK",
+      "horse_id": "fleur-in-the-park"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "LULAMBA",
+      "horse_id": "lulamba"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "BANBRIDGE",
+      "horse_id": "banbridge"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "JAGWAR",
+      "horse_id": "jagwar"
+    },
+    {
+      "rang": 8,
+      "numero": 7,
+      "cheval": "KOLOKICO",
+      "horse_id": "kolokico"
+    },
+    {
+      "rang": 9,
+      "numero": 5,
+      "cheval": "KITZBUHEL",
+      "horse_id": "kitzbuhel"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 9,
+      "cheval": "PIC D'ORHY",
+      "score": 9.1699
+    },
+    {
+      "numero": 6,
+      "cheval": "KOKTAIL DIVIN",
+      "score": 9.0284
+    },
+    {
+      "numero": 2,
+      "cheval": "DJELO",
+      "score": 8.4421
+    },
+    {
+      "numero": 3,
+      "cheval": "FLEUR IN THE PARK",
+      "score": 8.4416
+    },
+    {
+      "numero": 8,
+      "cheval": "LULAMBA",
+      "score": 8.2778
+    },
+    {
+      "numero": 1,
+      "cheval": "BANBRIDGE",
+      "score": 8.2319
+    },
+    {
+      "numero": 4,
+      "cheval": "JAGWAR",
+      "score": 7.9476
+    },
+    {
+      "numero": 7,
+      "cheval": "KOLOKICO",
+      "score": 7.8465
+    },
+    {
+      "numero": 5,
+      "cheval": "KITZBUHEL",
+      "score": 7.1334
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.7379,
+      "entropie_norm": 0.798,
+      "p_favori": 0.3338,
+      "ratio_1_2": 1.5314
+    },
+    "p_gagnant_dans_selection": 0.9232,
+    "nb_attendu_dans_top5": 3.711,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9992,
+      "3": 0.958,
+      "4": 0.635,
+      "5": 0.1184
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T12:00:31+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "KITZBUHEL",
+        "cote": 2.7,
+        "p_gagne": 0.3338,
+        "p_top3": 0.651,
+        "p_top5": 0.8687,
+        "rang_systeme": 9
+      },
+      {
+        "numero": 7,
+        "cheval": "KOLOKICO",
+        "cote": 4.0,
+        "p_gagne": 0.218,
+        "p_top3": 0.5441,
+        "p_top5": 0.8041,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 1,
+        "cheval": "BANBRIDGE",
+        "cote": 4.9,
+        "p_gagne": 0.1749,
+        "p_top3": 0.4826,
+        "p_top5": 0.7589,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 6,
+        "cheval": "KOKTAIL DIVIN",
+        "cote": 7.5,
+        "p_gagne": 0.1102,
+        "p_top3": 0.3875,
+        "p_top5": 0.6618,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 8,
+        "cheval": "LULAMBA",
+        "cote": 9.2,
+        "p_gagne": 0.0883,
+        "p_top3": 0.3433,
+        "p_top5": 0.6172,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-26T12:12:58.147862+00:00"
+}
