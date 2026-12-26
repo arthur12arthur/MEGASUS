@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T13:07:49.913693+00:00",
+    "as_of": "2026-12-26T21:09:46.408392+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -47,8 +47,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "papa-golf",
@@ -71,8 +71,8 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       },
       {
         "horse_id": "covert-law",
@@ -135,7 +135,10 @@
         "note": ""
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "cugino",
+      "royal-causeway"
+    ],
     "warnings": [
       "CUGINO (cugino) : aucune cote récente disponible",
       "PAPA GOLF (papa-golf) : aucune cote récente disponible",
@@ -149,9 +152,7 @@
   },
   "datafilter": {
     "selected": [
-      "cugino",
       "papa-golf",
-      "royal-causeway",
       "covert-law",
       "layabout",
       "intellect",
@@ -176,7 +177,7 @@
         "name": "GRAN ORIENTE",
         "number": 7,
         "dimensions": {
-          "historique": 9.783947561623137,
+          "historique": 9.966116996613643,
           "forme": 7.731343283582089,
           "aptitude": null,
           "fraicheur": null,
@@ -186,7 +187,7 @@
           "historique": 0.56,
           "forme": 0.44
         },
-        "competitiveness": 8.8808,
+        "competitiveness": 8.9828,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -214,7 +215,7 @@
         "name": "PAPA GOLF",
         "number": 2,
         "dimensions": {
-          "historique": 9.251282761226808,
+          "historique": 9.42223518975172,
           "forme": 7.626865671641791,
           "aptitude": null,
           "fraicheur": null,
@@ -224,7 +225,7 @@
           "historique": 0.56,
           "forme": 0.44
         },
-        "competitiveness": 8.5365,
+        "competitiveness": 8.6323,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -252,7 +253,7 @@
         "name": "COVERT LAW",
         "number": 4,
         "dimensions": {
-          "historique": 8.93408449134568,
+          "historique": 9.105046898462293,
           "forme": 7.052238805970149,
           "aptitude": null,
           "fraicheur": null,
@@ -262,45 +263,7 @@
           "historique": 0.56,
           "forme": 0.44
         },
-        "competitiveness": 8.1061,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
-        "horse_id": "cugino",
-        "name": "CUGINO",
-        "number": 1,
-        "dimensions": {
-          "historique": 10.0,
-          "forme": 5.398305084745763,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 7.9753,
+        "competitiveness": 8.2018,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -328,7 +291,7 @@
         "name": "INTELLECT",
         "number": 6,
         "dimensions": {
-          "historique": 8.310915308612914,
+          "historique": 8.49377762781452,
           "forme": 5.641791044776119,
           "aptitude": null,
           "fraicheur": null,
@@ -338,7 +301,7 @@
           "historique": 0.56,
           "forme": 0.44
         },
-        "competitiveness": 7.1365,
+        "competitiveness": 7.2389,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -366,7 +329,7 @@
         "name": "DIVIN PROPOS",
         "number": 8,
         "dimensions": {
-          "historique": 7.917241432779224,
+          "historique": 8.091793502543371,
           "forme": 5.522388059701492,
           "aptitude": null,
           "fraicheur": null,
@@ -376,7 +339,7 @@
           "historique": 0.56,
           "forme": 0.44
         },
-        "competitiveness": 6.8635,
+        "competitiveness": 6.9613,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -404,7 +367,7 @@
         "name": "LAYABOUT",
         "number": 5,
         "dimensions": {
-          "historique": 9.816587652773055,
+          "historique": 10.0,
           "forme": 2.8208955223880596,
           "aptitude": null,
           "fraicheur": null,
@@ -414,45 +377,7 @@
           "historique": 0.56,
           "forme": 0.44
         },
-        "competitiveness": 6.7385,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
-        "horse_id": "royal-causeway",
-        "name": "ROYAL CAUSEWAY",
-        "number": 3,
-        "dimensions": {
-          "historique": 6.998679329472088,
-          "forme": 5.820895522388059,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 6.4805,
+        "competitiveness": 6.8412,
         "undetermined": [
           "aptitude",
           "fraicheur",
@@ -482,11 +407,9 @@
       "gran-oriente",
       "papa-golf",
       "covert-law",
-      "cugino",
       "intellect",
       "divin-propos",
-      "layabout",
-      "royal-causeway"
+      "layabout"
     ],
     "stability": 1.0,
     "is_stable": true,
@@ -501,148 +424,100 @@
       "simulations": 10000,
       "concentration": 0.5,
       "probabilities": {
-        "cugino": {
-          "horse_id": "cugino",
-          "name": "CUGINO",
-          "p_win": 0.13926,
-          "p_top3": 0.4203,
-          "p_top5": 0.6995,
-          "expected_position": 4.1364,
-          "position_distribution": {
-            "1": 0.13926,
-            "2": 0.13894,
-            "3": 0.1421,
-            "4": 0.1408,
-            "5": 0.1384,
-            "6": 0.13004,
-            "7": 0.1062,
-            "8": 0.06426
-          }
-        },
         "papa-golf": {
           "horse_id": "papa-golf",
           "name": "PAPA GOLF",
-          "p_win": 0.18068,
-          "p_top3": 0.5187,
-          "p_top5": 0.79468,
-          "expected_position": 3.6239,
+          "p_win": 0.2307,
+          "p_top3": 0.6516,
+          "p_top5": 0.93762,
+          "expected_position": 2.9111,
           "position_distribution": {
-            "1": 0.18068,
-            "2": 0.17528,
-            "3": 0.16274,
-            "4": 0.14706,
-            "5": 0.12892,
-            "6": 0.1004,
-            "7": 0.07018,
-            "8": 0.03474
-          }
-        },
-        "royal-causeway": {
-          "horse_id": "royal-causeway",
-          "name": "ROYAL CAUSEWAY",
-          "p_win": 0.0654,
-          "p_top3": 0.21888,
-          "p_top5": 0.4208,
-          "expected_position": 5.5526,
-          "position_distribution": {
-            "1": 0.0654,
-            "2": 0.0719,
-            "3": 0.08158,
-            "4": 0.0942,
-            "5": 0.10772,
-            "6": 0.13714,
-            "7": 0.17606,
-            "8": 0.266
+            "1": 0.2307,
+            "2": 0.2197,
+            "3": 0.2012,
+            "4": 0.16702,
+            "5": 0.119,
+            "6": 0.06238
           }
         },
         "covert-law": {
           "horse_id": "covert-law",
           "name": "COVERT LAW",
-          "p_win": 0.15208,
-          "p_top3": 0.44822,
-          "p_top5": 0.7294,
-          "expected_position": 3.9862,
+          "p_win": 0.18656,
+          "p_top3": 0.56806,
+          "p_top5": 0.90436,
+          "expected_position": 3.2157,
           "position_distribution": {
-            "1": 0.15208,
-            "2": 0.14874,
-            "3": 0.1474,
-            "4": 0.14326,
-            "5": 0.13792,
-            "6": 0.11936,
-            "7": 0.09424,
-            "8": 0.057
+            "1": 0.18656,
+            "2": 0.19006,
+            "3": 0.19144,
+            "4": 0.18062,
+            "5": 0.15568,
+            "6": 0.09564
           }
         },
         "layabout": {
           "horse_id": "layabout",
           "name": "LAYABOUT",
-          "p_win": 0.0729,
-          "p_top3": 0.24632,
-          "p_top5": 0.46986,
-          "expected_position": 5.307,
+          "p_win": 0.0945,
+          "p_top3": 0.32648,
+          "p_top5": 0.69868,
+          "expected_position": 4.1923,
           "position_distribution": {
-            "1": 0.0729,
-            "2": 0.08162,
-            "3": 0.0918,
-            "4": 0.10462,
-            "5": 0.11892,
-            "6": 0.1421,
-            "7": 0.17458,
-            "8": 0.21346
+            "1": 0.0945,
+            "2": 0.1059,
+            "3": 0.12608,
+            "4": 0.16118,
+            "5": 0.21102,
+            "6": 0.30132
           }
         },
         "intellect": {
           "horse_id": "intellect",
           "name": "INTELLECT",
-          "p_win": 0.09118,
-          "p_top3": 0.29776,
-          "p_top5": 0.54656,
-          "expected_position": 4.9227,
+          "p_win": 0.11166,
+          "p_top3": 0.38996,
+          "p_top5": 0.77512,
+          "expected_position": 3.9122,
           "position_distribution": {
-            "1": 0.09118,
-            "2": 0.0973,
-            "3": 0.10928,
-            "4": 0.11822,
-            "5": 0.13058,
-            "6": 0.14348,
-            "7": 0.15722,
-            "8": 0.15274
+            "1": 0.11166,
+            "2": 0.1305,
+            "3": 0.1478,
+            "4": 0.1789,
+            "5": 0.20626,
+            "6": 0.22488
           }
         },
         "gran-oriente": {
           "horse_id": "gran-oriente",
           "name": "GRAN ORIENTE",
-          "p_win": 0.21586,
-          "p_top3": 0.58658,
-          "p_top5": 0.84624,
-          "expected_position": 3.2972,
+          "p_win": 0.27556,
+          "p_top3": 0.71646,
+          "p_top5": 0.95906,
+          "expected_position": 2.6705,
           "position_distribution": {
-            "1": 0.21586,
-            "2": 0.19934,
-            "3": 0.17138,
-            "4": 0.14498,
-            "5": 0.11468,
-            "6": 0.08184,
-            "7": 0.0512,
-            "8": 0.02072
+            "1": 0.27556,
+            "2": 0.23956,
+            "3": 0.20134,
+            "4": 0.14684,
+            "5": 0.09576,
+            "6": 0.04094
           }
         },
         "divin-propos": {
           "horse_id": "divin-propos",
           "name": "DIVIN PROPOS",
-          "p_win": 0.08264,
-          "p_top3": 0.26324,
-          "p_top5": 0.49296,
-          "expected_position": 5.174,
+          "p_win": 0.10102,
+          "p_top3": 0.34744,
+          "p_top5": 0.72516,
+          "expected_position": 4.0982,
           "position_distribution": {
-            "1": 0.08264,
-            "2": 0.08688,
-            "3": 0.09372,
-            "4": 0.10686,
-            "5": 0.12286,
-            "6": 0.14564,
-            "7": 0.17032,
-            "8": 0.19108
+            "1": 0.10102,
+            "2": 0.11428,
+            "3": 0.13214,
+            "4": 0.16544,
+            "5": 0.21228,
+            "6": 0.27484
           }
         }
       },
@@ -697,24 +572,20 @@
     },
     "borda_scores": {
       "points": {
-        "gran-oriente": 7.0,
-        "papa-golf": 6.0,
-        "covert-law": 5.0,
-        "cugino": 4.0,
-        "intellect": 3.0,
-        "divin-propos": 2.0,
-        "layabout": 1.0,
-        "royal-causeway": 0.0
+        "gran-oriente": 5.0,
+        "papa-golf": 4.0,
+        "covert-law": 3.0,
+        "intellect": 2.0,
+        "divin-propos": 1.0,
+        "layabout": 0.0
       },
       "order": [
         "gran-oriente",
         "papa-golf",
         "covert-law",
-        "cugino",
         "intellect",
         "divin-propos",
-        "layabout",
-        "royal-causeway"
+        "layabout"
       ],
       "rankings_used": 1
     },
@@ -723,41 +594,33 @@
         "gran-oriente",
         "papa-golf",
         "covert-law",
-        "cugino",
         "intellect",
         "divin-propos",
-        "layabout",
-        "royal-causeway"
+        "layabout"
       ],
       "copeland": {
-        "gran-oriente": 7.0,
-        "papa-golf": 5.0,
-        "covert-law": 3.0,
-        "cugino": 1.0,
+        "gran-oriente": 5.0,
+        "papa-golf": 3.0,
+        "covert-law": 1.0,
         "intellect": -1.0,
         "divin-propos": -3.0,
-        "layabout": -5.0,
-        "royal-causeway": -7.0
+        "layabout": -5.0
       },
       "normalized": {
         "gran-oriente": 1.0,
-        "papa-golf": 0.8571,
-        "covert-law": 0.7143,
-        "cugino": 0.5714,
-        "intellect": 0.4286,
-        "divin-propos": 0.2857,
-        "layabout": 0.1429,
-        "royal-causeway": 0.0
+        "papa-golf": 0.8,
+        "covert-law": 0.6,
+        "intellect": 0.4,
+        "divin-propos": 0.2,
+        "layabout": 0.0
       },
       "mean_rank": {
         "gran-oriente": 0.0,
         "papa-golf": 1.0,
         "covert-law": 2.0,
-        "cugino": 3.0,
-        "intellect": 4.0,
-        "divin-propos": 5.0,
-        "layabout": 6.0,
-        "royal-causeway": 7.0
+        "intellect": 3.0,
+        "divin-propos": 4.0,
+        "layabout": 5.0
       },
       "rankings_used": 3
     },
@@ -766,23 +629,9 @@
   "hades": {
     "signals": [
       {
-        "horse_id": "cugino",
-        "name": "CUGINO",
-        "number": 1,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
         "horse_id": "papa-golf",
         "name": "PAPA GOLF",
         "number": 2,
-        "signals": [],
-        "severity": "faible"
-      },
-      {
-        "horse_id": "royal-causeway",
-        "name": "ROYAL CAUSEWAY",
-        "number": 3,
         "signals": [],
         "severity": "faible"
       },
@@ -812,7 +661,7 @@
         "name": "GRAN ORIENTE",
         "number": 7,
         "signals": [
-          "l'analyse interne le place 6 rangs plus haut que le marché (interne 1 vs marché 7)",
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
@@ -857,7 +706,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -866,7 +715,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -875,7 +724,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -883,8 +732,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -892,8 +741,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -901,26 +750,24 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
         "source": "ZEturf",
         "ranking": [
           "gran-oriente",
-          "cugino",
-          "intellect",
-          "layabout",
-          "covert-law",
           "papa-golf",
-          "royal-causeway",
+          "intellect",
+          "covert-law",
+          "layabout",
           "divin-propos"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -928,8 +775,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -937,8 +784,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -946,8 +793,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -956,7 +803,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       },
       {
@@ -964,8 +811,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T13:05:16.009777+00:00",
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T21:09:32.493438+00:00",
         "is_panel_member": true
       }
     ],
@@ -983,28 +830,24 @@
       "gran-oriente",
       "papa-golf",
       "covert-law",
-      "cugino",
-      "intellect"
+      "intellect",
+      "divin-propos"
     ],
     "externe_seulement": []
   },
   "identification": [],
   "confiance": {
-    "index": 4.516,
+    "index": 4.526,
     "level": "faible",
     "components": {
-      "ecart_scores": 1.7213,
+      "ecart_scores": 1.7527,
       "stabilite_seeds": 10.0,
       "convergence_externe": 0.0,
       "completude_donnees": 6.0
     },
     "missing_data": [
-      "n°1 · CUGINO : odds",
-      "n°1 · CUGINO : aptitude",
       "n°2 · PAPA GOLF : odds",
       "n°2 · PAPA GOLF : aptitude",
-      "n°3 · ROYAL CAUSEWAY : odds",
-      "n°3 · ROYAL CAUSEWAY : aptitude",
       "n°4 · COVERT LAW : odds",
       "n°4 · COVERT LAW : aptitude",
       "n°5 · LAYABOUT : odds",
@@ -1017,22 +860,22 @@
       "n°8 · DIVIN PROPOS : aptitude"
     ],
     "justification": [
-      "écart de score rang 1 / rang 2 = 0.34 (saturé à 2.0) → 1.7/10",
+      "écart de score rang 1 / rang 2 = 0.35 (saturé à 2.0) → 1.8/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "complétude des données = 60% (12 champ(s) manquant(s)) → 6.0/10",
       "couverture du score = 50% du poids du modèle"
     ],
     "caps": []
   },
   "delai": {
-    "is_late": false,
+    "is_late": true,
     "race_start": "2026-12-26T20:48:00+00:00",
     "betting_close": "2026-12-26T20:38:00+00:00",
-    "race_started": false,
-    "now": "2026-12-26T13:07:49.929295+00:00",
-    "minutes_late": 0.0,
-    "minutes_to_close": 450.17,
+    "race_started": true,
+    "now": "2026-12-26T21:09:46.448713+00:00",
+    "minutes_late": 31.77,
+    "minutes_to_close": -31.77,
     "schedule": {
       "start_ouagadougou": "2026-12-26T20:48:00+00:00",
       "start_paris": "2026-12-26T21:48:00+01:00",
@@ -1090,82 +933,119 @@
     },
     {
       "rang": 4,
-      "numero": 1,
-      "cheval": "CUGINO",
-      "horse_id": "cugino"
-    },
-    {
-      "rang": 5,
       "numero": 6,
       "cheval": "INTELLECT",
       "horse_id": "intellect"
     },
     {
-      "rang": 6,
+      "rang": 5,
       "numero": 8,
       "cheval": "DIVIN PROPOS",
       "horse_id": "divin-propos"
     },
     {
-      "rang": 7,
+      "rang": 6,
       "numero": 5,
       "cheval": "LAYABOUT",
       "horse_id": "layabout"
-    },
-    {
-      "rang": 8,
-      "numero": 3,
-      "cheval": "ROYAL CAUSEWAY",
-      "horse_id": "royal-causeway"
     }
   ],
   "competitivite": [
     {
       "numero": 7,
       "cheval": "GRAN ORIENTE",
-      "score": 8.8808
+      "score": 8.9828
     },
     {
       "numero": 2,
       "cheval": "PAPA GOLF",
-      "score": 8.5365
+      "score": 8.6323
     },
     {
       "numero": 4,
       "cheval": "COVERT LAW",
-      "score": 8.1061
-    },
-    {
-      "numero": 1,
-      "cheval": "CUGINO",
-      "score": 7.9753
+      "score": 8.2018
     },
     {
       "numero": 6,
       "cheval": "INTELLECT",
-      "score": 7.1365
+      "score": 7.2389
     },
     {
       "numero": 8,
       "cheval": "DIVIN PROPOS",
-      "score": 6.8635
+      "score": 6.9613
     },
     {
       "numero": 5,
       "cheval": "LAYABOUT",
-      "score": 6.7385
-    },
-    {
-      "numero": 3,
-      "cheval": "ROYAL CAUSEWAY",
-      "score": 6.4805
+      "score": 6.8412
     }
   ],
   "decision": {
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T13:07:49.930236+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R7C8",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 7,
+        "cheval": "GRAN ORIENTE",
+        "horse_id": "gran-oriente"
+      },
+      {
+        "rang": 2,
+        "numero": 2,
+        "cheval": "PAPA GOLF",
+        "horse_id": "papa-golf"
+      },
+      {
+        "rang": 3,
+        "numero": 4,
+        "cheval": "COVERT LAW",
+        "horse_id": "covert-law"
+      },
+      {
+        "rang": 4,
+        "numero": 1,
+        "cheval": "CUGINO",
+        "horse_id": "cugino"
+      },
+      {
+        "rang": 5,
+        "numero": 6,
+        "cheval": "INTELLECT",
+        "horse_id": "intellect"
+      },
+      {
+        "rang": 6,
+        "numero": 8,
+        "cheval": "DIVIN PROPOS",
+        "horse_id": "divin-propos"
+      },
+      {
+        "rang": 7,
+        "numero": 5,
+        "cheval": "LAYABOUT",
+        "horse_id": "layabout"
+      },
+      {
+        "rang": 8,
+        "numero": 3,
+        "cheval": "ROYAL CAUSEWAY",
+        "horse_id": "royal-causeway"
+      }
+    ],
+    "stored_at": "2026-12-26T13:07:49.930236+00:00"
+  },
+  "stored_at": "2026-12-26T21:09:46.464964+00:00"
 }
