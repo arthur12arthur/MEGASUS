@@ -1,0 +1,1320 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-mulheim-r2c3",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "MULHEIM",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T10:05:00+00:00",
+    "race_number": 3,
+    "name": "WEIHNACHTSPREIS",
+    "distance_m": 1500,
+    "terrain": null,
+    "prize": 13000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T10:53:32.125613+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "koffi-mercure",
+        "name": "KOFFI MERCURE",
+        "number": 1,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.5,
+        "delta": 0.1290322580645161,
+        "implied_shift": 0.036866359447004615,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "crefelder",
+        "name": "CREFELDER",
+        "number": 2,
+        "odds_pdf": 5.1,
+        "odds_latest": 4.1,
+        "delta": -0.19607843137254904,
+        "implied_shift": -0.04782400765184122,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "danelo",
+        "name": "DANELO",
+        "number": 3,
+        "odds_pdf": 8.6,
+        "odds_latest": 8.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "thalia",
+        "name": "THALIA",
+        "number": 4,
+        "odds_pdf": 3.8,
+        "odds_latest": 3.3,
+        "delta": -0.13157894736842105,
+        "implied_shift": -0.03987240829346095,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kinnigoli-kid",
+        "name": "KINNIGOLI KID",
+        "number": 5,
+        "odds_pdf": 8.8,
+        "odds_latest": 11.0,
+        "delta": 0.2499999999999999,
+        "implied_shift": 0.02272727272727272,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "energy-dragon",
+        "name": "ENERGY DRAGON",
+        "number": 6,
+        "odds_pdf": 14.0,
+        "odds_latest": 22.0,
+        "delta": 0.5714285714285714,
+        "implied_shift": 0.02597402597402597,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "allez-chandos",
+        "name": "ALLEZ CHANDOS",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "magadan",
+        "name": "MAGADAN",
+        "number": 8,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "allez-chandos"
+    ],
+    "warnings": [
+      "ALLEZ CHANDOS (allez-chandos) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "koffi-mercure",
+      "crefelder",
+      "danelo",
+      "thalia",
+      "kinnigoli-kid",
+      "energy-dragon",
+      "magadan"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "koffi-mercure",
+        "name": "KOFFI MERCURE",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.848289942434695,
+          "forme": 8.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.8625,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "crefelder",
+        "name": "CREFELDER",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.778734589633669,
+          "forme": 5.5820895522388065,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8122,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "magadan",
+        "name": "MAGADAN",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.310768076672089,
+          "forme": 4.813559322033898,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.772,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "thalia",
+        "name": "THALIA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.416873840225492,
+          "forme": 6.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.5421,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "danelo",
+        "name": "DANELO",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.721088435374149,
+          "forme": 4.08955223880597,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1232,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "energy-dragon",
+        "name": "ENERGY DRAGON",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.574426816720091,
+          "forme": 2.8208955223880596,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0429,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kinnigoli-kid",
+        "name": "KINNIGOLI KID",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.962545478190597,
+          "forme": 1.9104477611940298,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7396,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "koffi-mercure",
+      "crefelder",
+      "magadan",
+      "thalia",
+      "danelo",
+      "energy-dragon",
+      "kinnigoli-kid"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "koffi-mercure": {
+          "horse_id": "koffi-mercure",
+          "name": "KOFFI MERCURE",
+          "p_win": 0.3737,
+          "p_top3": 0.81726,
+          "p_top5": 0.97398,
+          "expected_position": 2.2779,
+          "position_distribution": {
+            "1": 0.3737,
+            "2": 0.26858,
+            "3": 0.17498,
+            "4": 0.10242,
+            "5": 0.0543,
+            "6": 0.02118,
+            "7": 0.00484
+          }
+        },
+        "crefelder": {
+          "horse_id": "crefelder",
+          "name": "CREFELDER",
+          "p_win": 0.13604,
+          "p_top3": 0.45884,
+          "p_top5": 0.78612,
+          "expected_position": 3.7745,
+          "position_distribution": {
+            "1": 0.13604,
+            "2": 0.15736,
+            "3": 0.16544,
+            "4": 0.1704,
+            "5": 0.15688,
+            "6": 0.13572,
+            "7": 0.07816
+          }
+        },
+        "danelo": {
+          "horse_id": "danelo",
+          "name": "DANELO",
+          "p_win": 0.09886,
+          "p_top3": 0.3487,
+          "p_top5": 0.66836,
+          "expected_position": 4.3228,
+          "position_distribution": {
+            "1": 0.09886,
+            "2": 0.1134,
+            "3": 0.13644,
+            "4": 0.15092,
+            "5": 0.16874,
+            "6": 0.18106,
+            "7": 0.15058
+          }
+        },
+        "thalia": {
+          "horse_id": "thalia",
+          "name": "THALIA",
+          "p_win": 0.11678,
+          "p_top3": 0.40982,
+          "p_top5": 0.743,
+          "expected_position": 4.003,
+          "position_distribution": {
+            "1": 0.11678,
+            "2": 0.13782,
+            "3": 0.15522,
+            "4": 0.16504,
+            "5": 0.16814,
+            "6": 0.15492,
+            "7": 0.10208
+          }
+        },
+        "kinnigoli-kid": {
+          "horse_id": "kinnigoli-kid",
+          "name": "KINNIGOLI KID",
+          "p_win": 0.04616,
+          "p_top3": 0.18058,
+          "p_top5": 0.4032,
+          "expected_position": 5.4038,
+          "position_distribution": {
+            "1": 0.04616,
+            "2": 0.05986,
+            "3": 0.07456,
+            "4": 0.09682,
+            "5": 0.1258,
+            "6": 0.1796,
+            "7": 0.4172
+          }
+        },
+        "energy-dragon": {
+          "horse_id": "energy-dragon",
+          "name": "ENERGY DRAGON",
+          "p_win": 0.09346,
+          "p_top3": 0.33212,
+          "p_top5": 0.64578,
+          "expected_position": 4.408,
+          "position_distribution": {
+            "1": 0.09346,
+            "2": 0.11124,
+            "3": 0.12742,
+            "4": 0.14822,
+            "5": 0.16544,
+            "6": 0.18978,
+            "7": 0.16444
+          }
+        },
+        "magadan": {
+          "horse_id": "magadan",
+          "name": "MAGADAN",
+          "p_win": 0.135,
+          "p_top3": 0.45268,
+          "p_top5": 0.77956,
+          "expected_position": 3.8099,
+          "position_distribution": {
+            "1": 0.135,
+            "2": 0.15174,
+            "3": 0.16594,
+            "4": 0.16618,
+            "5": 0.1607,
+            "6": 0.13774,
+            "7": 0.0827
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "koffi-mercure",
+          "crefelder",
+          "magadan"
+        ],
+        "23": [
+          "koffi-mercure",
+          "crefelder",
+          "magadan"
+        ],
+        "37": [
+          "koffi-mercure",
+          "crefelder",
+          "magadan"
+        ],
+        "51": [
+          "koffi-mercure",
+          "crefelder",
+          "magadan"
+        ],
+        "73": [
+          "koffi-mercure",
+          "crefelder",
+          "magadan"
+        ]
+      },
+      "reference_top": [
+        "crefelder",
+        "koffi-mercure",
+        "magadan"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "koffi-mercure": 10.0,
+        "crefelder": 5.0,
+        "magadan": 0.0
+      },
+      "order": [
+        "koffi-mercure",
+        "crefelder",
+        "magadan"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "koffi-mercure": 6.0,
+        "crefelder": 5.0,
+        "magadan": 4.0,
+        "thalia": 3.0,
+        "danelo": 2.0,
+        "energy-dragon": 1.0,
+        "kinnigoli-kid": 0.0
+      },
+      "order": [
+        "koffi-mercure",
+        "crefelder",
+        "magadan",
+        "thalia",
+        "danelo",
+        "energy-dragon",
+        "kinnigoli-kid"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "koffi-mercure",
+        "crefelder",
+        "magadan",
+        "thalia",
+        "danelo",
+        "energy-dragon",
+        "kinnigoli-kid"
+      ],
+      "copeland": {
+        "koffi-mercure": 6.0,
+        "crefelder": 4.0,
+        "magadan": 2.0,
+        "thalia": 0.0,
+        "danelo": -2.0,
+        "energy-dragon": -4.0,
+        "kinnigoli-kid": -6.0
+      },
+      "normalized": {
+        "koffi-mercure": 1.0,
+        "crefelder": 0.8333,
+        "magadan": 0.6667,
+        "thalia": 0.5,
+        "danelo": 0.3333,
+        "energy-dragon": 0.1667,
+        "kinnigoli-kid": 0.0
+      },
+      "mean_rank": {
+        "koffi-mercure": 0.0,
+        "crefelder": 1.0,
+        "magadan": 2.0,
+        "thalia": 3.0,
+        "danelo": 4.0,
+        "energy-dragon": 5.0,
+        "kinnigoli-kid": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "koffi-mercure",
+        "name": "KOFFI MERCURE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "crefelder",
+        "name": "CREFELDER",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "danelo",
+        "name": "DANELO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "thalia",
+        "name": "THALIA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kinnigoli-kid",
+        "name": "KINNIGOLI KID",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "energy-dragon",
+        "name": "ENERGY DRAGON",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "magadan",
+        "name": "MAGADAN",
+        "number": 8,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "magadan"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "koffi-mercure",
+          "crefelder",
+          "kinnigoli-kid",
+          "thalia",
+          "energy-dragon",
+          "magadan",
+          "danelo"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:53:19.212054+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "koffi-mercure": 0.242913,
+      "crefelder": 0.207365,
+      "danelo": 0.09886,
+      "thalia": 0.257635,
+      "kinnigoli-kid": 0.077291,
+      "energy-dragon": 0.038645,
+      "magadan": 0.077291
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "koffi-mercure",
+      "crefelder",
+      "magadan",
+      "thalia",
+      "danelo"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 7.5,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · KOFFI MERCURE : aptitude",
+      "n°2 · CREFELDER : aptitude",
+      "n°3 · DANELO : aptitude",
+      "n°4 · THALIA : aptitude",
+      "n°5 · KINNIGOLI KID : aptitude",
+      "n°6 · ENERGY DRAGON : aptitude",
+      "n°8 · MAGADAN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.05 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-26T10:05:00+00:00",
+    "betting_close": "2026-12-26T09:55:00+00:00",
+    "race_started": true,
+    "now": "2026-12-26T10:53:32.153200+00:00",
+    "minutes_late": 58.54,
+    "minutes_to_close": -58.54,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T10:05:00+00:00",
+      "start_paris": "2026-12-26T11:05:00+01:00",
+      "close_lonab": "2026-12-26T09:55:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "thalia",
+          "number": 4,
+          "name": "THALIA",
+          "odds": 3.3,
+          "p_win": 0.26649944032831285,
+          "p_top3": 0.6121,
+          "p_top5": 0.87585,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "koffi-mercure",
+          "number": 1,
+          "name": "KOFFI MERCURE",
+          "odds": 3.5,
+          "p_win": 0.25002761939685064,
+          "p_top3": 0.5972,
+          "p_top5": 0.8656,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "thalia",
+          "number": 4,
+          "name": "THALIA",
+          "odds": 3.3,
+          "p_win": 0.26649944032831285,
+          "p_top3": 0.6121,
+          "p_top5": 0.87585,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "koffi-mercure",
+          "number": 1,
+          "name": "KOFFI MERCURE",
+          "odds": 3.5,
+          "p_win": 0.25002761939685064,
+          "p_top3": 0.5972,
+          "p_top5": 0.8656,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "thalia",
+        "number": 4,
+        "name": "THALIA",
+        "odds": 3.3,
+        "p_win": 0.26649944032831285,
+        "p_top3": 0.6121,
+        "p_top5": 0.87585,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "koffi-mercure",
+        "number": 1,
+        "name": "KOFFI MERCURE",
+        "odds": 3.5,
+        "p_win": 0.25002761939685064,
+        "p_top3": 0.5972,
+        "p_top5": 0.8656,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "crefelder",
+        "number": 2,
+        "name": "CREFELDER",
+        "odds": 4.1,
+        "p_win": 0.2106102145147235,
+        "p_top3": 0.54495,
+        "p_top5": 0.8288,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "danelo",
+        "number": 3,
+        "name": "DANELO",
+        "odds": 8.6,
+        "p_win": 0.09432879696350593,
+        "p_top3": 0.37745,
+        "p_top5": 0.69405,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "kinnigoli-kid",
+        "number": 5,
+        "name": "KINNIGOLI KID",
+        "odds": 11.0,
+        "p_win": 0.07223353644779301,
+        "p_top3": 0.3228,
+        "p_top5": 0.6264,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "thalia",
+            "number": 4,
+            "name": "THALIA",
+            "odds": 3.3,
+            "p_win": 0.26649944032831285,
+            "p_top3": 0.6121,
+            "p_top5": 0.87585,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "koffi-mercure",
+            "number": 1,
+            "name": "KOFFI MERCURE",
+            "odds": 3.5,
+            "p_win": 0.25002761939685064,
+            "p_top3": 0.5972,
+            "p_top5": 0.8656,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "thalia",
+            "number": 4,
+            "name": "THALIA",
+            "odds": 3.3,
+            "p_win": 0.26649944032831285,
+            "p_top3": 0.6121,
+            "p_top5": 0.87585,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "koffi-mercure",
+            "number": 1,
+            "name": "KOFFI MERCURE",
+            "odds": 3.5,
+            "p_win": 0.25002761939685064,
+            "p_top3": 0.5972,
+            "p_top5": 0.8656,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "KOFFI MERCURE",
+      "horse_id": "koffi-mercure"
+    },
+    {
+      "rang": 2,
+      "numero": 2,
+      "cheval": "CREFELDER",
+      "horse_id": "crefelder"
+    },
+    {
+      "rang": 3,
+      "numero": 8,
+      "cheval": "MAGADAN",
+      "horse_id": "magadan"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "THALIA",
+      "horse_id": "thalia"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "DANELO",
+      "horse_id": "danelo"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "ENERGY DRAGON",
+      "horse_id": "energy-dragon"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "KINNIGOLI KID",
+      "horse_id": "kinnigoli-kid"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "KOFFI MERCURE",
+      "score": 8.8625
+    },
+    {
+      "numero": 2,
+      "cheval": "CREFELDER",
+      "score": 6.8122
+    },
+    {
+      "numero": 8,
+      "cheval": "MAGADAN",
+      "score": 6.772
+    },
+    {
+      "numero": 4,
+      "cheval": "THALIA",
+      "score": 6.5421
+    },
+    {
+      "numero": 3,
+      "cheval": "DANELO",
+      "score": 6.1232
+    },
+    {
+      "numero": 6,
+      "cheval": "ENERGY DRAGON",
+      "score": 6.0429
+    },
+    {
+      "numero": 5,
+      "cheval": "KINNIGOLI KID",
+      "score": 4.7396
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.0407,
+      "entropie_norm": 0.8965,
+      "p_favori": 0.2665,
+      "ratio_1_2": 1.0659
+    },
+    "p_gagnant_dans_selection": 0.8892,
+    "nb_attendu_dans_top5": 3.891,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7525,
+      "5": 0.1382
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T10:06:30+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "THALIA",
+        "cote": 3.3,
+        "p_gagne": 0.2665,
+        "p_top3": 0.6121,
+        "p_top5": 0.8759,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "KOFFI MERCURE",
+        "cote": 3.5,
+        "p_gagne": 0.25,
+        "p_top3": 0.5972,
+        "p_top5": 0.8656,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "CREFELDER",
+        "cote": 4.1,
+        "p_gagne": 0.2106,
+        "p_top3": 0.545,
+        "p_top5": 0.8288,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "DANELO",
+        "cote": 8.6,
+        "p_gagne": 0.0943,
+        "p_top3": 0.3775,
+        "p_top5": 0.694,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 5,
+        "cheval": "KINNIGOLI KID",
+        "cote": 11.0,
+        "p_gagne": 0.0722,
+        "p_top3": 0.3228,
+        "p_top5": 0.6264,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-26T10:53:32.163647+00:00"
+}
