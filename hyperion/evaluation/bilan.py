@@ -47,6 +47,8 @@ def lire_rapport(texte: str) -> dict | None:
     t = titre.group(1).upper()
     jeu = "4+1" if "+" in t else "Quarté" if t.startswith("QUART") else "Tiercé"
     gains = {}
+    # Tiercé : un tampon superposé fait lire « PLACE C 1: 500 » pour 1 500.
+    texte = re.sub(r"PLACE C[ \t]+(\d[\d ]*):([ \t]*\d{3})", r"PLACE C : \1\2", texte)
     for label in ("ORDRE", "DESORDRE", "BONUS", "GAGNANT", "PLACE A", "PLACE B", "PLACE C"):
         m = re.search(rf"(?<![A-Z]){label}\s*:[ \t]*(\d[\d \t]*)", texte)
         if m:

@@ -30,3 +30,14 @@ def test_gain_et_perte():
 
 def test_sans_rapport_le_gain_reste_inconnu():
     assert jouer([7, 12, 4, 3, 9], [7, 12, 4, 3], "Tiercé", 0)["gain"] is None
+
+
+def test_tierce_place_c_brouille_par_le_tampon():
+    texte = """TIERCE DU SAMEDI        12/12/2026
+      ARR : 14 - 11 - 15 NPO:00 NP:00
+         PLACE B :    1 500            2 665
+         PLACE C
+   PLACE B OU    :
+              PLACE C 1: 500           2 -952
+"""
+    assert lire_rapport(texte)["gains"]["PLACE C"] == 1500
