@@ -451,6 +451,18 @@ def cmd_run(args: argparse.Namespace) -> int:
         shown = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
         print(f"Rapport stocké : {shown}", file=sys.stderr)
 
+    if args.deliver and not late:
+        from hyperion.delivery import Delivery
+
+        try:
+            from hyperion.visuel import creer, visible
+
+            if visible(result.record, principale=not getattr(args, "race", None)):
+                envoi = Delivery(settings).send_photo(creer(result.record), "Visuel à publier")
+                print(f"[visuel] {envoi.ok} : {envoi.detail}")
+        except Exception as exc:  # un visuel raté ne doit pas bloquer le pronostic
+            print(f"::warning title=Visuel non créé::{type(exc).__name__}: {exc}")
+
     if args.deliver:
         from hyperion.delivery import Delivery
 
