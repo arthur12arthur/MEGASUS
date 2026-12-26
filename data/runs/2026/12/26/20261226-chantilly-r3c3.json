@@ -1,0 +1,1325 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-chantilly-r3c3",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T12:03:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DU SALON D'ORLEANS",
+    "distance_m": 1900,
+    "terrain": null,
+    "prize": 27400.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T10:55:30.671696+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "lord-sioux",
+        "name": "LORD SIOUX",
+        "number": 1,
+        "odds_pdf": 9.0,
+        "odds_latest": 9.4,
+        "delta": 0.04444444444444448,
+        "implied_shift": 0.004728132387706849,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ruled-britannia",
+        "name": "RULED BRITANNIA",
+        "number": 2,
+        "odds_pdf": 10.0,
+        "odds_latest": 9.7,
+        "delta": -0.030000000000000072,
+        "implied_shift": -0.003092783505154642,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "abbaye-grey",
+        "name": "ABBAYE GREY",
+        "number": 3,
+        "odds_pdf": 5.6,
+        "odds_latest": 6.4,
+        "delta": 0.142857142857143,
+        "implied_shift": 0.022321428571428575,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lamiral-song",
+        "name": "LAMIRAL SONG",
+        "number": 4,
+        "odds_pdf": 6.3,
+        "odds_latest": 7.2,
+        "delta": 0.1428571428571429,
+        "implied_shift": 0.019841269841269826,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "speedrace",
+        "name": "SPEEDRACE",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "le-guelwar",
+        "name": "LE GUELWAR",
+        "number": 6,
+        "odds_pdf": 6.5,
+        "odds_latest": 5.7,
+        "delta": -0.12307692307692306,
+        "implied_shift": -0.021592442645074206,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "aqueduc",
+        "name": "AQUEDUC",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 8.7,
+        "delta": -0.13000000000000006,
+        "implied_shift": -0.01494252873563219,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "reconnu",
+        "name": "RECONNU",
+        "number": 8,
+        "odds_pdf": 12.0,
+        "odds_latest": 11.0,
+        "delta": -0.08333333333333333,
+        "implied_shift": -0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "melnick",
+        "name": "MELNICK",
+        "number": 9,
+        "odds_pdf": 3.4,
+        "odds_latest": 3.4,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "speedrace"
+    ],
+    "warnings": [
+      "SPEEDRACE (speedrace) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "lord-sioux",
+      "ruled-britannia",
+      "abbaye-grey",
+      "lamiral-song",
+      "le-guelwar",
+      "aqueduc",
+      "reconnu",
+      "melnick"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lord-sioux",
+        "name": "LORD SIOUX",
+        "number": 1,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ruled-britannia",
+        "name": "RULED BRITANNIA",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "abbaye-grey",
+        "name": "ABBAYE GREY",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lamiral-song",
+        "name": "LAMIRAL SONG",
+        "number": 4,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "le-guelwar",
+        "name": "LE GUELWAR",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "aqueduc",
+        "name": "AQUEDUC",
+        "number": 7,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "reconnu",
+        "name": "RECONNU",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "melnick",
+        "name": "MELNICK",
+        "number": 9,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lamiral-song",
+      "le-guelwar",
+      "aqueduc",
+      "melnick",
+      "abbaye-grey",
+      "lord-sioux",
+      "reconnu",
+      "ruled-britannia"
+    ],
+    "stability": 0.2,
+    "is_stable": false,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "lord-sioux": {
+          "horse_id": "lord-sioux",
+          "name": "LORD SIOUX",
+          "p_win": 0.12406,
+          "p_top3": 0.37306,
+          "p_top5": 0.62326,
+          "expected_position": 4.5111,
+          "position_distribution": {
+            "1": 0.12406,
+            "2": 0.1245,
+            "3": 0.1245,
+            "4": 0.12416,
+            "5": 0.12604,
+            "6": 0.12578,
+            "7": 0.1247,
+            "8": 0.12626
+          }
+        },
+        "ruled-britannia": {
+          "horse_id": "ruled-britannia",
+          "name": "RULED BRITANNIA",
+          "p_win": 0.12272,
+          "p_top3": 0.3728,
+          "p_top5": 0.62302,
+          "expected_position": 4.5205,
+          "position_distribution": {
+            "1": 0.12272,
+            "2": 0.12336,
+            "3": 0.12672,
+            "4": 0.1246,
+            "5": 0.12562,
+            "6": 0.1223,
+            "7": 0.1268,
+            "8": 0.12788
+          }
+        },
+        "abbaye-grey": {
+          "horse_id": "abbaye-grey",
+          "name": "ABBAYE GREY",
+          "p_win": 0.12542,
+          "p_top3": 0.37252,
+          "p_top5": 0.6239,
+          "expected_position": 4.5074,
+          "position_distribution": {
+            "1": 0.12542,
+            "2": 0.12538,
+            "3": 0.12172,
+            "4": 0.12438,
+            "5": 0.127,
+            "6": 0.1246,
+            "7": 0.12608,
+            "8": 0.12542
+          }
+        },
+        "lamiral-song": {
+          "horse_id": "lamiral-song",
+          "name": "LAMIRAL SONG",
+          "p_win": 0.12794,
+          "p_top3": 0.37776,
+          "p_top5": 0.627,
+          "expected_position": 4.4835,
+          "position_distribution": {
+            "1": 0.12794,
+            "2": 0.12554,
+            "3": 0.12428,
+            "4": 0.12448,
+            "5": 0.12476,
+            "6": 0.12564,
+            "7": 0.12278,
+            "8": 0.12458
+          }
+        },
+        "le-guelwar": {
+          "horse_id": "le-guelwar",
+          "name": "LE GUELWAR",
+          "p_win": 0.12342,
+          "p_top3": 0.37614,
+          "p_top5": 0.62386,
+          "expected_position": 4.498,
+          "position_distribution": {
+            "1": 0.12342,
+            "2": 0.12562,
+            "3": 0.1271,
+            "4": 0.12428,
+            "5": 0.12344,
+            "6": 0.12792,
+            "7": 0.12556,
+            "8": 0.12266
+          }
+        },
+        "aqueduc": {
+          "horse_id": "aqueduc",
+          "name": "AQUEDUC",
+          "p_win": 0.12512,
+          "p_top3": 0.37784,
+          "p_top5": 0.62684,
+          "expected_position": 4.491,
+          "position_distribution": {
+            "1": 0.12512,
+            "2": 0.12604,
+            "3": 0.12668,
+            "4": 0.12542,
+            "5": 0.12358,
+            "6": 0.12326,
+            "7": 0.12462,
+            "8": 0.12528
+          }
+        },
+        "reconnu": {
+          "horse_id": "reconnu",
+          "name": "RECONNU",
+          "p_win": 0.12246,
+          "p_top3": 0.37316,
+          "p_top5": 0.626,
+          "expected_position": 4.5042,
+          "position_distribution": {
+            "1": 0.12246,
+            "2": 0.12482,
+            "3": 0.12588,
+            "4": 0.12746,
+            "5": 0.12538,
+            "6": 0.1251,
+            "7": 0.12404,
+            "8": 0.12486
+          }
+        },
+        "melnick": {
+          "horse_id": "melnick",
+          "name": "MELNICK",
+          "p_win": 0.12886,
+          "p_top3": 0.37672,
+          "p_top5": 0.62612,
+          "expected_position": 4.4843,
+          "position_distribution": {
+            "1": 0.12886,
+            "2": 0.12474,
+            "3": 0.12312,
+            "4": 0.12522,
+            "5": 0.12418,
+            "6": 0.1254,
+            "7": 0.12542,
+            "8": 0.12306
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "melnick",
+          "aqueduc",
+          "lamiral-song"
+        ],
+        "23": [
+          "aqueduc",
+          "lord-sioux",
+          "ruled-britannia"
+        ],
+        "37": [
+          "le-guelwar",
+          "reconnu",
+          "lamiral-song"
+        ],
+        "51": [
+          "le-guelwar",
+          "lamiral-song",
+          "melnick"
+        ],
+        "73": [
+          "lamiral-song",
+          "abbaye-grey",
+          "melnick"
+        ]
+      },
+      "reference_top": [
+        "aqueduc",
+        "lamiral-song",
+        "melnick"
+      ],
+      "stable_seeds": 1,
+      "stability": 0.2,
+      "is_stable": false
+    },
+    "borda_seeds": {
+      "points": {
+        "melnick": 2.0,
+        "aqueduc": 3.0,
+        "lamiral-song": 3.0,
+        "lord-sioux": 1.0,
+        "ruled-britannia": 0.0,
+        "le-guelwar": 4.0,
+        "reconnu": 1.0,
+        "abbaye-grey": 1.0
+      },
+      "order": [
+        "le-guelwar",
+        "aqueduc",
+        "lamiral-song",
+        "melnick",
+        "abbaye-grey",
+        "lord-sioux",
+        "reconnu",
+        "ruled-britannia"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lord-sioux": 7.0,
+        "ruled-britannia": 6.0,
+        "abbaye-grey": 5.0,
+        "lamiral-song": 4.0,
+        "le-guelwar": 3.0,
+        "aqueduc": 2.0,
+        "reconnu": 1.0,
+        "melnick": 0.0
+      },
+      "order": [
+        "lord-sioux",
+        "ruled-britannia",
+        "abbaye-grey",
+        "lamiral-song",
+        "le-guelwar",
+        "aqueduc",
+        "reconnu",
+        "melnick"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lamiral-song",
+        "le-guelwar",
+        "aqueduc",
+        "melnick",
+        "abbaye-grey",
+        "lord-sioux",
+        "reconnu",
+        "ruled-britannia"
+      ],
+      "copeland": {
+        "lamiral-song": 7.0,
+        "melnick": 1.0,
+        "aqueduc": 3.0,
+        "le-guelwar": 5.0,
+        "reconnu": -5.0,
+        "abbaye-grey": -1.0,
+        "lord-sioux": -3.0,
+        "ruled-britannia": -7.0
+      },
+      "normalized": {
+        "lamiral-song": 1.0,
+        "melnick": 0.5714,
+        "aqueduc": 0.7143,
+        "le-guelwar": 0.8571,
+        "reconnu": 0.1429,
+        "abbaye-grey": 0.4286,
+        "lord-sioux": 0.2857,
+        "ruled-britannia": 0.0
+      },
+      "mean_rank": {
+        "lamiral-song": 1.6667,
+        "melnick": 3.6667,
+        "aqueduc": 2.6667,
+        "le-guelwar": 2.3333,
+        "reconnu": 5.3333,
+        "abbaye-grey": 3.6667,
+        "lord-sioux": 3.6667,
+        "ruled-britannia": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": [
+      "Top 3 stable sur seulement 1/5 seeds — ordre à manier avec prudence"
+    ]
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "lord-sioux",
+        "name": "LORD SIOUX",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ruled-britannia",
+        "name": "RULED BRITANNIA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "abbaye-grey",
+        "name": "ABBAYE GREY",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lamiral-song",
+        "name": "LAMIRAL SONG",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "le-guelwar",
+        "name": "LE GUELWAR",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "aqueduc",
+        "name": "AQUEDUC",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "reconnu",
+        "name": "RECONNU",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "melnick",
+        "name": "MELNICK",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "lamiral-song"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "melnick",
+          "le-guelwar",
+          "aqueduc",
+          "lamiral-song",
+          "lord-sioux",
+          "reconnu",
+          "ruled-britannia",
+          "abbaye-grey"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:55:15.345999+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "lord-sioux": 0.090153,
+      "ruled-britannia": 0.087365,
+      "abbaye-grey": 0.132413,
+      "lamiral-song": 0.1177,
+      "le-guelwar": 0.148674,
+      "aqueduc": 0.097407,
+      "reconnu": 0.07704,
+      "melnick": 0.249247
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lamiral-song",
+      "le-guelwar",
+      "aqueduc",
+      "melnick",
+      "abbaye-grey"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 2.0,
+    "level": "très faible",
+    "components": {
+      "ecart_scores": 0.0,
+      "stabilite_seeds": 2.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · LORD SIOUX : recent_places",
+      "n°1 · LORD SIOUX : aptitude",
+      "n°2 · RULED BRITANNIA : recent_places",
+      "n°2 · RULED BRITANNIA : aptitude",
+      "n°3 · ABBAYE GREY : recent_places",
+      "n°3 · ABBAYE GREY : aptitude",
+      "n°4 · LAMIRAL SONG : recent_places",
+      "n°4 · LAMIRAL SONG : aptitude",
+      "n°6 · LE GUELWAR : recent_places",
+      "n°6 · LE GUELWAR : aptitude",
+      "n°7 · AQUEDUC : recent_places",
+      "n°7 · AQUEDUC : aptitude",
+      "n°8 · RECONNU : recent_places",
+      "n°8 · RECONNU : aptitude",
+      "n°9 · MELNICK : recent_places",
+      "n°9 · MELNICK : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.00 (saturé à 2.0) → 0.0/10",
+      "stabilité inter-seeds = 20% → 2.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 28% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T12:03:00+00:00",
+    "betting_close": "2026-12-26T11:53:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T10:55:30.701121+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 57.49,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T12:03:00+00:00",
+      "start_paris": "2026-12-26T13:03:00+01:00",
+      "close_lonab": "2026-12-26T11:53:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "melnick",
+        "number": 9,
+        "name": "MELNICK",
+        "odds": 3.4,
+        "p_win": 0.2623381932154331,
+        "p_top3": 0.56125,
+        "p_top5": 0.79595,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "le-guelwar",
+        "number": 6,
+        "name": "LE GUELWAR",
+        "odds": 5.7,
+        "p_win": 0.14981282960437942,
+        "p_top3": 0.4223,
+        "p_top5": 0.6767,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "abbaye-grey",
+        "number": 3,
+        "name": "ABBAYE GREY",
+        "odds": 6.4,
+        "p_win": 0.13213052697576919,
+        "p_top3": 0.39265,
+        "p_top5": 0.6574,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "lamiral-song",
+        "number": 4,
+        "name": "LAMIRAL SONG",
+        "odds": 7.2,
+        "p_win": 0.11628896012363014,
+        "p_top3": 0.3695,
+        "p_top5": 0.6271,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "aqueduc",
+        "number": 7,
+        "name": "AQUEDUC",
+        "odds": 8.7,
+        "p_win": 0.094716008377292,
+        "p_top3": 0.3302,
+        "p_top5": 0.5841,
+        "system_rank": 3
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "LAMIRAL SONG",
+      "horse_id": "lamiral-song"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "LE GUELWAR",
+      "horse_id": "le-guelwar"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "AQUEDUC",
+      "horse_id": "aqueduc"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "MELNICK",
+      "horse_id": "melnick"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "ABBAYE GREY",
+      "horse_id": "abbaye-grey"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "LORD SIOUX",
+      "horse_id": "lord-sioux"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "RECONNU",
+      "horse_id": "reconnu"
+    },
+    {
+      "rang": 8,
+      "numero": 2,
+      "cheval": "RULED BRITANNIA",
+      "horse_id": "ruled-britannia"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "LORD SIOUX",
+      "score": 0.0
+    },
+    {
+      "numero": 2,
+      "cheval": "RULED BRITANNIA",
+      "score": 0.0
+    },
+    {
+      "numero": 3,
+      "cheval": "ABBAYE GREY",
+      "score": 0.0
+    },
+    {
+      "numero": 4,
+      "cheval": "LAMIRAL SONG",
+      "score": 0.0
+    },
+    {
+      "numero": 6,
+      "cheval": "LE GUELWAR",
+      "score": 0.0
+    },
+    {
+      "numero": 7,
+      "cheval": "AQUEDUC",
+      "score": 0.0
+    },
+    {
+      "numero": 8,
+      "cheval": "RECONNU",
+      "score": 0.0
+    },
+    {
+      "numero": 9,
+      "cheval": "MELNICK",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.6101,
+      "entropie_norm": 0.9565,
+      "p_favori": 0.2623,
+      "ratio_1_2": 1.7511
+    },
+    "p_gagnant_dans_selection": 0.7541,
+    "nb_attendu_dans_top5": 3.341,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.8952,
+      "4": 0.4087,
+      "5": 0.0374
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T10:45:07+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "90 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "MELNICK",
+        "cote": 3.4,
+        "p_gagne": 0.2623,
+        "p_top3": 0.5613,
+        "p_top5": 0.796,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "LE GUELWAR",
+        "cote": 5.7,
+        "p_gagne": 0.1498,
+        "p_top3": 0.4223,
+        "p_top5": 0.6767,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "ABBAYE GREY",
+        "cote": 6.4,
+        "p_gagne": 0.1321,
+        "p_top3": 0.3926,
+        "p_top5": 0.6574,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 4,
+        "cheval": "LAMIRAL SONG",
+        "cote": 7.2,
+        "p_gagne": 0.1163,
+        "p_top3": 0.3695,
+        "p_top5": 0.6271,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "AQUEDUC",
+        "cote": 8.7,
+        "p_gagne": 0.0947,
+        "p_top3": 0.3302,
+        "p_top5": 0.5841,
+        "rang_systeme": 3
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R3C3",
+  "stored_at": "2026-12-26T10:55:30.711906+00:00"
+}
