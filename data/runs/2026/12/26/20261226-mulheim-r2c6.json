@@ -1,0 +1,1409 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-mulheim-r2c6",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "MULHEIM",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T11:45:00+00:00",
+    "race_number": 6,
+    "name": "AUF WIEDERSEHEN IN DER SAISON 2027 - RENNEN",
+    "distance_m": 1500,
+    "terrain": null,
+    "prize": 6000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T10:55:09.297167+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "prairie-glory",
+        "name": "PRAIRIE GLORY",
+        "number": 1,
+        "odds_pdf": 4.8,
+        "odds_latest": 5.3,
+        "delta": 0.10416666666666667,
+        "implied_shift": 0.01965408805031446,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "best-sixteen",
+        "name": "BEST SIXTEEN",
+        "number": 2,
+        "odds_pdf": 2.3,
+        "odds_latest": 2.2,
+        "delta": -0.043478260869565064,
+        "implied_shift": -0.019762845849802313,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "rockshalaa",
+        "name": "ROCKSHALAA",
+        "number": 3,
+        "odds_pdf": 9.7,
+        "odds_latest": 10.0,
+        "delta": 0.030927835051546466,
+        "implied_shift": 0.003092783505154642,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "walencia",
+        "name": "WALENCIA",
+        "number": 4,
+        "odds_pdf": 21.0,
+        "odds_latest": 18.0,
+        "delta": -0.14285714285714285,
+        "implied_shift": -0.007936507936507936,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "king-of-eze",
+        "name": "KING OF EZE",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 9.7,
+        "delta": -0.2538461538461539,
+        "implied_shift": -0.02616970658207772,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "kane-ore",
+        "name": "KANE ORE",
+        "number": 6,
+        "odds_pdf": 6.1,
+        "odds_latest": 7.1,
+        "delta": 0.1639344262295082,
+        "implied_shift": 0.023089355806972994,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "havana-spirit",
+        "name": "HAVANA SPIRIT",
+        "number": 7,
+        "odds_pdf": 9.5,
+        "odds_latest": 10.0,
+        "delta": 0.05263157894736842,
+        "implied_shift": 0.005263157894736831,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lips-pearl",
+        "name": "LIPS PEARL",
+        "number": 8,
+        "odds_pdf": 19.0,
+        "odds_latest": 23.0,
+        "delta": 0.21052631578947367,
+        "implied_shift": 0.009153318077803202,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "prairie-glory",
+      "best-sixteen",
+      "rockshalaa",
+      "walencia",
+      "king-of-eze",
+      "kane-ore",
+      "havana-spirit",
+      "lips-pearl"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "best-sixteen",
+        "name": "BEST SIXTEEN",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.886792452830188,
+          "forme": 5.23728813559322,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.161,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "prairie-glory",
+        "name": "PRAIRIE GLORY",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.305777712586025,
+          "forme": 5.552238805970148,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9742,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "walencia",
+        "name": "WALENCIA",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.795592515878804,
+          "forme": 3.343283582089552,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2766,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kane-ore",
+        "name": "KANE ORE",
+        "number": 6,
+        "dimensions": {
+          "historique": 5.834871523982512,
+          "forme": 3.828358208955224,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.952,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "havana-spirit",
+        "name": "HAVANA SPIRIT",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.571726989729919,
+          "forme": 3.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.8539,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "rockshalaa",
+        "name": "ROCKSHALAA",
+        "number": 3,
+        "dimensions": {
+          "historique": 3.8603158834978935,
+          "forme": 3.1044776119402986,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.5277,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lips-pearl",
+        "name": "LIPS PEARL",
+        "number": 8,
+        "dimensions": {
+          "historique": 2.8030536280761105,
+          "forme": 2.966101694915254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.8748,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "king-of-eze",
+        "name": "KING OF EZE",
+        "number": 5,
+        "dimensions": {
+          "historique": 2.5374363404065963,
+          "forme": 1.7313432835820894,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.1828,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "best-sixteen",
+      "prairie-glory",
+      "walencia",
+      "kane-ore",
+      "havana-spirit",
+      "rockshalaa",
+      "lips-pearl",
+      "king-of-eze"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "prairie-glory": {
+          "horse_id": "prairie-glory",
+          "name": "PRAIRIE GLORY",
+          "p_win": 0.2146,
+          "p_top3": 0.59484,
+          "p_top5": 0.8704,
+          "expected_position": 3.2121,
+          "position_distribution": {
+            "1": 0.2146,
+            "2": 0.2012,
+            "3": 0.17904,
+            "4": 0.1569,
+            "5": 0.11866,
+            "6": 0.08052,
+            "7": 0.03872,
+            "8": 0.01036
+          }
+        },
+        "best-sixteen": {
+          "horse_id": "best-sixteen",
+          "name": "BEST SIXTEEN",
+          "p_win": 0.23442,
+          "p_top3": 0.62954,
+          "p_top5": 0.8895,
+          "expected_position": 3.0708,
+          "position_distribution": {
+            "1": 0.23442,
+            "2": 0.21356,
+            "3": 0.18156,
+            "4": 0.14744,
+            "5": 0.11252,
+            "6": 0.07002,
+            "7": 0.03178,
+            "8": 0.0087
+          }
+        },
+        "rockshalaa": {
+          "horse_id": "rockshalaa",
+          "name": "ROCKSHALAA",
+          "p_win": 0.0635,
+          "p_top3": 0.21998,
+          "p_top5": 0.44544,
+          "expected_position": 5.3631,
+          "position_distribution": {
+            "1": 0.0635,
+            "2": 0.07172,
+            "3": 0.08476,
+            "4": 0.10008,
+            "5": 0.12538,
+            "6": 0.17484,
+            "7": 0.21214,
+            "8": 0.16758
+          }
+        },
+        "walencia": {
+          "horse_id": "walencia",
+          "name": "WALENCIA",
+          "p_win": 0.156,
+          "p_top3": 0.4709,
+          "p_top5": 0.7771,
+          "expected_position": 3.7843,
+          "position_distribution": {
+            "1": 0.156,
+            "2": 0.15712,
+            "3": 0.15778,
+            "4": 0.15588,
+            "5": 0.15032,
+            "6": 0.12196,
+            "7": 0.07364,
+            "8": 0.0273
+          }
+        },
+        "king-of-eze": {
+          "horse_id": "king-of-eze",
+          "name": "KING OF EZE",
+          "p_win": 0.0326,
+          "p_top3": 0.11374,
+          "p_top5": 0.25204,
+          "expected_position": 6.4171,
+          "position_distribution": {
+            "1": 0.0326,
+            "2": 0.03636,
+            "3": 0.04478,
+            "4": 0.05958,
+            "5": 0.07872,
+            "6": 0.11678,
+            "7": 0.20464,
+            "8": 0.42654
+          }
+        },
+        "kane-ore": {
+          "horse_id": "kane-ore",
+          "name": "KANE ORE",
+          "p_win": 0.12916,
+          "p_top3": 0.41272,
+          "p_top5": 0.72018,
+          "expected_position": 4.0854,
+          "position_distribution": {
+            "1": 0.12916,
+            "2": 0.13838,
+            "3": 0.14518,
+            "4": 0.15204,
+            "5": 0.15542,
+            "6": 0.14094,
+            "7": 0.09798,
+            "8": 0.0409
+          }
+        },
+        "havana-spirit": {
+          "horse_id": "havana-spirit",
+          "name": "HAVANA SPIRIT",
+          "p_win": 0.1221,
+          "p_top3": 0.3937,
+          "p_top5": 0.70218,
+          "expected_position": 4.1847,
+          "position_distribution": {
+            "1": 0.1221,
+            "2": 0.12868,
+            "3": 0.14292,
+            "4": 0.15032,
+            "5": 0.15816,
+            "6": 0.14516,
+            "7": 0.1078,
+            "8": 0.04486
+          }
+        },
+        "lips-pearl": {
+          "horse_id": "lips-pearl",
+          "name": "LIPS PEARL",
+          "p_win": 0.04762,
+          "p_top3": 0.16458,
+          "p_top5": 0.34316,
+          "expected_position": 5.8825,
+          "position_distribution": {
+            "1": 0.04762,
+            "2": 0.05298,
+            "3": 0.06398,
+            "4": 0.07776,
+            "5": 0.10082,
+            "6": 0.14978,
+            "7": 0.2333,
+            "8": 0.27376
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "best-sixteen",
+          "prairie-glory",
+          "walencia"
+        ],
+        "23": [
+          "best-sixteen",
+          "prairie-glory",
+          "walencia"
+        ],
+        "37": [
+          "best-sixteen",
+          "prairie-glory",
+          "walencia"
+        ],
+        "51": [
+          "best-sixteen",
+          "prairie-glory",
+          "walencia"
+        ],
+        "73": [
+          "best-sixteen",
+          "prairie-glory",
+          "walencia"
+        ]
+      },
+      "reference_top": [
+        "best-sixteen",
+        "prairie-glory",
+        "walencia"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "best-sixteen": 10.0,
+        "prairie-glory": 5.0,
+        "walencia": 0.0
+      },
+      "order": [
+        "best-sixteen",
+        "prairie-glory",
+        "walencia"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "best-sixteen": 7.0,
+        "prairie-glory": 6.0,
+        "walencia": 5.0,
+        "kane-ore": 4.0,
+        "havana-spirit": 3.0,
+        "rockshalaa": 2.0,
+        "lips-pearl": 1.0,
+        "king-of-eze": 0.0
+      },
+      "order": [
+        "best-sixteen",
+        "prairie-glory",
+        "walencia",
+        "kane-ore",
+        "havana-spirit",
+        "rockshalaa",
+        "lips-pearl",
+        "king-of-eze"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "best-sixteen",
+        "prairie-glory",
+        "walencia",
+        "kane-ore",
+        "havana-spirit",
+        "rockshalaa",
+        "lips-pearl",
+        "king-of-eze"
+      ],
+      "copeland": {
+        "best-sixteen": 7.0,
+        "prairie-glory": 5.0,
+        "walencia": 3.0,
+        "kane-ore": 1.0,
+        "havana-spirit": -1.0,
+        "rockshalaa": -3.0,
+        "lips-pearl": -5.0,
+        "king-of-eze": -7.0
+      },
+      "normalized": {
+        "best-sixteen": 1.0,
+        "prairie-glory": 0.8571,
+        "walencia": 0.7143,
+        "kane-ore": 0.5714,
+        "havana-spirit": 0.4286,
+        "rockshalaa": 0.2857,
+        "lips-pearl": 0.1429,
+        "king-of-eze": 0.0
+      },
+      "mean_rank": {
+        "best-sixteen": 0.0,
+        "prairie-glory": 1.0,
+        "walencia": 2.0,
+        "kane-ore": 3.0,
+        "havana-spirit": 4.0,
+        "rockshalaa": 5.0,
+        "lips-pearl": 6.0,
+        "king-of-eze": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "prairie-glory",
+        "name": "PRAIRIE GLORY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "best-sixteen",
+        "name": "BEST SIXTEEN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "rockshalaa",
+        "name": "ROCKSHALAA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "walencia",
+        "name": "WALENCIA",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "king-of-eze",
+        "name": "KING OF EZE",
+        "number": 5,
+        "signals": [
+          "cote fondue de -25% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kane-ore",
+        "name": "KANE ORE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "havana-spirit",
+        "name": "HAVANA SPIRIT",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lips-pearl",
+        "name": "LIPS PEARL",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "walencia",
+      "king-of-eze"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "best-sixteen",
+          "kane-ore",
+          "walencia",
+          "king-of-eze",
+          "prairie-glory",
+          "rockshalaa",
+          "havana-spirit",
+          "lips-pearl"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T10:54:54.853025+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "prairie-glory": 0.159062,
+      "best-sixteen": 0.383196,
+      "rockshalaa": 0.084303,
+      "walencia": 0.046835,
+      "king-of-eze": 0.08691,
+      "kane-ore": 0.118737,
+      "havana-spirit": 0.084303,
+      "lips-pearl": 0.036654
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "best-sixteen",
+      "prairie-glory",
+      "walencia",
+      "kane-ore",
+      "havana-spirit"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.78,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.9339,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · PRAIRIE GLORY : aptitude",
+      "n°2 · BEST SIXTEEN : aptitude",
+      "n°3 · ROCKSHALAA : aptitude",
+      "n°4 · WALENCIA : aptitude",
+      "n°5 · KING OF EZE : aptitude",
+      "n°6 · KANE ORE : aptitude",
+      "n°7 · HAVANA SPIRIT : aptitude",
+      "n°8 · LIPS PEARL : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.19 (saturé à 2.0) → 0.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T11:45:00+00:00",
+    "betting_close": "2026-12-26T11:35:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T10:55:09.326972+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 39.84,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T11:45:00+00:00",
+      "start_paris": "2026-12-26T12:45:00+01:00",
+      "close_lonab": "2026-12-26T11:35:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "best-sixteen",
+          "number": 2,
+          "name": "BEST SIXTEEN",
+          "odds": 2.2,
+          "p_win": 0.4107740545840287,
+          "p_top3": 0.7136,
+          "p_top5": 0.9024,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "prairie-glory",
+          "number": 1,
+          "name": "PRAIRIE GLORY",
+          "odds": 5.3,
+          "p_win": 0.15832868041862058,
+          "p_top3": 0.46835,
+          "p_top5": 0.74045,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "best-sixteen",
+          "number": 2,
+          "name": "BEST SIXTEEN",
+          "odds": 2.2,
+          "p_win": 0.4107740545840287,
+          "p_top3": 0.7136,
+          "p_top5": 0.9024,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "prairie-glory",
+          "number": 1,
+          "name": "PRAIRIE GLORY",
+          "odds": 5.3,
+          "p_win": 0.15832868041862058,
+          "p_top3": 0.46835,
+          "p_top5": 0.74045,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "best-sixteen",
+        "number": 2,
+        "name": "BEST SIXTEEN",
+        "odds": 2.2,
+        "p_win": 0.4107740545840287,
+        "p_top3": 0.7136,
+        "p_top5": 0.9024,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "prairie-glory",
+        "number": 1,
+        "name": "PRAIRIE GLORY",
+        "odds": 5.3,
+        "p_win": 0.15832868041862058,
+        "p_top3": 0.46835,
+        "p_top5": 0.74045,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "kane-ore",
+        "number": 6,
+        "name": "KANE ORE",
+        "odds": 7.1,
+        "p_win": 0.11531146508173548,
+        "p_top3": 0.39305,
+        "p_top5": 0.67435,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "king-of-eze",
+        "number": 5,
+        "name": "KING OF EZE",
+        "odds": 9.7,
+        "p_win": 0.08221202130684986,
+        "p_top3": 0.3289,
+        "p_top5": 0.60355,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "havana-spirit",
+        "number": 7,
+        "name": "HAVANA SPIRIT",
+        "odds": 10.0,
+        "p_win": 0.07954115950463864,
+        "p_top3": 0.33005,
+        "p_top5": 0.5952,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "best-sixteen",
+            "number": 2,
+            "name": "BEST SIXTEEN",
+            "odds": 2.2,
+            "p_win": 0.4107740545840287,
+            "p_top3": 0.7136,
+            "p_top5": 0.9024,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "prairie-glory",
+            "number": 1,
+            "name": "PRAIRIE GLORY",
+            "odds": 5.3,
+            "p_win": 0.15832868041862058,
+            "p_top3": 0.46835,
+            "p_top5": 0.74045,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "best-sixteen",
+            "number": 2,
+            "name": "BEST SIXTEEN",
+            "odds": 2.2,
+            "p_win": 0.4107740545840287,
+            "p_top3": 0.7136,
+            "p_top5": 0.9024,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "prairie-glory",
+            "number": 1,
+            "name": "PRAIRIE GLORY",
+            "odds": 5.3,
+            "p_win": 0.15832868041862058,
+            "p_top3": 0.46835,
+            "p_top5": 0.74045,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "BEST SIXTEEN",
+      "horse_id": "best-sixteen"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "PRAIRIE GLORY",
+      "horse_id": "prairie-glory"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "WALENCIA",
+      "horse_id": "walencia"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "KANE ORE",
+      "horse_id": "kane-ore"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "HAVANA SPIRIT",
+      "horse_id": "havana-spirit"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "ROCKSHALAA",
+      "horse_id": "rockshalaa"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "LIPS PEARL",
+      "horse_id": "lips-pearl"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "KING OF EZE",
+      "horse_id": "king-of-eze"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "BEST SIXTEEN",
+      "score": 6.161
+    },
+    {
+      "numero": 1,
+      "cheval": "PRAIRIE GLORY",
+      "score": 5.9742
+    },
+    {
+      "numero": 4,
+      "cheval": "WALENCIA",
+      "score": 5.2766
+    },
+    {
+      "numero": 6,
+      "cheval": "KANE ORE",
+      "score": 4.952
+    },
+    {
+      "numero": 7,
+      "cheval": "HAVANA SPIRIT",
+      "score": 4.8539
+    },
+    {
+      "numero": 3,
+      "cheval": "ROCKSHALAA",
+      "score": 3.5277
+    },
+    {
+      "numero": 8,
+      "cheval": "LIPS PEARL",
+      "score": 2.8748
+    },
+    {
+      "numero": 5,
+      "cheval": "KING OF EZE",
+      "score": 2.1828
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.3607,
+      "entropie_norm": 0.8456,
+      "p_favori": 0.4108,
+      "ratio_1_2": 2.5944
+    },
+    "p_gagnant_dans_selection": 0.8464,
+    "nb_attendu_dans_top5": 3.516,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.942,
+      "4": 0.5153,
+      "5": 0.0587
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T10:45:37+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "94 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "BEST SIXTEEN",
+        "cote": 2.2,
+        "p_gagne": 0.4108,
+        "p_top3": 0.7136,
+        "p_top5": 0.9024,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 1,
+        "cheval": "PRAIRIE GLORY",
+        "cote": 5.3,
+        "p_gagne": 0.1583,
+        "p_top3": 0.4683,
+        "p_top5": 0.7405,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "KANE ORE",
+        "cote": 7.1,
+        "p_gagne": 0.1153,
+        "p_top3": 0.3931,
+        "p_top5": 0.6744,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "KING OF EZE",
+        "cote": 9.7,
+        "p_gagne": 0.0822,
+        "p_top3": 0.3289,
+        "p_top5": 0.6036,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 7,
+        "cheval": "HAVANA SPIRIT",
+        "cote": 10.0,
+        "p_gagne": 0.0795,
+        "p_top3": 0.3301,
+        "p_top5": 0.5952,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R2C6",
+  "stored_at": "2026-12-26T10:55:09.337327+00:00"
+}
