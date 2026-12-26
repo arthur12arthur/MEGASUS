@@ -1,0 +1,1542 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-chantilly-r3c2",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CHANTILLY",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T11:28:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DU CHATEAU DU HERON BLANC",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 24700.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T10:54:48.289099+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "shazani",
+        "name": "SHAZANI",
+        "number": 1,
+        "odds_pdf": 12.0,
+        "odds_latest": 13.0,
+        "delta": 0.08333333333333333,
+        "implied_shift": 0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "serie",
+        "name": "SERIE",
+        "number": 2,
+        "odds_pdf": 18.0,
+        "odds_latest": 18.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "quasar",
+        "name": "QUASAR",
+        "number": 3,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "saidi-el-fal",
+        "name": "SAIDI EL FAL",
+        "number": 4,
+        "odds_pdf": 8.2,
+        "odds_latest": 8.5,
+        "delta": 0.036585365853658625,
+        "implied_shift": 0.004304160688665723,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bolkhov",
+        "name": "BOLKHOV",
+        "number": 5,
+        "odds_pdf": 7.6,
+        "odds_latest": 6.4,
+        "delta": -0.15789473684210517,
+        "implied_shift": -0.024671052631578955,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "olympic-message",
+        "name": "OLYMPIC MESSAGE",
+        "number": 6,
+        "odds_pdf": 1.8,
+        "odds_latest": 1.8,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "charengo",
+        "name": "CHARENGO",
+        "number": 7,
+        "odds_pdf": 8.7,
+        "odds_latest": 9.9,
+        "delta": 0.13793103448275876,
+        "implied_shift": 0.013932427725531188,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "chills",
+        "name": "CHILLS",
+        "number": 8,
+        "odds_pdf": 53.0,
+        "odds_latest": 53.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "celenta",
+        "name": "CELENTA",
+        "number": 9,
+        "odds_pdf": 92.0,
+        "odds_latest": 99.0,
+        "delta": 0.07608695652173914,
+        "implied_shift": 0.0007685551163812022,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "tsuki",
+        "name": "TSUKI",
+        "number": 10,
+        "odds_pdf": 49.0,
+        "odds_latest": 50.0,
+        "delta": 0.02040816326530612,
+        "implied_shift": 0.0004081632653061204,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "shazani",
+      "serie",
+      "quasar",
+      "saidi-el-fal",
+      "bolkhov",
+      "olympic-message",
+      "charengo",
+      "chills",
+      "tsuki"
+    ],
+    "excluded": [
+      {
+        "horse_id": "celenta",
+        "name": "CELENTA",
+        "number": 9,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "bolkhov",
+        "name": "BOLKHOV",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.65193569191634,
+          "forme": 9.522388059701491,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 9.5949,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "saidi-el-fal",
+        "name": "SAIDI EL FAL",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.456856332202022,
+          "forme": 5.164179104477612,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.5681,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "shazani",
+        "name": "SHAZANI",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.151202301734433,
+          "forme": 7.746268656716418,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.413,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "charengo",
+        "name": "CHARENGO",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.013857809713606,
+          "forme": 4.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9128,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "serie",
+        "name": "SERIE",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.111092165071717,
+          "forme": 5.2611940298507465,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8571,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "olympic-message",
+        "name": "OLYMPIC MESSAGE",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.612903225806451,
+          "forme": 7.104477611940299,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8292,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "quasar",
+        "name": "QUASAR",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.535737525055417,
+          "forme": 3.1194029850746268,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.1526,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "chills",
+        "name": "CHILLS",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.6695961044729675,
+          "forme": 5.044776119402984,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.3947,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "tsuki",
+        "name": "TSUKI",
+        "number": 10,
+        "dimensions": {
+          "historique": 6.752497257522557,
+          "forme": 3.5671641791044775,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.351,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "bolkhov",
+      "saidi-el-fal",
+      "shazani",
+      "charengo",
+      "serie",
+      "olympic-message",
+      "quasar",
+      "chills",
+      "tsuki"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "shazani": {
+          "horse_id": "shazani",
+          "name": "SHAZANI",
+          "p_win": 0.11576,
+          "p_top3": 0.38374,
+          "p_top5": 0.66146,
+          "expected_position": 4.4369,
+          "position_distribution": {
+            "1": 0.11576,
+            "2": 0.1306,
+            "3": 0.13738,
+            "4": 0.1406,
+            "5": 0.13712,
+            "6": 0.12142,
+            "7": 0.1041,
+            "8": 0.07458,
+            "9": 0.03844
+          }
+        },
+        "serie": {
+          "horse_id": "serie",
+          "name": "SERIE",
+          "p_win": 0.08926,
+          "p_top3": 0.30356,
+          "p_top5": 0.55398,
+          "expected_position": 5.0115,
+          "position_distribution": {
+            "1": 0.08926,
+            "2": 0.10066,
+            "3": 0.11364,
+            "4": 0.12292,
+            "5": 0.1275,
+            "6": 0.1322,
+            "7": 0.1276,
+            "8": 0.11154,
+            "9": 0.07468
+          }
+        },
+        "quasar": {
+          "horse_id": "quasar",
+          "name": "QUASAR",
+          "p_win": 0.06128,
+          "p_top3": 0.21722,
+          "p_top5": 0.42442,
+          "expected_position": 5.7662,
+          "position_distribution": {
+            "1": 0.06128,
+            "2": 0.07226,
+            "3": 0.08368,
+            "4": 0.095,
+            "5": 0.1122,
+            "6": 0.12378,
+            "7": 0.14032,
+            "8": 0.15986,
+            "9": 0.15162
+          }
+        },
+        "saidi-el-fal": {
+          "horse_id": "saidi-el-fal",
+          "name": "SAIDI EL FAL",
+          "p_win": 0.12318,
+          "p_top3": 0.40806,
+          "p_top5": 0.68712,
+          "expected_position": 4.2873,
+          "position_distribution": {
+            "1": 0.12318,
+            "2": 0.14028,
+            "3": 0.1446,
+            "4": 0.14676,
+            "5": 0.1323,
+            "6": 0.11746,
+            "7": 0.09682,
+            "8": 0.06872,
+            "9": 0.02988
+          }
+        },
+        "bolkhov": {
+          "horse_id": "bolkhov",
+          "name": "BOLKHOV",
+          "p_win": 0.3479,
+          "p_top3": 0.76956,
+          "p_top5": 0.9439,
+          "expected_position": 2.4891,
+          "position_distribution": {
+            "1": 0.3479,
+            "2": 0.25086,
+            "3": 0.1708,
+            "4": 0.10952,
+            "5": 0.06482,
+            "6": 0.03544,
+            "7": 0.01414,
+            "8": 0.00542,
+            "9": 0.0011
+          }
+        },
+        "olympic-message": {
+          "horse_id": "olympic-message",
+          "name": "OLYMPIC MESSAGE",
+          "p_win": 0.08786,
+          "p_top3": 0.30216,
+          "p_top5": 0.55134,
+          "expected_position": 5.03,
+          "position_distribution": {
+            "1": 0.08786,
+            "2": 0.1004,
+            "3": 0.1139,
+            "4": 0.11804,
+            "5": 0.13114,
+            "6": 0.13202,
+            "7": 0.1287,
+            "8": 0.11272,
+            "9": 0.07522
+          }
+        },
+        "charengo": {
+          "horse_id": "charengo",
+          "name": "CHARENGO",
+          "p_win": 0.09114,
+          "p_top3": 0.31228,
+          "p_top5": 0.56234,
+          "expected_position": 4.9527,
+          "position_distribution": {
+            "1": 0.09114,
+            "2": 0.10486,
+            "3": 0.11628,
+            "4": 0.1239,
+            "5": 0.12616,
+            "6": 0.13352,
+            "7": 0.12612,
+            "8": 0.10952,
+            "9": 0.0685
+          }
+        },
+        "chills": {
+          "horse_id": "chills",
+          "name": "CHILLS",
+          "p_win": 0.04188,
+          "p_top3": 0.15166,
+          "p_top5": 0.30958,
+          "expected_position": 6.4963,
+          "position_distribution": {
+            "1": 0.04188,
+            "2": 0.04978,
+            "3": 0.06,
+            "4": 0.073,
+            "5": 0.08492,
+            "6": 0.10402,
+            "7": 0.13238,
+            "8": 0.17866,
+            "9": 0.27536
+          }
+        },
+        "tsuki": {
+          "horse_id": "tsuki",
+          "name": "TSUKI",
+          "p_win": 0.04174,
+          "p_top3": 0.15176,
+          "p_top5": 0.30586,
+          "expected_position": 6.53,
+          "position_distribution": {
+            "1": 0.04174,
+            "2": 0.0503,
+            "3": 0.05972,
+            "4": 0.07026,
+            "5": 0.08384,
+            "6": 0.10014,
+            "7": 0.12982,
+            "8": 0.17898,
+            "9": 0.2852
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "bolkhov",
+          "saidi-el-fal",
+          "shazani"
+        ],
+        "23": [
+          "bolkhov",
+          "saidi-el-fal",
+          "shazani"
+        ],
+        "37": [
+          "bolkhov",
+          "saidi-el-fal",
+          "shazani"
+        ],
+        "51": [
+          "bolkhov",
+          "saidi-el-fal",
+          "shazani"
+        ],
+        "73": [
+          "bolkhov",
+          "saidi-el-fal",
+          "shazani"
+        ]
+      },
+      "reference_top": [
+        "bolkhov",
+        "saidi-el-fal",
+        "shazani"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "bolkhov": 10.0,
+        "saidi-el-fal": 5.0,
+        "shazani": 0.0
+      },
+      "order": [
+        "bolkhov",
+        "saidi-el-fal",
+        "shazani"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "bolkhov": 8.0,
+        "saidi-el-fal": 7.0,
+        "shazani": 6.0,
+        "charengo": 5.0,
+        "serie": 4.0,
+        "olympic-message": 3.0,
+        "quasar": 2.0,
+        "chills": 1.0,
+        "tsuki": 0.0
+      },
+      "order": [
+        "bolkhov",
+        "saidi-el-fal",
+        "shazani",
+        "charengo",
+        "serie",
+        "olympic-message",
+        "quasar",
+        "chills",
+        "tsuki"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "bolkhov",
+        "saidi-el-fal",
+        "shazani",
+        "charengo",
+        "serie",
+        "olympic-message",
+        "quasar",
+        "chills",
+        "tsuki"
+      ],
+      "copeland": {
+        "bolkhov": 8.0,
+        "saidi-el-fal": 6.0,
+        "shazani": 4.0,
+        "charengo": 2.0,
+        "serie": 0.0,
+        "olympic-message": -2.0,
+        "quasar": -4.0,
+        "chills": -6.0,
+        "tsuki": -8.0
+      },
+      "normalized": {
+        "bolkhov": 1.0,
+        "saidi-el-fal": 0.875,
+        "shazani": 0.75,
+        "charengo": 0.625,
+        "serie": 0.5,
+        "olympic-message": 0.375,
+        "quasar": 0.25,
+        "chills": 0.125,
+        "tsuki": 0.0
+      },
+      "mean_rank": {
+        "bolkhov": 0.0,
+        "saidi-el-fal": 1.0,
+        "shazani": 2.0,
+        "charengo": 3.0,
+        "serie": 4.0,
+        "olympic-message": 5.0,
+        "quasar": 6.0,
+        "chills": 7.0,
+        "tsuki": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "shazani",
+        "name": "SHAZANI",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "serie",
+        "name": "SERIE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "quasar",
+        "name": "QUASAR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "saidi-el-fal",
+        "name": "SAIDI EL FAL",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bolkhov",
+        "name": "BOLKHOV",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "olympic-message",
+        "name": "OLYMPIC MESSAGE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "charengo",
+        "name": "CHARENGO",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "chills",
+        "name": "CHILLS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "celenta",
+        "name": "CELENTA",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "tsuki",
+        "name": "TSUKI",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "shazani"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "serie",
+          "olympic-message",
+          "saidi-el-fal",
+          "bolkhov",
+          "quasar",
+          "celenta",
+          "shazani",
+          "charengo",
+          "chills",
+          "tsuki"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-26T10:54:36.011308+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "shazani": 0.063952,
+      "serie": 0.046188,
+      "quasar": 0.07558,
+      "saidi-el-fal": 0.097809,
+      "bolkhov": 0.129903,
+      "olympic-message": 0.461878,
+      "charengo": 0.083978,
+      "chills": 0.015686,
+      "celenta": 0.008398,
+      "tsuki": 0.016628
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "bolkhov",
+      "saidi-el-fal",
+      "shazani",
+      "charengo",
+      "serie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 7.5,
+    "level": "bonne",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SHAZANI : aptitude",
+      "n°2 · SERIE : aptitude",
+      "n°3 · QUASAR : aptitude",
+      "n°4 · SAIDI EL FAL : aptitude",
+      "n°5 · BOLKHOV : aptitude",
+      "n°6 · OLYMPIC MESSAGE : aptitude",
+      "n°7 · CHARENGO : aptitude",
+      "n°8 · CHILLS : aptitude",
+      "n°9 · CELENTA : aptitude",
+      "n°10 · TSUKI : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 2.03 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (10 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T11:28:00+00:00",
+    "betting_close": "2026-12-26T11:18:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T10:54:48.323353+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 23.19,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T11:28:00+00:00",
+      "start_paris": "2026-12-26T12:28:00+01:00",
+      "close_lonab": "2026-12-26T11:18:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "olympic-message",
+          "number": 6,
+          "name": "OLYMPIC MESSAGE",
+          "odds": 1.8,
+          "p_win": 0.4995643460787737,
+          "p_top3": 0.7633,
+          "p_top5": 0.9141,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "bolkhov",
+          "number": 5,
+          "name": "BOLKHOV",
+          "odds": 6.4,
+          "p_win": 0.12625322098346525,
+          "p_top3": 0.4136,
+          "p_top5": 0.6714,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "olympic-message",
+          "number": 6,
+          "name": "OLYMPIC MESSAGE",
+          "odds": 1.8,
+          "p_win": 0.4995643460787737,
+          "p_top3": 0.7633,
+          "p_top5": 0.9141,
+          "system_rank": 6
+        },
+        {
+          "horse_id": "bolkhov",
+          "number": 5,
+          "name": "BOLKHOV",
+          "odds": 6.4,
+          "p_win": 0.12625322098346525,
+          "p_top3": 0.4136,
+          "p_top5": 0.6714,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "olympic-message",
+        "number": 6,
+        "name": "OLYMPIC MESSAGE",
+        "odds": 1.8,
+        "p_win": 0.4995643460787737,
+        "p_top3": 0.7633,
+        "p_top5": 0.9141,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "bolkhov",
+        "number": 5,
+        "name": "BOLKHOV",
+        "odds": 6.4,
+        "p_win": 0.12625322098346525,
+        "p_top3": 0.4136,
+        "p_top5": 0.6714,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "saidi-el-fal",
+        "number": 4,
+        "name": "SAIDI EL FAL",
+        "odds": 8.5,
+        "p_win": 0.09281420975636889,
+        "p_top3": 0.35615,
+        "p_top5": 0.61045,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "charengo",
+        "number": 7,
+        "name": "CHARENGO",
+        "odds": 9.9,
+        "p_win": 0.0786712717906916,
+        "p_top3": 0.3209,
+        "p_top5": 0.57275,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "quasar",
+        "number": 3,
+        "name": "QUASAR",
+        "odds": 11.0,
+        "p_win": 0.07017805443198324,
+        "p_top3": 0.29995,
+        "p_top5": 0.54235,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "olympic-message",
+            "number": 6,
+            "name": "OLYMPIC MESSAGE",
+            "odds": 1.8,
+            "p_win": 0.4995643460787737,
+            "p_top3": 0.7633,
+            "p_top5": 0.9141,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "bolkhov",
+            "number": 5,
+            "name": "BOLKHOV",
+            "odds": 6.4,
+            "p_win": 0.12625322098346525,
+            "p_top3": 0.4136,
+            "p_top5": 0.6714,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "olympic-message",
+            "number": 6,
+            "name": "OLYMPIC MESSAGE",
+            "odds": 1.8,
+            "p_win": 0.4995643460787737,
+            "p_top3": 0.7633,
+            "p_top5": 0.9141,
+            "system_rank": 6
+          },
+          {
+            "horse_id": "bolkhov",
+            "number": 5,
+            "name": "BOLKHOV",
+            "odds": 6.4,
+            "p_win": 0.12625322098346525,
+            "p_top3": 0.4136,
+            "p_top5": 0.6714,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "BOLKHOV",
+      "horse_id": "bolkhov"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "SAIDI EL FAL",
+      "horse_id": "saidi-el-fal"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "SHAZANI",
+      "horse_id": "shazani"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "CHARENGO",
+      "horse_id": "charengo"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "SERIE",
+      "horse_id": "serie"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "OLYMPIC MESSAGE",
+      "horse_id": "olympic-message"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "QUASAR",
+      "horse_id": "quasar"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "CHILLS",
+      "horse_id": "chills"
+    },
+    {
+      "rang": 9,
+      "numero": 10,
+      "cheval": "TSUKI",
+      "horse_id": "tsuki"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "BOLKHOV",
+      "score": 9.5949
+    },
+    {
+      "numero": 4,
+      "cheval": "SAIDI EL FAL",
+      "score": 7.5681
+    },
+    {
+      "numero": 1,
+      "cheval": "SHAZANI",
+      "score": 7.413
+    },
+    {
+      "numero": 7,
+      "cheval": "CHARENGO",
+      "score": 6.9128
+    },
+    {
+      "numero": 2,
+      "cheval": "SERIE",
+      "score": 6.8571
+    },
+    {
+      "numero": 6,
+      "cheval": "OLYMPIC MESSAGE",
+      "score": 6.8292
+    },
+    {
+      "numero": 3,
+      "cheval": "QUASAR",
+      "score": 6.1526
+    },
+    {
+      "numero": 8,
+      "cheval": "CHILLS",
+      "score": 5.3947
+    },
+    {
+      "numero": 10,
+      "cheval": "TSUKI",
+      "score": 5.351
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.4395,
+      "entropie_norm": 0.7206,
+      "p_favori": 0.4996,
+      "ratio_1_2": 3.9568
+    },
+    "p_gagnant_dans_selection": 0.8648,
+    "nb_attendu_dans_top5": 3.311,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9939,
+      "3": 0.8722,
+      "4": 0.4056,
+      "5": 0.0394
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T10:45:01+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "87 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 6,
+        "cheval": "OLYMPIC MESSAGE",
+        "cote": 1.8,
+        "p_gagne": 0.4996,
+        "p_top3": 0.7633,
+        "p_top5": 0.9141,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 5,
+        "cheval": "BOLKHOV",
+        "cote": 6.4,
+        "p_gagne": 0.1263,
+        "p_top3": 0.4136,
+        "p_top5": 0.6714,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "SAIDI EL FAL",
+        "cote": 8.5,
+        "p_gagne": 0.0928,
+        "p_top3": 0.3562,
+        "p_top5": 0.6105,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "CHARENGO",
+        "cote": 9.9,
+        "p_gagne": 0.0787,
+        "p_top3": 0.3209,
+        "p_top5": 0.5727,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "QUASAR",
+        "cote": 11.0,
+        "p_gagne": 0.0702,
+        "p_top3": 0.2999,
+        "p_top5": 0.5423,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R3C2",
+  "stored_at": "2026-12-26T10:54:48.336526+00:00"
+}
