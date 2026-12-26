@@ -35,17 +35,17 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T12:34:29.234717+00:00",
+    "as_of": "2026-12-26T17:53:56.030323+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
         "horse_id": "sanky",
         "name": "SANKY",
         "number": 1,
-        "odds_pdf": 3.6,
-        "odds_latest": 3.1,
-        "delta": -0.1388888888888889,
-        "implied_shift": -0.044802867383512524,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.2,
+        "delta": 0.03225806451612906,
+        "implied_shift": 0.010080645161290314,
         "direction": "stable",
         "non_runner_alert": false,
         "note": ""
@@ -54,73 +54,73 @@
         "horse_id": "brazas",
         "name": "BRAZAS",
         "number": 2,
-        "odds_pdf": 8.8,
-        "odds_latest": 6.7,
-        "delta": -0.23863636363636367,
-        "implied_shift": -0.035617367706919936,
-        "direction": "raccourci",
+        "odds_pdf": 23.0,
+        "odds_latest": 32.0,
+        "delta": 0.391304347826087,
+        "implied_shift": 0.012228260869565216,
+        "direction": "stable",
         "non_runner_alert": false,
-        "note": "cote fondue sans justification visible dans le journal"
+        "note": ""
       },
       {
         "horse_id": "noche-de-gin-s",
         "name": "NOCHE DE GIN'S",
         "number": 3,
-        "odds_pdf": 6.8,
-        "odds_latest": 7.5,
-        "delta": 0.10294117647058826,
-        "implied_shift": 0.013725490196078438,
-        "direction": "stable",
+        "odds_pdf": 4.7,
+        "odds_latest": 5.9,
+        "delta": 0.25531914893617025,
+        "implied_shift": 0.043274432023079706,
+        "direction": "derive",
         "non_runner_alert": false,
-        "note": ""
+        "note": "cote en dérive à la hausse"
       },
       {
         "horse_id": "colmada-de-flores",
         "name": "COLMADA DE FLORES",
         "number": 4,
-        "odds_pdf": 3.6,
-        "odds_latest": 4.4,
-        "delta": 0.2222222222222223,
-        "implied_shift": 0.050505050505050525,
-        "direction": "derive",
-        "non_runner_alert": false,
-        "note": "cote en dérive à la hausse"
-      },
-      {
-        "horse_id": "queen-elizabeth-two",
-        "name": "QUEEN ELIZABETH TWO",
-        "number": 5,
-        "odds_pdf": 4.3,
-        "odds_latest": 4.5,
-        "delta": 0.046511627906976785,
-        "implied_shift": 0.010335917312661508,
-        "direction": "stable",
-        "non_runner_alert": false,
-        "note": ""
-      },
-      {
-        "horse_id": "helena-global",
-        "name": "HELENA GLOBAL",
-        "number": 6,
-        "odds_pdf": 27.0,
-        "odds_latest": 18.0,
-        "delta": -0.3333333333333333,
-        "implied_shift": -0.018518518518518517,
+        "odds_pdf": 5.4,
+        "odds_latest": 3.9,
+        "delta": -0.27777777777777785,
+        "implied_shift": -0.07122507122507127,
         "direction": "raccourci",
         "non_runner_alert": false,
         "note": "cote fondue sans justification visible dans le journal"
       },
       {
+        "horse_id": "queen-elizabeth-two",
+        "name": "QUEEN ELIZABETH TWO",
+        "number": 5,
+        "odds_pdf": 5.7,
+        "odds_latest": 4.8,
+        "delta": -0.1578947368421053,
+        "implied_shift": -0.03289473684210528,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "helena-global",
+        "name": "HELENA GLOBAL",
+        "number": 6,
+        "odds_pdf": 20.0,
+        "odds_latest": 28.0,
+        "delta": 0.4,
+        "implied_shift": 0.01428571428571429,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
         "horse_id": "empress-love",
         "name": "EMPRESS LOVE",
         "number": 7,
-        "odds_pdf": 10.0,
-        "odds_latest": 15.0,
-        "delta": 0.5,
-        "implied_shift": 0.03333333333333334,
-        "direction": "derive",
+        "odds_pdf": 5.2,
+        "odds_latest": 6.0,
+        "delta": 0.1538461538461538,
+        "implied_shift": 0.025641025641025633,
+        "direction": "stable",
         "non_runner_alert": false,
-        "note": "cote en dérive à la hausse"
+        "note": ""
       }
     ],
     "late_non_runners": [],
@@ -684,26 +684,23 @@
         "horse_id": "brazas",
         "name": "BRAZAS",
         "number": 2,
-        "signals": [
-          "cote fondue de -24% depuis le PDF, sans justification visible dans le journal"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
         "horse_id": "noche-de-gin-s",
         "name": "NOCHE DE GIN'S",
         "number": 3,
-        "signals": [
-          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
-          "aucune mise en avant dans le journal malgré des critères internes favorables"
-        ],
+        "signals": [],
         "severity": "faible"
       },
       {
         "horse_id": "colmada-de-flores",
         "name": "COLMADA DE FLORES",
         "number": 4,
-        "signals": [],
+        "signals": [
+          "cote fondue de -28% depuis le PDF, sans justification visible dans le journal"
+        ],
         "severity": "faible"
       },
       {
@@ -724,17 +721,12 @@
         "horse_id": "empress-love",
         "name": "EMPRESS LOVE",
         "number": 7,
-        "signals": [
-          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
-          "aucune mise en avant dans le journal malgré des critères internes favorables"
-        ],
+        "signals": [],
         "severity": "faible"
       }
     ],
     "flagged": [
-      "brazas",
-      "noche-de-gin-s",
-      "empress-love"
+      "colmada-de-flores"
     ],
     "notes": [
       "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
@@ -764,7 +756,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -773,7 +765,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -782,7 +774,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "couverture insuffisante (0%)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -790,8 +782,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -799,8 +791,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -808,8 +800,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -826,7 +818,7 @@
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -834,8 +826,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -843,8 +835,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -852,8 +844,8 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -862,7 +854,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       },
       {
@@ -870,19 +862,19 @@
         "ranking": [],
         "coverage": 0.0,
         "usable": false,
-        "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-26T17:53:38.871194+00:00",
         "is_panel_member": true
       }
     ],
     "p_implicite": {
-      "sanky": 0.274097,
-      "brazas": 0.126821,
-      "noche-de-gin-s": 0.113293,
-      "colmada-de-flores": 0.193114,
-      "queen-elizabeth-two": 0.188822,
-      "helena-global": 0.047206,
-      "empress-love": 0.056647
+      "sanky": 0.264748,
+      "brazas": 0.026475,
+      "noche-de-gin-s": 0.143592,
+      "colmada-de-flores": 0.217229,
+      "queen-elizabeth-two": 0.176499,
+      "helena-global": 0.030257,
+      "empress-love": 0.141199
     },
     "consensus_ranking": [],
     "convergence": 0.0,
@@ -935,9 +927,9 @@
     "race_start": "2026-12-26T18:18:00+00:00",
     "betting_close": "2026-12-26T18:08:00+00:00",
     "race_started": false,
-    "now": "2026-12-26T12:34:29.249531+00:00",
+    "now": "2026-12-26T17:53:56.053695+00:00",
     "minutes_late": 0.0,
-    "minutes_to_close": 333.51,
+    "minutes_to_close": 14.07,
     "schedule": {
       "start_ouagadougou": "2026-12-26T18:18:00+00:00",
       "start_paris": "2026-12-26T19:18:00+01:00",
@@ -972,20 +964,20 @@
           "horse_id": "sanky",
           "number": 1,
           "name": "SANKY",
-          "odds": 3.1,
-          "p_win": 0.28585193336270553,
-          "p_top3": 0.62235,
-          "p_top5": 0.87295,
+          "odds": 3.2,
+          "p_win": 0.27399752472658984,
+          "p_top3": 0.623,
+          "p_top5": 0.8897,
           "system_rank": 4
         },
         {
           "horse_id": "colmada-de-flores",
           "number": 4,
           "name": "COLMADA DE FLORES",
-          "odds": 4.4,
-          "p_win": 0.19553697011788443,
-          "p_top3": 0.52725,
-          "p_top5": 0.82015,
+          "odds": 3.9,
+          "p_win": 0.22110033853678782,
+          "p_top3": 0.569,
+          "p_top5": 0.8609,
           "system_rank": 1
         }
       ],
@@ -995,20 +987,20 @@
           "horse_id": "sanky",
           "number": 1,
           "name": "SANKY",
-          "odds": 3.1,
-          "p_win": 0.28585193336270553,
-          "p_top3": 0.62235,
-          "p_top5": 0.87295,
+          "odds": 3.2,
+          "p_win": 0.27399752472658984,
+          "p_top3": 0.623,
+          "p_top5": 0.8897,
           "system_rank": 4
         },
         {
           "horse_id": "colmada-de-flores",
           "number": 4,
           "name": "COLMADA DE FLORES",
-          "odds": 4.4,
-          "p_win": 0.19553697011788443,
-          "p_top3": 0.52725,
-          "p_top5": 0.82015,
+          "odds": 3.9,
+          "p_win": 0.22110033853678782,
+          "p_top3": 0.569,
+          "p_top5": 0.8609,
           "system_rank": 1
         }
       ],
@@ -1026,20 +1018,20 @@
         "horse_id": "sanky",
         "number": 1,
         "name": "SANKY",
-        "odds": 3.1,
-        "p_win": 0.28585193336270553,
-        "p_top3": 0.62235,
-        "p_top5": 0.87295,
+        "odds": 3.2,
+        "p_win": 0.27399752472658984,
+        "p_top3": 0.623,
+        "p_top5": 0.8897,
         "system_rank": 4
       },
       {
         "horse_id": "colmada-de-flores",
         "number": 4,
         "name": "COLMADA DE FLORES",
-        "odds": 4.4,
-        "p_win": 0.19553697011788443,
-        "p_top3": 0.52725,
-        "p_top5": 0.82015,
+        "odds": 3.9,
+        "p_win": 0.22110033853678782,
+        "p_top3": 0.569,
+        "p_top5": 0.8609,
         "system_rank": 1
       }
     ],
@@ -1048,31 +1040,31 @@
         "horse_id": "queen-elizabeth-two",
         "number": 5,
         "name": "QUEEN ELIZABETH TWO",
-        "odds": 4.5,
-        "p_win": 0.19082984162077424,
-        "p_top3": 0.518,
-        "p_top5": 0.8138,
+        "odds": 4.8,
+        "p_win": 0.17652689701467694,
+        "p_top3": 0.50955,
+        "p_top5": 0.82205,
         "system_rank": 5
-      },
-      {
-        "horse_id": "brazas",
-        "number": 2,
-        "name": "BRAZAS",
-        "odds": 6.7,
-        "p_win": 0.12394006225849163,
-        "p_top3": 0.4222,
-        "p_top5": 0.724,
-        "system_rank": 7
       },
       {
         "horse_id": "noche-de-gin-s",
         "number": 3,
         "name": "NOCHE DE GIN'S",
-        "odds": 7.5,
-        "p_win": 0.10967198162183797,
-        "p_top3": 0.4032,
-        "p_top5": 0.7131,
+        "odds": 5.9,
+        "p_win": 0.14113863883953018,
+        "p_top3": 0.4687,
+        "p_top5": 0.7863,
         "system_rank": 2
+      },
+      {
+        "horse_id": "empress-love",
+        "number": 7,
+        "name": "EMPRESS LOVE",
+        "odds": 6.0,
+        "p_win": 0.13858982939724399,
+        "p_top3": 0.45625,
+        "p_top5": 0.78485,
+        "system_rank": 3
       }
     ],
     "outsiders": [],
@@ -1086,20 +1078,20 @@
             "horse_id": "sanky",
             "number": 1,
             "name": "SANKY",
-            "odds": 3.1,
-            "p_win": 0.28585193336270553,
-            "p_top3": 0.62235,
-            "p_top5": 0.87295,
+            "odds": 3.2,
+            "p_win": 0.27399752472658984,
+            "p_top3": 0.623,
+            "p_top5": 0.8897,
             "system_rank": 4
           },
           {
             "horse_id": "colmada-de-flores",
             "number": 4,
             "name": "COLMADA DE FLORES",
-            "odds": 4.4,
-            "p_win": 0.19553697011788443,
-            "p_top3": 0.52725,
-            "p_top5": 0.82015,
+            "odds": 3.9,
+            "p_win": 0.22110033853678782,
+            "p_top3": 0.569,
+            "p_top5": 0.8609,
             "system_rank": 1
           }
         ],
@@ -1109,20 +1101,20 @@
             "horse_id": "sanky",
             "number": 1,
             "name": "SANKY",
-            "odds": 3.1,
-            "p_win": 0.28585193336270553,
-            "p_top3": 0.62235,
-            "p_top5": 0.87295,
+            "odds": 3.2,
+            "p_win": 0.27399752472658984,
+            "p_top3": 0.623,
+            "p_top5": 0.8897,
             "system_rank": 4
           },
           {
             "horse_id": "colmada-de-flores",
             "number": 4,
             "name": "COLMADA DE FLORES",
-            "odds": 4.4,
-            "p_win": 0.19553697011788443,
-            "p_top3": 0.52725,
-            "p_top5": 0.82015,
+            "odds": 3.9,
+            "p_win": 0.22110033853678782,
+            "p_top3": 0.569,
+            "p_top5": 0.8609,
             "system_rank": 1
           }
         ],
@@ -1226,22 +1218,22 @@
   "decision": {
     "classe": "intermédiaire",
     "ouverture": {
-      "n_eff": 5.3127,
-      "entropie_norm": 0.9156,
-      "p_favori": 0.2859,
-      "ratio_1_2": 1.4619
+      "n_eff": 5.1167,
+      "entropie_norm": 0.8867,
+      "p_favori": 0.274,
+      "ratio_1_2": 1.2392
     },
-    "p_gagnant_dans_selection": 0.9025,
-    "nb_attendu_dans_top5": 3.944,
+    "p_gagnant_dans_selection": 0.9487,
+    "nb_attendu_dans_top5": 4.144,
     "p_au_moins": {
       "1": 1.0,
       "2": 1.0,
       "3": 1.0,
-      "4": 0.7779,
-      "5": 0.1661
+      "4": 0.8726,
+      "5": 0.2712
     },
     "cote_source": "cote directe PMU",
-    "cote_horodatage": "2026-12-26T12:30:48+00:00",
+    "cote_horodatage": "2026-12-26T17:53:34+00:00",
     "avertissements": [],
     "criteres": [
       {
@@ -1259,51 +1251,178 @@
       {
         "numero": 1,
         "cheval": "SANKY",
-        "cote": 3.1,
-        "p_gagne": 0.2859,
-        "p_top3": 0.6223,
-        "p_top5": 0.873,
+        "cote": 3.2,
+        "p_gagne": 0.274,
+        "p_top3": 0.623,
+        "p_top5": 0.8897,
         "rang_systeme": 4
       },
       {
         "numero": 4,
         "cheval": "COLMADA DE FLORES",
-        "cote": 4.4,
-        "p_gagne": 0.1955,
-        "p_top3": 0.5272,
-        "p_top5": 0.8202,
+        "cote": 3.9,
+        "p_gagne": 0.2211,
+        "p_top3": 0.569,
+        "p_top5": 0.8609,
         "rang_systeme": 1
       },
       {
         "numero": 5,
         "cheval": "QUEEN ELIZABETH TWO",
-        "cote": 4.5,
-        "p_gagne": 0.1908,
-        "p_top3": 0.518,
-        "p_top5": 0.8138,
+        "cote": 4.8,
+        "p_gagne": 0.1765,
+        "p_top3": 0.5095,
+        "p_top5": 0.822,
         "rang_systeme": 5
-      },
-      {
-        "numero": 2,
-        "cheval": "BRAZAS",
-        "cote": 6.7,
-        "p_gagne": 0.1239,
-        "p_top3": 0.4222,
-        "p_top5": 0.724,
-        "rang_systeme": 7
       },
       {
         "numero": 3,
         "cheval": "NOCHE DE GIN'S",
-        "cote": 7.5,
-        "p_gagne": 0.1097,
-        "p_top3": 0.4032,
-        "p_top5": 0.7131,
+        "cote": 5.9,
+        "p_gagne": 0.1411,
+        "p_top3": 0.4687,
+        "p_top5": 0.7863,
         "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "EMPRESS LOVE",
+        "cote": 6.0,
+        "p_gagne": 0.1386,
+        "p_top3": 0.4562,
+        "p_top5": 0.7849,
+        "rang_systeme": 3
       }
     ]
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T12:34:29.254319+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R5C3",
+  "tendance": {
+    "decision": {
+      "classe": "intermédiaire",
+      "ouverture": {
+        "n_eff": 5.3127,
+        "entropie_norm": 0.9156,
+        "p_favori": 0.2859,
+        "ratio_1_2": 1.4619
+      },
+      "p_gagnant_dans_selection": 0.9025,
+      "nb_attendu_dans_top5": 3.944,
+      "p_au_moins": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.7779,
+        "5": 0.1661
+      },
+      "cote_source": "cote directe PMU",
+      "cote_horodatage": "2026-12-26T12:30:48+00:00",
+      "avertissements": [],
+      "criteres": [
+        {
+          "critere": "au moins 3 bons sur 5 ≥ 70 %",
+          "valeur": "100 %",
+          "respecte": true
+        },
+        {
+          "critere": "course lisible ou intermédiaire",
+          "valeur": "intermédiaire",
+          "respecte": true
+        }
+      ],
+      "selection": [
+        {
+          "numero": 1,
+          "cheval": "SANKY",
+          "cote": 3.1,
+          "p_gagne": 0.2859,
+          "p_top3": 0.6223,
+          "p_top5": 0.873,
+          "rang_systeme": 4
+        },
+        {
+          "numero": 4,
+          "cheval": "COLMADA DE FLORES",
+          "cote": 4.4,
+          "p_gagne": 0.1955,
+          "p_top3": 0.5272,
+          "p_top5": 0.8202,
+          "rang_systeme": 1
+        },
+        {
+          "numero": 5,
+          "cheval": "QUEEN ELIZABETH TWO",
+          "cote": 4.5,
+          "p_gagne": 0.1908,
+          "p_top3": 0.518,
+          "p_top5": 0.8138,
+          "rang_systeme": 5
+        },
+        {
+          "numero": 2,
+          "cheval": "BRAZAS",
+          "cote": 6.7,
+          "p_gagne": 0.1239,
+          "p_top3": 0.4222,
+          "p_top5": 0.724,
+          "rang_systeme": 7
+        },
+        {
+          "numero": 3,
+          "cheval": "NOCHE DE GIN'S",
+          "cote": 7.5,
+          "p_gagne": 0.1097,
+          "p_top3": 0.4032,
+          "p_top5": 0.7131,
+          "rang_systeme": 2
+        }
+      ]
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 4,
+        "cheval": "COLMADA DE FLORES",
+        "horse_id": "colmada-de-flores"
+      },
+      {
+        "rang": 2,
+        "numero": 3,
+        "cheval": "NOCHE DE GIN'S",
+        "horse_id": "noche-de-gin-s"
+      },
+      {
+        "rang": 3,
+        "numero": 7,
+        "cheval": "EMPRESS LOVE",
+        "horse_id": "empress-love"
+      },
+      {
+        "rang": 4,
+        "numero": 1,
+        "cheval": "SANKY",
+        "horse_id": "sanky"
+      },
+      {
+        "rang": 5,
+        "numero": 5,
+        "cheval": "QUEEN ELIZABETH TWO",
+        "horse_id": "queen-elizabeth-two"
+      },
+      {
+        "rang": 6,
+        "numero": 6,
+        "cheval": "HELENA GLOBAL",
+        "horse_id": "helena-global"
+      },
+      {
+        "rang": 7,
+        "numero": 2,
+        "cheval": "BRAZAS",
+        "horse_id": "brazas"
+      }
+    ],
+    "stored_at": "2026-12-26T12:34:29.254319+00:00"
+  },
+  "stored_at": "2026-12-26T17:53:56.062552+00:00"
 }
