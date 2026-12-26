@@ -444,12 +444,21 @@ def cmd_run(args: argparse.Namespace) -> int:
                     file=sys.stderr,
                 )
                 return 0
+        from hyperion.evaluation.results import conserver_tendance
+
+        conserver_tendance(existing, result.record)
         path = store.save(result.record)
         shown = path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
         print(f"Rapport stocké : {shown}", file=sys.stderr)
 
     if args.deliver:
         from hyperion.delivery import Delivery
+
+        if not tendance and not late:
+            # chaque envoi porte son nom et son heure (UTC = Ouagadougou)
+            heure = dt.datetime.now(dt.timezone.utc).strftime("%H:%M")
+            note = result.blocks.pop("avertissement", "✅ PRONOSTIC FINAL")
+            result.blocks = {"avertissement": f"{note} · {heure}", **result.blocks}
 
         reports = Delivery(settings).deliver(
             subject=f"Hyperion — {race.race_id}",

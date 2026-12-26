@@ -121,16 +121,34 @@ def formules(jeu: str):
     return [(nom, b) for nom, b in FORMULES.items() if b <= taille and not (taille == 5 and b)]
 
 
-def sans_doublons(racine: Path) -> list[dict]:
+def evaluations_par_version(racine: Path, version: str = "final") -> list[dict]:
+    """Évaluations d'une seule version : « final » ou « tendance ». Jamais mélangées."""
+    fiches = {}
+    for f in glob.glob(str(racine / "data/runs/*/*/*/*.json")):
+        rec = json.loads(Path(f).read_text(encoding="utf-8"))
+        fiches[rec.get("race_id")] = rec
+    out = []
+    for f in glob.glob(str(racine / "data/evaluations/**/*.json"), recursive=True):
+        ev = json.loads(Path(f).read_text(encoding="utf-8"))
+        # les anciennes évaluations n'ont pas de « type » : on le lit dans la fiche
+        type_ = ev.get("type") or ("tendance" if fiches.get(ev.get("race_id"), {}).get("provisoire") else "final")
+        if version == "tendance" and ev.get("tendance"):
+            ev = {**ev, **ev["tendance"]}
+        elif type_ != version or ev.get("exclu_des_statistiques"):
+            continue
+        out.append(ev)
+    return out
+
+
+def sans_doublons(racine: Path, version: str = "final") -> list[dict]:
     """Une même course analysée deux fois ne compte qu'une fois (dernière analyse gardée)."""
     heures = {}
     for f in glob.glob(str(racine / "data/runs/*/*/*/*.json")):
         rec = json.loads(Path(f).read_text(encoding="utf-8"))
         heures[rec.get("race_id")] = str(rec.get("stored_at") or "")
     uniques = {}
-    for f in glob.glob(str(racine / "data/evaluations/**/*.json"), recursive=True):
-        ev = json.loads(Path(f).read_text(encoding="utf-8"))
-        if ev.get("exclu_des_statistiques") or len(ev.get("selection") or []) < 5:
+    for ev in evaluations_par_version(racine, version):
+        if len(ev.get("selection") or []) < 5:
             continue
         cle = (ev["date"], tuple(ev.get("arrivee_top5") or []))
         ancien = uniques.get(cle)
@@ -139,9 +157,20 @@ def sans_doublons(racine: Path) -> list[dict]:
     return sorted(uniques.values(), key=lambda e: (e["date"], str(e.get("race_id"))))
 
 
-def construire(racine: Path, session=None) -> str:
+def comparaison(racine: Path) -> list[tuple]:
+    """Une ligne par course ayant une tendance : (date, course, bons tendance, bons final)."""
+    finals = {e["race_id"]: e for e in sans_doublons(racine, "final")}
+    lignes_ = []
+    for t in sans_doublons(racine, "tendance"):
+        f = finals.get(t["race_id"])
+        lignes_.append((t["date"], " ".join(str(t.get("course") or t["race_id"]).split()),
+                        t["bons_dans_top5"], f["bons_dans_top5"] if f else None))
+    return sorted(lignes_, reverse=True)
+
+
+def calculer(racine: Path, version: str, session=None) -> tuple[list, dict]:
     courses, stats = [], {}
-    for ev in sans_doublons(racine):
+    for ev in sans_doublons(racine, version):
         sel, arr = ev.get("selection") or [], ev.get("arrivee_top5") or []
         if len(arr) < 3:
             continue
@@ -180,11 +209,11 @@ def construire(racine: Path, session=None) -> str:
                             s["mise_off"] += reel["mise"]
                             s["gain_off"] += reel["gain"]
         courses.append(ligne)
+    return courses, stats
 
-    md = ["# Bilan financier de la sélection (montants en FCFA)", "",
-          "Simulation : « si ce ticket avait été joué ». Courses analysées après le départ exclues.",
-          "Ordre non compté (désordre seulement). Rapports ECD non inclus.", "",
-          "## Quelle formule ?", "",
+
+def tableaux(titre: str, courses: list, stats: dict) -> list[str]:
+    md = ["", f"## {titre} : quelle formule ?", "",
           "« Rapport moyen nécessaire » = ce que chaque ligne gagnante devrait payer en moyenne pour rentrer dans ses frais.", "",
           "| Courses | Jeu | Formule | Nb | Réussite | Rapport moyen nécessaire | Courses chiffrées | Mise | Gain | Net |",
           "|---|---|---|--:|--:|--:|--:|--:|--:|--:|"]
@@ -193,20 +222,42 @@ def construire(racine: Path, session=None) -> str:
         chiffre = (s["mise_off"], s["gain_off"], s["gain_off"] - s["mise_off"]) if s["n_off"] else ("—",) * 3
         md.append(f"| {groupe} | {jeu} | {nom} | {s['n']} | {s['succes'] / s['n']:.0%} | {seuil} | {s['n_off']} | "
                   + " | ".join(map(str, chiffre)) + " |")
-    md += ["", "## Course par course (rapports officiels trouvés)", "",
+    md += ["", f"## {titre} : course par course (rapports officiels trouvés)", "",
            "| Date | Course | Classe | Sélection | Arrivée | Jeu | Formule | Mise | Gain | Net |",
            "|---|---|---|---|---|---|---|--:|--:|--:|"]
     for c in reversed(courses):
         for p in c["paris"]:
             md.append(f"| {c['date']} | {c['course']} | {c['classe']} | {'-'.join(map(str, c['selection']))} | "
                       f"{'-'.join(map(str, c['arrivee']))} | {p['jeu']} | {p['formule']} | {p['mise']} | {p['gain']} | {p['net']} |")
+    return md
+
+
+def construire(racine: Path, session=None) -> str:
+    courses, stats = calculer(racine, "final", session)
+    matin, stats_matin = calculer(racine, "tendance", session)
+    md = ["# Bilan financier de la sélection (montants en FCFA)", "",
+          "Simulation : « si ce ticket avait été joué ». Courses analysées après le départ exclues.",
+          "Ordre non compté (désordre seulement). Rapports ECD non inclus.",
+          "Pronostic final et tendance du matin sont comptés séparément, jamais additionnés."]
+    md += tableaux("Pronostic final", courses, stats)
+    md += tableaux("Tendance du matin", matin, stats_matin)
+    lignes_ = comparaison(racine)
+    md += ["", "## Tendance contre final (bons chevaux sur 5)", "",
+           "| Date | Course | Tendance | Final |", "|---|---|--:|--:|"]
+    md += [f"| {d} | {n} | {t} | {'pas publié' if f is None else f} |" for d, n, t, f in lignes_]
+    deux = [(t, f) for _, _, t, f in lignes_ if f is not None]
+    if deux:
+        md += ["", f"Sur les {len(deux)} course(s) ayant les deux : tendance {sum(t for t, _ in deux) / len(deux):.2f}/5, "
+                   f"final {sum(f for _, f in deux) / len(deux):.2f}/5."]
     md += tickets_du_jour(racine)
     sortie = racine / "data/metrics"
     sortie.mkdir(parents=True, exist_ok=True)
     (sortie / "bilan_financier.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    # bilan_financier.json garde son format et ne contient que les finaux (lu par d'autres applications)
     (sortie / "bilan_financier.json").write_text(json.dumps(courses, ensure_ascii=False, indent=1), encoding="utf-8")
+    (sortie / "bilan_tendance.json").write_text(json.dumps(matin, ensure_ascii=False, indent=1), encoding="utf-8")
     n = sum(1 for c in courses if c["paris"])
-    return f"{len(courses)} courses, {n} avec rapport officiel -> data/metrics/bilan_financier.md"
+    return f"{len(courses)} finaux ({n} avec rapport officiel), {len(matin)} tendances -> data/metrics/bilan_financier.md"
 
 
 def tickets_du_jour(racine: Path) -> list[str]:

@@ -48,7 +48,7 @@ def envoyer(date, lignes) -> bool:
     from hyperion.config import Settings
     from hyperion.delivery import Delivery
 
-    titre = f"⏳ Tendance du matin {date} (provisoire) : {len(lignes)} course(s)"
+    titre = f"⏳ Tendance du matin {date} (provisoire, {dt.datetime.now(dt.timezone.utc):%H:%M}) : {len(lignes)} course(s)"
     messages = [titre + "\n" + "\n".join(lignes[i:i + 60]) for i in range(0, len(lignes), 60)]
     tout_ok = True
     for r in Delivery(Settings()).deliver(subject=titre, messages=messages or [titre]):
