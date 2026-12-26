@@ -276,10 +276,10 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 ## Tickets possibles — analyses du 26/12/2026
 
 ### PRIX DE STRASBOURG — PARIS -VINCENNES (course ouverte)
-Sélection : 12-10-9-14-8
-- Tiercé, 5 chevaux combinés : 10 ligne(s), 2000 FCFA → 12-10-9 / 12-10-14 / 12-10-8 / 12-9-14 / 12-9-8 / 12-14-8 / 10-9-14 / 10-9-8 / 10-14-8 / 9-14-8
-- Tiercé, 1 base + 4 : 6 ligne(s), 1200 FCFA → 12-10-9 / 12-10-14 / 12-10-8 / 12-9-14 / 12-9-8 / 12-14-8
-- Tiercé, 2 bases + 3 : 3 ligne(s), 600 FCFA → 12-10-9 / 12-10-14 / 12-10-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-10 / 12-9 / 12-14 / 12-8 / 10-9 / 10-14 / 10-8 / 9-14 / 9-8 / 14-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-10 / 12-9 / 12-14 / 12-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-10
+Sélection : 12-8-14-9-10
+- Tiercé, 5 chevaux combinés : 10 ligne(s), 2000 FCFA → 12-8-14 / 12-8-9 / 12-8-10 / 12-14-9 / 12-14-10 / 12-9-10 / 8-14-9 / 8-14-10 / 8-9-10 / 14-9-10
+- Tiercé, 1 base + 4 : 6 ligne(s), 1200 FCFA → 12-8-14 / 12-8-9 / 12-8-10 / 12-14-9 / 12-14-10 / 12-9-10
+- Tiercé, 2 bases + 3 : 3 ligne(s), 600 FCFA → 12-8-14 / 12-8-9 / 12-8-10
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-8 / 12-14 / 12-9 / 12-10 / 8-14 / 8-9 / 8-10 / 14-9 / 14-10 / 9-10
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-8 / 12-14 / 12-9 / 12-10
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-8
