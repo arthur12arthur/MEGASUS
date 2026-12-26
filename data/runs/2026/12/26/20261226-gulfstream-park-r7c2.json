@@ -1,0 +1,1073 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-gulfstream-park-r7c2",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R7",
+    "hippodrome": "GULFSTREAM PARK",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T17:51:00+00:00",
+    "race_number": 2,
+    "name": "CLAIMING 1600",
+    "distance_m": 1600,
+    "terrain": null,
+    "prize": 22121.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T12:29:22.511229+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "other-level",
+        "name": "OTHER LEVEL",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "araucano",
+        "name": "ARAUCANO",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "candy-road",
+        "name": "CANDY ROAD",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nice-try-riley",
+        "name": "NICE TRY RILEY",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sponge-time",
+        "name": "SPONGE TIME",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "el-orejon",
+        "name": "EL OREJON",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "richeztoo",
+        "name": "RICHEZTOO",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "OTHER LEVEL (other-level) : aucune cote récente disponible",
+      "ARAUCANO (araucano) : aucune cote récente disponible",
+      "CANDY ROAD (candy-road) : aucune cote récente disponible",
+      "NICE TRY RILEY (nice-try-riley) : aucune cote récente disponible",
+      "SPONGE TIME (sponge-time) : aucune cote récente disponible",
+      "EL OREJON (el-orejon) : aucune cote récente disponible",
+      "RICHEZTOO (richeztoo) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "other-level",
+      "araucano",
+      "candy-road",
+      "nice-try-riley",
+      "sponge-time",
+      "el-orejon",
+      "richeztoo"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nice-try-riley",
+        "name": "NICE TRY RILEY",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.049686342191544,
+          "forme": 7.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.9753,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "el-orejon",
+        "name": "EL OREJON",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.27933377622043,
+          "forme": 5.611940298507463,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.1057,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "richeztoo",
+        "name": "RICHEZTOO",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.083333333333334,
+          "forme": 6.283582089552238,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.7314,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "candy-road",
+        "name": "CANDY ROAD",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.615321512678629,
+          "forme": 6.358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.5022,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "other-level",
+        "name": "OTHER LEVEL",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.782052674083721,
+          "forme": 5.014925373134329,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0045,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sponge-time",
+        "name": "SPONGE TIME",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.887172938888208,
+          "forme": 4.940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.4705,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "araucano",
+        "name": "ARAUCANO",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.273648590912472,
+          "forme": 3.3582089552238803,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.9909,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nice-try-riley",
+      "el-orejon",
+      "richeztoo",
+      "candy-road",
+      "other-level",
+      "sponge-time",
+      "araucano"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "other-level": {
+          "horse_id": "other-level",
+          "name": "OTHER LEVEL",
+          "p_win": 0.10444,
+          "p_top3": 0.3485,
+          "p_top5": 0.6591,
+          "expected_position": 4.3377,
+          "position_distribution": {
+            "1": 0.10444,
+            "2": 0.11488,
+            "3": 0.12918,
+            "4": 0.14412,
+            "5": 0.16648,
+            "6": 0.17918,
+            "7": 0.16172
+          }
+        },
+        "araucano": {
+          "horse_id": "araucano",
+          "name": "ARAUCANO",
+          "p_win": 0.0631,
+          "p_top3": 0.22374,
+          "p_top5": 0.46432,
+          "expected_position": 5.1243,
+          "position_distribution": {
+            "1": 0.0631,
+            "2": 0.0738,
+            "3": 0.08684,
+            "4": 0.10508,
+            "5": 0.1355,
+            "6": 0.19446,
+            "7": 0.34122
+          }
+        },
+        "candy-road": {
+          "horse_id": "candy-road",
+          "name": "CANDY ROAD",
+          "p_win": 0.13558,
+          "p_top3": 0.43346,
+          "p_top5": 0.7536,
+          "expected_position": 3.8989,
+          "position_distribution": {
+            "1": 0.13558,
+            "2": 0.14726,
+            "3": 0.15062,
+            "4": 0.16154,
+            "5": 0.1586,
+            "6": 0.147,
+            "7": 0.0994
+          }
+        },
+        "nice-try-riley": {
+          "horse_id": "nice-try-riley",
+          "name": "NICE TRY RILEY",
+          "p_win": 0.28216,
+          "p_top3": 0.70576,
+          "p_top5": 0.93426,
+          "expected_position": 2.7343,
+          "position_distribution": {
+            "1": 0.28216,
+            "2": 0.23616,
+            "3": 0.18744,
+            "4": 0.13654,
+            "5": 0.09196,
+            "6": 0.04866,
+            "7": 0.01708
+          }
+        },
+        "sponge-time": {
+          "horse_id": "sponge-time",
+          "name": "SPONGE TIME",
+          "p_win": 0.07814,
+          "p_top3": 0.27568,
+          "p_top5": 0.55532,
+          "expected_position": 4.765,
+          "position_distribution": {
+            "1": 0.07814,
+            "2": 0.09022,
+            "3": 0.10732,
+            "4": 0.12868,
+            "5": 0.15096,
+            "6": 0.1978,
+            "7": 0.24688
+          }
+        },
+        "el-orejon": {
+          "horse_id": "el-orejon",
+          "name": "EL OREJON",
+          "p_win": 0.18314,
+          "p_top3": 0.54012,
+          "p_top5": 0.8432,
+          "expected_position": 3.4188,
+          "position_distribution": {
+            "1": 0.18314,
+            "2": 0.18102,
+            "3": 0.17596,
+            "4": 0.1628,
+            "5": 0.14028,
+            "6": 0.10448,
+            "7": 0.05232
+          }
+        },
+        "richeztoo": {
+          "horse_id": "richeztoo",
+          "name": "RICHEZTOO",
+          "p_win": 0.15344,
+          "p_top3": 0.47274,
+          "p_top5": 0.7902,
+          "expected_position": 3.7209,
+          "position_distribution": {
+            "1": 0.15344,
+            "2": 0.15666,
+            "3": 0.16264,
+            "4": 0.16124,
+            "5": 0.15622,
+            "6": 0.12842,
+            "7": 0.08138
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nice-try-riley",
+          "el-orejon",
+          "richeztoo"
+        ],
+        "23": [
+          "nice-try-riley",
+          "el-orejon",
+          "richeztoo"
+        ],
+        "37": [
+          "nice-try-riley",
+          "el-orejon",
+          "richeztoo"
+        ],
+        "51": [
+          "nice-try-riley",
+          "el-orejon",
+          "richeztoo"
+        ],
+        "73": [
+          "nice-try-riley",
+          "el-orejon",
+          "richeztoo"
+        ]
+      },
+      "reference_top": [
+        "el-orejon",
+        "nice-try-riley",
+        "richeztoo"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nice-try-riley": 10.0,
+        "el-orejon": 5.0,
+        "richeztoo": 0.0
+      },
+      "order": [
+        "nice-try-riley",
+        "el-orejon",
+        "richeztoo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nice-try-riley": 6.0,
+        "el-orejon": 5.0,
+        "richeztoo": 4.0,
+        "candy-road": 3.0,
+        "other-level": 2.0,
+        "sponge-time": 1.0,
+        "araucano": 0.0
+      },
+      "order": [
+        "nice-try-riley",
+        "el-orejon",
+        "richeztoo",
+        "candy-road",
+        "other-level",
+        "sponge-time",
+        "araucano"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nice-try-riley",
+        "el-orejon",
+        "richeztoo",
+        "candy-road",
+        "other-level",
+        "sponge-time",
+        "araucano"
+      ],
+      "copeland": {
+        "nice-try-riley": 6.0,
+        "el-orejon": 4.0,
+        "richeztoo": 2.0,
+        "candy-road": 0.0,
+        "other-level": -2.0,
+        "sponge-time": -4.0,
+        "araucano": -6.0
+      },
+      "normalized": {
+        "nice-try-riley": 1.0,
+        "el-orejon": 0.8333,
+        "richeztoo": 0.6667,
+        "candy-road": 0.5,
+        "other-level": 0.3333,
+        "sponge-time": 0.1667,
+        "araucano": 0.0
+      },
+      "mean_rank": {
+        "nice-try-riley": 0.0,
+        "el-orejon": 1.0,
+        "richeztoo": 2.0,
+        "candy-road": 3.0,
+        "other-level": 4.0,
+        "sponge-time": 5.0,
+        "araucano": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "other-level",
+        "name": "OTHER LEVEL",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "araucano",
+        "name": "ARAUCANO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "candy-road",
+        "name": "CANDY ROAD",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nice-try-riley",
+        "name": "NICE TRY RILEY",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sponge-time",
+        "name": "SPONGE TIME",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "el-orejon",
+        "name": "EL OREJON",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "richeztoo",
+        "name": "RICHEZTOO",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nice-try-riley",
+      "el-orejon",
+      "richeztoo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nice-try-riley",
+          "richeztoo",
+          "candy-road",
+          "el-orejon",
+          "other-level",
+          "araucano",
+          "sponge-time"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:26:50.462942+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {},
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nice-try-riley",
+      "el-orejon",
+      "richeztoo",
+      "candy-road",
+      "other-level"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.304,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 4.348,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.0
+    },
+    "missing_data": [
+      "n°1 · OTHER LEVEL : odds",
+      "n°1 · OTHER LEVEL : aptitude",
+      "n°2 · ARAUCANO : odds",
+      "n°2 · ARAUCANO : aptitude",
+      "n°3 · CANDY ROAD : odds",
+      "n°3 · CANDY ROAD : aptitude",
+      "n°4 · NICE TRY RILEY : odds",
+      "n°4 · NICE TRY RILEY : aptitude",
+      "n°5 · SPONGE TIME : odds",
+      "n°5 · SPONGE TIME : aptitude",
+      "n°6 · EL OREJON : odds",
+      "n°6 · EL OREJON : aptitude",
+      "n°7 · RICHEZTOO : odds",
+      "n°7 · RICHEZTOO : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.87 (saturé à 2.0) → 4.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 60% (14 champ(s) manquant(s)) → 6.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T17:51:00+00:00",
+    "betting_close": "2026-12-26T17:41:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T12:29:22.526065+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 311.62,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T17:51:00+00:00",
+      "start_paris": "2026-12-26T18:51:00+01:00",
+      "close_lonab": "2026-12-26T17:41:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "NICE TRY RILEY",
+      "horse_id": "nice-try-riley"
+    },
+    {
+      "rang": 2,
+      "numero": 6,
+      "cheval": "EL OREJON",
+      "horse_id": "el-orejon"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "RICHEZTOO",
+      "horse_id": "richeztoo"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "CANDY ROAD",
+      "horse_id": "candy-road"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "OTHER LEVEL",
+      "horse_id": "other-level"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "SPONGE TIME",
+      "horse_id": "sponge-time"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "ARAUCANO",
+      "horse_id": "araucano"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "NICE TRY RILEY",
+      "score": 7.9753
+    },
+    {
+      "numero": 6,
+      "cheval": "EL OREJON",
+      "score": 7.1057
+    },
+    {
+      "numero": 7,
+      "cheval": "RICHEZTOO",
+      "score": 6.7314
+    },
+    {
+      "numero": 3,
+      "cheval": "CANDY ROAD",
+      "score": 6.5022
+    },
+    {
+      "numero": 1,
+      "cheval": "OTHER LEVEL",
+      "score": 6.0045
+    },
+    {
+      "numero": 5,
+      "cheval": "SPONGE TIME",
+      "score": 5.4705
+    },
+    {
+      "numero": 2,
+      "cheval": "ARAUCANO",
+      "score": 4.9909
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-26T12:29:22.527003+00:00"
+}

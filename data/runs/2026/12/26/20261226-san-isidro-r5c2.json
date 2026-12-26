@@ -1,0 +1,1309 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-san-isidro-r5c2",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T17:44:00+00:00",
+    "race_number": 2,
+    "name": "PREMIO COMPARSERO 2016",
+    "distance_m": 1000,
+    "terrain": null,
+    "prize": 4927.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T12:26:49.847032+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sunny-ray",
+        "name": "SUNNY RAY",
+        "number": 1,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.5,
+        "delta": -0.06779661016949158,
+        "implied_shift": -0.012326656394453017,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "don-mohicano",
+        "name": "DON MOHICANO",
+        "number": 2,
+        "odds_pdf": 2.3,
+        "odds_latest": 2.5,
+        "delta": 0.08695652173913052,
+        "implied_shift": 0.034782608695652195,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "pasado-de-copas",
+        "name": "PASADO DE COPAS",
+        "number": 3,
+        "odds_pdf": 4.1,
+        "odds_latest": 4.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "el-paradigma",
+        "name": "EL PARADIGMA",
+        "number": 4,
+        "odds_pdf": 11.0,
+        "odds_latest": 8.3,
+        "delta": -0.2454545454545454,
+        "implied_shift": -0.029572836801752447,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "pripioca-mio",
+        "name": "PRIPIOCA MIO",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 14.0,
+        "delta": 0.07692307692307693,
+        "implied_shift": 0.005494505494505503,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lightning-bolt",
+        "name": "LIGHTNING BOLT",
+        "number": 6,
+        "odds_pdf": 9.2,
+        "odds_latest": 9.1,
+        "delta": -0.010869565217391266,
+        "implied_shift": -0.001194457716196834,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "epoch-era",
+        "name": "EPOCH ERA",
+        "number": 7,
+        "odds_pdf": 20.0,
+        "odds_latest": 18.0,
+        "delta": -0.1,
+        "implied_shift": -0.00555555555555555,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "sunny-ray",
+      "don-mohicano",
+      "pasado-de-copas",
+      "el-paradigma",
+      "pripioca-mio",
+      "lightning-bolt",
+      "epoch-era"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lightning-bolt",
+        "name": "LIGHTNING BOLT",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.918150572232648,
+          "forme": 6.895522388059701,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4682,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "epoch-era",
+        "name": "EPOCH ERA",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.652845172903623,
+          "forme": 5.052238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0686,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "don-mohicano",
+        "name": "DON MOHICANO",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.215585006520213,
+          "forme": 6.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8515,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pripioca-mio",
+        "name": "PRIPIOCA MIO",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.851851851851851,
+          "forme": 5.41044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2176,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "el-paradigma",
+        "name": "EL PARADIGMA",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.116627201455378,
+          "forme": 3.194029850746269,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9507,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sunny-ray",
+        "name": "SUNNY RAY",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.044716071194365,
+          "forme": 4.276119402985075,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2665,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "pasado-de-copas",
+        "name": "PASADO DE COPAS",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.585985021043932,
+          "forme": 3.1641791044776117,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.0804,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lightning-bolt",
+      "epoch-era",
+      "don-mohicano",
+      "pripioca-mio",
+      "el-paradigma",
+      "sunny-ray",
+      "pasado-de-copas"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sunny-ray": {
+          "horse_id": "sunny-ray",
+          "name": "SUNNY RAY",
+          "p_win": 0.0787,
+          "p_top3": 0.26734,
+          "p_top5": 0.53422,
+          "expected_position": 4.8355,
+          "position_distribution": {
+            "1": 0.0787,
+            "2": 0.08832,
+            "3": 0.10032,
+            "4": 0.12102,
+            "5": 0.14586,
+            "6": 0.19466,
+            "7": 0.27112
+          }
+        },
+        "don-mohicano": {
+          "horse_id": "don-mohicano",
+          "name": "DON MOHICANO",
+          "p_win": 0.1768,
+          "p_top3": 0.5193,
+          "p_top5": 0.82556,
+          "expected_position": 3.5117,
+          "position_distribution": {
+            "1": 0.1768,
+            "2": 0.17184,
+            "3": 0.17066,
+            "4": 0.16202,
+            "5": 0.14424,
+            "6": 0.1111,
+            "7": 0.06334
+          }
+        },
+        "pasado-de-copas": {
+          "horse_id": "pasado-de-copas",
+          "name": "PASADO DE COPAS",
+          "p_win": 0.07244,
+          "p_top3": 0.24952,
+          "p_top5": 0.50234,
+          "expected_position": 4.9669,
+          "position_distribution": {
+            "1": 0.07244,
+            "2": 0.08116,
+            "3": 0.09592,
+            "4": 0.11164,
+            "5": 0.14118,
+            "6": 0.19168,
+            "7": 0.30598
+          }
+        },
+        "el-paradigma": {
+          "horse_id": "el-paradigma",
+          "name": "EL PARADIGMA",
+          "p_win": 0.11294,
+          "p_top3": 0.36444,
+          "p_top5": 0.67206,
+          "expected_position": 4.2646,
+          "position_distribution": {
+            "1": 0.11294,
+            "2": 0.11914,
+            "3": 0.13236,
+            "4": 0.14428,
+            "5": 0.16334,
+            "6": 0.17312,
+            "7": 0.15482
+          }
+        },
+        "pripioca-mio": {
+          "horse_id": "pripioca-mio",
+          "name": "PRIPIOCA MIO",
+          "p_win": 0.12474,
+          "p_top3": 0.40594,
+          "p_top5": 0.71838,
+          "expected_position": 4.0486,
+          "position_distribution": {
+            "1": 0.12474,
+            "2": 0.13918,
+            "3": 0.14202,
+            "4": 0.1546,
+            "5": 0.15784,
+            "6": 0.1595,
+            "7": 0.12212
+          }
+        },
+        "lightning-bolt": {
+          "horse_id": "lightning-bolt",
+          "name": "LIGHTNING BOLT",
+          "p_win": 0.23754,
+          "p_top3": 0.63354,
+          "p_top5": 0.89638,
+          "expected_position": 3.031,
+          "position_distribution": {
+            "1": 0.23754,
+            "2": 0.2116,
+            "3": 0.1844,
+            "4": 0.14946,
+            "5": 0.11338,
+            "6": 0.07302,
+            "7": 0.0306
+          }
+        },
+        "epoch-era": {
+          "horse_id": "epoch-era",
+          "name": "EPOCH ERA",
+          "p_win": 0.19684,
+          "p_top3": 0.55992,
+          "p_top5": 0.85106,
+          "expected_position": 3.3417,
+          "position_distribution": {
+            "1": 0.19684,
+            "2": 0.18876,
+            "3": 0.17432,
+            "4": 0.15698,
+            "5": 0.13416,
+            "6": 0.09692,
+            "7": 0.05202
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lightning-bolt",
+          "epoch-era",
+          "don-mohicano"
+        ],
+        "23": [
+          "lightning-bolt",
+          "epoch-era",
+          "don-mohicano"
+        ],
+        "37": [
+          "lightning-bolt",
+          "epoch-era",
+          "don-mohicano"
+        ],
+        "51": [
+          "lightning-bolt",
+          "epoch-era",
+          "don-mohicano"
+        ],
+        "73": [
+          "lightning-bolt",
+          "epoch-era",
+          "don-mohicano"
+        ]
+      },
+      "reference_top": [
+        "don-mohicano",
+        "epoch-era",
+        "lightning-bolt"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lightning-bolt": 10.0,
+        "epoch-era": 5.0,
+        "don-mohicano": 0.0
+      },
+      "order": [
+        "lightning-bolt",
+        "epoch-era",
+        "don-mohicano"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lightning-bolt": 6.0,
+        "epoch-era": 5.0,
+        "don-mohicano": 4.0,
+        "pripioca-mio": 3.0,
+        "el-paradigma": 2.0,
+        "sunny-ray": 1.0,
+        "pasado-de-copas": 0.0
+      },
+      "order": [
+        "lightning-bolt",
+        "epoch-era",
+        "don-mohicano",
+        "pripioca-mio",
+        "el-paradigma",
+        "sunny-ray",
+        "pasado-de-copas"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lightning-bolt",
+        "epoch-era",
+        "don-mohicano",
+        "pripioca-mio",
+        "el-paradigma",
+        "sunny-ray",
+        "pasado-de-copas"
+      ],
+      "copeland": {
+        "lightning-bolt": 6.0,
+        "epoch-era": 4.0,
+        "don-mohicano": 2.0,
+        "pripioca-mio": 0.0,
+        "el-paradigma": -2.0,
+        "sunny-ray": -4.0,
+        "pasado-de-copas": -6.0
+      },
+      "normalized": {
+        "lightning-bolt": 1.0,
+        "epoch-era": 0.8333,
+        "don-mohicano": 0.6667,
+        "pripioca-mio": 0.5,
+        "el-paradigma": 0.3333,
+        "sunny-ray": 0.1667,
+        "pasado-de-copas": 0.0
+      },
+      "mean_rank": {
+        "lightning-bolt": 0.0,
+        "epoch-era": 1.0,
+        "don-mohicano": 2.0,
+        "pripioca-mio": 3.0,
+        "el-paradigma": 4.0,
+        "sunny-ray": 5.0,
+        "pasado-de-copas": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sunny-ray",
+        "name": "SUNNY RAY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "don-mohicano",
+        "name": "DON MOHICANO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pasado-de-copas",
+        "name": "PASADO DE COPAS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "el-paradigma",
+        "name": "EL PARADIGMA",
+        "number": 4,
+        "signals": [
+          "cote fondue de -25% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "pripioca-mio",
+        "name": "PRIPIOCA MIO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lightning-bolt",
+        "name": "LIGHTNING BOLT",
+        "number": 6,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 1 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "epoch-era",
+        "name": "EPOCH ERA",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "el-paradigma",
+      "lightning-bolt",
+      "epoch-era"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "don-mohicano",
+          "lightning-bolt",
+          "el-paradigma",
+          "pripioca-mio",
+          "sunny-ray",
+          "pasado-de-copas",
+          "epoch-era"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:24:17.804542+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "sunny-ray": 0.153682,
+      "don-mohicano": 0.338101,
+      "pasado-de-copas": 0.206159,
+      "el-paradigma": 0.101838,
+      "pripioca-mio": 0.060375,
+      "lightning-bolt": 0.092885,
+      "epoch-era": 0.046959
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lightning-bolt",
+      "epoch-era",
+      "don-mohicano",
+      "pripioca-mio",
+      "el-paradigma"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.099,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 1.9981,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SUNNY RAY : aptitude",
+      "n°2 · DON MOHICANO : aptitude",
+      "n°3 · PASADO DE COPAS : aptitude",
+      "n°4 · EL PARADIGMA : aptitude",
+      "n°5 · PRIPIOCA MIO : aptitude",
+      "n°6 · LIGHTNING BOLT : aptitude",
+      "n°7 · EPOCH ERA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.40 (saturé à 2.0) → 2.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T17:44:00+00:00",
+    "betting_close": "2026-12-26T17:34:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T12:26:49.861963+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 307.17,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T17:44:00+00:00",
+      "start_paris": "2026-12-26T18:44:00+01:00",
+      "close_lonab": "2026-12-26T17:34:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "don-mohicano",
+          "number": 2,
+          "name": "DON MOHICANO",
+          "odds": 2.5,
+          "p_win": 0.35704122205163286,
+          "p_top3": 0.686,
+          "p_top5": 0.9068,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "pasado-de-copas",
+          "number": 3,
+          "name": "PASADO DE COPAS",
+          "odds": 4.1,
+          "p_win": 0.20881571321176218,
+          "p_top3": 0.55895,
+          "p_top5": 0.8385,
+          "system_rank": 7
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "don-mohicano",
+          "number": 2,
+          "name": "DON MOHICANO",
+          "odds": 2.5,
+          "p_win": 0.35704122205163286,
+          "p_top3": 0.686,
+          "p_top5": 0.9068,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "pasado-de-copas",
+          "number": 3,
+          "name": "PASADO DE COPAS",
+          "odds": 4.1,
+          "p_win": 0.20881571321176218,
+          "p_top3": 0.55895,
+          "p_top5": 0.8385,
+          "system_rank": 7
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "don-mohicano",
+        "number": 2,
+        "name": "DON MOHICANO",
+        "odds": 2.5,
+        "p_win": 0.35704122205163286,
+        "p_top3": 0.686,
+        "p_top5": 0.9068,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "pasado-de-copas",
+        "number": 3,
+        "name": "PASADO DE COPAS",
+        "odds": 4.1,
+        "p_win": 0.20881571321176218,
+        "p_top3": 0.55895,
+        "p_top5": 0.8385,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "sunny-ray",
+        "number": 1,
+        "name": "SUNNY RAY",
+        "odds": 5.5,
+        "p_win": 0.1518551228540868,
+        "p_top3": 0.48245,
+        "p_top5": 0.78655,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "el-paradigma",
+        "number": 4,
+        "name": "EL PARADIGMA",
+        "odds": 8.3,
+        "p_win": 0.0971959874189479,
+        "p_top3": 0.3831,
+        "p_top5": 0.6945,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "lightning-bolt",
+        "number": 6,
+        "name": "LIGHTNING BOLT",
+        "odds": 9.1,
+        "p_win": 0.08796626045448697,
+        "p_top3": 0.36025,
+        "p_top5": 0.67575,
+        "system_rank": 1
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "don-mohicano",
+            "number": 2,
+            "name": "DON MOHICANO",
+            "odds": 2.5,
+            "p_win": 0.35704122205163286,
+            "p_top3": 0.686,
+            "p_top5": 0.9068,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "pasado-de-copas",
+            "number": 3,
+            "name": "PASADO DE COPAS",
+            "odds": 4.1,
+            "p_win": 0.20881571321176218,
+            "p_top3": 0.55895,
+            "p_top5": 0.8385,
+            "system_rank": 7
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "don-mohicano",
+            "number": 2,
+            "name": "DON MOHICANO",
+            "odds": 2.5,
+            "p_win": 0.35704122205163286,
+            "p_top3": 0.686,
+            "p_top5": 0.9068,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "pasado-de-copas",
+            "number": 3,
+            "name": "PASADO DE COPAS",
+            "odds": 4.1,
+            "p_win": 0.20881571321176218,
+            "p_top3": 0.55895,
+            "p_top5": 0.8385,
+            "system_rank": 7
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "LIGHTNING BOLT",
+      "horse_id": "lightning-bolt"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "EPOCH ERA",
+      "horse_id": "epoch-era"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "DON MOHICANO",
+      "horse_id": "don-mohicano"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "PRIPIOCA MIO",
+      "horse_id": "pripioca-mio"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "EL PARADIGMA",
+      "horse_id": "el-paradigma"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "SUNNY RAY",
+      "horse_id": "sunny-ray"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "PASADO DE COPAS",
+      "horse_id": "pasado-de-copas"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "LIGHTNING BOLT",
+      "score": 7.4682
+    },
+    {
+      "numero": 7,
+      "cheval": "EPOCH ERA",
+      "score": 7.0686
+    },
+    {
+      "numero": 2,
+      "cheval": "DON MOHICANO",
+      "score": 6.8515
+    },
+    {
+      "numero": 5,
+      "cheval": "PRIPIOCA MIO",
+      "score": 6.2176
+    },
+    {
+      "numero": 4,
+      "cheval": "EL PARADIGMA",
+      "score": 5.9507
+    },
+    {
+      "numero": 1,
+      "cheval": "SUNNY RAY",
+      "score": 5.2665
+    },
+    {
+      "numero": 3,
+      "cheval": "PASADO DE COPAS",
+      "score": 5.0804
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.6268,
+      "entropie_norm": 0.881,
+      "p_favori": 0.357,
+      "ratio_1_2": 1.7098
+    },
+    "p_gagnant_dans_selection": 0.9066,
+    "nb_attendu_dans_top5": 3.902,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.758,
+      "5": 0.1441
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T12:15:26+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "DON MOHICANO",
+        "cote": 2.5,
+        "p_gagne": 0.357,
+        "p_top3": 0.686,
+        "p_top5": 0.9068,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "PASADO DE COPAS",
+        "cote": 4.1,
+        "p_gagne": 0.2088,
+        "p_top3": 0.5589,
+        "p_top5": 0.8385,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 1,
+        "cheval": "SUNNY RAY",
+        "cote": 5.5,
+        "p_gagne": 0.1519,
+        "p_top3": 0.4824,
+        "p_top5": 0.7865,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 4,
+        "cheval": "EL PARADIGMA",
+        "cote": 8.3,
+        "p_gagne": 0.0972,
+        "p_top3": 0.3831,
+        "p_top5": 0.6945,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 6,
+        "cheval": "LIGHTNING BOLT",
+        "cote": 9.1,
+        "p_gagne": 0.088,
+        "p_top3": 0.3603,
+        "p_top5": 0.6757,
+        "rang_systeme": 1
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-26T12:26:49.866505+00:00"
+}

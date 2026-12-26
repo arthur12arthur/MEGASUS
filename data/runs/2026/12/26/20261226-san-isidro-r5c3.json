@@ -1,0 +1,1309 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261226-san-isidro-r5c3",
+  "date": "2026-12-26",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R5",
+    "hippodrome": "SAN ISIDRO",
+    "date": "2026-12-26",
+    "start_time": "2026-12-26T18:18:00+00:00",
+    "race_number": 3,
+    "name": "PREMIO AJOOL 2019",
+    "distance_m": 1400,
+    "terrain": null,
+    "prize": 7116.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-26T12:34:29.234717+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "sanky",
+        "name": "SANKY",
+        "number": 1,
+        "odds_pdf": 3.6,
+        "odds_latest": 3.1,
+        "delta": -0.1388888888888889,
+        "implied_shift": -0.044802867383512524,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "brazas",
+        "name": "BRAZAS",
+        "number": 2,
+        "odds_pdf": 8.8,
+        "odds_latest": 6.7,
+        "delta": -0.23863636363636367,
+        "implied_shift": -0.035617367706919936,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "noche-de-gin-s",
+        "name": "NOCHE DE GIN'S",
+        "number": 3,
+        "odds_pdf": 6.8,
+        "odds_latest": 7.5,
+        "delta": 0.10294117647058826,
+        "implied_shift": 0.013725490196078438,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "colmada-de-flores",
+        "name": "COLMADA DE FLORES",
+        "number": 4,
+        "odds_pdf": 3.6,
+        "odds_latest": 4.4,
+        "delta": 0.2222222222222223,
+        "implied_shift": 0.050505050505050525,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "queen-elizabeth-two",
+        "name": "QUEEN ELIZABETH TWO",
+        "number": 5,
+        "odds_pdf": 4.3,
+        "odds_latest": 4.5,
+        "delta": 0.046511627906976785,
+        "implied_shift": 0.010335917312661508,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "helena-global",
+        "name": "HELENA GLOBAL",
+        "number": 6,
+        "odds_pdf": 27.0,
+        "odds_latest": 18.0,
+        "delta": -0.3333333333333333,
+        "implied_shift": -0.018518518518518517,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "empress-love",
+        "name": "EMPRESS LOVE",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 15.0,
+        "delta": 0.5,
+        "implied_shift": 0.03333333333333334,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "sanky",
+      "brazas",
+      "noche-de-gin-s",
+      "colmada-de-flores",
+      "queen-elizabeth-two",
+      "helena-global",
+      "empress-love"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "colmada-de-flores",
+        "name": "COLMADA DE FLORES",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.269268845136338,
+          "forme": 6.664179104477611,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.003,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noche-de-gin-s",
+        "name": "NOCHE DE GIN'S",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.151379229994761,
+          "forme": 6.544776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8845,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "empress-love",
+        "name": "EMPRESS LOVE",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.99999969988765,
+          "forme": 4.059701492537314,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.2663,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sanky",
+        "name": "SANKY",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.925925925925926,
+          "forme": 5.947761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9355,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "queen-elizabeth-two",
+        "name": "QUEEN ELIZABETH TWO",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.840960545600234,
+          "forme": 4.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.893,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "helena-global",
+        "name": "HELENA GLOBAL",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.329562464023506,
+          "forme": 1.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1881,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "brazas",
+        "name": "BRAZAS",
+        "number": 2,
+        "dimensions": {
+          "historique": 5.517980038554745,
+          "forme": 1.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.8716,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "colmada-de-flores",
+      "noche-de-gin-s",
+      "empress-love",
+      "sanky",
+      "queen-elizabeth-two",
+      "helena-global",
+      "brazas"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "sanky": {
+          "horse_id": "sanky",
+          "name": "SANKY",
+          "p_win": 0.13494,
+          "p_top3": 0.43654,
+          "p_top5": 0.77344,
+          "expected_position": 3.85,
+          "position_distribution": {
+            "1": 0.13494,
+            "2": 0.14706,
+            "3": 0.15454,
+            "4": 0.16618,
+            "5": 0.17072,
+            "6": 0.1469,
+            "7": 0.07966
+          }
+        },
+        "brazas": {
+          "horse_id": "brazas",
+          "name": "BRAZAS",
+          "p_win": 0.04812,
+          "p_top3": 0.1745,
+          "p_top5": 0.38634,
+          "expected_position": 5.4202,
+          "position_distribution": {
+            "1": 0.04812,
+            "2": 0.05922,
+            "3": 0.06716,
+            "4": 0.08862,
+            "5": 0.12322,
+            "6": 0.21408,
+            "7": 0.39958
+          }
+        },
+        "noche-de-gin-s": {
+          "horse_id": "noche-de-gin-s",
+          "name": "NOCHE DE GIN'S",
+          "p_win": 0.22634,
+          "p_top3": 0.61826,
+          "p_top5": 0.89978,
+          "expected_position": 3.0747,
+          "position_distribution": {
+            "1": 0.22634,
+            "2": 0.2053,
+            "3": 0.18662,
+            "4": 0.15722,
+            "5": 0.1243,
+            "6": 0.07406,
+            "7": 0.02616
+          }
+        },
+        "colmada-de-flores": {
+          "horse_id": "colmada-de-flores",
+          "name": "COLMADA DE FLORES",
+          "p_win": 0.23538,
+          "p_top3": 0.64076,
+          "p_top5": 0.91044,
+          "expected_position": 2.9882,
+          "position_distribution": {
+            "1": 0.23538,
+            "2": 0.2153,
+            "3": 0.19008,
+            "4": 0.15534,
+            "5": 0.11434,
+            "6": 0.06798,
+            "7": 0.02158
+          }
+        },
+        "queen-elizabeth-two": {
+          "horse_id": "queen-elizabeth-two",
+          "name": "QUEEN ELIZABETH TWO",
+          "p_win": 0.13248,
+          "p_top3": 0.42944,
+          "p_top5": 0.76658,
+          "expected_position": 3.886,
+          "position_distribution": {
+            "1": 0.13248,
+            "2": 0.14366,
+            "3": 0.1533,
+            "4": 0.16388,
+            "5": 0.17326,
+            "6": 0.14946,
+            "7": 0.08396
+          }
+        },
+        "helena-global": {
+          "horse_id": "helena-global",
+          "name": "HELENA GLOBAL",
+          "p_win": 0.05882,
+          "p_top3": 0.20268,
+          "p_top5": 0.43896,
+          "expected_position": 5.2047,
+          "position_distribution": {
+            "1": 0.05882,
+            "2": 0.06478,
+            "3": 0.07908,
+            "4": 0.10056,
+            "5": 0.13572,
+            "6": 0.22908,
+            "7": 0.33196
+          }
+        },
+        "empress-love": {
+          "horse_id": "empress-love",
+          "name": "EMPRESS LOVE",
+          "p_win": 0.16392,
+          "p_top3": 0.49782,
+          "p_top5": 0.82446,
+          "expected_position": 3.5763,
+          "position_distribution": {
+            "1": 0.16392,
+            "2": 0.16468,
+            "3": 0.16922,
+            "4": 0.1682,
+            "5": 0.15844,
+            "6": 0.11844,
+            "7": 0.0571
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "colmada-de-flores",
+          "noche-de-gin-s",
+          "empress-love"
+        ],
+        "23": [
+          "colmada-de-flores",
+          "noche-de-gin-s",
+          "empress-love"
+        ],
+        "37": [
+          "colmada-de-flores",
+          "noche-de-gin-s",
+          "empress-love"
+        ],
+        "51": [
+          "colmada-de-flores",
+          "noche-de-gin-s",
+          "empress-love"
+        ],
+        "73": [
+          "colmada-de-flores",
+          "noche-de-gin-s",
+          "empress-love"
+        ]
+      },
+      "reference_top": [
+        "colmada-de-flores",
+        "empress-love",
+        "noche-de-gin-s"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "colmada-de-flores": 10.0,
+        "noche-de-gin-s": 5.0,
+        "empress-love": 0.0
+      },
+      "order": [
+        "colmada-de-flores",
+        "noche-de-gin-s",
+        "empress-love"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "colmada-de-flores": 6.0,
+        "noche-de-gin-s": 5.0,
+        "empress-love": 4.0,
+        "sanky": 3.0,
+        "queen-elizabeth-two": 2.0,
+        "helena-global": 1.0,
+        "brazas": 0.0
+      },
+      "order": [
+        "colmada-de-flores",
+        "noche-de-gin-s",
+        "empress-love",
+        "sanky",
+        "queen-elizabeth-two",
+        "helena-global",
+        "brazas"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "colmada-de-flores",
+        "noche-de-gin-s",
+        "empress-love",
+        "sanky",
+        "queen-elizabeth-two",
+        "helena-global",
+        "brazas"
+      ],
+      "copeland": {
+        "colmada-de-flores": 6.0,
+        "noche-de-gin-s": 4.0,
+        "empress-love": 2.0,
+        "sanky": 0.0,
+        "queen-elizabeth-two": -2.0,
+        "helena-global": -4.0,
+        "brazas": -6.0
+      },
+      "normalized": {
+        "colmada-de-flores": 1.0,
+        "noche-de-gin-s": 0.8333,
+        "empress-love": 0.6667,
+        "sanky": 0.5,
+        "queen-elizabeth-two": 0.3333,
+        "helena-global": 0.1667,
+        "brazas": 0.0
+      },
+      "mean_rank": {
+        "colmada-de-flores": 0.0,
+        "noche-de-gin-s": 1.0,
+        "empress-love": 2.0,
+        "sanky": 3.0,
+        "queen-elizabeth-two": 4.0,
+        "helena-global": 5.0,
+        "brazas": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "sanky",
+        "name": "SANKY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "brazas",
+        "name": "BRAZAS",
+        "number": 2,
+        "signals": [
+          "cote fondue de -24% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noche-de-gin-s",
+        "name": "NOCHE DE GIN'S",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "colmada-de-flores",
+        "name": "COLMADA DE FLORES",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "queen-elizabeth-two",
+        "name": "QUEEN ELIZABETH TWO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "helena-global",
+        "name": "HELENA GLOBAL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "empress-love",
+        "name": "EMPRESS LOVE",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "brazas",
+      "noche-de-gin-s",
+      "empress-love"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "colmada-de-flores",
+          "sanky",
+          "empress-love",
+          "brazas",
+          "noche-de-gin-s",
+          "queen-elizabeth-two",
+          "helena-global"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-26T12:31:57.101158+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "sanky": 0.274097,
+      "brazas": 0.126821,
+      "noche-de-gin-s": 0.113293,
+      "colmada-de-flores": 0.193114,
+      "queen-elizabeth-two": 0.188822,
+      "helena-global": 0.047206,
+      "empress-love": 0.056647
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "colmada-de-flores",
+      "noche-de-gin-s",
+      "empress-love",
+      "sanky",
+      "queen-elizabeth-two"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.678,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.5928,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · SANKY : aptitude",
+      "n°2 · BRAZAS : aptitude",
+      "n°3 · NOCHE DE GIN'S : aptitude",
+      "n°4 · COLMADA DE FLORES : aptitude",
+      "n°5 · QUEEN ELIZABETH TWO : aptitude",
+      "n°6 · HELENA GLOBAL : aptitude",
+      "n°7 · EMPRESS LOVE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.12 (saturé à 2.0) → 0.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-26T18:18:00+00:00",
+    "betting_close": "2026-12-26T18:08:00+00:00",
+    "race_started": false,
+    "now": "2026-12-26T12:34:29.249531+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 333.51,
+    "schedule": {
+      "start_ouagadougou": "2026-12-26T18:18:00+00:00",
+      "start_paris": "2026-12-26T19:18:00+01:00",
+      "close_lonab": "2026-12-26T18:08:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "sanky",
+          "number": 1,
+          "name": "SANKY",
+          "odds": 3.1,
+          "p_win": 0.28585193336270553,
+          "p_top3": 0.62235,
+          "p_top5": 0.87295,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "colmada-de-flores",
+          "number": 4,
+          "name": "COLMADA DE FLORES",
+          "odds": 4.4,
+          "p_win": 0.19553697011788443,
+          "p_top3": 0.52725,
+          "p_top5": 0.82015,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "sanky",
+          "number": 1,
+          "name": "SANKY",
+          "odds": 3.1,
+          "p_win": 0.28585193336270553,
+          "p_top3": 0.62235,
+          "p_top5": 0.87295,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "colmada-de-flores",
+          "number": 4,
+          "name": "COLMADA DE FLORES",
+          "odds": 4.4,
+          "p_win": 0.19553697011788443,
+          "p_top3": 0.52725,
+          "p_top5": 0.82015,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "sanky",
+        "number": 1,
+        "name": "SANKY",
+        "odds": 3.1,
+        "p_win": 0.28585193336270553,
+        "p_top3": 0.62235,
+        "p_top5": 0.87295,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "colmada-de-flores",
+        "number": 4,
+        "name": "COLMADA DE FLORES",
+        "odds": 4.4,
+        "p_win": 0.19553697011788443,
+        "p_top3": 0.52725,
+        "p_top5": 0.82015,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "queen-elizabeth-two",
+        "number": 5,
+        "name": "QUEEN ELIZABETH TWO",
+        "odds": 4.5,
+        "p_win": 0.19082984162077424,
+        "p_top3": 0.518,
+        "p_top5": 0.8138,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "brazas",
+        "number": 2,
+        "name": "BRAZAS",
+        "odds": 6.7,
+        "p_win": 0.12394006225849163,
+        "p_top3": 0.4222,
+        "p_top5": 0.724,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "noche-de-gin-s",
+        "number": 3,
+        "name": "NOCHE DE GIN'S",
+        "odds": 7.5,
+        "p_win": 0.10967198162183797,
+        "p_top3": 0.4032,
+        "p_top5": 0.7131,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "sanky",
+            "number": 1,
+            "name": "SANKY",
+            "odds": 3.1,
+            "p_win": 0.28585193336270553,
+            "p_top3": 0.62235,
+            "p_top5": 0.87295,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "colmada-de-flores",
+            "number": 4,
+            "name": "COLMADA DE FLORES",
+            "odds": 4.4,
+            "p_win": 0.19553697011788443,
+            "p_top3": 0.52725,
+            "p_top5": 0.82015,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "sanky",
+            "number": 1,
+            "name": "SANKY",
+            "odds": 3.1,
+            "p_win": 0.28585193336270553,
+            "p_top3": 0.62235,
+            "p_top5": 0.87295,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "colmada-de-flores",
+            "number": 4,
+            "name": "COLMADA DE FLORES",
+            "odds": 4.4,
+            "p_win": 0.19553697011788443,
+            "p_top3": 0.52725,
+            "p_top5": 0.82015,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "COLMADA DE FLORES",
+      "horse_id": "colmada-de-flores"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "NOCHE DE GIN'S",
+      "horse_id": "noche-de-gin-s"
+    },
+    {
+      "rang": 3,
+      "numero": 7,
+      "cheval": "EMPRESS LOVE",
+      "horse_id": "empress-love"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "SANKY",
+      "horse_id": "sanky"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "QUEEN ELIZABETH TWO",
+      "horse_id": "queen-elizabeth-two"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "HELENA GLOBAL",
+      "horse_id": "helena-global"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "BRAZAS",
+      "horse_id": "brazas"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "COLMADA DE FLORES",
+      "score": 7.003
+    },
+    {
+      "numero": 3,
+      "cheval": "NOCHE DE GIN'S",
+      "score": 6.8845
+    },
+    {
+      "numero": 7,
+      "cheval": "EMPRESS LOVE",
+      "score": 6.2663
+    },
+    {
+      "numero": 1,
+      "cheval": "SANKY",
+      "score": 5.9355
+    },
+    {
+      "numero": 5,
+      "cheval": "QUEEN ELIZABETH TWO",
+      "score": 5.893
+    },
+    {
+      "numero": 6,
+      "cheval": "HELENA GLOBAL",
+      "score": 4.1881
+    },
+    {
+      "numero": 2,
+      "cheval": "BRAZAS",
+      "score": 3.8716
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.3127,
+      "entropie_norm": 0.9156,
+      "p_favori": 0.2859,
+      "ratio_1_2": 1.4619
+    },
+    "p_gagnant_dans_selection": 0.9025,
+    "nb_attendu_dans_top5": 3.944,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7779,
+      "5": 0.1661
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-26T12:30:48+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "SANKY",
+        "cote": 3.1,
+        "p_gagne": 0.2859,
+        "p_top3": 0.6223,
+        "p_top5": 0.873,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "COLMADA DE FLORES",
+        "cote": 4.4,
+        "p_gagne": 0.1955,
+        "p_top3": 0.5272,
+        "p_top5": 0.8202,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "QUEEN ELIZABETH TWO",
+        "cote": 4.5,
+        "p_gagne": 0.1908,
+        "p_top3": 0.518,
+        "p_top5": 0.8138,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "BRAZAS",
+        "cote": 6.7,
+        "p_gagne": 0.1239,
+        "p_top3": 0.4222,
+        "p_top5": 0.724,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 3,
+        "cheval": "NOCHE DE GIN'S",
+        "cote": 7.5,
+        "p_gagne": 0.1097,
+        "p_top3": 0.4032,
+        "p_top5": 0.7131,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-26T12:34:29.254319+00:00"
+}
