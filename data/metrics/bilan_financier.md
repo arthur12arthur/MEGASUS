@@ -275,6 +275,138 @@ Ordre non compté (désordre seulement). Rapports ECD non inclus.
 
 ## Tickets possibles — analyses du 26/12/2026
 
+### PRIX DU BOIS DE LA COHARDE — CHANTILLY (course intermédiaire)
+Sélection : 5-3-4-2-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-3 / 5-4 / 5-2 / 5-1 / 3-4 / 3-2 / 3-1 / 4-2 / 4-1 / 2-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-3 / 5-4 / 5-2 / 5-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-3
+
+### PRIX DU CHATEAU DU HERON BLANC — CHANTILLY (course lisible)
+Sélection : 6-5-4-7-3
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-5 / 6-4 / 6-7 / 6-3 / 5-4 / 5-7 / 5-3 / 4-7 / 4-3 / 7-3
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-5 / 6-4 / 6-7 / 6-3
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-5
+
+### PRIX DU SALON D'ORLEANS — CHANTILLY (course ouverte)
+Sélection : 9-6-3-4-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-6 / 9-3 / 9-4 / 9-7 / 6-3 / 6-4 / 6-7 / 3-4 / 3-7 / 4-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-6 / 9-3 / 9-4 / 9-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-6
+
+### PRIX DU CABINET DES DESSINS — CHANTILLY (course intermédiaire)
+Sélection : 8-4-5-6-3
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-4 / 8-5 / 8-6 / 8-3 / 4-5 / 4-6 / 4-3 / 5-6 / 5-3 / 6-3
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-4 / 8-5 / 8-6 / 8-3
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-4
+
+### PRIX DU CHATEAU DE HIMEJI — CHANTILLY (course ouverte)
+Sélection : 7-2-12-9-14
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-2 / 7-12 / 7-9 / 7-14 / 2-12 / 2-9 / 2-14 / 12-9 / 12-14 / 9-14
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-2 / 7-12 / 7-9 / 7-14
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-2
+
+### PRIX DE WATERMAEL-BOITSFORT — CHANTILLY (course ouverte)
+Sélection : 12-2-9-6-5
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-2 / 12-9 / 12-6 / 12-5 / 2-9 / 2-6 / 2-5 / 9-6 / 9-5 / 6-5
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-2 / 12-9 / 12-6 / 12-5
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-2
+
+### PRIX D'UBERLINGEN — CHANTILLY (course ouverte)
+Sélection : 11-10-8-6-14
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-10 / 11-8 / 11-6 / 11-14 / 10-8 / 10-6 / 10-14 / 8-6 / 8-14 / 6-14
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-10 / 11-8 / 11-6 / 11-14
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-10
+
+### PRIX D'EPSOM — CHANTILLY (course ouverte)
+Sélection : 3-13-12-1-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-13 / 3-12 / 3-1 / 3-8 / 13-12 / 13-1 / 13-8 / 12-1 / 12-8 / 1-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-13 / 3-12 / 3-1 / 3-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-13
+
+### PRIX GUSTAVE LEFORESTIER — GRAIGNES (course ouverte)
+Sélection : 4-3-13-12-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-3 / 4-13 / 4-12 / 4-8 / 3-13 / 3-12 / 3-8 / 13-12 / 13-8 / 12-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-3 / 4-13 / 4-12 / 4-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-3
+
+### PRIX MAURICE JEANNE — GRAIGNES (course ouverte)
+Sélection : 10-12-13-1-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-12 / 10-13 / 10-1 / 10-6 / 12-13 / 12-1 / 12-6 / 13-1 / 13-6 / 1-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-12 / 10-13 / 10-1 / 10-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-12
+
+### PRIX MAURICE DUPAS — GRAIGNES (course ouverte)
+Sélection : 15-6-5-10-16
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 15-6 / 15-5 / 15-10 / 15-16 / 6-5 / 6-10 / 6-16 / 5-10 / 5-16 / 10-16
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 15-6 / 15-5 / 15-10 / 15-16
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 15-6
+
+### PRIX OLIVIER PHILIPPE HARAS D'ERABLE — GRAIGNES (course ouverte)
+Sélection : 7-4-2-8-10
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-4 / 7-2 / 7-8 / 7-10 / 4-2 / 4-8 / 4-10 / 2-8 / 2-10 / 8-10
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-4 / 7-2 / 7-8 / 7-10
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-4
+
+### PRIX ERNEST LECONTE — GRAIGNES (course ouverte)
+Sélection : 7-11-14-9-13
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-11 / 7-14 / 7-9 / 7-13 / 11-14 / 11-9 / 11-13 / 14-9 / 14-13 / 9-13
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-11 / 7-14 / 7-9 / 7-13
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-11
+
+### PRIX DE PONTORSON — GRAIGNES (course ouverte)
+Sélection : 4-10-8-9-5
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-10 / 4-8 / 4-9 / 4-5 / 10-8 / 10-9 / 10-5 / 8-9 / 8-5 / 9-5
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-10 / 4-8 / 4-9 / 4-5
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-10
+
+### PRIX DE CAVIGNY — GRAIGNES (course lisible)
+Sélection : 11-10-9-3-4
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-10 / 11-9 / 11-3 / 11-4 / 10-9 / 10-3 / 10-4 / 9-3 / 9-4 / 3-4
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-10 / 11-9 / 11-3 / 11-4
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-10
+
+### PRIX CHARLES NORMAND — GRAIGNES (course ouverte)
+Sélection : 5-12-11-9-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-12 / 5-11 / 5-9 / 5-8 / 12-11 / 12-9 / 12-8 / 11-9 / 11-8 / 9-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-12 / 5-11 / 5-9 / 5-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-12
+
+### KING GEORGE VI CHASE (CLASS 1) (GRADE 1) — KEMPTON PARK (course lisible)
+Sélection : 5-7-1-6-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-7 / 5-1 / 5-6 / 5-8 / 7-1 / 7-6 / 7-8 / 1-6 / 1-8 / 6-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-7 / 5-1 / 5-6 / 5-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-7
+
+### PREIS DER RP-GRUPPE — MULHEIM (course intermédiaire)
+Sélection : 1-9-10-3-4
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 1-9 / 1-10 / 1-3 / 1-4 / 9-10 / 9-3 / 9-4 / 10-3 / 10-4 / 3-4
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 1-9 / 1-10 / 1-3 / 1-4
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 1-9
+
+### WEIHNACHTSPREIS — MULHEIM (course intermédiaire)
+Sélection : 4-1-2-3-5
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-1 / 4-2 / 4-3 / 4-5 / 1-2 / 1-3 / 1-5 / 2-3 / 2-5 / 3-5
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-1 / 4-2 / 4-3 / 4-5
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-1
+
+### PREIS DER SPARKASSE MULHEIM AN DER RUHR. — MULHEIM (course intermédiaire)
+Sélection : 5-1-6-2-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-1 / 5-6 / 5-2 / 5-8 / 1-6 / 1-2 / 1-8 / 6-2 / 6-8 / 2-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-1 / 5-6 / 5-2 / 5-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-1
+
+### STINGRAY'S ERFOLG — MULHEIM (course ouverte)
+Sélection : 9-7-5-14-2
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-7 / 9-5 / 9-14 / 9-2 / 7-5 / 7-14 / 7-2 / 5-14 / 5-2 / 14-2
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-7 / 9-5 / 9-14 / 9-2
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-7
+
+### AUF WIEDERSEHEN IN DER SAISON 2027 - RENNEN — MULHEIM (course lisible)
+Sélection : 2-1-6-5-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-1 / 2-6 / 2-5 / 2-7 / 1-6 / 1-5 / 1-7 / 6-5 / 6-7 / 5-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-1 / 2-6 / 2-5 / 2-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-1
+
 ### PRIX DE STRASBOURG — PARIS -VINCENNES (course ouverte)
 Sélection : 12-8-14-9-10
 - Tiercé, 5 chevaux combinés : 10 ligne(s), 2000 FCFA → 12-8-14 / 12-8-9 / 12-8-10 / 12-14-9 / 12-14-10 / 12-9-10 / 8-14-9 / 8-14-10 / 8-9-10 / 14-9-10
@@ -283,3 +415,75 @@ Sélection : 12-8-14-9-10
 - Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-8 / 12-14 / 12-9 / 12-10 / 8-14 / 8-9 / 8-10 / 14-9 / 14-10 / 9-10
 - Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-8 / 12-14 / 12-9 / 12-10
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-8
+
+### PREMIO COMPARSERO 2016 — SAN ISIDRO (course lisible)
+Sélection : 2-3-1-4-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-3 / 2-1 / 2-4 / 2-6 / 3-1 / 3-4 / 3-6 / 1-4 / 1-6 / 4-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-3 / 2-1 / 2-4 / 2-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-3
+
+### PREMIO AJOOL 2019 — SAN ISIDRO (course intermédiaire)
+Sélection : 1-4-5-2-3
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 1-4 / 1-5 / 1-2 / 1-3 / 4-5 / 4-2 / 4-3 / 5-2 / 5-3 / 2-3
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 1-4 / 1-5 / 1-2 / 1-3
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 1-4
+
+### PREMIO EL FANGOTE 2015 — SAN ISIDRO (course ouverte)
+Sélection : 5-4-7-12-11
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-4 / 5-7 / 5-12 / 5-11 / 4-7 / 4-12 / 4-11 / 7-12 / 7-11 / 12-11
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-4 / 5-7 / 5-12 / 5-11
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-4
+
+### PREMIO COLIFATO NOVO 2025 — SAN ISIDRO (course ouverte)
+Sélection : 6-5-12-4-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-5 / 6-12 / 6-4 / 6-7 / 5-12 / 5-4 / 5-7 / 12-4 / 12-7 / 4-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-5 / 6-12 / 6-4 / 6-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-5
+
+### PRIX DE SAUTRON — VINCENNES (course ouverte)
+Sélection : 10-6-3-4-11
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-6 / 10-3 / 10-4 / 10-11 / 6-3 / 6-4 / 6-11 / 3-4 / 3-11 / 4-11
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-6 / 10-3 / 10-4 / 10-11
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-6
+
+### PRIX DU MERLERAULT — VINCENNES (course lisible)
+Sélection : 10-5-2-4-3
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-5 / 10-2 / 10-4 / 10-3 / 5-2 / 5-4 / 5-3 / 2-4 / 2-3 / 4-3
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-5 / 10-2 / 10-4 / 10-3
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-5
+
+### PRIX DE LIMAY — VINCENNES (course lisible)
+Sélection : 8-7-2-9-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-7 / 8-2 / 8-9 / 8-6 / 7-2 / 7-9 / 7-6 / 2-9 / 2-6 / 9-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-7 / 8-2 / 8-9 / 8-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-7
+
+### PRIX DE LECTOURE — VINCENNES (course ouverte)
+Sélection : 8-5-12-16-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-5 / 8-12 / 8-16 / 8-9 / 5-12 / 5-16 / 5-9 / 12-16 / 12-9 / 16-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-5 / 8-12 / 8-16 / 8-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-5
+
+### PRIX JULES LEMONNIER — VINCENNES (course lisible)
+Sélection : 9-11-2-1-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-11 / 9-2 / 9-1 / 9-6 / 11-2 / 11-1 / 11-6 / 2-1 / 2-6 / 1-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-11 / 9-2 / 9-1 / 9-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-11
+
+### PRIX DE CHALAIS — VINCENNES (course ouverte)
+Sélection : 16-14-13-9-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 16-14 / 16-13 / 16-9 / 16-8 / 14-13 / 14-9 / 14-8 / 13-9 / 13-8 / 9-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 16-14 / 16-13 / 16-9 / 16-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 16-14
+
+### PRIX DE PIERREFONDS — VINCENNES (course intermédiaire)
+Sélection : 5-6-9-3-2
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-6 / 5-9 / 5-3 / 5-2 / 6-9 / 6-3 / 6-2 / 9-3 / 9-2 / 3-2
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-6 / 5-9 / 5-3 / 5-2
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-6
+
+### PRIX DE CHATEL-CENSOIR — VINCENNES (course ouverte)
+Sélection : 2-9-5-15-13
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-9 / 2-5 / 2-15 / 2-13 / 9-5 / 9-15 / 9-13 / 5-15 / 5-13 / 15-13
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-9 / 2-5 / 2-15 / 2-13
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-9
