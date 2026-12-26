@@ -41,3 +41,9 @@ def test_tierce_place_c_brouille_par_le_tampon():
               PLACE C 1: 500           2 -952
 """
     assert lire_rapport(texte)["gains"]["PLACE C"] == 1500
+
+
+def test_tierce_place_c_variantes_reelles():
+    for brut, attendu in (("C10: 500", 10500), ("C21: 000", 21000), ("C 7: 500", 7500)):
+        texte = f"TIERCE DU SAMEDI\n ARR : 1 - 2 - 3\n PLACE C\n   PLACE B OU    :\n   PLACE {brut}             -493\n"
+        assert lire_rapport(texte)["gains"]["PLACE C"] == attendu
