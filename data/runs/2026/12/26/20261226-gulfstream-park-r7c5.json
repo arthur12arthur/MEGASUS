@@ -35,7 +35,7 @@
     }
   },
   "marketwatch": {
-    "as_of": "2026-12-26T12:49:50.436041+00:00",
+    "as_of": "2026-12-26T18:04:16.228897+00:00",
     "source": "panel externe / scraping",
     "signals": [
       {
@@ -143,11 +143,13 @@
         "delta": null,
         "implied_shift": null,
         "direction": "inconnu",
-        "non_runner_alert": false,
-        "note": ""
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
       }
     ],
-    "late_non_runners": [],
+    "late_non_runners": [
+      "full-exchange"
+    ],
     "warnings": [
       "BOOMBOX BETTY (boombox-betty) : aucune cote récente disponible",
       "LADY O'BRIEN (lady-o-brien) : aucune cote récente disponible",
@@ -169,8 +171,7 @@
       "list",
       "social-triumph",
       "miss-silipo",
-      "loping-along",
-      "full-exchange"
+      "loping-along"
     ],
     "excluded": [],
     "notes": []
@@ -452,44 +453,6 @@
         }
       },
       {
-        "horse_id": "full-exchange",
-        "name": "FULL EXCHANGE",
-        "number": 9,
-        "dimensions": {
-          "historique": 5.741388157249423,
-          "forme": 4.059701492537314,
-          "aptitude": null,
-          "fraicheur": null,
-          "technique": null
-        },
-        "weights_used": {
-          "historique": 0.56,
-          "forme": 0.44
-        },
-        "competitiveness": 5.0014,
-        "undetermined": [
-          "aptitude",
-          "fraicheur",
-          "technique"
-        ],
-        "detail": {
-          "technique_detail": {
-            "split": {
-              "driver": 0.5,
-              "fiabilite": 0.5
-            },
-            "driver": {
-              "observed": null,
-              "runs": null
-            },
-            "fiabilite": {
-              "observed": null,
-              "runs": null
-            }
-          }
-        }
-      },
-      {
         "horse_id": "enchant",
         "name": "ENCHANT",
         "number": 4,
@@ -538,7 +501,6 @@
       "lady-o-brien",
       "list",
       "boombox-betty",
-      "full-exchange",
       "enchant"
     ],
     "stability": 1.0,
@@ -557,172 +519,145 @@
         "boombox-betty": {
           "horse_id": "boombox-betty",
           "name": "BOOMBOX BETTY",
-          "p_win": 0.0654,
-          "p_top3": 0.22104,
-          "p_top5": 0.4227,
-          "expected_position": 5.7938,
+          "p_win": 0.06946,
+          "p_top3": 0.23916,
+          "p_top5": 0.4681,
+          "expected_position": 5.3243,
           "position_distribution": {
-            "1": 0.0654,
-            "2": 0.07158,
-            "3": 0.08406,
-            "4": 0.09406,
-            "5": 0.1076,
-            "6": 0.11828,
-            "7": 0.1359,
-            "8": 0.1502,
-            "9": 0.17292
+            "1": 0.06946,
+            "2": 0.07818,
+            "3": 0.09152,
+            "4": 0.10612,
+            "5": 0.12282,
+            "6": 0.14744,
+            "7": 0.17496,
+            "8": 0.2095
           }
         },
         "lady-o-brien": {
           "horse_id": "lady-o-brien",
           "name": "LADY O'BRIEN",
-          "p_win": 0.08214,
-          "p_top3": 0.27492,
-          "p_top5": 0.50136,
-          "expected_position": 5.3118,
+          "p_win": 0.08528,
+          "p_top3": 0.29266,
+          "p_top5": 0.55514,
+          "expected_position": 4.9083,
           "position_distribution": {
-            "1": 0.08214,
-            "2": 0.09284,
-            "3": 0.09994,
-            "4": 0.10824,
-            "5": 0.1182,
-            "6": 0.1246,
-            "7": 0.13234,
-            "8": 0.12908,
-            "9": 0.11262
+            "1": 0.08528,
+            "2": 0.09958,
+            "3": 0.1078,
+            "4": 0.12466,
+            "5": 0.13782,
+            "6": 0.14548,
+            "7": 0.1552,
+            "8": 0.14418
           }
         },
         "come-on-poppi": {
           "horse_id": "come-on-poppi",
           "name": "COME ON POPPI",
-          "p_win": 0.15392,
-          "p_top3": 0.46136,
-          "p_top5": 0.73374,
-          "expected_position": 3.9959,
+          "p_win": 0.16482,
+          "p_top3": 0.49756,
+          "p_top5": 0.78792,
+          "expected_position": 3.7055,
           "position_distribution": {
-            "1": 0.15392,
-            "2": 0.15616,
-            "3": 0.15128,
-            "4": 0.14488,
-            "5": 0.1275,
-            "6": 0.10692,
-            "7": 0.08168,
-            "8": 0.05346,
-            "9": 0.0242
+            "1": 0.16482,
+            "2": 0.169,
+            "3": 0.16374,
+            "4": 0.15376,
+            "5": 0.1366,
+            "6": 0.10594,
+            "7": 0.07134,
+            "8": 0.0348
           }
         },
         "enchant": {
           "horse_id": "enchant",
           "name": "ENCHANT",
-          "p_win": 0.05884,
-          "p_top3": 0.20362,
-          "p_top5": 0.39432,
-          "expected_position": 5.9663,
+          "p_win": 0.06472,
+          "p_top3": 0.22674,
+          "p_top5": 0.44692,
+          "expected_position": 5.4417,
           "position_distribution": {
-            "1": 0.05884,
-            "2": 0.06742,
-            "3": 0.07736,
-            "4": 0.08928,
-            "5": 0.10142,
-            "6": 0.11598,
-            "7": 0.13506,
-            "8": 0.1567,
-            "9": 0.19794
+            "1": 0.06472,
+            "2": 0.07462,
+            "3": 0.0874,
+            "4": 0.09978,
+            "5": 0.1204,
+            "6": 0.14324,
+            "7": 0.1737,
+            "8": 0.23614
           }
         },
         "list": {
           "horse_id": "list",
           "name": "LIST",
-          "p_win": 0.06662,
-          "p_top3": 0.22832,
-          "p_top5": 0.43292,
-          "expected_position": 5.7214,
+          "p_win": 0.07136,
+          "p_top3": 0.24724,
+          "p_top5": 0.48332,
+          "expected_position": 5.2533,
           "position_distribution": {
-            "1": 0.06662,
-            "2": 0.0743,
-            "3": 0.0874,
-            "4": 0.09688,
-            "5": 0.10772,
-            "6": 0.12182,
-            "7": 0.13644,
-            "8": 0.14752,
-            "9": 0.1613
+            "1": 0.07136,
+            "2": 0.08026,
+            "3": 0.09562,
+            "4": 0.1102,
+            "5": 0.12588,
+            "6": 0.14908,
+            "7": 0.17094,
+            "8": 0.19666
           }
         },
         "social-triumph": {
           "horse_id": "social-triumph",
           "name": "SOCIAL TRIUMPH",
-          "p_win": 0.08816,
-          "p_top3": 0.28994,
-          "p_top5": 0.527,
-          "expected_position": 5.1642,
+          "p_win": 0.09316,
+          "p_top3": 0.31424,
+          "p_top5": 0.5823,
+          "expected_position": 4.7629,
           "position_distribution": {
-            "1": 0.08816,
-            "2": 0.0979,
-            "3": 0.10388,
-            "4": 0.113,
-            "5": 0.12406,
-            "6": 0.12822,
-            "7": 0.12812,
-            "8": 0.11982,
-            "9": 0.09684
+            "1": 0.09316,
+            "2": 0.1044,
+            "3": 0.11668,
+            "4": 0.12992,
+            "5": 0.13814,
+            "6": 0.14762,
+            "7": 0.14588,
+            "8": 0.1242
           }
         },
         "miss-silipo": {
           "horse_id": "miss-silipo",
           "name": "MISS SILIPO",
-          "p_win": 0.29082,
-          "p_top3": 0.69508,
-          "p_top5": 0.90424,
-          "expected_position": 2.8307,
+          "p_win": 0.30628,
+          "p_top3": 0.73002,
+          "p_top5": 0.93154,
+          "expected_position": 2.6625,
           "position_distribution": {
-            "1": 0.29082,
-            "2": 0.22866,
-            "3": 0.1756,
-            "4": 0.12516,
-            "5": 0.084,
-            "6": 0.0533,
-            "7": 0.02738,
-            "8": 0.01208,
-            "9": 0.003
+            "1": 0.30628,
+            "2": 0.2411,
+            "3": 0.18264,
+            "4": 0.1228,
+            "5": 0.07872,
+            "6": 0.0439,
+            "7": 0.01862,
+            "8": 0.00594
           }
         },
         "loping-along": {
           "horse_id": "loping-along",
           "name": "LOPING ALONG",
-          "p_win": 0.1341,
-          "p_top3": 0.41826,
-          "p_top5": 0.68746,
-          "expected_position": 4.2613,
+          "p_win": 0.14492,
+          "p_top3": 0.45238,
+          "p_top5": 0.74476,
+          "expected_position": 3.9415,
           "position_distribution": {
-            "1": 0.1341,
-            "2": 0.1414,
-            "3": 0.14276,
-            "4": 0.13982,
-            "5": 0.12938,
-            "6": 0.11598,
-            "7": 0.09352,
-            "8": 0.0679,
-            "9": 0.03514
-          }
-        },
-        "full-exchange": {
-          "horse_id": "full-exchange",
-          "name": "FULL EXCHANGE",
-          "p_win": 0.06,
-          "p_top3": 0.20746,
-          "p_top5": 0.39626,
-          "expected_position": 5.9546,
-          "position_distribution": {
-            "1": 0.06,
-            "2": 0.06974,
-            "3": 0.07772,
-            "4": 0.08868,
-            "5": 0.10012,
-            "6": 0.1149,
-            "7": 0.12956,
-            "8": 0.16324,
-            "9": 0.19604
+            "1": 0.14492,
+            "2": 0.15286,
+            "3": 0.1546,
+            "4": 0.15276,
+            "5": 0.13962,
+            "6": 0.1173,
+            "7": 0.08936,
+            "8": 0.04858
           }
         }
       },
@@ -777,14 +712,13 @@
     },
     "borda_scores": {
       "points": {
-        "miss-silipo": 8.0,
-        "come-on-poppi": 7.0,
-        "loping-along": 6.0,
-        "social-triumph": 5.0,
-        "lady-o-brien": 4.0,
-        "list": 3.0,
-        "boombox-betty": 2.0,
-        "full-exchange": 1.0,
+        "miss-silipo": 7.0,
+        "come-on-poppi": 6.0,
+        "loping-along": 5.0,
+        "social-triumph": 4.0,
+        "lady-o-brien": 3.0,
+        "list": 2.0,
+        "boombox-betty": 1.0,
         "enchant": 0.0
       },
       "order": [
@@ -795,7 +729,6 @@
         "lady-o-brien",
         "list",
         "boombox-betty",
-        "full-exchange",
         "enchant"
       ],
       "rankings_used": 1
@@ -809,29 +742,26 @@
         "lady-o-brien",
         "list",
         "boombox-betty",
-        "full-exchange",
         "enchant"
       ],
       "copeland": {
-        "miss-silipo": 8.0,
-        "come-on-poppi": 6.0,
-        "loping-along": 4.0,
-        "social-triumph": 2.0,
-        "lady-o-brien": 0.0,
-        "list": -2.0,
-        "boombox-betty": -4.0,
-        "full-exchange": -6.0,
-        "enchant": -8.0
+        "miss-silipo": 7.0,
+        "come-on-poppi": 5.0,
+        "loping-along": 3.0,
+        "social-triumph": 1.0,
+        "lady-o-brien": -1.0,
+        "list": -3.0,
+        "boombox-betty": -5.0,
+        "enchant": -7.0
       },
       "normalized": {
         "miss-silipo": 1.0,
-        "come-on-poppi": 0.875,
-        "loping-along": 0.75,
-        "social-triumph": 0.625,
-        "lady-o-brien": 0.5,
-        "list": 0.375,
-        "boombox-betty": 0.25,
-        "full-exchange": 0.125,
+        "come-on-poppi": 0.8571,
+        "loping-along": 0.7143,
+        "social-triumph": 0.5714,
+        "lady-o-brien": 0.4286,
+        "list": 0.2857,
+        "boombox-betty": 0.1429,
         "enchant": 0.0
       },
       "mean_rank": {
@@ -842,8 +772,7 @@
         "lady-o-brien": 4.0,
         "list": 5.0,
         "boombox-betty": 6.0,
-        "full-exchange": 7.0,
-        "enchant": 8.0
+        "enchant": 7.0
       },
       "rankings_used": 3
     },
@@ -912,13 +841,6 @@
           "aucune mise en avant dans le journal malgré des critères internes favorables"
         ],
         "severity": "faible"
-      },
-      {
-        "horse_id": "full-exchange",
-        "name": "FULL EXCHANGE",
-        "number": 9,
-        "signals": [],
-        "severity": "faible"
       }
     ],
     "flagged": [
@@ -953,10 +875,10 @@
         "ranking": [
           "list"
         ],
-        "coverage": 0.111,
+        "coverage": 0.125,
         "usable": false,
-        "note": "couverture insuffisante (11%)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "note": "couverture insuffisante (12%)",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -964,10 +886,10 @@
         "ranking": [
           "list"
         ],
-        "coverage": 0.111,
+        "coverage": 0.125,
         "usable": false,
-        "note": "couverture insuffisante (11%)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "note": "couverture insuffisante (12%)",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -975,10 +897,10 @@
         "ranking": [
           "list"
         ],
-        "coverage": 0.111,
+        "coverage": 0.125,
         "usable": false,
-        "note": "couverture insuffisante (11%)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "note": "couverture insuffisante (12%)",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -987,7 +909,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -996,7 +918,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1005,7 +927,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1018,13 +940,12 @@
           "boombox-betty",
           "lady-o-brien",
           "enchant",
-          "loping-along",
-          "full-exchange"
+          "loping-along"
         ],
         "coverage": 1.0,
         "usable": false,
         "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1033,7 +954,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1042,7 +963,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1051,7 +972,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1060,7 +981,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "récupération impossible (blocage, timeout ou 404)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       },
       {
@@ -1069,7 +990,7 @@
         "coverage": 0.0,
         "usable": false,
         "note": "recherche impossible (ConnectTimeout)",
-        "fetched_at": "2026-12-26T12:47:18.878049+00:00",
+        "fetched_at": "2026-12-26T18:01:41.527577+00:00",
         "is_panel_member": true
       }
     ],
@@ -1118,15 +1039,13 @@
       "n°7 · MISS SILIPO : odds",
       "n°7 · MISS SILIPO : aptitude",
       "n°8 · LOPING ALONG : odds",
-      "n°8 · LOPING ALONG : aptitude",
-      "n°9 · FULL EXCHANGE : odds",
-      "n°9 · FULL EXCHANGE : aptitude"
+      "n°8 · LOPING ALONG : aptitude"
     ],
     "justification": [
       "écart de score rang 1 / rang 2 = 1.24 (saturé à 2.0) → 6.2/10",
       "stabilité inter-seeds = 100% → 10.0/10",
       "convergence Top 5 interne/externe = 0% → 0.0/10",
-      "complétude des données = 60% (18 champ(s) manquant(s)) → 6.0/10",
+      "complétude des données = 60% (16 champ(s) manquant(s)) → 6.0/10",
       "couverture du score = 50% du poids du modèle"
     ],
     "caps": []
@@ -1136,9 +1055,9 @@
     "race_start": "2026-12-26T19:18:00+00:00",
     "betting_close": "2026-12-26T19:08:00+00:00",
     "race_started": false,
-    "now": "2026-12-26T12:49:50.453691+00:00",
+    "now": "2026-12-26T18:04:16.254955+00:00",
     "minutes_late": 0.0,
-    "minutes_to_close": 378.16,
+    "minutes_to_close": 63.73,
     "schedule": {
       "start_ouagadougou": "2026-12-26T19:18:00+00:00",
       "start_paris": "2026-12-26T20:18:00+01:00",
@@ -1220,12 +1139,6 @@
     },
     {
       "rang": 8,
-      "numero": 9,
-      "cheval": "FULL EXCHANGE",
-      "horse_id": "full-exchange"
-    },
-    {
-      "rang": 9,
       "numero": 4,
       "cheval": "ENCHANT",
       "horse_id": "enchant"
@@ -1268,11 +1181,6 @@
       "score": 5.1533
     },
     {
-      "numero": 9,
-      "cheval": "FULL EXCHANGE",
-      "score": 5.0014
-    },
-    {
       "numero": 4,
       "cheval": "ENCHANT",
       "score": 4.9978
@@ -1282,7 +1190,70 @@
     "status": "indisponible",
     "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
   },
-  "provisoire": true,
-  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
-  "stored_at": "2026-12-26T12:49:50.454652+00:00"
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-26:R7C5",
+  "tendance": {
+    "decision": {
+      "status": "indisponible",
+      "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+    },
+    "classement": [
+      {
+        "rang": 1,
+        "numero": 7,
+        "cheval": "MISS SILIPO",
+        "horse_id": "miss-silipo"
+      },
+      {
+        "rang": 2,
+        "numero": 3,
+        "cheval": "COME ON POPPI",
+        "horse_id": "come-on-poppi"
+      },
+      {
+        "rang": 3,
+        "numero": 8,
+        "cheval": "LOPING ALONG",
+        "horse_id": "loping-along"
+      },
+      {
+        "rang": 4,
+        "numero": 6,
+        "cheval": "SOCIAL TRIUMPH",
+        "horse_id": "social-triumph"
+      },
+      {
+        "rang": 5,
+        "numero": 2,
+        "cheval": "LADY O'BRIEN",
+        "horse_id": "lady-o-brien"
+      },
+      {
+        "rang": 6,
+        "numero": 5,
+        "cheval": "LIST",
+        "horse_id": "list"
+      },
+      {
+        "rang": 7,
+        "numero": 1,
+        "cheval": "BOOMBOX BETTY",
+        "horse_id": "boombox-betty"
+      },
+      {
+        "rang": 8,
+        "numero": 9,
+        "cheval": "FULL EXCHANGE",
+        "horse_id": "full-exchange"
+      },
+      {
+        "rang": 9,
+        "numero": 4,
+        "cheval": "ENCHANT",
+        "horse_id": "enchant"
+      }
+    ],
+    "stored_at": "2026-12-26T12:49:50.454652+00:00"
+  },
+  "stored_at": "2026-12-26T18:04:16.259104+00:00"
 }
