@@ -107,6 +107,14 @@ def pronostics(q):
         dec, meta = rec.get("decision") or {}, rec.get("meta") or {}
         sel = [s.get("numero") for s in dec.get("selection") or [] if s.get("numero") is not None]
         if len(sel) < 5:
+            # pas de sélection (cotes absentes) : la course reste visible
+            ordre = [str(r.get("numero")) for r in rec.get("classement") or []][:5]
+            html += (f"<section><h3>{code} · {escape(str(meta.get('hippodrome')))}</h3>"
+                     f"<p>{escape(str(meta.get('name')))}<br><b>"
+                     + (f"Course {escape(str(dec.get('classe')))} : {len(sel)} chevaux retenus : {'-'.join(map(str, sel))}</b></p>"
+                        if sel else "Cotes insuffisantes : pas encore classée</b></p>"
+                        f"<p><small>Ordre indicatif, sans les cotes : {'-'.join(ordre) or '—'}</small></p>")
+                     + "</section>")
             continue
         classe = dec.get("classe")
         cle = ("tendance" if rec.get("provisoire") else "final", classe)

@@ -12,12 +12,18 @@ from pathlib import Path
 MARGE_MIN = 105  # plus près du départ, on laisse faire le pronostic final
 
 
+def sans_cotes(fichier) -> bool:
+    """Tendance enregistrée avant l'arrivée des cotes : à refaire."""
+    r = json.loads(Path(fichier).read_text(encoding="utf-8"))
+    return bool(r.get("provisoire")) and not (r.get("decision") or {}).get("selection")
+
+
 def a_analyser(courses, date: dt.date, maintenant: dt.datetime, racine: Path = Path(".")):
     dossier = racine / f"data/runs/{date:%Y/%m/%d}"
     for c in courses:
         depart = dt.datetime.fromisoformat(c["start_time"])
         deja = glob.glob(str(dossier / f"*-r{c['meeting']}c{c['course']}.json"))
-        if not c.get("is_reference") and not deja and depart - maintenant > dt.timedelta(minutes=MARGE_MIN):
+        if not c.get("is_reference") and all(sans_cotes(f) for f in deja) and depart - maintenant > dt.timedelta(minutes=MARGE_MIN):
             yield c
 
 
@@ -39,7 +45,8 @@ def resume(date, racine: Path = Path(".")):
         sel = [str(s.get("numero")) for s in choix]
         if r.get("provisoire") and sel:
             code = Path(f).stem.rsplit("-", 1)[-1].upper()
-            lignes.append(f"{code} {(r.get('meta') or {}).get('hippodrome', '')} : {'-'.join(sel[:5])}")
+            note = "" if (r.get("decision") or {}).get("selection") else " (sans cotes, indicatif)"
+            lignes.append(f"{code} {(r.get('meta') or {}).get('hippodrome', '')} : {'-'.join(sel[:5])}{note}")
     return sorted(lignes)
 
 
@@ -84,7 +91,7 @@ def main():
             continue
         try:
             ok = subprocess.run([sys.executable, "-m", "hyperion.cli", "run-race", "--race", c["race"],
-                                 "--date", str(date), "--store"], timeout=300).returncode == 0
+                                 "--date", str(date), "--store", "--force"], timeout=300).returncode == 0
         except subprocess.TimeoutExpired:
             ok = False
         faites += ok
