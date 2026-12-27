@@ -1,0 +1,1101 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261227-pau-r3c1",
+  "date": "2026-12-27",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "PAU",
+    "date": "2026-12-27",
+    "start_time": "2026-12-27T10:27:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DU BOULEVARD DES PYRENEES",
+    "distance_m": 2000,
+    "terrain": null,
+    "prize": 24700.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/27122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-27T02:46:10.838507+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "new-bill",
+        "name": "NEW BILL",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": 303.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sarmad",
+        "name": "SARMAD",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": 1.1,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "drongo",
+        "name": "DRONGO",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": 303.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "prince-d-azur",
+        "name": "PRINCE D'AZUR",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": 88.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "passage-vallet",
+        "name": "PASSAGE VALLET",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": 303.0,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "new-bill",
+      "sarmad",
+      "drongo",
+      "prince-d-azur",
+      "passage-vallet"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "new-bill",
+        "name": "NEW BILL",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.54515489697661,
+          "forme": 7.777777777777778,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.7675,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "passage-vallet",
+        "name": "PASSAGE VALLET",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.559344508166681,
+          "forme": 5.408163265306122,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.7328,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sarmad",
+        "name": "SARMAD",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.380952380952381,
+          "forme": 8.014925373134329,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.6599,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "drongo",
+        "name": "DRONGO",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.6608921600853375,
+          "forme": 6.164179104477611,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.0023,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "prince-d-azur",
+        "name": "PRINCE D'AZUR",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.589322744537634,
+          "forme": 3.671641791044776,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.8655,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "new-bill",
+      "passage-vallet",
+      "sarmad",
+      "drongo",
+      "prince-d-azur"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "new-bill": {
+          "horse_id": "new-bill",
+          "name": "NEW BILL",
+          "p_win": 0.35528,
+          "p_top3": 0.8361,
+          "p_top5": 1.0,
+          "expected_position": 2.2173,
+          "position_distribution": {
+            "1": 0.35528,
+            "2": 0.27966,
+            "3": 0.20116,
+            "4": 0.12028,
+            "5": 0.04362
+          }
+        },
+        "sarmad": {
+          "horse_id": "sarmad",
+          "name": "SARMAD",
+          "p_win": 0.20316,
+          "p_top3": 0.6518,
+          "p_top5": 1.0,
+          "expected_position": 2.861,
+          "position_distribution": {
+            "1": 0.20316,
+            "2": 0.21744,
+            "3": 0.2312,
+            "4": 0.2116,
+            "5": 0.1366
+          }
+        },
+        "drongo": {
+          "horse_id": "drongo",
+          "name": "DRONGO",
+          "p_win": 0.14576,
+          "p_top3": 0.52054,
+          "p_top5": 1.0,
+          "expected_position": 3.2442,
+          "position_distribution": {
+            "1": 0.14576,
+            "2": 0.16964,
+            "3": 0.20514,
+            "4": 0.25356,
+            "5": 0.2259
+          }
+        },
+        "prince-d-azur": {
+          "horse_id": "prince-d-azur",
+          "name": "PRINCE D'AZUR",
+          "p_win": 0.08276,
+          "p_top3": 0.3221,
+          "p_top5": 1.0,
+          "expected_position": 3.8786,
+          "position_distribution": {
+            "1": 0.08276,
+            "2": 0.10472,
+            "3": 0.13462,
+            "4": 0.20692,
+            "5": 0.47098
+          }
+        },
+        "passage-vallet": {
+          "horse_id": "passage-vallet",
+          "name": "PASSAGE VALLET",
+          "p_win": 0.21304,
+          "p_top3": 0.66946,
+          "p_top5": 1.0,
+          "expected_position": 2.7988,
+          "position_distribution": {
+            "1": 0.21304,
+            "2": 0.22854,
+            "3": 0.22788,
+            "4": 0.20764,
+            "5": 0.1229
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "new-bill",
+          "passage-vallet",
+          "sarmad"
+        ],
+        "23": [
+          "new-bill",
+          "passage-vallet",
+          "sarmad"
+        ],
+        "37": [
+          "new-bill",
+          "passage-vallet",
+          "sarmad"
+        ],
+        "51": [
+          "new-bill",
+          "passage-vallet",
+          "sarmad"
+        ],
+        "73": [
+          "new-bill",
+          "passage-vallet",
+          "sarmad"
+        ]
+      },
+      "reference_top": [
+        "new-bill",
+        "passage-vallet",
+        "sarmad"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "new-bill": 10.0,
+        "passage-vallet": 5.0,
+        "sarmad": 0.0
+      },
+      "order": [
+        "new-bill",
+        "passage-vallet",
+        "sarmad"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "new-bill": 4.0,
+        "passage-vallet": 3.0,
+        "sarmad": 2.0,
+        "drongo": 1.0,
+        "prince-d-azur": 0.0
+      },
+      "order": [
+        "new-bill",
+        "passage-vallet",
+        "sarmad",
+        "drongo",
+        "prince-d-azur"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "new-bill",
+        "passage-vallet",
+        "sarmad",
+        "drongo",
+        "prince-d-azur"
+      ],
+      "copeland": {
+        "new-bill": 4.0,
+        "passage-vallet": 2.0,
+        "sarmad": 0.0,
+        "drongo": -2.0,
+        "prince-d-azur": -4.0
+      },
+      "normalized": {
+        "new-bill": 1.0,
+        "passage-vallet": 0.75,
+        "sarmad": 0.5,
+        "drongo": 0.25,
+        "prince-d-azur": 0.0
+      },
+      "mean_rank": {
+        "new-bill": 0.0,
+        "passage-vallet": 1.0,
+        "sarmad": 2.0,
+        "drongo": 3.0,
+        "prince-d-azur": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "new-bill",
+        "name": "NEW BILL",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sarmad",
+        "name": "SARMAD",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "drongo",
+        "name": "DRONGO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "prince-d-azur",
+        "name": "PRINCE D'AZUR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "passage-vallet",
+        "name": "PASSAGE VALLET",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 2 vs marché 5)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "passage-vallet"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "sarmad",
+          "new-bill",
+          "passage-vallet",
+          "drongo",
+          "prince-d-azur"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:45:57.230824+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "new-bill": 0.003547,
+      "sarmad": 0.977144,
+      "drongo": 0.003547,
+      "prince-d-azur": 0.012214,
+      "passage-vallet": 0.003547
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "new-bill",
+      "passage-vallet",
+      "sarmad",
+      "drongo",
+      "prince-d-azur"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.052,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 5.1734,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · NEW BILL : aptitude",
+      "n°2 · SARMAD : aptitude",
+      "n°3 · DRONGO : aptitude",
+      "n°4 · PRINCE D'AZUR : aptitude",
+      "n°5 · PASSAGE VALLET : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.03 (saturé à 2.0) → 5.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (5 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-27T10:27:00+00:00",
+    "betting_close": "2026-12-27T10:17:00+00:00",
+    "race_started": false,
+    "now": "2026-12-27T02:46:10.913253+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 450.82,
+    "schedule": {
+      "start_ouagadougou": "2026-12-27T10:27:00+00:00",
+      "start_paris": "2026-12-27T11:27:00+01:00",
+      "close_lonab": "2026-12-27T10:17:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "sarmad",
+          "number": 2,
+          "name": "SARMAD",
+          "odds": 1.1,
+          "p_win": 0.9848126237414664,
+          "p_top3": 0.9998,
+          "p_top5": 1.0,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "prince-d-azur",
+          "number": 4,
+          "name": "PRINCE D'AZUR",
+          "odds": 88.0,
+          "p_win": 0.008508110741334922,
+          "p_top3": 0.6975,
+          "p_top5": 1.0,
+          "system_rank": 5
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "sarmad",
+          "number": 2,
+          "name": "SARMAD",
+          "odds": 1.1,
+          "p_win": 0.9848126237414664,
+          "p_top3": 0.9998,
+          "p_top5": 1.0,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "prince-d-azur",
+          "number": 4,
+          "name": "PRINCE D'AZUR",
+          "odds": 88.0,
+          "p_win": 0.008508110741334922,
+          "p_top3": 0.6975,
+          "p_top5": 1.0,
+          "system_rank": 5
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "sarmad",
+        "number": 2,
+        "name": "SARMAD",
+        "odds": 1.1,
+        "p_win": 0.9848126237414664,
+        "p_top3": 0.9998,
+        "p_top5": 1.0,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "prince-d-azur",
+        "number": 4,
+        "name": "PRINCE D'AZUR",
+        "odds": 88.0,
+        "p_win": 0.008508110741334922,
+        "p_top3": 0.6975,
+        "p_top5": 1.0,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "new-bill",
+        "number": 1,
+        "name": "NEW BILL",
+        "odds": 303.0,
+        "p_win": 0.002226421839066211,
+        "p_top3": 0.4375,
+        "p_top5": 1.0,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "drongo",
+        "number": 3,
+        "name": "DRONGO",
+        "odds": 303.0,
+        "p_win": 0.002226421839066211,
+        "p_top3": 0.4346,
+        "p_top5": 1.0,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "passage-vallet",
+        "number": 5,
+        "name": "PASSAGE VALLET",
+        "odds": 303.0,
+        "p_win": 0.002226421839066211,
+        "p_top3": 0.4306,
+        "p_top5": 1.0,
+        "system_rank": 2
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "sarmad",
+            "number": 2,
+            "name": "SARMAD",
+            "odds": 1.1,
+            "p_win": 0.9848126237414664,
+            "p_top3": 0.9998,
+            "p_top5": 1.0,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "prince-d-azur",
+            "number": 4,
+            "name": "PRINCE D'AZUR",
+            "odds": 88.0,
+            "p_win": 0.008508110741334922,
+            "p_top3": 0.6975,
+            "p_top5": 1.0,
+            "system_rank": 5
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "sarmad",
+            "number": 2,
+            "name": "SARMAD",
+            "odds": 1.1,
+            "p_win": 0.9848126237414664,
+            "p_top3": 0.9998,
+            "p_top5": 1.0,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "prince-d-azur",
+            "number": 4,
+            "name": "PRINCE D'AZUR",
+            "odds": 88.0,
+            "p_win": 0.008508110741334922,
+            "p_top3": 0.6975,
+            "p_top5": 1.0,
+            "system_rank": 5
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "NEW BILL",
+      "horse_id": "new-bill"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "PASSAGE VALLET",
+      "horse_id": "passage-vallet"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "SARMAD",
+      "horse_id": "sarmad"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "DRONGO",
+      "horse_id": "drongo"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "PRINCE D'AZUR",
+      "horse_id": "prince-d-azur"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "NEW BILL",
+      "score": 8.7675
+    },
+    {
+      "numero": 5,
+      "cheval": "PASSAGE VALLET",
+      "score": 7.7328
+    },
+    {
+      "numero": 2,
+      "cheval": "SARMAD",
+      "score": 7.6599
+    },
+    {
+      "numero": 3,
+      "cheval": "DRONGO",
+      "score": 7.0023
+    },
+    {
+      "numero": 4,
+      "cheval": "PRINCE D'AZUR",
+      "score": 5.8655
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 1.031,
+      "entropie_norm": 0.0599,
+      "p_favori": 0.9848,
+      "ratio_1_2": 115.7499
+    },
+    "p_gagnant_dans_selection": 1.0,
+    "nb_attendu_dans_top5": 5.0,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-27T02:45:13+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "SARMAD",
+        "cote": 1.1,
+        "p_gagne": 0.9848,
+        "p_top3": 0.9998,
+        "p_top5": 1.0,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "PRINCE D'AZUR",
+        "cote": 88.0,
+        "p_gagne": 0.0085,
+        "p_top3": 0.6975,
+        "p_top5": 1.0,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 1,
+        "cheval": "NEW BILL",
+        "cote": 303.0,
+        "p_gagne": 0.0022,
+        "p_top3": 0.4375,
+        "p_top5": 1.0,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 3,
+        "cheval": "DRONGO",
+        "cote": 303.0,
+        "p_gagne": 0.0022,
+        "p_top3": 0.4346,
+        "p_top5": 1.0,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "PASSAGE VALLET",
+        "cote": 303.0,
+        "p_gagne": 0.0022,
+        "p_top3": 0.4306,
+        "p_top5": 1.0,
+        "rang_systeme": 2
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-27T02:46:10.946579+00:00"
+}

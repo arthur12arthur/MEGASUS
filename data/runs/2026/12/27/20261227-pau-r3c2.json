@@ -1,0 +1,1271 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261227-pau-r3c2",
+  "date": "2026-12-27",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "PAU",
+    "date": "2026-12-27",
+    "start_time": "2026-12-27T10:59:00+00:00",
+    "race_number": 2,
+    "name": "PRIX D'ASTE BEON",
+    "distance_m": 2400,
+    "terrain": null,
+    "prize": 19200.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/27122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-27T02:46:24.494168+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "modele-absolu",
+        "name": "MODELE ABSOLU",
+        "number": 1,
+        "odds_pdf": null,
+        "odds_latest": 2.5,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "persiana",
+        "name": "PERSIANA",
+        "number": 2,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "finepal-fal",
+        "name": "FINEPAL FAL",
+        "number": 3,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "anodiac",
+        "name": "ANODIAC",
+        "number": 4,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fonromy",
+        "name": "FONROMY",
+        "number": 5,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "frejulfe",
+        "name": "FREJULFE",
+        "number": 6,
+        "odds_pdf": null,
+        "odds_latest": 2.5,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "saint-uriel",
+        "name": "SAINT URIEL",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zagala",
+        "name": "ZAGALA",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sari-man",
+        "name": "SARI MAN",
+        "number": 9,
+        "odds_pdf": null,
+        "odds_latest": 2.5,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": [
+      "PERSIANA (persiana) : aucune cote récente disponible",
+      "FINEPAL FAL (finepal-fal) : aucune cote récente disponible",
+      "ANODIAC (anodiac) : aucune cote récente disponible",
+      "FONROMY (fonromy) : aucune cote récente disponible",
+      "SAINT URIEL (saint-uriel) : aucune cote récente disponible",
+      "ZAGALA (zagala) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "modele-absolu",
+      "persiana",
+      "finepal-fal",
+      "anodiac",
+      "fonromy",
+      "frejulfe",
+      "saint-uriel",
+      "zagala",
+      "sari-man"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "frejulfe",
+        "name": "FREJULFE",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.749717505000675,
+          "forme": 5.701492537313432,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.4085,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "modele-absolu",
+        "name": "MODELE ABSOLU",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.761904761904761,
+          "forme": 4.17910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.3055,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "persiana",
+        "name": "PERSIANA",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.845167081381202,
+          "forme": 6.044776119402984,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 7.053,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sari-man",
+        "name": "SARI MAN",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.138624992501397,
+          "forme": 7.820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.8788,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zagala",
+        "name": "ZAGALA",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.462885708055728,
+          "forme": 6.82089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6204,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "saint-uriel",
+        "name": "SAINT URIEL",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.5638853945431075,
+          "forme": 5.35820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.0334,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "anodiac",
+        "name": "ANODIAC",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.139072933118998,
+          "forme": 3.2014925373134333,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.9665,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fonromy",
+        "name": "FONROMY",
+        "number": 5,
+        "dimensions": {
+          "historique": 7.033182149464099,
+          "forme": 2.9626865671641793,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.2422,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "finepal-fal",
+        "name": "FINEPAL FAL",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.172327582809952,
+          "forme": 3.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.7962,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "frejulfe",
+      "modele-absolu",
+      "persiana",
+      "sari-man",
+      "zagala",
+      "saint-uriel",
+      "anodiac",
+      "fonromy",
+      "finepal-fal"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "modele-absolu": {
+          "horse_id": "modele-absolu",
+          "name": "MODELE ABSOLU",
+          "p_win": 0.16278,
+          "p_top3": 0.4632,
+          "p_top5": 0.72374,
+          "expected_position": 4.0142,
+          "position_distribution": {
+            "1": 0.16278,
+            "2": 0.15518,
+            "3": 0.14524,
+            "4": 0.1382,
+            "5": 0.12234,
+            "6": 0.10518,
+            "7": 0.08556,
+            "8": 0.05886,
+            "9": 0.02666
+          }
+        },
+        "persiana": {
+          "horse_id": "persiana",
+          "name": "PERSIANA",
+          "p_win": 0.14458,
+          "p_top3": 0.42202,
+          "p_top5": 0.679,
+          "expected_position": 4.272,
+          "position_distribution": {
+            "1": 0.14458,
+            "2": 0.14276,
+            "3": 0.13468,
+            "4": 0.13124,
+            "5": 0.12574,
+            "6": 0.11298,
+            "7": 0.0959,
+            "8": 0.07408,
+            "9": 0.03804
+          }
+        },
+        "finepal-fal": {
+          "horse_id": "finepal-fal",
+          "name": "FINEPAL FAL",
+          "p_win": 0.04616,
+          "p_top3": 0.15346,
+          "p_top5": 0.29082,
+          "expected_position": 6.6429,
+          "position_distribution": {
+            "1": 0.04616,
+            "2": 0.051,
+            "3": 0.0563,
+            "4": 0.06246,
+            "5": 0.0749,
+            "6": 0.09138,
+            "7": 0.11664,
+            "8": 0.17374,
+            "9": 0.32742
+          }
+        },
+        "anodiac": {
+          "horse_id": "anodiac",
+          "name": "ANODIAC",
+          "p_win": 0.08178,
+          "p_top3": 0.26372,
+          "p_top5": 0.4762,
+          "expected_position": 5.4414,
+          "position_distribution": {
+            "1": 0.08178,
+            "2": 0.08652,
+            "3": 0.09542,
+            "4": 0.10058,
+            "5": 0.1119,
+            "6": 0.12072,
+            "7": 0.13494,
+            "8": 0.14362,
+            "9": 0.12452
+          }
+        },
+        "fonromy": {
+          "horse_id": "fonromy",
+          "name": "FONROMY",
+          "p_win": 0.05762,
+          "p_top3": 0.18974,
+          "p_top5": 0.3584,
+          "expected_position": 6.1797,
+          "position_distribution": {
+            "1": 0.05762,
+            "2": 0.06192,
+            "3": 0.0702,
+            "4": 0.07972,
+            "5": 0.08894,
+            "6": 0.10556,
+            "7": 0.13006,
+            "8": 0.17358,
+            "9": 0.2324
+          }
+        },
+        "frejulfe": {
+          "horse_id": "frejulfe",
+          "name": "FREJULFE",
+          "p_win": 0.17258,
+          "p_top3": 0.48578,
+          "p_top5": 0.7415,
+          "expected_position": 3.8994,
+          "position_distribution": {
+            "1": 0.17258,
+            "2": 0.16234,
+            "3": 0.15086,
+            "4": 0.13482,
+            "5": 0.1209,
+            "6": 0.10226,
+            "7": 0.08136,
+            "8": 0.05126,
+            "9": 0.02362
+          }
+        },
+        "saint-uriel": {
+          "horse_id": "saint-uriel",
+          "name": "SAINT URIEL",
+          "p_win": 0.08702,
+          "p_top3": 0.27556,
+          "p_top5": 0.48656,
+          "expected_position": 5.3632,
+          "position_distribution": {
+            "1": 0.08702,
+            "2": 0.0913,
+            "3": 0.09724,
+            "4": 0.10276,
+            "5": 0.10824,
+            "6": 0.12154,
+            "7": 0.13274,
+            "8": 0.14124,
+            "9": 0.11792
+          }
+        },
+        "zagala": {
+          "horse_id": "zagala",
+          "name": "ZAGALA",
+          "p_win": 0.11662,
+          "p_top3": 0.3543,
+          "p_top5": 0.59732,
+          "expected_position": 4.7273,
+          "position_distribution": {
+            "1": 0.11662,
+            "2": 0.11618,
+            "3": 0.1215,
+            "4": 0.12066,
+            "5": 0.12236,
+            "6": 0.12396,
+            "7": 0.11676,
+            "8": 0.09938,
+            "9": 0.06258
+          }
+        },
+        "sari-man": {
+          "horse_id": "sari-man",
+          "name": "SARI MAN",
+          "p_win": 0.13086,
+          "p_top3": 0.39222,
+          "p_top5": 0.64646,
+          "expected_position": 4.4601,
+          "position_distribution": {
+            "1": 0.13086,
+            "2": 0.1328,
+            "3": 0.12856,
+            "4": 0.12956,
+            "5": 0.12468,
+            "6": 0.11642,
+            "7": 0.10604,
+            "8": 0.08424,
+            "9": 0.04684
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "frejulfe",
+          "modele-absolu",
+          "persiana"
+        ],
+        "23": [
+          "frejulfe",
+          "modele-absolu",
+          "persiana"
+        ],
+        "37": [
+          "frejulfe",
+          "modele-absolu",
+          "persiana"
+        ],
+        "51": [
+          "frejulfe",
+          "modele-absolu",
+          "persiana"
+        ],
+        "73": [
+          "frejulfe",
+          "modele-absolu",
+          "persiana"
+        ]
+      },
+      "reference_top": [
+        "frejulfe",
+        "modele-absolu",
+        "persiana"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "frejulfe": 10.0,
+        "modele-absolu": 5.0,
+        "persiana": 0.0
+      },
+      "order": [
+        "frejulfe",
+        "modele-absolu",
+        "persiana"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "frejulfe": 8.0,
+        "modele-absolu": 7.0,
+        "persiana": 6.0,
+        "sari-man": 5.0,
+        "zagala": 4.0,
+        "saint-uriel": 3.0,
+        "anodiac": 2.0,
+        "fonromy": 1.0,
+        "finepal-fal": 0.0
+      },
+      "order": [
+        "frejulfe",
+        "modele-absolu",
+        "persiana",
+        "sari-man",
+        "zagala",
+        "saint-uriel",
+        "anodiac",
+        "fonromy",
+        "finepal-fal"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "frejulfe",
+        "modele-absolu",
+        "persiana",
+        "sari-man",
+        "zagala",
+        "saint-uriel",
+        "anodiac",
+        "fonromy",
+        "finepal-fal"
+      ],
+      "copeland": {
+        "frejulfe": 8.0,
+        "modele-absolu": 6.0,
+        "persiana": 4.0,
+        "sari-man": 2.0,
+        "zagala": 0.0,
+        "saint-uriel": -2.0,
+        "anodiac": -4.0,
+        "fonromy": -6.0,
+        "finepal-fal": -8.0
+      },
+      "normalized": {
+        "frejulfe": 1.0,
+        "modele-absolu": 0.875,
+        "persiana": 0.75,
+        "sari-man": 0.625,
+        "zagala": 0.5,
+        "saint-uriel": 0.375,
+        "anodiac": 0.25,
+        "fonromy": 0.125,
+        "finepal-fal": 0.0
+      },
+      "mean_rank": {
+        "frejulfe": 0.0,
+        "modele-absolu": 1.0,
+        "persiana": 2.0,
+        "sari-man": 3.0,
+        "zagala": 4.0,
+        "saint-uriel": 5.0,
+        "anodiac": 6.0,
+        "fonromy": 7.0,
+        "finepal-fal": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "modele-absolu",
+        "name": "MODELE ABSOLU",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "persiana",
+        "name": "PERSIANA",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "finepal-fal",
+        "name": "FINEPAL FAL",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "anodiac",
+        "name": "ANODIAC",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fonromy",
+        "name": "FONROMY",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "frejulfe",
+        "name": "FREJULFE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "saint-uriel",
+        "name": "SAINT URIEL",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zagala",
+        "name": "ZAGALA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sari-man",
+        "name": "SARI MAN",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "Aucun mouvement de cote exploitable : sévérité plafonnée à « faible »."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "persiana",
+          "saint-uriel",
+          "zagala",
+          "modele-absolu",
+          "fonromy",
+          "sari-man",
+          "finepal-fal",
+          "anodiac",
+          "frejulfe"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-27T02:46:12.036860+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "modele-absolu": 0.333333,
+      "frejulfe": 0.333333,
+      "sari-man": 0.333333
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "frejulfe",
+      "modele-absolu",
+      "persiana",
+      "sari-man",
+      "zagala"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.321,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.5151,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · MODELE ABSOLU : aptitude",
+      "n°2 · PERSIANA : odds",
+      "n°2 · PERSIANA : aptitude",
+      "n°3 · FINEPAL FAL : odds",
+      "n°3 · FINEPAL FAL : aptitude",
+      "n°4 · ANODIAC : odds",
+      "n°4 · ANODIAC : aptitude",
+      "n°5 · FONROMY : odds",
+      "n°5 · FONROMY : aptitude",
+      "n°6 · FREJULFE : aptitude",
+      "n°7 · SAINT URIEL : odds",
+      "n°7 · SAINT URIEL : aptitude",
+      "n°8 · ZAGALA : odds",
+      "n°8 · ZAGALA : aptitude",
+      "n°9 · SARI MAN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.10 (saturé à 2.0) → 0.5/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (15 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-27T10:59:00+00:00",
+    "betting_close": "2026-12-27T10:49:00+00:00",
+    "race_started": false,
+    "now": "2026-12-27T02:46:24.518595+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 482.59,
+    "schedule": {
+      "start_ouagadougou": "2026-12-27T10:59:00+00:00",
+      "start_paris": "2026-12-27T11:59:00+01:00",
+      "close_lonab": "2026-12-27T10:49:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": false,
+    "status": "indéterminé",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [],
+    "complements": [],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "décision de course indisponible"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 6,
+      "cheval": "FREJULFE",
+      "horse_id": "frejulfe"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "MODELE ABSOLU",
+      "horse_id": "modele-absolu"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "PERSIANA",
+      "horse_id": "persiana"
+    },
+    {
+      "rang": 4,
+      "numero": 9,
+      "cheval": "SARI MAN",
+      "horse_id": "sari-man"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "ZAGALA",
+      "horse_id": "zagala"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "SAINT URIEL",
+      "horse_id": "saint-uriel"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "ANODIAC",
+      "horse_id": "anodiac"
+    },
+    {
+      "rang": 8,
+      "numero": 5,
+      "cheval": "FONROMY",
+      "horse_id": "fonromy"
+    },
+    {
+      "rang": 9,
+      "numero": 3,
+      "cheval": "FINEPAL FAL",
+      "horse_id": "finepal-fal"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 6,
+      "cheval": "FREJULFE",
+      "score": 7.4085
+    },
+    {
+      "numero": 1,
+      "cheval": "MODELE ABSOLU",
+      "score": 7.3055
+    },
+    {
+      "numero": 2,
+      "cheval": "PERSIANA",
+      "score": 7.053
+    },
+    {
+      "numero": 9,
+      "cheval": "SARI MAN",
+      "score": 6.8788
+    },
+    {
+      "numero": 8,
+      "cheval": "ZAGALA",
+      "score": 6.6204
+    },
+    {
+      "numero": 7,
+      "cheval": "SAINT URIEL",
+      "score": 6.0334
+    },
+    {
+      "numero": 4,
+      "cheval": "ANODIAC",
+      "score": 5.9665
+    },
+    {
+      "numero": 5,
+      "cheval": "FONROMY",
+      "score": 5.2422
+    },
+    {
+      "numero": 3,
+      "cheval": "FINEPAL FAL",
+      "score": 4.7962
+    }
+  ],
+  "decision": {
+    "status": "indisponible",
+    "raison": "cotes insuffisantes (moins de 4 chevaux avec une cote exploitable)"
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-27T02:46:24.522883+00:00"
+}
