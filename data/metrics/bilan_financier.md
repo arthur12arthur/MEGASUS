@@ -30,26 +30,26 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 | lisible | Tiercé | 1 base + 4 | 68 | 35% | 3 400 | 0 | — | — | — |
 | lisible | Tiercé | 2 bases + 3 | 68 | 21% | 2 914 | 0 | — | — | — |
 | lisible | Tiercé | 5 chevaux combinés | 68 | 43% | 4 690 | 0 | — | — | — |
-| ouverte | 4+1 | 5 chevaux combinés | 158 | 10% | 2 962 | 18 | 5400 | 2500 | -2900 |
-| ouverte | Couplé | 1 base + 4 | 163 | 36% | 3 835 | 27 | 54000 | 46500 | -7500 |
-| ouverte | Couplé | 2 bases + 3 | 163 | 17% | 2 911 | 27 | 13500 | 14500 | 1000 |
-| ouverte | Couplé | 5 chevaux combinés | 163 | 66% | 4 605 | 27 | 135000 | 149500 | 14500 |
-| ouverte | Quarté | 1 base + 4 | 163 | 7% | 11 855 | 3 | 2400 | 0 | -2400 |
-| ouverte | Quarté | 2 bases + 3 | 163 | 6% | 10 867 | 3 | 1800 | 0 | -1800 |
-| ouverte | Quarté | 5 chevaux combinés | 163 | 10% | 10 188 | 3 | 3000 | 0 | -3000 |
-| ouverte | Tiercé | 1 base + 4 | 163 | 17% | 7 244 | 6 | 7200 | 2000 | -5200 |
-| ouverte | Tiercé | 2 bases + 3 | 163 | 9% | 6 986 | 6 | 3600 | 2000 | -1600 |
-| ouverte | Tiercé | 5 chevaux combinés | 163 | 21% | 9 314 | 6 | 12000 | 2000 | -10000 |
-| toutes | 4+1 | 5 chevaux combinés | 297 | 14% | 2 072 | 19 | 5700 | 2500 | -3200 |
-| toutes | Couplé | 1 base + 4 | 308 | 46% | 2 892 | 28 | 56000 | 61000 | 5000 |
-| toutes | Couplé | 2 bases + 3 | 308 | 20% | 2 444 | 28 | 14000 | 14500 | 500 |
-| toutes | Couplé | 5 chevaux combinés | 308 | 76% | 3 747 | 28 | 140000 | 168000 | 28000 |
-| toutes | Quarté | 1 base + 4 | 307 | 13% | 6 297 | 3 | 2400 | 0 | -2400 |
-| toutes | Quarté | 2 bases + 3 | 307 | 10% | 5 942 | 3 | 1800 | 0 | -1800 |
-| toutes | Quarté | 5 chevaux combinés | 307 | 15% | 6 822 | 3 | 3000 | 0 | -3000 |
-| toutes | Tiercé | 1 base + 4 | 308 | 23% | 5 206 | 6 | 7200 | 2000 | -5200 |
-| toutes | Tiercé | 2 bases + 3 | 308 | 13% | 4 738 | 6 | 3600 | 2000 | -1600 |
-| toutes | Tiercé | 5 chevaux combinés | 308 | 29% | 6 921 | 6 | 12000 | 2000 | -10000 |
+| ouverte | 4+1 | 5 chevaux combinés | 162 | 10% | 2 859 | 18 | 5400 | 2500 | -2900 |
+| ouverte | Couplé | 1 base + 4 | 167 | 36% | 3 795 | 27 | 54000 | 46500 | -7500 |
+| ouverte | Couplé | 2 bases + 3 | 167 | 17% | 2 879 | 27 | 13500 | 14500 | 1000 |
+| ouverte | Couplé | 5 chevaux combinés | 167 | 66% | 4 538 | 27 | 135000 | 149500 | 14500 |
+| ouverte | Quarté | 1 base + 4 | 167 | 7% | 11 133 | 3 | 2400 | 0 | -2400 |
+| ouverte | Quarté | 2 bases + 3 | 167 | 6% | 10 020 | 3 | 1800 | 0 | -1800 |
+| ouverte | Quarté | 5 chevaux combinés | 167 | 10% | 9 824 | 3 | 3000 | 0 | -3000 |
+| ouverte | Tiercé | 1 base + 4 | 167 | 17% | 7 157 | 6 | 7200 | 2000 | -5200 |
+| ouverte | Tiercé | 2 bases + 3 | 167 | 9% | 6 680 | 6 | 3600 | 2000 | -1600 |
+| ouverte | Tiercé | 5 chevaux combinés | 167 | 22% | 9 027 | 6 | 12000 | 2000 | -10000 |
+| toutes | 4+1 | 5 chevaux combinés | 301 | 15% | 2 052 | 19 | 5700 | 2500 | -3200 |
+| toutes | Couplé | 1 base + 4 | 312 | 46% | 2 889 | 28 | 56000 | 61000 | 5000 |
+| toutes | Couplé | 2 bases + 3 | 312 | 21% | 2 438 | 28 | 14000 | 14500 | 500 |
+| toutes | Couplé | 5 chevaux combinés | 312 | 76% | 3 732 | 28 | 140000 | 168000 | 28000 |
+| toutes | Quarté | 1 base + 4 | 311 | 13% | 6 220 | 3 | 2400 | 0 | -2400 |
+| toutes | Quarté | 2 bases + 3 | 311 | 10% | 5 831 | 3 | 1800 | 0 | -1800 |
+| toutes | Quarté | 5 chevaux combinés | 311 | 15% | 6 761 | 3 | 3000 | 0 | -3000 |
+| toutes | Tiercé | 1 base + 4 | 312 | 23% | 5 200 | 6 | 7200 | 2000 | -5200 |
+| toutes | Tiercé | 2 bases + 3 | 312 | 13% | 4 680 | 6 | 3600 | 2000 | -1600 |
+| toutes | Tiercé | 5 chevaux combinés | 312 | 29% | 6 857 | 6 | 12000 | 2000 | -10000 |
 
 ## Pronostic final : course par course (rapports officiels trouvés)
 
@@ -192,46 +192,46 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 | Courses | Jeu | Formule | Nb | Réussite | Rapport moyen nécessaire | Courses chiffrées | Mise | Gain | Net |
 |---|---|---|--:|--:|--:|--:|--:|--:|--:|
-| intermédiaire | 4+1 | 5 chevaux combinés | 8 | 12% | 2 400 | 1 | 300 | 0 | -300 |
-| intermédiaire | Couplé | 1 base + 4 | 8 | 50% | 3 200 | 2 | 4000 | 6500 | 2500 |
-| intermédiaire | Couplé | 2 bases + 3 | 8 | 25% | 2 000 | 2 | 1000 | 0 | -1000 |
-| intermédiaire | Couplé | 5 chevaux combinés | 8 | 88% | 4 444 | 2 | 10000 | 13500 | 3500 |
-| intermédiaire | Quarté | 1 base + 4 | 8 | 12% | 6 400 | 1 | 800 | 0 | -800 |
-| intermédiaire | Quarté | 2 bases + 3 | 8 | 12% | 4 800 | 1 | 600 | 0 | -600 |
-| intermédiaire | Quarté | 5 chevaux combinés | 8 | 12% | 8 000 | 1 | 1000 | 0 | -1000 |
-| intermédiaire | Tiercé | 1 base + 4 | 8 | 12% | 9 600 | 0 | — | — | — |
-| intermédiaire | Tiercé | 2 bases + 3 | 8 | 12% | 4 800 | 0 | — | — | — |
-| intermédiaire | Tiercé | 5 chevaux combinés | 8 | 12% | 16 000 | 0 | — | — | — |
-| lisible | 4+1 | 5 chevaux combinés | 8 | 25% | 1 200 | 1 | 300 | 0 | -300 |
-| lisible | Couplé | 1 base + 4 | 8 | 50% | 4 000 | 2 | 4000 | 1000 | -3000 |
-| lisible | Couplé | 2 bases + 3 | 8 | 0% | jamais gagné | 2 | 1000 | 0 | -1000 |
-| lisible | Couplé | 5 chevaux combinés | 8 | 100% | 3 333 | 2 | 10000 | 49000 | 39000 |
-| lisible | Quarté | 1 base + 4 | 8 | 25% | 3 200 | 1 | 800 | 0 | -800 |
-| lisible | Quarté | 2 bases + 3 | 8 | 25% | 2 400 | 1 | 600 | 0 | -600 |
-| lisible | Quarté | 5 chevaux combinés | 8 | 25% | 4 000 | 1 | 1000 | 0 | -1000 |
-| lisible | Tiercé | 1 base + 4 | 8 | 0% | jamais gagné | 0 | — | — | — |
-| lisible | Tiercé | 2 bases + 3 | 8 | 0% | jamais gagné | 0 | — | — | — |
-| lisible | Tiercé | 5 chevaux combinés | 8 | 25% | 8 000 | 0 | — | — | — |
-| ouverte | 4+1 | 5 chevaux combinés | 43 | 5% | 6 450 | 8 | 2400 | 0 | -2400 |
-| ouverte | Couplé | 1 base + 4 | 45 | 44% | 3 214 | 19 | 38000 | 58000 | 20000 |
-| ouverte | Couplé | 2 bases + 3 | 45 | 24% | 2 045 | 19 | 9500 | 9500 | 0 |
-| ouverte | Couplé | 5 chevaux combinés | 45 | 73% | 4 091 | 19 | 95000 | 104000 | 9000 |
-| ouverte | Quarté | 1 base + 4 | 45 | 2% | 36 000 | 7 | 5600 | 0 | -5600 |
-| ouverte | Quarté | 2 bases + 3 | 45 | 0% | jamais gagné | 7 | 4200 | 0 | -4200 |
-| ouverte | Quarté | 5 chevaux combinés | 45 | 4% | 22 500 | 7 | 7000 | 0 | -7000 |
-| ouverte | Tiercé | 1 base + 4 | 45 | 18% | 6 750 | 4 | 4800 | 6500 | 1700 |
-| ouverte | Tiercé | 2 bases + 3 | 45 | 11% | 5 400 | 4 | 2400 | 3500 | 1100 |
-| ouverte | Tiercé | 5 chevaux combinés | 45 | 24% | 8 182 | 4 | 8000 | 7500 | -500 |
-| toutes | 4+1 | 5 chevaux combinés | 59 | 8% | 3 540 | 10 | 3000 | 0 | -3000 |
-| toutes | Couplé | 1 base + 4 | 61 | 46% | 3 297 | 23 | 46000 | 65500 | 19500 |
-| toutes | Couplé | 2 bases + 3 | 61 | 21% | 2 346 | 23 | 11500 | 9500 | -2000 |
-| toutes | Couplé | 5 chevaux combinés | 61 | 79% | 4 013 | 23 | 115000 | 166500 | 51500 |
-| toutes | Quarté | 1 base + 4 | 61 | 7% | 12 200 | 9 | 7200 | 0 | -7200 |
-| toutes | Quarté | 2 bases + 3 | 61 | 5% | 12 200 | 9 | 5400 | 0 | -5400 |
-| toutes | Quarté | 5 chevaux combinés | 61 | 8% | 12 200 | 9 | 9000 | 0 | -9000 |
-| toutes | Tiercé | 1 base + 4 | 61 | 15% | 8 133 | 4 | 4800 | 6500 | 1700 |
-| toutes | Tiercé | 2 bases + 3 | 61 | 10% | 6 100 | 4 | 2400 | 3500 | 1100 |
-| toutes | Tiercé | 5 chevaux combinés | 61 | 23% | 8 714 | 4 | 8000 | 7500 | -500 |
+| intermédiaire | 4+1 | 5 chevaux combinés | 10 | 10% | 3 000 | 1 | 300 | 0 | -300 |
+| intermédiaire | Couplé | 1 base + 4 | 10 | 50% | 3 333 | 2 | 4000 | 6500 | 2500 |
+| intermédiaire | Couplé | 2 bases + 3 | 10 | 30% | 1 667 | 2 | 1000 | 0 | -1000 |
+| intermédiaire | Couplé | 5 chevaux combinés | 10 | 90% | 4 545 | 2 | 10000 | 13500 | 3500 |
+| intermédiaire | Quarté | 1 base + 4 | 10 | 10% | 8 000 | 1 | 800 | 0 | -800 |
+| intermédiaire | Quarté | 2 bases + 3 | 10 | 10% | 6 000 | 1 | 600 | 0 | -600 |
+| intermédiaire | Quarté | 5 chevaux combinés | 10 | 10% | 10 000 | 1 | 1000 | 0 | -1000 |
+| intermédiaire | Tiercé | 1 base + 4 | 10 | 10% | 12 000 | 0 | — | — | — |
+| intermédiaire | Tiercé | 2 bases + 3 | 10 | 10% | 6 000 | 0 | — | — | — |
+| intermédiaire | Tiercé | 5 chevaux combinés | 10 | 10% | 20 000 | 0 | — | — | — |
+| lisible | 4+1 | 5 chevaux combinés | 10 | 30% | 1 000 | 1 | 300 | 0 | -300 |
+| lisible | Couplé | 1 base + 4 | 10 | 50% | 3 333 | 2 | 4000 | 1000 | -3000 |
+| lisible | Couplé | 2 bases + 3 | 10 | 0% | jamais gagné | 2 | 1000 | 0 | -1000 |
+| lisible | Couplé | 5 chevaux combinés | 10 | 90% | 3 333 | 2 | 10000 | 49000 | 39000 |
+| lisible | Quarté | 1 base + 4 | 10 | 30% | 2 667 | 1 | 800 | 0 | -800 |
+| lisible | Quarté | 2 bases + 3 | 10 | 30% | 2 000 | 1 | 600 | 0 | -600 |
+| lisible | Quarté | 5 chevaux combinés | 10 | 30% | 3 333 | 1 | 1000 | 0 | -1000 |
+| lisible | Tiercé | 1 base + 4 | 10 | 10% | 12 000 | 0 | — | — | — |
+| lisible | Tiercé | 2 bases + 3 | 10 | 0% | jamais gagné | 0 | — | — | — |
+| lisible | Tiercé | 5 chevaux combinés | 10 | 30% | 6 667 | 0 | — | — | — |
+| ouverte | 4+1 | 5 chevaux combinés | 47 | 6% | 4 700 | 8 | 2400 | 0 | -2400 |
+| ouverte | Couplé | 1 base + 4 | 49 | 45% | 3 161 | 19 | 38000 | 58000 | 20000 |
+| ouverte | Couplé | 2 bases + 3 | 49 | 24% | 2 042 | 19 | 9500 | 9500 | 0 |
+| ouverte | Couplé | 5 chevaux combinés | 49 | 73% | 3 952 | 19 | 95000 | 104000 | 9000 |
+| ouverte | Quarté | 1 base + 4 | 49 | 4% | 19 600 | 7 | 5600 | 0 | -5600 |
+| ouverte | Quarté | 2 bases + 3 | 49 | 2% | 29 400 | 7 | 4200 | 0 | -4200 |
+| ouverte | Quarté | 5 chevaux combinés | 49 | 6% | 16 333 | 7 | 7000 | 0 | -7000 |
+| ouverte | Tiercé | 1 base + 4 | 49 | 18% | 6 533 | 4 | 4800 | 6500 | 1700 |
+| ouverte | Tiercé | 2 bases + 3 | 49 | 12% | 4 900 | 4 | 2400 | 3500 | 1100 |
+| ouverte | Tiercé | 5 chevaux combinés | 49 | 27% | 7 538 | 4 | 8000 | 7500 | -500 |
+| toutes | 4+1 | 5 chevaux combinés | 67 | 10% | 2 871 | 10 | 3000 | 0 | -3000 |
+| toutes | Couplé | 1 base + 4 | 69 | 46% | 3 209 | 23 | 46000 | 65500 | 19500 |
+| toutes | Couplé | 2 bases + 3 | 69 | 22% | 2 300 | 23 | 11500 | 9500 | -2000 |
+| toutes | Couplé | 5 chevaux combinés | 69 | 78% | 3 920 | 23 | 115000 | 166500 | 51500 |
+| toutes | Quarté | 1 base + 4 | 69 | 9% | 9 200 | 9 | 7200 | 0 | -7200 |
+| toutes | Quarté | 2 bases + 3 | 69 | 7% | 8 280 | 9 | 5400 | 0 | -5400 |
+| toutes | Quarté | 5 chevaux combinés | 69 | 10% | 9 857 | 9 | 9000 | 0 | -9000 |
+| toutes | Tiercé | 1 base + 4 | 69 | 16% | 7 527 | 4 | 4800 | 6500 | 1700 |
+| toutes | Tiercé | 2 bases + 3 | 69 | 10% | 5 914 | 4 | 2400 | 3500 | 1100 |
+| toutes | Tiercé | 5 chevaux combinés | 69 | 25% | 8 118 | 4 | 8000 | 7500 | -500 |
 
 ## Tendance du matin : course par course (rapports officiels trouvés)
 
@@ -360,6 +360,14 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 | Date | Course | Tendance | Final |
 |---|---|--:|--:|
+| 2026-12-27 | PRIX GERE BELESTEN | 3 | 3 |
+| 2026-12-27 | PRIX DU BOULEVARD DES PYRENEES | 5 | pas publié |
+| 2026-12-27 | PRIX DES PALOIS | 3 | 3 |
+| 2026-12-27 | PRIX DE LENS | 2 | 2 |
+| 2026-12-27 | PRIX DE LA VALLEE DE BARETOUS | 4 | 4 |
+| 2026-12-27 | PRIX DE LA VALLEE D'ASPE | 2 | pas publié |
+| 2026-12-27 | PRIX DE FUSTIGNAC | 2 | pas publié |
+| 2026-12-27 | PRIX D'ASTE BEON | 4 | pas publié |
 | 2026-12-26 | PRIX OLIVIER PHILIPPE HARAS D'ERABLE | 5 | pas publié |
 | 2026-12-26 | PRIX MAURICE JEANNE | 1 | 1 |
 | 2026-12-26 | PRIX MAURICE DUPAS | 3 | pas publié |
@@ -422,219 +430,97 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 | 2026-12-04 | PRIX CARINA | 4 | pas publié |
 | 2026-12-04 | PRIX AGLAJA | 0 | 0 |
 
-Sur les 29 course(s) ayant les deux : tendance 2.72/5, final 2.69/5.
+Sur les 33 course(s) ayant les deux : tendance 2.76/5, final 2.73/5.
 
-## Tickets possibles — analyses du 26/12/2026
+## Tickets possibles — analyses du 27/12/2026
 
-### PRIX DU BOIS DE LA COHARDE — CHANTILLY (course intermédiaire)
-Sélection : 5-3-4-2-1
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-3 / 5-4 / 5-2 / 5-1 / 3-4 / 3-2 / 3-1 / 4-2 / 4-1 / 2-1
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-3 / 5-4 / 5-2 / 5-1
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-3
+### PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 — PARIS -VINCENNES (course ouverte)
+Sélection : 18-17-8-11-4
+- 4+1, 5 chevaux combinés : 1 ligne(s), 300 FCFA → 18-17-8-11-4
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 18-17 / 18-8 / 18-11 / 18-4 / 17-8 / 17-11 / 17-4 / 8-11 / 8-4 / 11-4
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 18-17 / 18-8 / 18-11 / 18-4
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 18-17
 
-### PRIX DU CHATEAU DU HERON BLANC — CHANTILLY (course lisible)
-Sélection : 6-5-4-7-3
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-5 / 6-4 / 6-7 / 6-3 / 5-4 / 5-7 / 5-3 / 4-7 / 4-3 / 7-3
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-5 / 6-4 / 6-7 / 6-3
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-5
-
-### PRIX DU SALON D'ORLEANS — CHANTILLY (course ouverte)
-Sélection : 9-6-3-4-7
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-6 / 9-3 / 9-4 / 9-7 / 6-3 / 6-4 / 6-7 / 3-4 / 3-7 / 4-7
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-6 / 9-3 / 9-4 / 9-7
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-6
-
-### PRIX DU CABINET DES DESSINS — CHANTILLY (course intermédiaire)
-Sélection : 8-4-5-6-3
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-4 / 8-5 / 8-6 / 8-3 / 4-5 / 4-6 / 4-3 / 5-6 / 5-3 / 6-3
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-4 / 8-5 / 8-6 / 8-3
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-4
-
-### PRIX DU CHATEAU DE HIMEJI — CHANTILLY (course ouverte)
-Sélection : 7-2-12-9-14
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-2 / 7-12 / 7-9 / 7-14 / 2-12 / 2-9 / 2-14 / 12-9 / 12-14 / 9-14
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-2 / 7-12 / 7-9 / 7-14
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-2
-
-### PRIX DE WATERMAEL-BOITSFORT — CHANTILLY (course ouverte)
-Sélection : 12-2-9-6-5
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-2 / 12-9 / 12-6 / 12-5 / 2-9 / 2-6 / 2-5 / 9-6 / 9-5 / 6-5
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-2 / 12-9 / 12-6 / 12-5
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-2
-
-### PRIX D'UBERLINGEN — CHANTILLY (course ouverte)
-Sélection : 11-10-3-8-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-10 / 11-3 / 11-8 / 11-6 / 10-3 / 10-8 / 10-6 / 3-8 / 3-6 / 8-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-10 / 11-3 / 11-8 / 11-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-10
-
-### PRIX D'EPSOM — CHANTILLY (course ouverte)
-Sélection : 3-13-1-8-12
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-13 / 3-1 / 3-8 / 3-12 / 13-1 / 13-8 / 13-12 / 1-8 / 1-12 / 8-12
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-13 / 3-1 / 3-8 / 3-12
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-13
-
-### PRIX GUSTAVE LEFORESTIER — GRAIGNES (course ouverte)
-Sélection : 4-3-13-12-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-3 / 4-13 / 4-12 / 4-6 / 3-13 / 3-12 / 3-6 / 13-12 / 13-6 / 12-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-3 / 4-13 / 4-12 / 4-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-3
-
-### PRIX MAURICE JEANNE — GRAIGNES (course ouverte)
-Sélection : 10-12-1-13-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-12 / 10-1 / 10-13 / 10-6 / 12-1 / 12-13 / 12-6 / 1-13 / 1-6 / 13-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-12 / 10-1 / 10-13 / 10-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-12
-
-### PRIX MAURICE DUPAS — GRAIGNES (course ouverte)
-Sélection : 6-15-16-10-4
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-15 / 6-16 / 6-10 / 6-4 / 15-16 / 15-10 / 15-4 / 16-10 / 16-4 / 10-4
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-15 / 6-16 / 6-10 / 6-4
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-15
-
-### PRIX OLIVIER PHILIPPE HARAS D'ERABLE — GRAIGNES (course intermédiaire)
-Sélection : 4-7-2-10-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-7 / 4-2 / 4-10 / 4-8 / 7-2 / 7-10 / 7-8 / 2-10 / 2-8 / 10-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-7 / 4-2 / 4-10 / 4-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-7
-
-### PRIX ERNEST LECONTE — GRAIGNES (course intermédiaire)
-Sélection : 7-14-11-9-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-14 / 7-11 / 7-9 / 7-8 / 14-11 / 14-9 / 14-8 / 11-9 / 11-8 / 9-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-14 / 7-11 / 7-9 / 7-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-14
-
-### PRIX DE PONTORSON — GRAIGNES (course ouverte)
-Sélection : 4-9-10-8-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-9 / 4-10 / 4-8 / 4-6 / 9-10 / 9-8 / 9-6 / 10-8 / 10-6 / 8-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-9 / 4-10 / 4-8 / 4-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-9
-
-### PRIX DE CAVIGNY — GRAIGNES (course lisible)
-Sélection : 11-10-5-9-7
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-10 / 11-5 / 11-9 / 11-7 / 10-5 / 10-9 / 10-7 / 5-9 / 5-7 / 9-7
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-10 / 11-5 / 11-9 / 11-7
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-10
-
-### PRIX CHARLES NORMAND — GRAIGNES (course ouverte)
-Sélection : 5-11-3-12-7
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-11 / 5-3 / 5-12 / 5-7 / 11-3 / 11-12 / 11-7 / 3-12 / 3-7 / 12-7
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-11 / 5-3 / 5-12 / 5-7
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-11
-
-### KING GEORGE VI CHASE (CLASS 1) (GRADE 1) — KEMPTON PARK (course intermédiaire)
-Sélection : 5-7-8-6-4
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-7 / 5-8 / 5-6 / 5-4 / 7-8 / 7-6 / 7-4 / 8-6 / 8-4 / 6-4
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-7 / 5-8 / 5-6 / 5-4
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-7
-
-### PREIS DER RP-GRUPPE — MULHEIM (course intermédiaire)
-Sélection : 1-9-10-3-4
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 1-9 / 1-10 / 1-3 / 1-4 / 9-10 / 9-3 / 9-4 / 10-3 / 10-4 / 3-4
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 1-9 / 1-10 / 1-3 / 1-4
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 1-9
-
-### WEIHNACHTSPREIS — MULHEIM (course intermédiaire)
-Sélection : 4-1-2-3-5
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-1 / 4-2 / 4-3 / 4-5 / 1-2 / 1-3 / 1-5 / 2-3 / 2-5 / 3-5
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-1 / 4-2 / 4-3 / 4-5
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-1
-
-### PREIS DER SPARKASSE MULHEIM AN DER RUHR. — MULHEIM (course intermédiaire)
-Sélection : 5-1-6-2-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-1 / 5-6 / 5-2 / 5-8 / 1-6 / 1-2 / 1-8 / 6-2 / 6-8 / 2-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-1 / 5-6 / 5-2 / 5-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-1
-
-### STINGRAY'S ERFOLG — MULHEIM (course ouverte)
-Sélection : 9-7-5-14-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-7 / 9-5 / 9-14 / 9-2 / 7-5 / 7-14 / 7-2 / 5-14 / 5-2 / 14-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-7 / 9-5 / 9-14 / 9-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-7
-
-### AUF WIEDERSEHEN IN DER SAISON 2027 - RENNEN — MULHEIM (course lisible)
-Sélection : 2-1-6-5-7
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-1 / 2-6 / 2-5 / 2-7 / 1-6 / 1-5 / 1-7 / 6-5 / 6-7 / 5-7
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-1 / 2-6 / 2-5 / 2-7
+### PRIX DU BOULEVARD DES PYRENEES — PAU (course lisible)
+Sélection : 2-1-5-3-4
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-1 / 2-5 / 2-3 / 2-4 / 1-5 / 1-3 / 1-4 / 5-3 / 5-4 / 3-4
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-1 / 2-5 / 2-3 / 2-4
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-1
 
-### PRIX DE STRASBOURG — PARIS -VINCENNES (course ouverte)
-Sélection : 12-8-14-9-10
-- Tiercé, 5 chevaux combinés : 10 ligne(s), 2000 FCFA → 12-8-14 / 12-8-9 / 12-8-10 / 12-14-9 / 12-14-10 / 12-9-10 / 8-14-9 / 8-14-10 / 8-9-10 / 14-9-10
-- Tiercé, 1 base + 4 : 6 ligne(s), 1200 FCFA → 12-8-14 / 12-8-9 / 12-8-10 / 12-14-9 / 12-14-10 / 12-9-10
-- Tiercé, 2 bases + 3 : 3 ligne(s), 600 FCFA → 12-8-14 / 12-8-9 / 12-8-10
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-8 / 12-14 / 12-9 / 12-10 / 8-14 / 8-9 / 8-10 / 14-9 / 14-10 / 9-10
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-8 / 12-14 / 12-9 / 12-10
+### PRIX D'ASTE BEON — PAU (course intermédiaire)
+Sélection : 7-8-1-2-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-8 / 7-1 / 7-2 / 7-9 / 8-1 / 8-2 / 8-9 / 1-2 / 1-9 / 2-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-8 / 7-1 / 7-2 / 7-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-8
+
+### PRIX DES PALOIS — PAU (course ouverte)
+Sélection : 11-15-13-6-14
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-15 / 11-13 / 11-6 / 11-14 / 15-13 / 15-6 / 15-14 / 13-6 / 13-14 / 6-14
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-15 / 11-13 / 11-6 / 11-14
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-15
+
+### PRIX GERE BELESTEN — PAU (course ouverte)
+Sélection : 3-2-14-7-15
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-2 / 3-14 / 3-7 / 3-15 / 2-14 / 2-7 / 2-15 / 14-7 / 14-15 / 7-15
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-2 / 3-14 / 3-7 / 3-15
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-2
+
+### PRIX DE LA VALLEE DE BARETOUS — PAU (course ouverte)
+Sélection : 12-11-5-2-3
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-11 / 12-5 / 12-2 / 12-3 / 11-5 / 11-2 / 11-3 / 5-2 / 5-3 / 2-3
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-11 / 12-5 / 12-2 / 12-3
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-11
+
+### PRIX DE LA VALLEE D'ASPE — PAU (course ouverte)
+Sélection : 2-3-8-1-13
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-3 / 2-8 / 2-1 / 2-13 / 3-8 / 3-1 / 3-13 / 8-1 / 8-13 / 1-13
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-3 / 2-8 / 2-1 / 2-13
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-3
+
+### PRIX DU CONSEIL GENERAL PYRENEES-ATLANTIQUES — PAU (course ouverte)
+Sélection : 3-1-6-9-13
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-1 / 3-6 / 3-9 / 3-13 / 1-6 / 1-9 / 1-13 / 6-9 / 6-13 / 9-13
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-1 / 3-6 / 3-9 / 3-13
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-1
+
+### PRIX DE LA VALLEE D'OSSAU — PAU (course ouverte)
+Sélection : 5-13-7-1-15
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-13 / 5-7 / 5-1 / 5-15 / 13-7 / 13-1 / 13-15 / 7-1 / 7-15 / 1-15
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-13 / 5-7 / 5-1 / 5-15
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-13
+
+### PRIX DE LENS — VINCENNES (course ouverte)
+Sélection : 5-11-8-6-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-11 / 5-8 / 5-6 / 5-7 / 11-8 / 11-6 / 11-7 / 8-6 / 8-7 / 6-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-11 / 5-8 / 5-6 / 5-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-11
+
+### PRIX DE FUSTIGNAC — VINCENNES (course intermédiaire)
+Sélection : 12-8-14-9-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-8 / 12-14 / 12-9 / 12-6 / 8-14 / 8-9 / 8-6 / 14-9 / 14-6 / 9-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-8 / 12-14 / 12-9 / 12-6
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-8
 
-### PREMIO COMPARSERO 2016 — SAN ISIDRO (course intermédiaire)
-Sélection : 4-6-2-5-1
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-6 / 4-2 / 4-5 / 4-1 / 6-2 / 6-5 / 6-1 / 2-5 / 2-1 / 5-1
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-6 / 4-2 / 4-5 / 4-1
+### PRIX DE MORGAT — VINCENNES (course lisible)
+Sélection : 7-10-9-11-12
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-10 / 7-9 / 7-11 / 7-12 / 10-9 / 10-11 / 10-12 / 9-11 / 9-12 / 11-12
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-10 / 7-9 / 7-11 / 7-12
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-10
+
+### PRIX DE MONTBRISON — VINCENNES (course lisible)
+Sélection : 4-6-5-7-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-6 / 4-5 / 4-7 / 4-9 / 6-5 / 6-7 / 6-9 / 5-7 / 5-9 / 7-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-6 / 4-5 / 4-7 / 4-9
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-6
 
-### PREMIO AJOOL 2019 — SAN ISIDRO (course intermédiaire)
-Sélection : 1-4-5-3-7
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 1-4 / 1-5 / 1-3 / 1-7 / 4-5 / 4-3 / 4-7 / 5-3 / 5-7 / 3-7
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 1-4 / 1-5 / 1-3 / 1-7
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 1-4
+### CRITERIUM CONTINENTAL-AMERIQUE RACES Q3 — VINCENNES (course intermédiaire)
+Sélection : 7-5-8-9-3
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-5 / 7-8 / 7-9 / 7-3 / 5-8 / 5-9 / 5-3 / 8-9 / 8-3 / 9-3
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-5 / 7-8 / 7-9 / 7-3
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-5
 
-### PREMIO EL FANGOTE 2015 — SAN ISIDRO (course ouverte)
-Sélection : 4-12-10-5-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-12 / 4-10 / 4-5 / 4-2 / 12-10 / 12-5 / 12-2 / 10-5 / 10-2 / 5-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-12 / 4-10 / 4-5 / 4-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-12
-
-### PREMIO COLIFATO NOVO 2025 — SAN ISIDRO (course ouverte)
-Sélection : 3-4-7-10-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-4 / 3-7 / 3-10 / 3-6 / 4-7 / 4-10 / 4-6 / 7-10 / 7-6 / 10-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-4 / 3-7 / 3-10 / 3-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-4
-
-### PRIX DE SAUTRON — VINCENNES (course ouverte)
-Sélection : 10-6-3-4-11
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-6 / 10-3 / 10-4 / 10-11 / 6-3 / 6-4 / 6-11 / 3-4 / 3-11 / 4-11
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-6 / 10-3 / 10-4 / 10-11
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-6
-
-### PRIX DU MERLERAULT — VINCENNES (course lisible)
-Sélection : 10-5-2-4-3
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-5 / 10-2 / 10-4 / 10-3 / 5-2 / 5-4 / 5-3 / 2-4 / 2-3 / 4-3
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-5 / 10-2 / 10-4 / 10-3
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-5
-
-### PRIX DE LIMAY — VINCENNES (course lisible)
-Sélection : 8-7-2-9-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-7 / 8-2 / 8-9 / 8-6 / 7-2 / 7-9 / 7-6 / 2-9 / 2-6 / 9-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-7 / 8-2 / 8-9 / 8-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-7
-
-### PRIX DE LECTOURE — VINCENNES (course ouverte)
-Sélection : 8-5-12-16-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-5 / 8-12 / 8-16 / 8-9 / 5-12 / 5-16 / 5-9 / 12-16 / 12-9 / 16-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-5 / 8-12 / 8-16 / 8-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-5
-
-### PRIX JULES LEMONNIER — VINCENNES (course lisible)
-Sélection : 9-11-2-1-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-11 / 9-2 / 9-1 / 9-6 / 11-2 / 11-1 / 11-6 / 2-1 / 2-6 / 1-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-11 / 9-2 / 9-1 / 9-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-11
-
-### PRIX DE CHALAIS — VINCENNES (course ouverte)
-Sélection : 16-13-14-7-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 16-13 / 16-14 / 16-7 / 16-9 / 13-14 / 13-7 / 13-9 / 14-7 / 14-9 / 7-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 16-13 / 16-14 / 16-7 / 16-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 16-13
-
-### PRIX DE PIERREFONDS — VINCENNES (course ouverte)
-Sélection : 6-5-9-1-3
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-5 / 6-9 / 6-1 / 6-3 / 5-9 / 5-1 / 5-3 / 9-1 / 9-3 / 1-3
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-5 / 6-9 / 6-1 / 6-3
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-5
-
-### PRIX DE CHATEL-CENSOIR — VINCENNES (course ouverte)
-Sélection : 2-15-5-7-13
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-15 / 2-5 / 2-7 / 2-13 / 15-5 / 15-7 / 15-13 / 5-7 / 5-13 / 7-13
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-15 / 2-5 / 2-7 / 2-13
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-15
+### PRIX DE GAMBAIS — VINCENNES (course ouverte)
+Sélection : 8-10-6-4-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-10 / 8-6 / 8-4 / 8-9 / 10-6 / 10-4 / 10-9 / 6-4 / 6-9 / 4-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-10 / 8-6 / 8-4 / 8-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-10
