@@ -1,0 +1,1097 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261228-pau-r1c1",
+  "date": "2026-12-28",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "PAU",
+    "date": "2026-12-28",
+    "start_time": "2026-12-28T10:26:00+00:00",
+    "race_number": 1,
+    "name": "PRIX ALBERT DE TAILLAC",
+    "distance_m": 3800,
+    "terrain": null,
+    "prize": 60000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/28122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-28T09:36:58.337808+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "al-fonce",
+        "name": "AL FONCE",
+        "number": 1,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.9,
+        "delta": 0.2580645161290322,
+        "implied_shift": 0.06617038875103387,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "kentucky-wood",
+        "name": "KENTUCKY WOOD",
+        "number": 2,
+        "odds_pdf": 1.8,
+        "odds_latest": 1.6,
+        "delta": -0.11111111111111108,
+        "implied_shift": -0.06944444444444442,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zarflight",
+        "name": "ZARFLIGHT",
+        "number": 3,
+        "odds_pdf": 7.9,
+        "odds_latest": 9.0,
+        "delta": 0.13924050632911386,
+        "implied_shift": 0.015471167369901534,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "king-pineau",
+        "name": "KING PINEAU",
+        "number": 4,
+        "odds_pdf": 39.0,
+        "odds_latest": 25.0,
+        "delta": -0.358974358974359,
+        "implied_shift": -0.01435897435897436,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "lord-raffles",
+        "name": "LORD RAFFLES",
+        "number": 5,
+        "odds_pdf": 6.2,
+        "odds_latest": 6.2,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "al-fonce",
+      "kentucky-wood",
+      "zarflight",
+      "king-pineau",
+      "lord-raffles"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "al-fonce",
+        "name": "AL FONCE",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.355951849404926,
+          "forme": 5.686567164179104,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.8199,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lord-raffles",
+        "name": "LORD RAFFLES",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.037520831711134,
+          "forme": 4.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.1787,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kentucky-wood",
+        "name": "KENTUCKY WOOD",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.380952380952381,
+          "forme": 3.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.6033,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zarflight",
+        "name": "ZARFLIGHT",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.614305509045931,
+          "forme": 2.447761194029851,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.4516,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "king-pineau",
+        "name": "KING PINEAU",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.651939973971386,
+          "forme": 1.2835820895522387,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.4047,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "al-fonce",
+      "lord-raffles",
+      "kentucky-wood",
+      "zarflight",
+      "king-pineau"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "al-fonce": {
+          "horse_id": "al-fonce",
+          "name": "AL FONCE",
+          "p_win": 0.39596,
+          "p_top3": 0.88352,
+          "p_top5": 1.0,
+          "expected_position": 2.0521,
+          "position_distribution": {
+            "1": 0.39596,
+            "2": 0.29726,
+            "3": 0.1903,
+            "4": 0.09166,
+            "5": 0.02482
+          }
+        },
+        "kentucky-wood": {
+          "horse_id": "kentucky-wood",
+          "name": "KENTUCKY WOOD",
+          "p_win": 0.12742,
+          "p_top3": 0.5168,
+          "p_top5": 1.0,
+          "expected_position": 3.2821,
+          "position_distribution": {
+            "1": 0.12742,
+            "2": 0.16346,
+            "3": 0.22592,
+            "4": 0.26602,
+            "5": 0.21718
+          }
+        },
+        "zarflight": {
+          "horse_id": "zarflight",
+          "name": "ZARFLIGHT",
+          "p_win": 0.11936,
+          "p_top3": 0.48492,
+          "p_top5": 1.0,
+          "expected_position": 3.3627,
+          "position_distribution": {
+            "1": 0.11936,
+            "2": 0.15154,
+            "3": 0.21402,
+            "4": 0.27722,
+            "5": 0.23786
+          }
+        },
+        "king-pineau": {
+          "horse_id": "king-pineau",
+          "name": "KING PINEAU",
+          "p_win": 0.07074,
+          "p_top3": 0.30866,
+          "p_top5": 1.0,
+          "expected_position": 3.9205,
+          "position_distribution": {
+            "1": 0.07074,
+            "2": 0.09638,
+            "3": 0.14154,
+            "4": 0.22428,
+            "5": 0.46706
+          }
+        },
+        "lord-raffles": {
+          "horse_id": "lord-raffles",
+          "name": "LORD RAFFLES",
+          "p_win": 0.28652,
+          "p_top3": 0.8061,
+          "p_top5": 1.0,
+          "expected_position": 2.3826,
+          "position_distribution": {
+            "1": 0.28652,
+            "2": 0.29136,
+            "3": 0.22822,
+            "4": 0.14082,
+            "5": 0.05308
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "al-fonce",
+          "lord-raffles",
+          "kentucky-wood"
+        ],
+        "23": [
+          "al-fonce",
+          "lord-raffles",
+          "kentucky-wood"
+        ],
+        "37": [
+          "al-fonce",
+          "lord-raffles",
+          "kentucky-wood"
+        ],
+        "51": [
+          "al-fonce",
+          "lord-raffles",
+          "kentucky-wood"
+        ],
+        "73": [
+          "al-fonce",
+          "lord-raffles",
+          "kentucky-wood"
+        ]
+      },
+      "reference_top": [
+        "al-fonce",
+        "kentucky-wood",
+        "lord-raffles"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "al-fonce": 10.0,
+        "lord-raffles": 5.0,
+        "kentucky-wood": 0.0
+      },
+      "order": [
+        "al-fonce",
+        "lord-raffles",
+        "kentucky-wood"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "al-fonce": 4.0,
+        "lord-raffles": 3.0,
+        "kentucky-wood": 2.0,
+        "zarflight": 1.0,
+        "king-pineau": 0.0
+      },
+      "order": [
+        "al-fonce",
+        "lord-raffles",
+        "kentucky-wood",
+        "zarflight",
+        "king-pineau"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "al-fonce",
+        "lord-raffles",
+        "kentucky-wood",
+        "zarflight",
+        "king-pineau"
+      ],
+      "copeland": {
+        "al-fonce": 4.0,
+        "lord-raffles": 2.0,
+        "kentucky-wood": 0.0,
+        "zarflight": -2.0,
+        "king-pineau": -4.0
+      },
+      "normalized": {
+        "al-fonce": 1.0,
+        "lord-raffles": 0.75,
+        "kentucky-wood": 0.5,
+        "zarflight": 0.25,
+        "king-pineau": 0.0
+      },
+      "mean_rank": {
+        "al-fonce": 0.0,
+        "lord-raffles": 1.0,
+        "kentucky-wood": 2.0,
+        "zarflight": 3.0,
+        "king-pineau": 4.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "al-fonce",
+        "name": "AL FONCE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kentucky-wood",
+        "name": "KENTUCKY WOOD",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zarflight",
+        "name": "ZARFLIGHT",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "king-pineau",
+        "name": "KING PINEAU",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lord-raffles",
+        "name": "LORD RAFFLES",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "al-fonce",
+          "kentucky-wood",
+          "lord-raffles",
+          "zarflight",
+          "king-pineau"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T09:36:46.141988+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "al-fonce": 0.214783,
+      "kentucky-wood": 0.523533,
+      "zarflight": 0.093073,
+      "king-pineau": 0.033506,
+      "lord-raffles": 0.135105
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "al-fonce",
+      "lord-raffles",
+      "kentucky-wood",
+      "zarflight",
+      "king-pineau"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.2061,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · AL FONCE : aptitude",
+      "n°2 · KENTUCKY WOOD : aptitude",
+      "n°3 · ZARFLIGHT : aptitude",
+      "n°4 · KING PINEAU : aptitude",
+      "n°5 · LORD RAFFLES : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.64 (saturé à 2.0) → 3.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (5 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-28T10:26:00+00:00",
+    "betting_close": "2026-12-28T10:16:00+00:00",
+    "race_started": false,
+    "now": "2026-12-28T09:36:58.367105+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 39.03,
+    "schedule": {
+      "start_ouagadougou": "2026-12-28T10:26:00+00:00",
+      "start_paris": "2026-12-28T11:26:00+01:00",
+      "close_lonab": "2026-12-28T10:16:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "kentucky-wood",
+          "number": 2,
+          "name": "KENTUCKY WOOD",
+          "odds": 1.6,
+          "p_win": 0.5508916332354917,
+          "p_top3": 0.8953,
+          "p_top5": 1.0,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "al-fonce",
+          "number": 1,
+          "name": "AL FONCE",
+          "odds": 3.9,
+          "p_win": 0.20965350158799975,
+          "p_top3": 0.70755,
+          "p_top5": 1.0,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "kentucky-wood",
+          "number": 2,
+          "name": "KENTUCKY WOOD",
+          "odds": 1.6,
+          "p_win": 0.5508916332354917,
+          "p_top3": 0.8953,
+          "p_top5": 1.0,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "al-fonce",
+          "number": 1,
+          "name": "AL FONCE",
+          "odds": 3.9,
+          "p_win": 0.20965350158799975,
+          "p_top3": 0.70755,
+          "p_top5": 1.0,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "kentucky-wood",
+        "number": 2,
+        "name": "KENTUCKY WOOD",
+        "odds": 1.6,
+        "p_win": 0.5508916332354917,
+        "p_top3": 0.8953,
+        "p_top5": 1.0,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "al-fonce",
+        "number": 1,
+        "name": "AL FONCE",
+        "odds": 3.9,
+        "p_win": 0.20965350158799975,
+        "p_top3": 0.70755,
+        "p_top5": 1.0,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "lord-raffles",
+        "number": 5,
+        "name": "LORD RAFFLES",
+        "odds": 6.2,
+        "p_win": 0.12682450174155538,
+        "p_top3": 0.595,
+        "p_top5": 1.0,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "zarflight",
+        "number": 3,
+        "name": "ZARFLIGHT",
+        "odds": 9.0,
+        "p_win": 0.08466585933587459,
+        "p_top3": 0.5011,
+        "p_top5": 1.0,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "king-pineau",
+        "number": 4,
+        "name": "KING PINEAU",
+        "odds": 25.0,
+        "p_win": 0.02796450409907844,
+        "p_top3": 0.30105,
+        "p_top5": 1.0,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "kentucky-wood",
+            "number": 2,
+            "name": "KENTUCKY WOOD",
+            "odds": 1.6,
+            "p_win": 0.5508916332354917,
+            "p_top3": 0.8953,
+            "p_top5": 1.0,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "al-fonce",
+            "number": 1,
+            "name": "AL FONCE",
+            "odds": 3.9,
+            "p_win": 0.20965350158799975,
+            "p_top3": 0.70755,
+            "p_top5": 1.0,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "kentucky-wood",
+            "number": 2,
+            "name": "KENTUCKY WOOD",
+            "odds": 1.6,
+            "p_win": 0.5508916332354917,
+            "p_top3": 0.8953,
+            "p_top5": 1.0,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "al-fonce",
+            "number": 1,
+            "name": "AL FONCE",
+            "odds": 3.9,
+            "p_win": 0.20965350158799975,
+            "p_top3": 0.70755,
+            "p_top5": 1.0,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "AL FONCE",
+      "horse_id": "al-fonce"
+    },
+    {
+      "rang": 2,
+      "numero": 5,
+      "cheval": "LORD RAFFLES",
+      "horse_id": "lord-raffles"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "KENTUCKY WOOD",
+      "horse_id": "kentucky-wood"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "ZARFLIGHT",
+      "horse_id": "zarflight"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "KING PINEAU",
+      "horse_id": "king-pineau"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "AL FONCE",
+      "score": 7.8199
+    },
+    {
+      "numero": 5,
+      "cheval": "LORD RAFFLES",
+      "score": 7.1787
+    },
+    {
+      "numero": 2,
+      "cheval": "KENTUCKY WOOD",
+      "score": 5.6033
+    },
+    {
+      "numero": 3,
+      "cheval": "ZARFLIGHT",
+      "score": 5.4516
+    },
+    {
+      "numero": 4,
+      "cheval": "KING PINEAU",
+      "score": 4.4047
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.692,
+      "entropie_norm": 0.7623,
+      "p_favori": 0.5509,
+      "ratio_1_2": 2.6276
+    },
+    "p_gagnant_dans_selection": 1.0,
+    "nb_attendu_dans_top5": 5.0,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-28T09:30:42+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "KENTUCKY WOOD",
+        "cote": 1.6,
+        "p_gagne": 0.5509,
+        "p_top3": 0.8953,
+        "p_top5": 1.0,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "AL FONCE",
+        "cote": 3.9,
+        "p_gagne": 0.2097,
+        "p_top3": 0.7076,
+        "p_top5": 1.0,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "LORD RAFFLES",
+        "cote": 6.2,
+        "p_gagne": 0.1268,
+        "p_top3": 0.595,
+        "p_top5": 1.0,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 3,
+        "cheval": "ZARFLIGHT",
+        "cote": 9.0,
+        "p_gagne": 0.0847,
+        "p_top3": 0.5011,
+        "p_top5": 1.0,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 4,
+        "cheval": "KING PINEAU",
+        "cote": 25.0,
+        "p_gagne": 0.028,
+        "p_top3": 0.301,
+        "p_top5": 1.0,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-28:R1C1",
+  "stored_at": "2026-12-28T09:36:58.415677+00:00"
+}
