@@ -10,46 +10,46 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 | Courses | Jeu | Formule | Nb | Réussite | Rapport moyen nécessaire | Courses chiffrées | Mise | Gain | Net |
 |---|---|---|--:|--:|--:|--:|--:|--:|--:|
-| intermédiaire | 4+1 | 5 chevaux combinés | 74 | 14% | 2 220 | 1 | 300 | 0 | -300 |
-| intermédiaire | Couplé | 1 base + 4 | 77 | 49% | 2 655 | 1 | 2000 | 14500 | 12500 |
-| intermédiaire | Couplé | 2 bases + 3 | 77 | 22% | 2 265 | 1 | 500 | 0 | -500 |
-| intermédiaire | Couplé | 5 chevaux combinés | 77 | 84% | 3 348 | 1 | 5000 | 18500 | 13500 |
-| intermédiaire | Quarté | 1 base + 4 | 77 | 14% | 5 600 | 0 | — | — | — |
-| intermédiaire | Quarté | 2 bases + 3 | 77 | 12% | 5 133 | 0 | — | — | — |
-| intermédiaire | Quarté | 5 chevaux combinés | 77 | 14% | 7 000 | 0 | — | — | — |
-| intermédiaire | Tiercé | 1 base + 4 | 77 | 26% | 4 620 | 0 | — | — | — |
-| intermédiaire | Tiercé | 2 bases + 3 | 77 | 14% | 4 200 | 0 | — | — | — |
-| intermédiaire | Tiercé | 5 chevaux combinés | 77 | 32% | 6 160 | 0 | — | — | — |
-| lisible | 4+1 | 5 chevaux combinés | 65 | 26% | 1 147 | 0 | — | — | — |
-| lisible | Couplé | 1 base + 4 | 68 | 68% | 1 943 | 0 | — | — | — |
-| lisible | Couplé | 2 bases + 3 | 68 | 26% | 1 889 | 0 | — | — | — |
-| lisible | Couplé | 5 chevaux combinés | 68 | 90% | 2 857 | 0 | — | — | — |
-| lisible | Quarté | 1 base + 4 | 67 | 25% | 3 153 | 0 | — | — | — |
-| lisible | Quarté | 2 bases + 3 | 67 | 19% | 3 092 | 0 | — | — | — |
-| lisible | Quarté | 5 chevaux combinés | 67 | 27% | 3 722 | 0 | — | — | — |
-| lisible | Tiercé | 1 base + 4 | 68 | 35% | 3 400 | 0 | — | — | — |
-| lisible | Tiercé | 2 bases + 3 | 68 | 21% | 2 914 | 0 | — | — | — |
-| lisible | Tiercé | 5 chevaux combinés | 68 | 43% | 4 690 | 0 | — | — | — |
-| ouverte | 4+1 | 5 chevaux combinés | 162 | 10% | 2 859 | 18 | 5400 | 2500 | -2900 |
-| ouverte | Couplé | 1 base + 4 | 167 | 36% | 3 795 | 27 | 54000 | 46500 | -7500 |
-| ouverte | Couplé | 2 bases + 3 | 167 | 17% | 2 879 | 27 | 13500 | 14500 | 1000 |
-| ouverte | Couplé | 5 chevaux combinés | 167 | 66% | 4 538 | 27 | 135000 | 149500 | 14500 |
-| ouverte | Quarté | 1 base + 4 | 167 | 7% | 11 133 | 3 | 2400 | 0 | -2400 |
-| ouverte | Quarté | 2 bases + 3 | 167 | 6% | 10 020 | 3 | 1800 | 0 | -1800 |
-| ouverte | Quarté | 5 chevaux combinés | 167 | 10% | 9 824 | 3 | 3000 | 0 | -3000 |
-| ouverte | Tiercé | 1 base + 4 | 167 | 17% | 7 157 | 6 | 7200 | 2000 | -5200 |
-| ouverte | Tiercé | 2 bases + 3 | 167 | 9% | 6 680 | 6 | 3600 | 2000 | -1600 |
-| ouverte | Tiercé | 5 chevaux combinés | 167 | 22% | 9 027 | 6 | 12000 | 2000 | -10000 |
-| toutes | 4+1 | 5 chevaux combinés | 301 | 15% | 2 052 | 19 | 5700 | 2500 | -3200 |
-| toutes | Couplé | 1 base + 4 | 312 | 46% | 2 889 | 28 | 56000 | 61000 | 5000 |
-| toutes | Couplé | 2 bases + 3 | 312 | 21% | 2 438 | 28 | 14000 | 14500 | 500 |
-| toutes | Couplé | 5 chevaux combinés | 312 | 76% | 3 732 | 28 | 140000 | 168000 | 28000 |
-| toutes | Quarté | 1 base + 4 | 311 | 13% | 6 220 | 3 | 2400 | 0 | -2400 |
-| toutes | Quarté | 2 bases + 3 | 311 | 10% | 5 831 | 3 | 1800 | 0 | -1800 |
-| toutes | Quarté | 5 chevaux combinés | 311 | 15% | 6 761 | 3 | 3000 | 0 | -3000 |
-| toutes | Tiercé | 1 base + 4 | 312 | 23% | 5 200 | 6 | 7200 | 2000 | -5200 |
-| toutes | Tiercé | 2 bases + 3 | 312 | 13% | 4 680 | 6 | 3600 | 2000 | -1600 |
-| toutes | Tiercé | 5 chevaux combinés | 312 | 29% | 6 857 | 6 | 12000 | 2000 | -10000 |
+| intermédiaire | 4+1 | 5 chevaux combinés | 79 | 13% | 2 370 | 1 | 300 | 0 | -300 |
+| intermédiaire | Couplé | 1 base + 4 | 83 | 48% | 2 767 | 1 | 2000 | 14500 | 12500 |
+| intermédiaire | Couplé | 2 bases + 3 | 83 | 22% | 2 306 | 1 | 500 | 0 | -500 |
+| intermédiaire | Couplé | 5 chevaux combinés | 83 | 83% | 3 487 | 1 | 5000 | 18500 | 13500 |
+| intermédiaire | Quarté | 1 base + 4 | 83 | 13% | 6 036 | 0 | — | — | — |
+| intermédiaire | Quarté | 2 bases + 3 | 83 | 11% | 5 533 | 0 | — | — | — |
+| intermédiaire | Quarté | 5 chevaux combinés | 83 | 13% | 7 545 | 0 | — | — | — |
+| intermédiaire | Tiercé | 1 base + 4 | 83 | 24% | 4 980 | 0 | — | — | — |
+| intermédiaire | Tiercé | 2 bases + 3 | 83 | 13% | 4 527 | 0 | — | — | — |
+| intermédiaire | Tiercé | 5 chevaux combinés | 83 | 30% | 6 640 | 0 | — | — | — |
+| lisible | 4+1 | 5 chevaux combinés | 67 | 25% | 1 182 | 0 | — | — | — |
+| lisible | Couplé | 1 base + 4 | 70 | 66% | 2 000 | 0 | — | — | — |
+| lisible | Couplé | 2 bases + 3 | 70 | 26% | 1 944 | 0 | — | — | — |
+| lisible | Couplé | 5 chevaux combinés | 70 | 90% | 2 893 | 0 | — | — | — |
+| lisible | Quarté | 1 base + 4 | 69 | 25% | 3 247 | 0 | — | — | — |
+| lisible | Quarté | 2 bases + 3 | 69 | 19% | 3 185 | 0 | — | — | — |
+| lisible | Quarté | 5 chevaux combinés | 69 | 26% | 3 833 | 0 | — | — | — |
+| lisible | Tiercé | 1 base + 4 | 70 | 34% | 3 500 | 0 | — | — | — |
+| lisible | Tiercé | 2 bases + 3 | 70 | 20% | 3 000 | 0 | — | — | — |
+| lisible | Tiercé | 5 chevaux combinés | 70 | 41% | 4 828 | 0 | — | — | — |
+| ouverte | 4+1 | 5 chevaux combinés | 166 | 11% | 2 767 | 18 | 5400 | 2500 | -2900 |
+| ouverte | Couplé | 1 base + 4 | 171 | 36% | 3 758 | 27 | 54000 | 46500 | -7500 |
+| ouverte | Couplé | 2 bases + 3 | 171 | 17% | 2 948 | 27 | 13500 | 14500 | 1000 |
+| ouverte | Couplé | 5 chevaux combinés | 171 | 66% | 4 524 | 27 | 135000 | 149500 | 14500 |
+| ouverte | Quarté | 1 base + 4 | 171 | 8% | 10 523 | 3 | 2400 | 0 | -2400 |
+| ouverte | Quarté | 2 bases + 3 | 171 | 6% | 10 260 | 3 | 1800 | 0 | -1800 |
+| ouverte | Quarté | 5 chevaux combinés | 171 | 11% | 9 500 | 3 | 3000 | 0 | -3000 |
+| ouverte | Tiercé | 1 base + 4 | 171 | 17% | 7 076 | 6 | 7200 | 2000 | -5200 |
+| ouverte | Tiercé | 2 bases + 3 | 171 | 9% | 6 840 | 6 | 3600 | 2000 | -1600 |
+| ouverte | Tiercé | 5 chevaux combinés | 171 | 22% | 9 000 | 6 | 12000 | 2000 | -10000 |
+| toutes | 4+1 | 5 chevaux combinés | 312 | 14% | 2 080 | 19 | 5700 | 2500 | -3200 |
+| toutes | Couplé | 1 base + 4 | 324 | 46% | 2 932 | 28 | 56000 | 61000 | 5000 |
+| toutes | Couplé | 2 bases + 3 | 324 | 20% | 2 492 | 28 | 14000 | 14500 | 500 |
+| toutes | Couplé | 5 chevaux combinés | 324 | 76% | 3 776 | 28 | 140000 | 168000 | 28000 |
+| toutes | Quarté | 1 base + 4 | 323 | 13% | 6 302 | 3 | 2400 | 0 | -2400 |
+| toutes | Quarté | 2 bases + 3 | 323 | 10% | 6 056 | 3 | 1800 | 0 | -1800 |
+| toutes | Quarté | 5 chevaux combinés | 323 | 15% | 6 872 | 3 | 3000 | 0 | -3000 |
+| toutes | Tiercé | 1 base + 4 | 324 | 23% | 5 326 | 6 | 7200 | 2000 | -5200 |
+| toutes | Tiercé | 2 bases + 3 | 324 | 12% | 4 860 | 6 | 3600 | 2000 | -1600 |
+| toutes | Tiercé | 5 chevaux combinés | 324 | 28% | 7 043 | 6 | 12000 | 2000 | -10000 |
 
 ## Pronostic final : course par course (rapports officiels trouvés)
 
@@ -192,51 +192,55 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 | Courses | Jeu | Formule | Nb | Réussite | Rapport moyen nécessaire | Courses chiffrées | Mise | Gain | Net |
 |---|---|---|--:|--:|--:|--:|--:|--:|--:|
-| intermédiaire | 4+1 | 5 chevaux combinés | 10 | 10% | 3 000 | 1 | 300 | 0 | -300 |
-| intermédiaire | Couplé | 1 base + 4 | 10 | 50% | 3 333 | 2 | 4000 | 6500 | 2500 |
-| intermédiaire | Couplé | 2 bases + 3 | 10 | 30% | 1 667 | 2 | 1000 | 0 | -1000 |
-| intermédiaire | Couplé | 5 chevaux combinés | 10 | 90% | 4 545 | 2 | 10000 | 13500 | 3500 |
-| intermédiaire | Quarté | 1 base + 4 | 10 | 10% | 8 000 | 1 | 800 | 0 | -800 |
-| intermédiaire | Quarté | 2 bases + 3 | 10 | 10% | 6 000 | 1 | 600 | 0 | -600 |
-| intermédiaire | Quarté | 5 chevaux combinés | 10 | 10% | 10 000 | 1 | 1000 | 0 | -1000 |
-| intermédiaire | Tiercé | 1 base + 4 | 10 | 10% | 12 000 | 0 | — | — | — |
-| intermédiaire | Tiercé | 2 bases + 3 | 10 | 10% | 6 000 | 0 | — | — | — |
-| intermédiaire | Tiercé | 5 chevaux combinés | 10 | 10% | 20 000 | 0 | — | — | — |
-| lisible | 4+1 | 5 chevaux combinés | 10 | 30% | 1 000 | 1 | 300 | 0 | -300 |
-| lisible | Couplé | 1 base + 4 | 10 | 50% | 3 333 | 2 | 4000 | 1000 | -3000 |
-| lisible | Couplé | 2 bases + 3 | 10 | 0% | jamais gagné | 2 | 1000 | 0 | -1000 |
-| lisible | Couplé | 5 chevaux combinés | 10 | 90% | 3 333 | 2 | 10000 | 49000 | 39000 |
-| lisible | Quarté | 1 base + 4 | 10 | 30% | 2 667 | 1 | 800 | 0 | -800 |
-| lisible | Quarté | 2 bases + 3 | 10 | 30% | 2 000 | 1 | 600 | 0 | -600 |
-| lisible | Quarté | 5 chevaux combinés | 10 | 30% | 3 333 | 1 | 1000 | 0 | -1000 |
-| lisible | Tiercé | 1 base + 4 | 10 | 10% | 12 000 | 0 | — | — | — |
-| lisible | Tiercé | 2 bases + 3 | 10 | 0% | jamais gagné | 0 | — | — | — |
-| lisible | Tiercé | 5 chevaux combinés | 10 | 30% | 6 667 | 0 | — | — | — |
-| ouverte | 4+1 | 5 chevaux combinés | 47 | 6% | 4 700 | 8 | 2400 | 0 | -2400 |
-| ouverte | Couplé | 1 base + 4 | 49 | 45% | 3 161 | 19 | 38000 | 58000 | 20000 |
-| ouverte | Couplé | 2 bases + 3 | 49 | 24% | 2 042 | 19 | 9500 | 9500 | 0 |
-| ouverte | Couplé | 5 chevaux combinés | 49 | 73% | 3 952 | 19 | 95000 | 104000 | 9000 |
-| ouverte | Quarté | 1 base + 4 | 49 | 4% | 19 600 | 7 | 5600 | 0 | -5600 |
-| ouverte | Quarté | 2 bases + 3 | 49 | 2% | 29 400 | 7 | 4200 | 0 | -4200 |
-| ouverte | Quarté | 5 chevaux combinés | 49 | 6% | 16 333 | 7 | 7000 | 0 | -7000 |
-| ouverte | Tiercé | 1 base + 4 | 49 | 18% | 6 533 | 4 | 4800 | 6500 | 1700 |
-| ouverte | Tiercé | 2 bases + 3 | 49 | 12% | 4 900 | 4 | 2400 | 3500 | 1100 |
-| ouverte | Tiercé | 5 chevaux combinés | 49 | 27% | 7 538 | 4 | 8000 | 7500 | -500 |
-| toutes | 4+1 | 5 chevaux combinés | 67 | 10% | 2 871 | 10 | 3000 | 0 | -3000 |
-| toutes | Couplé | 1 base + 4 | 69 | 46% | 3 209 | 23 | 46000 | 65500 | 19500 |
-| toutes | Couplé | 2 bases + 3 | 69 | 22% | 2 300 | 23 | 11500 | 9500 | -2000 |
-| toutes | Couplé | 5 chevaux combinés | 69 | 78% | 3 920 | 23 | 115000 | 166500 | 51500 |
-| toutes | Quarté | 1 base + 4 | 69 | 9% | 9 200 | 9 | 7200 | 0 | -7200 |
-| toutes | Quarté | 2 bases + 3 | 69 | 7% | 8 280 | 9 | 5400 | 0 | -5400 |
-| toutes | Quarté | 5 chevaux combinés | 69 | 10% | 9 857 | 9 | 9000 | 0 | -9000 |
-| toutes | Tiercé | 1 base + 4 | 69 | 16% | 7 527 | 4 | 4800 | 6500 | 1700 |
-| toutes | Tiercé | 2 bases + 3 | 69 | 10% | 5 914 | 4 | 2400 | 3500 | 1100 |
-| toutes | Tiercé | 5 chevaux combinés | 69 | 25% | 8 118 | 4 | 8000 | 7500 | -500 |
+| intermédiaire | 4+1 | 5 chevaux combinés | 14 | 7% | 4 200 | 1 | 300 | 0 | -300 |
+| intermédiaire | Couplé | 1 base + 4 | 15 | 40% | 4 286 | 2 | 4000 | 6500 | 2500 |
+| intermédiaire | Couplé | 2 bases + 3 | 15 | 27% | 1 875 | 2 | 1000 | 0 | -1000 |
+| intermédiaire | Couplé | 5 chevaux combinés | 15 | 87% | 5 000 | 2 | 10000 | 13500 | 3500 |
+| intermédiaire | Quarté | 1 base + 4 | 15 | 7% | 12 000 | 1 | 800 | 0 | -800 |
+| intermédiaire | Quarté | 2 bases + 3 | 15 | 7% | 9 000 | 1 | 600 | 0 | -600 |
+| intermédiaire | Quarté | 5 chevaux combinés | 15 | 7% | 15 000 | 1 | 1000 | 0 | -1000 |
+| intermédiaire | Tiercé | 1 base + 4 | 15 | 7% | 18 000 | 0 | — | — | — |
+| intermédiaire | Tiercé | 2 bases + 3 | 15 | 7% | 9 000 | 0 | — | — | — |
+| intermédiaire | Tiercé | 5 chevaux combinés | 15 | 7% | 30 000 | 0 | — | — | — |
+| lisible | 4+1 | 5 chevaux combinés | 12 | 25% | 1 200 | 1 | 300 | 0 | -300 |
+| lisible | Couplé | 1 base + 4 | 12 | 42% | 4 000 | 2 | 4000 | 1000 | -3000 |
+| lisible | Couplé | 2 bases + 3 | 12 | 0% | jamais gagné | 2 | 1000 | 0 | -1000 |
+| lisible | Couplé | 5 chevaux combinés | 12 | 83% | 3 750 | 2 | 10000 | 49000 | 39000 |
+| lisible | Quarté | 1 base + 4 | 12 | 25% | 3 200 | 1 | 800 | 0 | -800 |
+| lisible | Quarté | 2 bases + 3 | 12 | 25% | 2 400 | 1 | 600 | 0 | -600 |
+| lisible | Quarté | 5 chevaux combinés | 12 | 25% | 4 000 | 1 | 1000 | 0 | -1000 |
+| lisible | Tiercé | 1 base + 4 | 12 | 8% | 14 400 | 0 | — | — | — |
+| lisible | Tiercé | 2 bases + 3 | 12 | 0% | jamais gagné | 0 | — | — | — |
+| lisible | Tiercé | 5 chevaux combinés | 12 | 25% | 8 000 | 0 | — | — | — |
+| ouverte | 4+1 | 5 chevaux combinés | 55 | 5% | 5 500 | 9 | 2700 | 0 | -2700 |
+| ouverte | Couplé | 1 base + 4 | 57 | 47% | 3 000 | 20 | 40000 | 67000 | 27000 |
+| ouverte | Couplé | 2 bases + 3 | 57 | 25% | 2 036 | 20 | 10000 | 9500 | -500 |
+| ouverte | Couplé | 5 chevaux combinés | 57 | 75% | 3 904 | 20 | 100000 | 113000 | 13000 |
+| ouverte | Quarté | 1 base + 4 | 57 | 4% | 22 800 | 7 | 5600 | 0 | -5600 |
+| ouverte | Quarté | 2 bases + 3 | 57 | 2% | 34 200 | 7 | 4200 | 0 | -4200 |
+| ouverte | Quarté | 5 chevaux combinés | 57 | 5% | 19 000 | 7 | 7000 | 0 | -7000 |
+| ouverte | Tiercé | 1 base + 4 | 57 | 19% | 6 218 | 4 | 4800 | 6500 | 1700 |
+| ouverte | Tiercé | 2 bases + 3 | 57 | 14% | 4 275 | 4 | 2400 | 3500 | 1100 |
+| ouverte | Tiercé | 5 chevaux combinés | 57 | 26% | 7 600 | 4 | 8000 | 7500 | -500 |
+| toutes | 4+1 | 5 chevaux combinés | 81 | 9% | 3 471 | 11 | 3300 | 0 | -3300 |
+| toutes | Couplé | 1 base + 4 | 84 | 45% | 3 294 | 24 | 48000 | 74500 | 26500 |
+| toutes | Couplé | 2 bases + 3 | 84 | 21% | 2 333 | 24 | 12000 | 9500 | -2500 |
+| toutes | Couplé | 5 chevaux combinés | 84 | 79% | 4 038 | 24 | 120000 | 175500 | 55500 |
+| toutes | Quarté | 1 base + 4 | 84 | 7% | 11 200 | 9 | 7200 | 0 | -7200 |
+| toutes | Quarté | 2 bases + 3 | 84 | 6% | 10 080 | 9 | 5400 | 0 | -5400 |
+| toutes | Quarté | 5 chevaux combinés | 84 | 8% | 12 000 | 9 | 9000 | 0 | -9000 |
+| toutes | Tiercé | 1 base + 4 | 84 | 15% | 7 754 | 4 | 4800 | 6500 | 1700 |
+| toutes | Tiercé | 2 bases + 3 | 84 | 11% | 5 600 | 4 | 2400 | 3500 | 1100 |
+| toutes | Tiercé | 5 chevaux combinés | 84 | 23% | 8 842 | 4 | 8000 | 7500 | -500 |
 
 ## Tendance du matin : course par course (rapports officiels trouvés)
 
 | Date | Course | Classe | Sélection | Arrivée | Jeu | Formule | Mise | Gain | Net |
 |---|---|---|---|---|---|---|--:|--:|--:|
+| 2026-12-27 | PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 | ouverte | 18-17-8-11-4 | 4-18-7-8-11 | Couplé | 5 chevaux combinés | 5000 | 9000 | 4000 |
+| 2026-12-27 | PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 | ouverte | 18-17-8-11-4 | 4-18-7-8-11 | Couplé | 1 base + 4 | 2000 | 9000 | 7000 |
+| 2026-12-27 | PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 | ouverte | 18-17-8-11-4 | 4-18-7-8-11 | Couplé | 2 bases + 3 | 500 | 0 | -500 |
+| 2026-12-27 | PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 | ouverte | 18-17-8-11-4 | 4-18-7-8-11 | 4+1 | 5 chevaux combinés | 300 | 0 | -300 |
 | 2026-12-26 | PRIX DE STRASBOURG | ouverte | 12-8-14-9-10 | 12-9-10-3-7 | Couplé | 5 chevaux combinés | 5000 | 17000 | 12000 |
 | 2026-12-26 | PRIX DE STRASBOURG | ouverte | 12-8-14-9-10 | 12-9-10-3-7 | Couplé | 1 base + 4 | 2000 | 12000 | 10000 |
 | 2026-12-26 | PRIX DE STRASBOURG | ouverte | 12-8-14-9-10 | 12-9-10-3-7 | Couplé | 2 bases + 3 | 500 | 0 | -500 |
@@ -360,14 +364,29 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 | Date | Course | Tendance | Final |
 |---|---|--:|--:|
+| 2026-12-27 | PRIX VALMIKI | 3 | 3 |
+| 2026-12-27 | PRIX TIKI R | 3 | 3 |
+| 2026-12-27 | PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 | 4 | pas publié |
+| 2026-12-27 | PRIX SEDDOUK SUPER | 2 | 2 |
+| 2026-12-27 | PRIX MASINA | 3 | 4 |
+| 2026-12-27 | PRIX LUGOLIN | 2 | pas publié |
 | 2026-12-27 | PRIX GERE BELESTEN | 3 | 3 |
+| 2026-12-27 | PRIX ELAINE RODNEY | 3 | 2 |
+| 2026-12-27 | PRIX DU CONSEIL GENERAL PYRENEES-ATLANTIQUES | 3 | pas publié |
 | 2026-12-27 | PRIX DU BOULEVARD DES PYRENEES | 5 | pas publié |
 | 2026-12-27 | PRIX DES PALOIS | 3 | 3 |
+| 2026-12-27 | PRIX DE MORGAT | 3 | 2 |
+| 2026-12-27 | PRIX DE MONTBRISON | 2 | 2 |
 | 2026-12-27 | PRIX DE LENS | 2 | 2 |
 | 2026-12-27 | PRIX DE LA VALLEE DE BARETOUS | 4 | 4 |
+| 2026-12-27 | PRIX DE LA VALLEE D'OSSAU | 3 | 3 |
 | 2026-12-27 | PRIX DE LA VALLEE D'ASPE | 2 | pas publié |
+| 2026-12-27 | PRIX DE LA LAPONIE | 3 | pas publié |
+| 2026-12-27 | PRIX DE GAMBAIS | 3 | 3 |
 | 2026-12-27 | PRIX DE FUSTIGNAC | 2 | pas publié |
 | 2026-12-27 | PRIX D'ASTE BEON | 4 | pas publié |
+| 2026-12-27 | GRAND PRIX DE NOEL | 2 | 2 |
+| 2026-12-27 | CRITERIUM CONTINENTAL-AMERIQUE RACES Q3 | 3 | 4 |
 | 2026-12-26 | PRIX OLIVIER PHILIPPE HARAS D'ERABLE | 5 | pas publié |
 | 2026-12-26 | PRIX MAURICE JEANNE | 1 | 1 |
 | 2026-12-26 | PRIX MAURICE DUPAS | 3 | pas publié |
@@ -430,16 +449,16 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 | 2026-12-04 | PRIX CARINA | 4 | pas publié |
 | 2026-12-04 | PRIX AGLAJA | 0 | 0 |
 
-Sur les 33 course(s) ayant les deux : tendance 2.76/5, final 2.73/5.
+Sur les 44 course(s) ayant les deux : tendance 2.75/5, final 2.73/5.
 
 ## Tickets possibles — analyses du 27/12/2026
 
 ### PRIX TENOR DE BAUNE-AMERIQUE RACES Q4 — PARIS -VINCENNES (course ouverte)
-Sélection : 18-17-8-11-4
-- 4+1, 5 chevaux combinés : 1 ligne(s), 300 FCFA → 18-17-8-11-4
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 18-17 / 18-8 / 18-11 / 18-4 / 17-8 / 17-11 / 17-4 / 8-11 / 8-4 / 11-4
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 18-17 / 18-8 / 18-11 / 18-4
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 18-17
+Sélection : 17-18-8-4-11
+- 4+1, 5 chevaux combinés : 1 ligne(s), 300 FCFA → 17-18-8-4-11
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 17-18 / 17-8 / 17-4 / 17-11 / 18-8 / 18-4 / 18-11 / 8-4 / 8-11 / 4-11
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 17-18 / 17-8 / 17-4 / 17-11
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 17-18
 
 ### PRIX DU BOULEVARD DES PYRENEES — PAU (course lisible)
 Sélection : 2-1-5-3-4
@@ -472,22 +491,22 @@ Sélection : 12-11-5-2-3
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-11
 
 ### PRIX DE LA VALLEE D'ASPE — PAU (course ouverte)
-Sélection : 2-3-8-1-13
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-3 / 2-8 / 2-1 / 2-13 / 3-8 / 3-1 / 3-13 / 8-1 / 8-13 / 1-13
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-3 / 2-8 / 2-1 / 2-13
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-3
+Sélection : 3-8-5-15-2
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-8 / 3-5 / 3-15 / 3-2 / 8-5 / 8-15 / 8-2 / 5-15 / 5-2 / 15-2
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-8 / 3-5 / 3-15 / 3-2
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-8
 
-### PRIX DU CONSEIL GENERAL PYRENEES-ATLANTIQUES — PAU (course ouverte)
-Sélection : 3-1-6-9-13
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-1 / 3-6 / 3-9 / 3-13 / 1-6 / 1-9 / 1-13 / 6-9 / 6-13 / 9-13
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-1 / 3-6 / 3-9 / 3-13
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-1
+### PRIX DU CONSEIL GENERAL PYRENEES-ATLANTIQUES — PAU (course lisible)
+Sélection : 6-3-1-13-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-3 / 6-1 / 6-13 / 6-9 / 3-1 / 3-13 / 3-9 / 1-13 / 1-9 / 13-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-3 / 6-1 / 6-13 / 6-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-3
 
 ### PRIX DE LA VALLEE D'OSSAU — PAU (course ouverte)
-Sélection : 5-13-7-1-15
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-13 / 5-7 / 5-1 / 5-15 / 13-7 / 13-1 / 13-15 / 7-1 / 7-15 / 1-15
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-13 / 5-7 / 5-1 / 5-15
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-13
+Sélection : 13-7-5-1-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 13-7 / 13-5 / 13-1 / 13-6 / 7-5 / 7-1 / 7-6 / 5-1 / 5-6 / 1-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 13-7 / 13-5 / 13-1 / 13-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 13-7
 
 ### PRIX DE LENS — VINCENNES (course ouverte)
 Sélection : 5-11-8-6-7
@@ -495,32 +514,44 @@ Sélection : 5-11-8-6-7
 - Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-11 / 5-8 / 5-6 / 5-7
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-11
 
-### PRIX DE FUSTIGNAC — VINCENNES (course intermédiaire)
-Sélection : 12-8-14-9-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-8 / 12-14 / 12-9 / 12-6 / 8-14 / 8-9 / 8-6 / 14-9 / 14-6 / 9-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-8 / 12-14 / 12-9 / 12-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-8
+### PRIX DE FUSTIGNAC — VINCENNES (course ouverte)
+Sélection : 8-12-14-4-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-12 / 8-14 / 8-4 / 8-6 / 12-14 / 12-4 / 12-6 / 14-4 / 14-6 / 4-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-12 / 8-14 / 8-4 / 8-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-12
 
-### PRIX DE MORGAT — VINCENNES (course lisible)
-Sélection : 7-10-9-11-12
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-10 / 7-9 / 7-11 / 7-12 / 10-9 / 10-11 / 10-12 / 9-11 / 9-12 / 11-12
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-10 / 7-9 / 7-11 / 7-12
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-10
+### PRIX DE LA DROME — VINCENNES (course intermédiaire)
+Sélection : 11-2-5-4-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-2 / 11-5 / 11-4 / 11-8 / 2-5 / 2-4 / 2-8 / 5-4 / 5-8 / 4-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-2 / 11-5 / 11-4 / 11-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-2
+
+### PRIX DE MORGAT — VINCENNES (course intermédiaire)
+Sélection : 12-7-11-9-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-7 / 12-11 / 12-9 / 12-1 / 7-11 / 7-9 / 7-1 / 11-9 / 11-1 / 9-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-7 / 12-11 / 12-9 / 12-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-7
 
 ### PRIX DE MONTBRISON — VINCENNES (course lisible)
-Sélection : 4-6-5-7-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-6 / 4-5 / 4-7 / 4-9 / 6-5 / 6-7 / 6-9 / 5-7 / 5-9 / 7-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-6 / 4-5 / 4-7 / 4-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-6
+Sélection : 9-6-4-5-10
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-6 / 9-4 / 9-5 / 9-10 / 6-4 / 6-5 / 6-10 / 4-5 / 4-10 / 5-10
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-6 / 9-4 / 9-5 / 9-10
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-6
 
-### CRITERIUM CONTINENTAL-AMERIQUE RACES Q3 — VINCENNES (course intermédiaire)
-Sélection : 7-5-8-9-3
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-5 / 7-8 / 7-9 / 7-3 / 5-8 / 5-9 / 5-3 / 8-9 / 8-3 / 9-3
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-5 / 7-8 / 7-9 / 7-3
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-5
+### CRITERIUM CONTINENTAL-AMERIQUE RACES Q3 — VINCENNES (course lisible)
+Sélection : 7-6-3-4-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-6 / 7-3 / 7-4 / 7-1 / 6-3 / 6-4 / 6-1 / 3-4 / 3-1 / 4-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-6 / 7-3 / 7-4 / 7-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-6
 
-### PRIX DE GAMBAIS — VINCENNES (course ouverte)
-Sélection : 8-10-6-4-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-10 / 8-6 / 8-4 / 8-9 / 10-6 / 10-4 / 10-9 / 6-4 / 6-9 / 4-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-10 / 8-6 / 8-4 / 8-9
+### PRIX DE LIMEIL — VINCENNES (course intermédiaire)
+Sélection : 7-14-13-2-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-14 / 7-13 / 7-2 / 7-8 / 14-13 / 14-2 / 14-8 / 13-2 / 13-8 / 2-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-14 / 7-13 / 7-2 / 7-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-14
+
+### PRIX DE GAMBAIS — VINCENNES (course intermédiaire)
+Sélection : 8-10-4-6-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-10 / 8-4 / 8-6 / 8-9 / 10-4 / 10-6 / 10-9 / 4-6 / 4-9 / 6-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-10 / 8-4 / 8-6 / 8-9
 - Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-10
