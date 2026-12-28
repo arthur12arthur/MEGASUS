@@ -1,0 +1,1198 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261228-pornichet-r4c9",
+  "date": "2026-12-28",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PORNICHET",
+    "date": "2026-12-28",
+    "start_time": "2026-12-28T20:17:00+00:00",
+    "race_number": 9,
+    "name": "PRIX UP2PLAY (PRIX DU NOUVEL AN)",
+    "distance_m": 2400,
+    "terrain": null,
+    "prize": 16000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/28122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-28T10:53:48.751221+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nemo-kaleo",
+        "name": "NEMO KALEO",
+        "number": 1,
+        "odds_pdf": 5.6,
+        "odds_latest": 5.4,
+        "delta": -0.03571428571428559,
+        "implied_shift": -0.0066137566137565995,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nodin-de-lenzac",
+        "name": "NODIN DE LENZAC",
+        "number": 2,
+        "odds_pdf": 9.1,
+        "odds_latest": 9.3,
+        "delta": 0.021978021978022098,
+        "implied_shift": 0.002363228169679793,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "no-risk-d-or",
+        "name": "NO RISK D OR",
+        "number": 3,
+        "odds_pdf": 5.4,
+        "odds_latest": 5.1,
+        "delta": -0.055555555555555684,
+        "implied_shift": -0.01089324618736387,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nouvelle-regle",
+        "name": "NOUVELLE REGLE",
+        "number": 4,
+        "odds_pdf": 2.4,
+        "odds_latest": 2.5,
+        "delta": 0.041666666666666706,
+        "implied_shift": 0.016666666666666663,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nostalgie-gaugain",
+        "name": "NOSTALGIE GAUGAIN",
+        "number": 5,
+        "odds_pdf": 4.2,
+        "odds_latest": 4.2,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "naturally-dorrells",
+        "name": "NATURALLY DORRELLS",
+        "number": 6,
+        "odds_pdf": 19.0,
+        "odds_latest": 19.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "nemo-kaleo",
+      "nodin-de-lenzac",
+      "no-risk-d-or",
+      "nouvelle-regle",
+      "nostalgie-gaugain",
+      "naturally-dorrells"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nouvelle-regle",
+        "name": "NOUVELLE REGLE",
+        "number": 4,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 6.222222222222221,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.5378,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nemo-kaleo",
+        "name": "NEMO KALEO",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.495421649370377,
+          "forme": 4.666666666666667,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.5708,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nostalgie-gaugain",
+        "name": "NOSTALGIE GAUGAIN",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.314216383823949,
+          "forme": 3.6734693877551017,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.0323,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "naturally-dorrells",
+        "name": "NATURALLY DORRELLS",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.622724911554054,
+          "forme": 2.2222222222222223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.0065,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nodin-de-lenzac",
+        "name": "NODIN DE LENZAC",
+        "number": 2,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "no-risk-d-or",
+        "name": "NO RISK D OR",
+        "number": 3,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nouvelle-regle",
+      "nemo-kaleo",
+      "nostalgie-gaugain",
+      "naturally-dorrells",
+      "nodin-de-lenzac",
+      "no-risk-d-or"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nemo-kaleo": {
+          "horse_id": "nemo-kaleo",
+          "name": "NEMO KALEO",
+          "p_win": 0.24814,
+          "p_top3": 0.76366,
+          "p_top5": 0.99172,
+          "expected_position": 2.5486,
+          "position_distribution": {
+            "1": 0.24814,
+            "2": 0.26536,
+            "3": 0.25016,
+            "4": 0.1707,
+            "5": 0.05736,
+            "6": 0.00828
+          }
+        },
+        "nodin-de-lenzac": {
+          "horse_id": "nodin-de-lenzac",
+          "name": "NODIN DE LENZAC",
+          "p_win": 0.02452,
+          "p_top3": 0.11146,
+          "p_top5": 0.54164,
+          "expected_position": 5.0506,
+          "position_distribution": {
+            "1": 0.02452,
+            "2": 0.03472,
+            "3": 0.05222,
+            "4": 0.10108,
+            "5": 0.3291,
+            "6": 0.45836
+          }
+        },
+        "no-risk-d-or": {
+          "horse_id": "no-risk-d-or",
+          "name": "NO RISK D OR",
+          "p_win": 0.02428,
+          "p_top3": 0.11226,
+          "p_top5": 0.538,
+          "expected_position": 5.0518,
+          "position_distribution": {
+            "1": 0.02428,
+            "2": 0.03566,
+            "3": 0.05232,
+            "4": 0.10144,
+            "5": 0.3243,
+            "6": 0.462
+          }
+        },
+        "nouvelle-regle": {
+          "horse_id": "nouvelle-regle",
+          "name": "NOUVELLE REGLE",
+          "p_win": 0.40124,
+          "p_top3": 0.886,
+          "p_top5": 0.9978,
+          "expected_position": 2.0409,
+          "position_distribution": {
+            "1": 0.40124,
+            "2": 0.2956,
+            "3": 0.18916,
+            "4": 0.09122,
+            "5": 0.02058,
+            "6": 0.0022
+          }
+        },
+        "nostalgie-gaugain": {
+          "horse_id": "nostalgie-gaugain",
+          "name": "NOSTALGIE GAUGAIN",
+          "p_win": 0.18874,
+          "p_top3": 0.6696,
+          "p_top5": 0.98296,
+          "expected_position": 2.8539,
+          "position_distribution": {
+            "1": 0.18874,
+            "2": 0.22274,
+            "3": 0.25812,
+            "4": 0.22376,
+            "5": 0.0896,
+            "6": 0.01704
+          }
+        },
+        "naturally-dorrells": {
+          "horse_id": "naturally-dorrells",
+          "name": "NATURALLY DORRELLS",
+          "p_win": 0.11308,
+          "p_top3": 0.45702,
+          "p_top5": 0.94788,
+          "expected_position": 3.4542,
+          "position_distribution": {
+            "1": 0.11308,
+            "2": 0.14592,
+            "3": 0.19802,
+            "4": 0.3118,
+            "5": 0.17906,
+            "6": 0.05212
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nouvelle-regle",
+          "nemo-kaleo",
+          "nostalgie-gaugain"
+        ],
+        "23": [
+          "nouvelle-regle",
+          "nemo-kaleo",
+          "nostalgie-gaugain"
+        ],
+        "37": [
+          "nouvelle-regle",
+          "nemo-kaleo",
+          "nostalgie-gaugain"
+        ],
+        "51": [
+          "nouvelle-regle",
+          "nemo-kaleo",
+          "nostalgie-gaugain"
+        ],
+        "73": [
+          "nouvelle-regle",
+          "nemo-kaleo",
+          "nostalgie-gaugain"
+        ]
+      },
+      "reference_top": [
+        "nemo-kaleo",
+        "nostalgie-gaugain",
+        "nouvelle-regle"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nouvelle-regle": 10.0,
+        "nemo-kaleo": 5.0,
+        "nostalgie-gaugain": 0.0
+      },
+      "order": [
+        "nouvelle-regle",
+        "nemo-kaleo",
+        "nostalgie-gaugain"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nouvelle-regle": 5.0,
+        "nemo-kaleo": 4.0,
+        "nostalgie-gaugain": 3.0,
+        "naturally-dorrells": 2.0,
+        "nodin-de-lenzac": 1.0,
+        "no-risk-d-or": 0.0
+      },
+      "order": [
+        "nouvelle-regle",
+        "nemo-kaleo",
+        "nostalgie-gaugain",
+        "naturally-dorrells",
+        "nodin-de-lenzac",
+        "no-risk-d-or"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nouvelle-regle",
+        "nemo-kaleo",
+        "nostalgie-gaugain",
+        "naturally-dorrells",
+        "nodin-de-lenzac",
+        "no-risk-d-or"
+      ],
+      "copeland": {
+        "nouvelle-regle": 5.0,
+        "nemo-kaleo": 3.0,
+        "nostalgie-gaugain": 1.0,
+        "naturally-dorrells": -1.0,
+        "nodin-de-lenzac": -3.0,
+        "no-risk-d-or": -5.0
+      },
+      "normalized": {
+        "nouvelle-regle": 1.0,
+        "nemo-kaleo": 0.8,
+        "nostalgie-gaugain": 0.6,
+        "naturally-dorrells": 0.4,
+        "nodin-de-lenzac": 0.2,
+        "no-risk-d-or": 0.0
+      },
+      "mean_rank": {
+        "nouvelle-regle": 0.0,
+        "nemo-kaleo": 1.0,
+        "nostalgie-gaugain": 2.0,
+        "naturally-dorrells": 3.0,
+        "nodin-de-lenzac": 4.0,
+        "no-risk-d-or": 5.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nemo-kaleo",
+        "name": "NEMO KALEO",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nodin-de-lenzac",
+        "name": "NODIN DE LENZAC",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "no-risk-d-or",
+        "name": "NO RISK D OR",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nouvelle-regle",
+        "name": "NOUVELLE REGLE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nostalgie-gaugain",
+        "name": "NOSTALGIE GAUGAIN",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "naturally-dorrells",
+        "name": "NATURALLY DORRELLS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nouvelle-regle",
+          "nemo-kaleo",
+          "nodin-de-lenzac",
+          "nostalgie-gaugain",
+          "no-risk-d-or",
+          "naturally-dorrells"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:51:14.570240+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "nemo-kaleo": 0.157001,
+      "nodin-de-lenzac": 0.091162,
+      "no-risk-d-or": 0.166236,
+      "nouvelle-regle": 0.339122,
+      "nostalgie-gaugain": 0.201858,
+      "naturally-dorrells": 0.044621
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nouvelle-regle",
+      "nemo-kaleo",
+      "nostalgie-gaugain",
+      "naturally-dorrells",
+      "nodin-de-lenzac"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.835,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.6667
+    },
+    "missing_data": [
+      "n°1 · NEMO KALEO : aptitude",
+      "n°2 · NODIN DE LENZAC : aptitude",
+      "n°3 · NO RISK D OR : recent_places",
+      "n°3 · NO RISK D OR : aptitude",
+      "n°4 · NOUVELLE REGLE : aptitude",
+      "n°5 · NOSTALGIE GAUGAIN : aptitude",
+      "n°6 · NATURALLY DORRELLS : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.97 (saturé à 2.0) → 4.8/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 77% (7 champ(s) manquant(s)) → 7.7/10",
+      "couverture du score = 46% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 46% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-28T20:17:00+00:00",
+    "betting_close": "2026-12-28T20:07:00+00:00",
+    "race_started": false,
+    "now": "2026-12-28T10:53:48.766108+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 553.19,
+    "schedule": {
+      "start_ouagadougou": "2026-12-28T20:17:00+00:00",
+      "start_paris": "2026-12-28T21:17:00+01:00",
+      "close_lonab": "2026-12-28T20:07:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nouvelle-regle",
+          "number": 4,
+          "name": "NOUVELLE REGLE",
+          "odds": 2.5,
+          "p_win": 0.35501684515634313,
+          "p_top3": 0.72045,
+          "p_top5": 0.95155,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "nostalgie-gaugain",
+          "number": 5,
+          "name": "NOSTALGIE GAUGAIN",
+          "odds": 4.2,
+          "p_win": 0.20227681473859216,
+          "p_top3": 0.58125,
+          "p_top5": 0.90645,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nouvelle-regle",
+          "number": 4,
+          "name": "NOUVELLE REGLE",
+          "odds": 2.5,
+          "p_win": 0.35501684515634313,
+          "p_top3": 0.72045,
+          "p_top5": 0.95155,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "nostalgie-gaugain",
+          "number": 5,
+          "name": "NOSTALGIE GAUGAIN",
+          "odds": 4.2,
+          "p_win": 0.20227681473859216,
+          "p_top3": 0.58125,
+          "p_top5": 0.90645,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nouvelle-regle",
+        "number": 4,
+        "name": "NOUVELLE REGLE",
+        "odds": 2.5,
+        "p_win": 0.35501684515634313,
+        "p_top3": 0.72045,
+        "p_top5": 0.95155,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "nostalgie-gaugain",
+        "number": 5,
+        "name": "NOSTALGIE GAUGAIN",
+        "odds": 4.2,
+        "p_win": 0.20227681473859216,
+        "p_top3": 0.58125,
+        "p_top5": 0.90645,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "no-risk-d-or",
+        "number": 3,
+        "name": "NO RISK D OR",
+        "odds": 5.1,
+        "p_win": 0.163876609383639,
+        "p_top3": 0.53385,
+        "p_top5": 0.87975,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "nemo-kaleo",
+        "number": 1,
+        "name": "NEMO KALEO",
+        "odds": 5.4,
+        "p_win": 0.15402838362888296,
+        "p_top3": 0.5132,
+        "p_top5": 0.8685,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "nodin-de-lenzac",
+        "number": 2,
+        "name": "NODIN DE LENZAC",
+        "odds": 9.3,
+        "p_win": 0.0854297726547777,
+        "p_top3": 0.38575,
+        "p_top5": 0.7777,
+        "system_rank": 5
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nouvelle-regle",
+            "number": 4,
+            "name": "NOUVELLE REGLE",
+            "odds": 2.5,
+            "p_win": 0.35501684515634313,
+            "p_top3": 0.72045,
+            "p_top5": 0.95155,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "nostalgie-gaugain",
+            "number": 5,
+            "name": "NOSTALGIE GAUGAIN",
+            "odds": 4.2,
+            "p_win": 0.20227681473859216,
+            "p_top3": 0.58125,
+            "p_top5": 0.90645,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nouvelle-regle",
+            "number": 4,
+            "name": "NOUVELLE REGLE",
+            "odds": 2.5,
+            "p_win": 0.35501684515634313,
+            "p_top3": 0.72045,
+            "p_top5": 0.95155,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "nostalgie-gaugain",
+            "number": 5,
+            "name": "NOSTALGIE GAUGAIN",
+            "odds": 4.2,
+            "p_win": 0.20227681473859216,
+            "p_top3": 0.58125,
+            "p_top5": 0.90645,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "NOUVELLE REGLE",
+      "horse_id": "nouvelle-regle"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "NEMO KALEO",
+      "horse_id": "nemo-kaleo"
+    },
+    {
+      "rang": 3,
+      "numero": 5,
+      "cheval": "NOSTALGIE GAUGAIN",
+      "horse_id": "nostalgie-gaugain"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "NATURALLY DORRELLS",
+      "horse_id": "naturally-dorrells"
+    },
+    {
+      "rang": 5,
+      "numero": 2,
+      "cheval": "NODIN DE LENZAC",
+      "horse_id": "nodin-de-lenzac"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "NO RISK D OR",
+      "horse_id": "no-risk-d-or"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "NOUVELLE REGLE",
+      "score": 5.5378
+    },
+    {
+      "numero": 1,
+      "cheval": "NEMO KALEO",
+      "score": 4.5708
+    },
+    {
+      "numero": 5,
+      "cheval": "NOSTALGIE GAUGAIN",
+      "score": 4.0323
+    },
+    {
+      "numero": 6,
+      "cheval": "NATURALLY DORRELLS",
+      "score": 3.0065
+    },
+    {
+      "numero": 2,
+      "cheval": "NODIN DE LENZAC",
+      "score": 0.0
+    },
+    {
+      "numero": 3,
+      "cheval": "NO RISK D OR",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.4173,
+      "entropie_norm": 0.9002,
+      "p_favori": 0.355,
+      "ratio_1_2": 1.7551
+    },
+    "p_gagnant_dans_selection": 0.9583,
+    "nb_attendu_dans_top5": 4.384,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 0.384
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-28T10:45:55+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "NOUVELLE REGLE",
+        "cote": 2.5,
+        "p_gagne": 0.355,
+        "p_top3": 0.7205,
+        "p_top5": 0.9516,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "NOSTALGIE GAUGAIN",
+        "cote": 4.2,
+        "p_gagne": 0.2023,
+        "p_top3": 0.5813,
+        "p_top5": 0.9064,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 3,
+        "cheval": "NO RISK D OR",
+        "cote": 5.1,
+        "p_gagne": 0.1639,
+        "p_top3": 0.5339,
+        "p_top5": 0.8798,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 1,
+        "cheval": "NEMO KALEO",
+        "cote": 5.4,
+        "p_gagne": 0.154,
+        "p_top3": 0.5132,
+        "p_top5": 0.8685,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "NODIN DE LENZAC",
+        "cote": 9.3,
+        "p_gagne": 0.0854,
+        "p_top3": 0.3857,
+        "p_top5": 0.7777,
+        "rang_systeme": 5
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-28T10:53:48.773223+00:00"
+}

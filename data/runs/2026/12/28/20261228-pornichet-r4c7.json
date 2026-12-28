@@ -1,0 +1,1327 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261228-pornichet-r4c7",
+  "date": "2026-12-28",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "PORNICHET",
+    "date": "2026-12-28",
+    "start_time": "2026-12-28T19:15:00+00:00",
+    "race_number": 7,
+    "name": "PRIX ASSOCIATION LES CYCLOS DE LA COTE D'AMOUR",
+    "distance_m": 1700,
+    "terrain": null,
+    "prize": 21000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/28122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-28T10:46:03.099514+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "le-triomphant",
+        "name": "LE TRIOMPHANT",
+        "number": 1,
+        "odds_pdf": 23.0,
+        "odds_latest": 23.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "flying-flash",
+        "name": "FLYING FLASH",
+        "number": 2,
+        "odds_pdf": 2.2,
+        "odds_latest": 2.2,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "slemen",
+        "name": "SLEMEN",
+        "number": 3,
+        "odds_pdf": 2.1,
+        "odds_latest": 2.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "zachari",
+        "name": "ZACHARI",
+        "number": 4,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "guimbra",
+        "name": "GUIMBRA",
+        "number": 5,
+        "odds_pdf": 26.0,
+        "odds_latest": 26.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "victro",
+        "name": "VICTRO",
+        "number": 6,
+        "odds_pdf": 22.0,
+        "odds_latest": 22.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sacred-song",
+        "name": "SACRED SONG",
+        "number": 7,
+        "odds_pdf": 62.0,
+        "odds_latest": 62.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "flintsh-du-groho",
+        "name": "FLINTSH DU GROHO",
+        "number": 8,
+        "odds_pdf": 31.0,
+        "odds_latest": 31.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "le-triomphant",
+      "flying-flash",
+      "slemen",
+      "zachari",
+      "guimbra",
+      "victro",
+      "flintsh-du-groho"
+    ],
+    "excluded": [
+      {
+        "horse_id": "sacred-song",
+        "name": "SACRED SONG",
+        "number": 7,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "slemen",
+        "name": "SLEMEN",
+        "number": 3,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 5.040816326530612,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 5.018,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "zachari",
+        "name": "ZACHARI",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.754919833962571,
+          "forme": 3.4406779661016946,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.1767,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "flying-flash",
+        "name": "FLYING FLASH",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.742542143875011,
+          "forme": 2.9850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.9693,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "victro",
+        "name": "VICTRO",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.8172375064992177,
+          "forme": 4.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.8977,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "flintsh-du-groho",
+        "name": "FLINTSH DU GROHO",
+        "number": 8,
+        "dimensions": {
+          "historique": 3.9745408263447155,
+          "forme": 2.2857142857142856,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 3.2315,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "le-triomphant",
+        "name": "LE TRIOMPHANT",
+        "number": 1,
+        "dimensions": {
+          "historique": 3.5512387367036724,
+          "forme": 2.111111111111111,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.9176,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "guimbra",
+        "name": "GUIMBRA",
+        "number": 5,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 3.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 1.32,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "slemen",
+      "zachari",
+      "flying-flash",
+      "victro",
+      "flintsh-du-groho",
+      "le-triomphant",
+      "guimbra"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "le-triomphant": {
+          "horse_id": "le-triomphant",
+          "name": "LE TRIOMPHANT",
+          "p_win": 0.09236,
+          "p_top3": 0.3142,
+          "p_top5": 0.61576,
+          "expected_position": 4.5009,
+          "position_distribution": {
+            "1": 0.09236,
+            "2": 0.10388,
+            "3": 0.11796,
+            "4": 0.13708,
+            "5": 0.16448,
+            "6": 0.2135,
+            "7": 0.17074
+          }
+        },
+        "flying-flash": {
+          "horse_id": "flying-flash",
+          "name": "FLYING FLASH",
+          "p_win": 0.15882,
+          "p_top3": 0.48698,
+          "p_top5": 0.80784,
+          "expected_position": 3.6321,
+          "position_distribution": {
+            "1": 0.15882,
+            "2": 0.16354,
+            "3": 0.16462,
+            "4": 0.16672,
+            "5": 0.15414,
+            "6": 0.1304,
+            "7": 0.06176
+          }
+        },
+        "slemen": {
+          "horse_id": "slemen",
+          "name": "SLEMEN",
+          "p_win": 0.27148,
+          "p_top3": 0.68474,
+          "p_top5": 0.92664,
+          "expected_position": 2.8039,
+          "position_distribution": {
+            "1": 0.27148,
+            "2": 0.23028,
+            "3": 0.18298,
+            "4": 0.14408,
+            "5": 0.09782,
+            "6": 0.05604,
+            "7": 0.01732
+          }
+        },
+        "zachari": {
+          "horse_id": "zachari",
+          "name": "ZACHARI",
+          "p_win": 0.17532,
+          "p_top3": 0.5278,
+          "p_top5": 0.84106,
+          "expected_position": 3.4612,
+          "position_distribution": {
+            "1": 0.17532,
+            "2": 0.1765,
+            "3": 0.17598,
+            "4": 0.16502,
+            "5": 0.14824,
+            "6": 0.10894,
+            "7": 0.05
+          }
+        },
+        "guimbra": {
+          "horse_id": "guimbra",
+          "name": "GUIMBRA",
+          "p_win": 0.03986,
+          "p_top3": 0.14858,
+          "p_top5": 0.33176,
+          "expected_position": 5.6675,
+          "position_distribution": {
+            "1": 0.03986,
+            "2": 0.04922,
+            "3": 0.0595,
+            "4": 0.07704,
+            "5": 0.10614,
+            "6": 0.16584,
+            "7": 0.5024
+          }
+        },
+        "victro": {
+          "horse_id": "victro",
+          "name": "VICTRO",
+          "p_win": 0.15268,
+          "p_top3": 0.47534,
+          "p_top5": 0.79626,
+          "expected_position": 3.6952,
+          "position_distribution": {
+            "1": 0.15268,
+            "2": 0.15686,
+            "3": 0.1658,
+            "4": 0.16222,
+            "5": 0.1587,
+            "6": 0.13716,
+            "7": 0.06658
+          }
+        },
+        "flintsh-du-groho": {
+          "horse_id": "flintsh-du-groho",
+          "name": "FLINTSH DU GROHO",
+          "p_win": 0.10948,
+          "p_top3": 0.36236,
+          "p_top5": 0.68068,
+          "expected_position": 4.2393,
+          "position_distribution": {
+            "1": 0.10948,
+            "2": 0.11972,
+            "3": 0.13316,
+            "4": 0.14784,
+            "5": 0.17048,
+            "6": 0.18812,
+            "7": 0.1312
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "slemen",
+          "zachari",
+          "flying-flash"
+        ],
+        "23": [
+          "slemen",
+          "zachari",
+          "flying-flash"
+        ],
+        "37": [
+          "slemen",
+          "zachari",
+          "flying-flash"
+        ],
+        "51": [
+          "slemen",
+          "zachari",
+          "flying-flash"
+        ],
+        "73": [
+          "slemen",
+          "zachari",
+          "flying-flash"
+        ]
+      },
+      "reference_top": [
+        "flying-flash",
+        "slemen",
+        "zachari"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "slemen": 10.0,
+        "zachari": 5.0,
+        "flying-flash": 0.0
+      },
+      "order": [
+        "slemen",
+        "zachari",
+        "flying-flash"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "slemen": 6.0,
+        "zachari": 5.0,
+        "flying-flash": 4.0,
+        "victro": 3.0,
+        "flintsh-du-groho": 2.0,
+        "le-triomphant": 1.0,
+        "guimbra": 0.0
+      },
+      "order": [
+        "slemen",
+        "zachari",
+        "flying-flash",
+        "victro",
+        "flintsh-du-groho",
+        "le-triomphant",
+        "guimbra"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "slemen",
+        "zachari",
+        "flying-flash",
+        "victro",
+        "flintsh-du-groho",
+        "le-triomphant",
+        "guimbra"
+      ],
+      "copeland": {
+        "slemen": 6.0,
+        "zachari": 4.0,
+        "flying-flash": 2.0,
+        "victro": 0.0,
+        "flintsh-du-groho": -2.0,
+        "le-triomphant": -4.0,
+        "guimbra": -6.0
+      },
+      "normalized": {
+        "slemen": 1.0,
+        "zachari": 0.8333,
+        "flying-flash": 0.6667,
+        "victro": 0.5,
+        "flintsh-du-groho": 0.3333,
+        "le-triomphant": 0.1667,
+        "guimbra": 0.0
+      },
+      "mean_rank": {
+        "slemen": 0.0,
+        "zachari": 1.0,
+        "flying-flash": 2.0,
+        "victro": 3.0,
+        "flintsh-du-groho": 4.0,
+        "le-triomphant": 5.0,
+        "guimbra": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "le-triomphant",
+        "name": "LE TRIOMPHANT",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "flying-flash",
+        "name": "FLYING FLASH",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "slemen",
+        "name": "SLEMEN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "zachari",
+        "name": "ZACHARI",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "guimbra",
+        "name": "GUIMBRA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "victro",
+        "name": "VICTRO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sacred-song",
+        "name": "SACRED SONG",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "flintsh-du-groho",
+        "name": "FLINTSH DU GROHO",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "slemen",
+          "victro",
+          "zachari",
+          "le-triomphant",
+          "flintsh-du-groho",
+          "flying-flash",
+          "guimbra",
+          "sacred-song"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-28T10:43:27.912405+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "le-triomphant": 0.03631,
+      "flying-flash": 0.379602,
+      "slemen": 0.397678,
+      "zachari": 0.07592,
+      "guimbra": 0.03212,
+      "victro": 0.03796,
+      "sacred-song": 0.01347,
+      "flintsh-du-groho": 0.026939
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "slemen",
+      "zachari",
+      "flying-flash",
+      "victro",
+      "flintsh-du-groho"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 5.762,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 4.2065,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · LE TRIOMPHANT : aptitude",
+      "n°2 · FLYING FLASH : aptitude",
+      "n°3 · SLEMEN : aptitude",
+      "n°4 · ZACHARI : aptitude",
+      "n°5 · GUIMBRA : aptitude",
+      "n°6 · VICTRO : aptitude",
+      "n°7 · SACRED SONG : aptitude",
+      "n°8 · FLINTSH DU GROHO : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.84 (saturé à 2.0) → 4.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-28T19:15:00+00:00",
+    "betting_close": "2026-12-28T19:05:00+00:00",
+    "race_started": false,
+    "now": "2026-12-28T10:46:03.116404+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 498.95,
+    "schedule": {
+      "start_ouagadougou": "2026-12-28T19:15:00+00:00",
+      "start_paris": "2026-12-28T20:15:00+01:00",
+      "close_lonab": "2026-12-28T19:05:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "slemen",
+          "number": 3,
+          "name": "SLEMEN",
+          "odds": 2.1,
+          "p_win": 0.4141552221607385,
+          "p_top3": 0.78195,
+          "p_top5": 0.9511,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "flying-flash",
+          "number": 2,
+          "name": "FLYING FLASH",
+          "odds": 2.2,
+          "p_win": 0.3937826799357707,
+          "p_top3": 0.7701,
+          "p_top5": 0.94705,
+          "system_rank": 3
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "slemen",
+          "number": 3,
+          "name": "SLEMEN",
+          "odds": 2.1,
+          "p_win": 0.4141552221607385,
+          "p_top3": 0.78195,
+          "p_top5": 0.9511,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "flying-flash",
+          "number": 2,
+          "name": "FLYING FLASH",
+          "odds": 2.2,
+          "p_win": 0.3937826799357707,
+          "p_top3": 0.7701,
+          "p_top5": 0.94705,
+          "system_rank": 3
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "slemen",
+        "number": 3,
+        "name": "SLEMEN",
+        "odds": 2.1,
+        "p_win": 0.4141552221607385,
+        "p_top3": 0.78195,
+        "p_top5": 0.9511,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "flying-flash",
+        "number": 2,
+        "name": "FLYING FLASH",
+        "odds": 2.2,
+        "p_win": 0.3937826799357707,
+        "p_top3": 0.7701,
+        "p_top5": 0.94705,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "zachari",
+        "number": 4,
+        "name": "ZACHARI",
+        "odds": 11.0,
+        "p_win": 0.0687643646376548,
+        "p_top3": 0.36575,
+        "p_top5": 0.69205,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "victro",
+        "number": 6,
+        "name": "VICTRO",
+        "odds": 22.0,
+        "p_win": 0.03243072146868173,
+        "p_top3": 0.2465,
+        "p_top5": 0.5417,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "le-triomphant",
+        "number": 1,
+        "name": "LE TRIOMPHANT",
+        "odds": 23.0,
+        "p_win": 0.030904664304229553,
+        "p_top3": 0.252,
+        "p_top5": 0.54215,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "slemen",
+            "number": 3,
+            "name": "SLEMEN",
+            "odds": 2.1,
+            "p_win": 0.4141552221607385,
+            "p_top3": 0.78195,
+            "p_top5": 0.9511,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "flying-flash",
+            "number": 2,
+            "name": "FLYING FLASH",
+            "odds": 2.2,
+            "p_win": 0.3937826799357707,
+            "p_top3": 0.7701,
+            "p_top5": 0.94705,
+            "system_rank": 3
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "slemen",
+            "number": 3,
+            "name": "SLEMEN",
+            "odds": 2.1,
+            "p_win": 0.4141552221607385,
+            "p_top3": 0.78195,
+            "p_top5": 0.9511,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "flying-flash",
+            "number": 2,
+            "name": "FLYING FLASH",
+            "odds": 2.2,
+            "p_win": 0.3937826799357707,
+            "p_top3": 0.7701,
+            "p_top5": 0.94705,
+            "system_rank": 3
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "SLEMEN",
+      "horse_id": "slemen"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "ZACHARI",
+      "horse_id": "zachari"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "FLYING FLASH",
+      "horse_id": "flying-flash"
+    },
+    {
+      "rang": 4,
+      "numero": 6,
+      "cheval": "VICTRO",
+      "horse_id": "victro"
+    },
+    {
+      "rang": 5,
+      "numero": 8,
+      "cheval": "FLINTSH DU GROHO",
+      "horse_id": "flintsh-du-groho"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "LE TRIOMPHANT",
+      "horse_id": "le-triomphant"
+    },
+    {
+      "rang": 7,
+      "numero": 5,
+      "cheval": "GUIMBRA",
+      "horse_id": "guimbra"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "SLEMEN",
+      "score": 5.018
+    },
+    {
+      "numero": 4,
+      "cheval": "ZACHARI",
+      "score": 4.1767
+    },
+    {
+      "numero": 2,
+      "cheval": "FLYING FLASH",
+      "score": 3.9693
+    },
+    {
+      "numero": 6,
+      "cheval": "VICTRO",
+      "score": 3.8977
+    },
+    {
+      "numero": 8,
+      "cheval": "FLINTSH DU GROHO",
+      "score": 3.2315
+    },
+    {
+      "numero": 1,
+      "cheval": "LE TRIOMPHANT",
+      "score": 2.9176
+    },
+    {
+      "numero": 5,
+      "cheval": "GUIMBRA",
+      "score": 1.32
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.988,
+      "entropie_norm": 0.6566,
+      "p_favori": 0.4142,
+      "ratio_1_2": 1.0517
+    },
+    "p_gagnant_dans_selection": 0.9403,
+    "nb_attendu_dans_top5": 3.674,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9707,
+      "4": 0.6157,
+      "5": 0.0877
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-28T10:30:15+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "97 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "SLEMEN",
+        "cote": 2.1,
+        "p_gagne": 0.4142,
+        "p_top3": 0.782,
+        "p_top5": 0.9511,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "FLYING FLASH",
+        "cote": 2.2,
+        "p_gagne": 0.3938,
+        "p_top3": 0.7701,
+        "p_top5": 0.947,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "ZACHARI",
+        "cote": 11.0,
+        "p_gagne": 0.0688,
+        "p_top3": 0.3658,
+        "p_top5": 0.6921,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 6,
+        "cheval": "VICTRO",
+        "cote": 22.0,
+        "p_gagne": 0.0324,
+        "p_top3": 0.2465,
+        "p_top5": 0.5417,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 1,
+        "cheval": "LE TRIOMPHANT",
+        "cote": 23.0,
+        "p_gagne": 0.0309,
+        "p_top3": 0.252,
+        "p_top5": 0.5422,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-28T10:46:03.124458+00:00"
+}
