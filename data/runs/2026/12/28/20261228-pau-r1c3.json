@@ -1,0 +1,1509 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261228-pau-r1c3",
+  "date": "2026-12-28",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "PAU",
+    "date": "2026-12-28",
+    "start_time": "2026-12-28T11:35:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DU CERCLE ANGLAIS",
+    "distance_m": 3500,
+    "terrain": null,
+    "prize": 37000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/28122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-28T10:10:57.214832+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "nuiqarakstar",
+        "name": "NUIQARAKSTAR",
+        "number": 1,
+        "odds_pdf": 33.0,
+        "odds_latest": 30.0,
+        "delta": -0.09090909090909091,
+        "implied_shift": -0.003030303030303029,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "bramdean-lad",
+        "name": "BRAMDEAN LAD",
+        "number": 2,
+        "odds_pdf": 5.4,
+        "odds_latest": 4.9,
+        "delta": -0.09259259259259259,
+        "implied_shift": -0.018896447467876026,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "house-of-lords",
+        "name": "HOUSE OF LORDS",
+        "number": 3,
+        "odds_pdf": 3.8,
+        "odds_latest": 3.6,
+        "delta": -0.052631578947368356,
+        "implied_shift": -0.0146198830409357,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "name": "NINJA D'AUBRELLE",
+        "number": 4,
+        "odds_pdf": 15.0,
+        "odds_latest": 14.0,
+        "delta": -0.06666666666666667,
+        "implied_shift": -0.004761904761904759,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "king-brother",
+        "name": "KING BROTHER",
+        "number": 5,
+        "odds_pdf": 8.6,
+        "odds_latest": 9.7,
+        "delta": 0.12790697674418602,
+        "implied_shift": 0.013186286262287211,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "triunfo",
+        "name": "TRIUNFO",
+        "number": 6,
+        "odds_pdf": 7.0,
+        "odds_latest": 7.9,
+        "delta": 0.12857142857142861,
+        "implied_shift": 0.01627486437613021,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "arkady",
+        "name": "ARKADY",
+        "number": 7,
+        "odds_pdf": 33.0,
+        "odds_latest": 30.0,
+        "delta": -0.09090909090909091,
+        "implied_shift": -0.003030303030303029,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ricoune-de-grez",
+        "name": "RICOUNE DE GREZ",
+        "number": 8,
+        "odds_pdf": 8.4,
+        "odds_latest": 8.5,
+        "delta": 0.011904761904761862,
+        "implied_shift": 0.0014005602240896309,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nephalion",
+        "name": "NEPHALION",
+        "number": 9,
+        "odds_pdf": 5.6,
+        "odds_latest": 5.9,
+        "delta": 0.0535714285714287,
+        "implied_shift": 0.00907990314769977,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "name": "ROSES NIRVANA",
+        "number": 10,
+        "odds_pdf": 25.0,
+        "odds_latest": 26.0,
+        "delta": 0.04,
+        "implied_shift": 0.0015384615384615372,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "nuiqarakstar",
+      "bramdean-lad",
+      "house-of-lords",
+      "ninja-d-aubrelle",
+      "king-brother",
+      "triunfo",
+      "arkady",
+      "ricoune-de-grez",
+      "nephalion",
+      "roses-nirvana"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "bramdean-lad",
+        "name": "BRAMDEAN LAD",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.901107348781075,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.9425,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "name": "NINJA D'AUBRELLE",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.788253617404511,
+          "forme": 8.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.1327,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nuiqarakstar",
+        "name": "NUIQARAKSTAR",
+        "number": 1,
+        "dimensions": {
+          "historique": 7.083333333333334,
+          "forme": 3.970149253731343,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.7801,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "king-brother",
+        "name": "KING BROTHER",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.503714251347338,
+          "forme": 5.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7115,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "arkady",
+        "name": "ARKADY",
+        "number": 7,
+        "dimensions": {
+          "historique": 4.582532434339156,
+          "forme": 4.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.6886,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "house-of-lords",
+        "name": "HOUSE OF LORDS",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.98343610911785,
+          "forme": 3.265306122448979,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.2642,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nephalion",
+        "name": "NEPHALION",
+        "number": 9,
+        "dimensions": {
+          "historique": 4.483560446490453,
+          "forme": 3.611111111111111,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.1183,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "triunfo",
+        "name": "TRIUNFO",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.633248884941106,
+          "forme": 2.644067796610169,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.8006,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ricoune-de-grez",
+        "name": "RICOUNE DE GREZ",
+        "number": 8,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": null,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 1.0
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "forme",
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "name": "ROSES NIRVANA",
+        "number": 10,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 0.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.0,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "bramdean-lad",
+      "ninja-d-aubrelle",
+      "nuiqarakstar",
+      "king-brother",
+      "arkady",
+      "house-of-lords",
+      "nephalion",
+      "triunfo",
+      "ricoune-de-grez",
+      "roses-nirvana"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "nuiqarakstar": {
+          "horse_id": "nuiqarakstar",
+          "name": "NUIQARAKSTAR",
+          "p_win": 0.07626,
+          "p_top3": 0.41098,
+          "p_top5": 0.7345,
+          "expected_position": 4.1776,
+          "position_distribution": {
+            "1": 0.07626,
+            "2": 0.155,
+            "3": 0.17972,
+            "4": 0.17488,
+            "5": 0.14864,
+            "6": 0.12244,
+            "7": 0.08372,
+            "8": 0.04648,
+            "9": 0.01166,
+            "10": 0.0012
+          }
+        },
+        "bramdean-lad": {
+          "horse_id": "bramdean-lad",
+          "name": "BRAMDEAN LAD",
+          "p_win": 0.63168,
+          "p_top3": 0.96492,
+          "p_top5": 0.99828,
+          "expected_position": 1.5365,
+          "position_distribution": {
+            "1": 0.63168,
+            "2": 0.24548,
+            "3": 0.08776,
+            "4": 0.0268,
+            "5": 0.00656,
+            "6": 0.00152,
+            "7": 0.00018,
+            "8": 2e-05
+          }
+        },
+        "house-of-lords": {
+          "horse_id": "house-of-lords",
+          "name": "HOUSE OF LORDS",
+          "p_win": 0.03594,
+          "p_top3": 0.2111,
+          "p_top5": 0.45816,
+          "expected_position": 5.5885,
+          "position_distribution": {
+            "1": 0.03594,
+            "2": 0.0778,
+            "3": 0.09736,
+            "4": 0.1164,
+            "5": 0.13066,
+            "6": 0.14348,
+            "7": 0.15604,
+            "8": 0.16048,
+            "9": 0.06938,
+            "10": 0.01246
+          }
+        },
+        "ninja-d-aubrelle": {
+          "horse_id": "ninja-d-aubrelle",
+          "name": "NINJA D'AUBRELLE",
+          "p_win": 0.09388,
+          "p_top3": 0.4779,
+          "p_top5": 0.79576,
+          "expected_position": 3.8489,
+          "position_distribution": {
+            "1": 0.09388,
+            "2": 0.18648,
+            "3": 0.19754,
+            "4": 0.17488,
+            "5": 0.14298,
+            "6": 0.10174,
+            "7": 0.06342,
+            "8": 0.03152,
+            "9": 0.00712,
+            "10": 0.00044
+          }
+        },
+        "king-brother": {
+          "horse_id": "king-brother",
+          "name": "KING BROTHER",
+          "p_win": 0.046,
+          "p_top3": 0.25782,
+          "p_top5": 0.53816,
+          "expected_position": 5.166,
+          "position_distribution": {
+            "1": 0.046,
+            "2": 0.09228,
+            "3": 0.11954,
+            "4": 0.13302,
+            "5": 0.14732,
+            "6": 0.14886,
+            "7": 0.14532,
+            "8": 0.11772,
+            "9": 0.04346,
+            "10": 0.00648
+          }
+        },
+        "triunfo": {
+          "horse_id": "triunfo",
+          "name": "TRIUNFO",
+          "p_win": 0.03012,
+          "p_top3": 0.17244,
+          "p_top5": 0.37978,
+          "expected_position": 6.0184,
+          "position_distribution": {
+            "1": 0.03012,
+            "2": 0.06162,
+            "3": 0.0807,
+            "4": 0.09472,
+            "5": 0.11262,
+            "6": 0.13436,
+            "7": 0.15976,
+            "8": 0.2011,
+            "9": 0.10228,
+            "10": 0.02272
+          }
+        },
+        "arkady": {
+          "horse_id": "arkady",
+          "name": "ARKADY",
+          "p_win": 0.04518,
+          "p_top3": 0.2557,
+          "p_top5": 0.53542,
+          "expected_position": 5.1844,
+          "position_distribution": {
+            "1": 0.04518,
+            "2": 0.0919,
+            "3": 0.11862,
+            "4": 0.13548,
+            "5": 0.14424,
+            "6": 0.14748,
+            "7": 0.14518,
+            "8": 0.1188,
+            "9": 0.04628,
+            "10": 0.00684
+          }
+        },
+        "ricoune-de-grez": {
+          "horse_id": "ricoune-de-grez",
+          "name": "RICOUNE DE GREZ",
+          "p_win": 0.00386,
+          "p_top3": 0.02608,
+          "p_top5": 0.0641,
+          "expected_position": 8.8799,
+          "position_distribution": {
+            "1": 0.00386,
+            "2": 0.0093,
+            "3": 0.01292,
+            "4": 0.01672,
+            "5": 0.0213,
+            "6": 0.02852,
+            "7": 0.04278,
+            "8": 0.0754,
+            "9": 0.3205,
+            "10": 0.4687
+          }
+        },
+        "nephalion": {
+          "horse_id": "nephalion",
+          "name": "NEPHALION",
+          "p_win": 0.03228,
+          "p_top3": 0.197,
+          "p_top5": 0.43132,
+          "expected_position": 5.7284,
+          "position_distribution": {
+            "1": 0.03228,
+            "2": 0.07184,
+            "3": 0.09288,
+            "4": 0.11118,
+            "5": 0.12314,
+            "6": 0.14174,
+            "7": 0.16154,
+            "8": 0.17156,
+            "9": 0.07868,
+            "10": 0.01516
+          }
+        },
+        "roses-nirvana": {
+          "horse_id": "roses-nirvana",
+          "name": "ROSES NIRVANA",
+          "p_win": 0.0048,
+          "p_top3": 0.02606,
+          "p_top5": 0.06452,
+          "expected_position": 8.8714,
+          "position_distribution": {
+            "1": 0.0048,
+            "2": 0.0083,
+            "3": 0.01296,
+            "4": 0.01592,
+            "5": 0.02254,
+            "6": 0.02986,
+            "7": 0.04206,
+            "8": 0.07692,
+            "9": 0.32064,
+            "10": 0.466
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "bramdean-lad",
+          "ninja-d-aubrelle",
+          "nuiqarakstar"
+        ],
+        "23": [
+          "bramdean-lad",
+          "ninja-d-aubrelle",
+          "nuiqarakstar"
+        ],
+        "37": [
+          "bramdean-lad",
+          "ninja-d-aubrelle",
+          "nuiqarakstar"
+        ],
+        "51": [
+          "bramdean-lad",
+          "ninja-d-aubrelle",
+          "nuiqarakstar"
+        ],
+        "73": [
+          "bramdean-lad",
+          "ninja-d-aubrelle",
+          "nuiqarakstar"
+        ]
+      },
+      "reference_top": [
+        "bramdean-lad",
+        "ninja-d-aubrelle",
+        "nuiqarakstar"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "bramdean-lad": 10.0,
+        "ninja-d-aubrelle": 5.0,
+        "nuiqarakstar": 0.0
+      },
+      "order": [
+        "bramdean-lad",
+        "ninja-d-aubrelle",
+        "nuiqarakstar"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "bramdean-lad": 9.0,
+        "ninja-d-aubrelle": 8.0,
+        "nuiqarakstar": 7.0,
+        "king-brother": 6.0,
+        "arkady": 5.0,
+        "house-of-lords": 4.0,
+        "nephalion": 3.0,
+        "triunfo": 2.0,
+        "ricoune-de-grez": 1.0,
+        "roses-nirvana": 0.0
+      },
+      "order": [
+        "bramdean-lad",
+        "ninja-d-aubrelle",
+        "nuiqarakstar",
+        "king-brother",
+        "arkady",
+        "house-of-lords",
+        "nephalion",
+        "triunfo",
+        "ricoune-de-grez",
+        "roses-nirvana"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "bramdean-lad",
+        "ninja-d-aubrelle",
+        "nuiqarakstar",
+        "king-brother",
+        "arkady",
+        "house-of-lords",
+        "nephalion",
+        "triunfo",
+        "ricoune-de-grez",
+        "roses-nirvana"
+      ],
+      "copeland": {
+        "bramdean-lad": 9.0,
+        "ninja-d-aubrelle": 7.0,
+        "nuiqarakstar": 5.0,
+        "king-brother": 3.0,
+        "arkady": 1.0,
+        "house-of-lords": -1.0,
+        "nephalion": -3.0,
+        "triunfo": -5.0,
+        "roses-nirvana": -7.5,
+        "ricoune-de-grez": -7.5
+      },
+      "normalized": {
+        "bramdean-lad": 1.0,
+        "ninja-d-aubrelle": 0.8889,
+        "nuiqarakstar": 0.7778,
+        "king-brother": 0.6667,
+        "arkady": 0.5556,
+        "house-of-lords": 0.4444,
+        "nephalion": 0.3333,
+        "triunfo": 0.2222,
+        "roses-nirvana": 0.0833,
+        "ricoune-de-grez": 0.0833
+      },
+      "mean_rank": {
+        "bramdean-lad": 0.0,
+        "ninja-d-aubrelle": 1.0,
+        "nuiqarakstar": 2.0,
+        "king-brother": 3.0,
+        "arkady": 4.0,
+        "house-of-lords": 5.0,
+        "nephalion": 6.0,
+        "triunfo": 7.0,
+        "roses-nirvana": 8.5,
+        "ricoune-de-grez": 8.5
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "nuiqarakstar",
+        "name": "NUIQARAKSTAR",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 3 vs marché 9)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "bramdean-lad",
+        "name": "BRAMDEAN LAD",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "house-of-lords",
+        "name": "HOUSE OF LORDS",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ninja-d-aubrelle",
+        "name": "NINJA D'AUBRELLE",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 2 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "king-brother",
+        "name": "KING BROTHER",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "triunfo",
+        "name": "TRIUNFO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "arkady",
+        "name": "ARKADY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ricoune-de-grez",
+        "name": "RICOUNE DE GREZ",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nephalion",
+        "name": "NEPHALION",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "roses-nirvana",
+        "name": "ROSES NIRVANA",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nuiqarakstar",
+      "ninja-d-aubrelle"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "bramdean-lad",
+          "nephalion",
+          "king-brother",
+          "arkady",
+          "nuiqarakstar",
+          "house-of-lords",
+          "ninja-d-aubrelle",
+          "triunfo",
+          "ricoune-de-grez",
+          "roses-nirvana"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-28T10:10:45.064385+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "nuiqarakstar": 0.028363,
+      "bramdean-lad": 0.173653,
+      "house-of-lords": 0.23636,
+      "ninja-d-aubrelle": 0.060778,
+      "king-brother": 0.087721,
+      "triunfo": 0.107709,
+      "arkady": 0.028363,
+      "ricoune-de-grez": 0.100106,
+      "nephalion": 0.14422,
+      "roses-nirvana": 0.032727
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "bramdean-lad",
+      "ninja-d-aubrelle",
+      "nuiqarakstar",
+      "king-brother",
+      "arkady"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 7.8
+    },
+    "missing_data": [
+      "n°1 · NUIQARAKSTAR : aptitude",
+      "n°2 · BRAMDEAN LAD : aptitude",
+      "n°3 · HOUSE OF LORDS : aptitude",
+      "n°4 · NINJA D'AUBRELLE : aptitude",
+      "n°5 · KING BROTHER : aptitude",
+      "n°6 · TRIUNFO : aptitude",
+      "n°7 · ARKADY : aptitude",
+      "n°8 · RICOUNE DE GREZ : recent_places",
+      "n°8 · RICOUNE DE GREZ : aptitude",
+      "n°9 · NEPHALION : aptitude",
+      "n°10 · ROSES NIRVANA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 3.81 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 78% (11 champ(s) manquant(s)) → 7.8/10",
+      "couverture du score = 41% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 41% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-28T11:35:00+00:00",
+    "betting_close": "2026-12-28T11:25:00+00:00",
+    "race_started": false,
+    "now": "2026-12-28T10:10:57.245404+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 74.05,
+    "schedule": {
+      "start_ouagadougou": "2026-12-28T11:35:00+00:00",
+      "start_paris": "2026-12-28T12:35:00+01:00",
+      "close_lonab": "2026-12-28T11:25:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "house-of-lords",
+        "number": 3,
+        "name": "HOUSE OF LORDS",
+        "odds": 3.6,
+        "p_win": 0.24936540598604529,
+        "p_top3": 0.51515,
+        "p_top5": 0.73375,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "bramdean-lad",
+        "number": 2,
+        "name": "BRAMDEAN LAD",
+        "odds": 4.9,
+        "p_win": 0.1785070596672594,
+        "p_top3": 0.43915,
+        "p_top5": 0.66955,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "nephalion",
+        "number": 9,
+        "name": "NEPHALION",
+        "odds": 5.9,
+        "p_win": 0.14594867943702095,
+        "p_top3": 0.3991,
+        "p_top5": 0.6313,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "triunfo",
+        "number": 6,
+        "name": "TRIUNFO",
+        "odds": 7.9,
+        "p_win": 0.10635011183339727,
+        "p_top3": 0.32975,
+        "p_top5": 0.552,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "ricoune-de-grez",
+        "number": 8,
+        "name": "RICOUNE DE GREZ",
+        "odds": 8.5,
+        "p_win": 0.0982349582388394,
+        "p_top3": 0.32265,
+        "p_top5": 0.54715,
+        "system_rank": 9
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "BRAMDEAN LAD",
+      "horse_id": "bramdean-lad"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "NINJA D'AUBRELLE",
+      "horse_id": "ninja-d-aubrelle"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "NUIQARAKSTAR",
+      "horse_id": "nuiqarakstar"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "KING BROTHER",
+      "horse_id": "king-brother"
+    },
+    {
+      "rang": 5,
+      "numero": 7,
+      "cheval": "ARKADY",
+      "horse_id": "arkady"
+    },
+    {
+      "rang": 6,
+      "numero": 3,
+      "cheval": "HOUSE OF LORDS",
+      "horse_id": "house-of-lords"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "NEPHALION",
+      "horse_id": "nephalion"
+    },
+    {
+      "rang": 8,
+      "numero": 6,
+      "cheval": "TRIUNFO",
+      "horse_id": "triunfo"
+    },
+    {
+      "rang": 9,
+      "numero": 8,
+      "cheval": "RICOUNE DE GREZ",
+      "horse_id": "ricoune-de-grez"
+    },
+    {
+      "rang": 10,
+      "numero": 10,
+      "cheval": "ROSES NIRVANA",
+      "horse_id": "roses-nirvana"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "BRAMDEAN LAD",
+      "score": 9.9425
+    },
+    {
+      "numero": 4,
+      "cheval": "NINJA D'AUBRELLE",
+      "score": 6.1327
+    },
+    {
+      "numero": 1,
+      "cheval": "NUIQARAKSTAR",
+      "score": 5.7801
+    },
+    {
+      "numero": 5,
+      "cheval": "KING BROTHER",
+      "score": 4.7115
+    },
+    {
+      "numero": 7,
+      "cheval": "ARKADY",
+      "score": 4.6886
+    },
+    {
+      "numero": 3,
+      "cheval": "HOUSE OF LORDS",
+      "score": 4.2642
+    },
+    {
+      "numero": 9,
+      "cheval": "NEPHALION",
+      "score": 4.1183
+    },
+    {
+      "numero": 6,
+      "cheval": "TRIUNFO",
+      "score": 3.8006
+    },
+    {
+      "numero": 8,
+      "cheval": "RICOUNE DE GREZ",
+      "score": 0.0
+    },
+    {
+      "numero": 10,
+      "cheval": "ROSES NIRVANA",
+      "score": 0.0
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.7144,
+      "entropie_norm": 0.8956,
+      "p_favori": 0.2494,
+      "ratio_1_2": 1.3969
+    },
+    "p_gagnant_dans_selection": 0.7751,
+    "nb_attendu_dans_top5": 3.134,
+    "p_au_moins": {
+      "1": 0.9998,
+      "2": 0.9827,
+      "3": 0.7991,
+      "4": 0.3241,
+      "5": 0.0281
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-28T10:00:19+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "80 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "HOUSE OF LORDS",
+        "cote": 3.6,
+        "p_gagne": 0.2494,
+        "p_top3": 0.5151,
+        "p_top5": 0.7338,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 2,
+        "cheval": "BRAMDEAN LAD",
+        "cote": 4.9,
+        "p_gagne": 0.1785,
+        "p_top3": 0.4391,
+        "p_top5": 0.6695,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 9,
+        "cheval": "NEPHALION",
+        "cote": 5.9,
+        "p_gagne": 0.1459,
+        "p_top3": 0.3991,
+        "p_top5": 0.6313,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 6,
+        "cheval": "TRIUNFO",
+        "cote": 7.9,
+        "p_gagne": 0.1064,
+        "p_top3": 0.3297,
+        "p_top5": 0.552,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 8,
+        "cheval": "RICOUNE DE GREZ",
+        "cote": 8.5,
+        "p_gagne": 0.0982,
+        "p_top3": 0.3226,
+        "p_top5": 0.5472,
+        "rang_systeme": 9
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-28:R1C3",
+  "stored_at": "2026-12-28T10:10:57.258846+00:00"
+}
