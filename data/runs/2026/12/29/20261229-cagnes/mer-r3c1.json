@@ -1,0 +1,1318 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261229-cagnes/mer-r3c1",
+  "date": "2026-12-29",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-29",
+    "start_time": "2026-12-29T10:51:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DE L'AQUITAINE",
+    "distance_m": 3700,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-29T10:00:09.591594+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "deal-daily",
+        "name": "DEAL DAILY",
+        "number": 1,
+        "odds_pdf": 23.0,
+        "odds_latest": 23.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "springsteel",
+        "name": "SPRINGSTEEL",
+        "number": 2,
+        "odds_pdf": 29.0,
+        "odds_latest": 29.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "noces-de-karwin",
+        "name": "NOCES DE KARWIN",
+        "number": 3,
+        "odds_pdf": 14.0,
+        "odds_latest": 14.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "granola-de-marce",
+        "name": "GRANOLA DE MARCE",
+        "number": 4,
+        "odds_pdf": 1.5,
+        "odds_latest": 1.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "noble-de-choeur",
+        "name": "NOBLE DE CHOEUR",
+        "number": 5,
+        "odds_pdf": 7.5,
+        "odds_latest": 7.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nitro-des-mottes",
+        "name": "NITRO DES MOTTES",
+        "number": 6,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "irfan",
+        "name": "IRFAN",
+        "number": 7,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "siska",
+        "name": "SISKA",
+        "number": 8,
+        "odds_pdf": 6.4,
+        "odds_latest": 6.4,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [
+      "irfan"
+    ],
+    "warnings": [
+      "IRFAN (irfan) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "deal-daily",
+      "springsteel",
+      "noces-de-karwin",
+      "granola-de-marce",
+      "noble-de-choeur",
+      "nitro-des-mottes",
+      "siska"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "granola-de-marce",
+        "name": "GRANOLA DE MARCE",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.881136549071373,
+          "forme": 6.888888888888889,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.6286,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "siska",
+        "name": "SISKA",
+        "number": 8,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 4.656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.7633,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "springsteel",
+        "name": "SPRINGSTEEL",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.59562157523041,
+          "forme": 4.432835820895523,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.5275,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "deal-daily",
+        "name": "DEAL DAILY",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.8076583984873125,
+          "forme": 3.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.3009,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nitro-des-mottes",
+        "name": "NITRO DES MOTTES",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.525437776835802,
+          "forme": 3.977611940298507,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.2961,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noble-de-choeur",
+        "name": "NOBLE DE CHOEUR",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.202717570735606,
+          "forme": 3.8507462686567164,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0554,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noces-de-karwin",
+        "name": "NOCES DE KARWIN",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.099015497555794,
+          "forme": 1.7966101694915253,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.1352,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "granola-de-marce",
+      "siska",
+      "springsteel",
+      "deal-daily",
+      "nitro-des-mottes",
+      "noble-de-choeur",
+      "noces-de-karwin"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "deal-daily": {
+          "horse_id": "deal-daily",
+          "name": "DEAL DAILY",
+          "p_win": 0.05186,
+          "p_top3": 0.26864,
+          "p_top5": 0.65038,
+          "expected_position": 4.6066,
+          "position_distribution": {
+            "1": 0.05186,
+            "2": 0.07826,
+            "3": 0.13852,
+            "4": 0.182,
+            "5": 0.19974,
+            "6": 0.19134,
+            "7": 0.15828
+          }
+        },
+        "springsteel": {
+          "horse_id": "springsteel",
+          "name": "SPRINGSTEEL",
+          "p_win": 0.05878,
+          "p_top3": 0.29946,
+          "p_top5": 0.69088,
+          "expected_position": 4.4367,
+          "position_distribution": {
+            "1": 0.05878,
+            "2": 0.08832,
+            "3": 0.15236,
+            "4": 0.1922,
+            "5": 0.19922,
+            "6": 0.18454,
+            "7": 0.12458
+          }
+        },
+        "noces-de-karwin": {
+          "horse_id": "noces-de-karwin",
+          "name": "NOCES DE KARWIN",
+          "p_win": 0.02948,
+          "p_top3": 0.15632,
+          "p_top5": 0.42798,
+          "expected_position": 5.4056,
+          "position_distribution": {
+            "1": 0.02948,
+            "2": 0.04608,
+            "3": 0.08076,
+            "4": 0.11556,
+            "5": 0.1561,
+            "6": 0.20518,
+            "7": 0.36684
+          }
+        },
+        "granola-de-marce": {
+          "horse_id": "granola-de-marce",
+          "name": "GRANOLA DE MARCE",
+          "p_win": 0.46232,
+          "p_top3": 0.92566,
+          "p_top5": 0.99654,
+          "expected_position": 1.8577,
+          "position_distribution": {
+            "1": 0.46232,
+            "2": 0.31538,
+            "3": 0.14796,
+            "4": 0.05486,
+            "5": 0.01602,
+            "6": 0.00298,
+            "7": 0.00048
+          }
+        },
+        "noble-de-choeur": {
+          "horse_id": "noble-de-choeur",
+          "name": "NOBLE DE CHOEUR",
+          "p_win": 0.04438,
+          "p_top3": 0.23946,
+          "p_top5": 0.60058,
+          "expected_position": 4.7848,
+          "position_distribution": {
+            "1": 0.04438,
+            "2": 0.06634,
+            "3": 0.12874,
+            "4": 0.17062,
+            "5": 0.1905,
+            "6": 0.2094,
+            "7": 0.19002
+          }
+        },
+        "nitro-des-mottes": {
+          "horse_id": "nitro-des-mottes",
+          "name": "NITRO DES MOTTES",
+          "p_win": 0.05432,
+          "p_top3": 0.27058,
+          "p_top5": 0.64682,
+          "expected_position": 4.6058,
+          "position_distribution": {
+            "1": 0.05432,
+            "2": 0.07572,
+            "3": 0.14054,
+            "4": 0.17938,
+            "5": 0.19686,
+            "6": 0.19562,
+            "7": 0.15756
+          }
+        },
+        "siska": {
+          "horse_id": "siska",
+          "name": "SISKA",
+          "p_win": 0.29886,
+          "p_top3": 0.83988,
+          "p_top5": 0.98682,
+          "expected_position": 2.3027,
+          "position_distribution": {
+            "1": 0.29886,
+            "2": 0.3299,
+            "3": 0.21112,
+            "4": 0.10538,
+            "5": 0.04156,
+            "6": 0.01094,
+            "7": 0.00224
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "granola-de-marce",
+          "siska",
+          "springsteel"
+        ],
+        "23": [
+          "granola-de-marce",
+          "siska",
+          "springsteel"
+        ],
+        "37": [
+          "granola-de-marce",
+          "siska",
+          "springsteel"
+        ],
+        "51": [
+          "granola-de-marce",
+          "siska",
+          "springsteel"
+        ],
+        "73": [
+          "granola-de-marce",
+          "siska",
+          "springsteel"
+        ]
+      },
+      "reference_top": [
+        "granola-de-marce",
+        "siska",
+        "springsteel"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "granola-de-marce": 10.0,
+        "siska": 5.0,
+        "springsteel": 0.0
+      },
+      "order": [
+        "granola-de-marce",
+        "siska",
+        "springsteel"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "granola-de-marce": 6.0,
+        "siska": 5.0,
+        "springsteel": 4.0,
+        "deal-daily": 3.0,
+        "nitro-des-mottes": 2.0,
+        "noble-de-choeur": 1.0,
+        "noces-de-karwin": 0.0
+      },
+      "order": [
+        "granola-de-marce",
+        "siska",
+        "springsteel",
+        "deal-daily",
+        "nitro-des-mottes",
+        "noble-de-choeur",
+        "noces-de-karwin"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "granola-de-marce",
+        "siska",
+        "springsteel",
+        "deal-daily",
+        "nitro-des-mottes",
+        "noble-de-choeur",
+        "noces-de-karwin"
+      ],
+      "copeland": {
+        "granola-de-marce": 6.0,
+        "siska": 4.0,
+        "springsteel": 2.0,
+        "nitro-des-mottes": -0.5,
+        "deal-daily": -0.5,
+        "noble-de-choeur": -4.0,
+        "noces-de-karwin": -6.0
+      },
+      "normalized": {
+        "granola-de-marce": 1.0,
+        "siska": 0.8333,
+        "springsteel": 0.6667,
+        "nitro-des-mottes": 0.4583,
+        "deal-daily": 0.4583,
+        "noble-de-choeur": 0.1667,
+        "noces-de-karwin": 0.0
+      },
+      "mean_rank": {
+        "granola-de-marce": 0.0,
+        "siska": 1.0,
+        "springsteel": 2.0,
+        "nitro-des-mottes": 3.5,
+        "deal-daily": 3.5,
+        "noble-de-choeur": 5.0,
+        "noces-de-karwin": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "deal-daily",
+        "name": "DEAL DAILY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "springsteel",
+        "name": "SPRINGSTEEL",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 3 vs marché 7)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noces-de-karwin",
+        "name": "NOCES DE KARWIN",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "granola-de-marce",
+        "name": "GRANOLA DE MARCE",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noble-de-choeur",
+        "name": "NOBLE DE CHOEUR",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nitro-des-mottes",
+        "name": "NITRO DES MOTTES",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "siska",
+        "name": "SISKA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "springsteel"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "granola-de-marce",
+          "siska",
+          "springsteel",
+          "nitro-des-mottes",
+          "noble-de-choeur",
+          "deal-daily",
+          "noces-de-karwin"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:59:54.969378+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "deal-daily": 0.036336,
+      "springsteel": 0.028819,
+      "noces-de-karwin": 0.059695,
+      "granola-de-marce": 0.557158,
+      "noble-de-choeur": 0.111432,
+      "nitro-des-mottes": 0.075976,
+      "siska": 0.130584
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "granola-de-marce",
+      "siska",
+      "springsteel",
+      "deal-daily",
+      "nitro-des-mottes"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.3265,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · DEAL DAILY : aptitude",
+      "n°2 · SPRINGSTEEL : aptitude",
+      "n°3 · NOCES DE KARWIN : aptitude",
+      "n°4 · GRANOLA DE MARCE : aptitude",
+      "n°5 · NOBLE DE CHOEUR : aptitude",
+      "n°6 · NITRO DES MOTTES : aptitude",
+      "n°8 · SISKA : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.87 (saturé à 2.0) → 4.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-29T10:51:00+00:00",
+    "betting_close": "2026-12-29T10:41:00+00:00",
+    "race_started": false,
+    "now": "2026-12-29T10:00:09.616224+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 40.84,
+    "schedule": {
+      "start_ouagadougou": "2026-12-29T10:51:00+00:00",
+      "start_paris": "2026-12-29T11:51:00+01:00",
+      "close_lonab": "2026-12-29T10:41:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "granola-de-marce",
+          "number": 4,
+          "name": "GRANOLA DE MARCE",
+          "odds": 1.5,
+          "p_win": 0.5958913259748044,
+          "p_top3": 0.86395,
+          "p_top5": 0.9754,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "siska",
+          "number": 8,
+          "name": "SISKA",
+          "odds": 6.4,
+          "p_win": 0.12358389253551752,
+          "p_top3": 0.492,
+          "p_top5": 0.8174,
+          "system_rank": 2
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "granola-de-marce",
+          "number": 4,
+          "name": "GRANOLA DE MARCE",
+          "odds": 1.5,
+          "p_win": 0.5958913259748044,
+          "p_top3": 0.86395,
+          "p_top5": 0.9754,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "siska",
+          "number": 8,
+          "name": "SISKA",
+          "odds": 6.4,
+          "p_win": 0.12358389253551752,
+          "p_top3": 0.492,
+          "p_top5": 0.8174,
+          "system_rank": 2
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "granola-de-marce",
+        "number": 4,
+        "name": "GRANOLA DE MARCE",
+        "odds": 1.5,
+        "p_win": 0.5958913259748044,
+        "p_top3": 0.86395,
+        "p_top5": 0.9754,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "siska",
+        "number": 8,
+        "name": "SISKA",
+        "odds": 6.4,
+        "p_win": 0.12358389253551752,
+        "p_top3": 0.492,
+        "p_top5": 0.8174,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "noble-de-choeur",
+        "number": 5,
+        "name": "NOBLE DE CHOEUR",
+        "odds": 7.5,
+        "p_win": 0.10405761987914403,
+        "p_top3": 0.4513,
+        "p_top5": 0.78645,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "nitro-des-mottes",
+        "number": 6,
+        "name": "NITRO DES MOTTES",
+        "odds": 11.0,
+        "p_win": 0.06869430395292458,
+        "p_top3": 0.37405,
+        "p_top5": 0.70935,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "noces-de-karwin",
+        "number": 3,
+        "name": "NOCES DE KARWIN",
+        "odds": 14.0,
+        "p_win": 0.05288788341697927,
+        "p_top3": 0.3344,
+        "p_top5": 0.66305,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "granola-de-marce",
+            "number": 4,
+            "name": "GRANOLA DE MARCE",
+            "odds": 1.5,
+            "p_win": 0.5958913259748044,
+            "p_top3": 0.86395,
+            "p_top5": 0.9754,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "siska",
+            "number": 8,
+            "name": "SISKA",
+            "odds": 6.4,
+            "p_win": 0.12358389253551752,
+            "p_top3": 0.492,
+            "p_top5": 0.8174,
+            "system_rank": 2
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "granola-de-marce",
+            "number": 4,
+            "name": "GRANOLA DE MARCE",
+            "odds": 1.5,
+            "p_win": 0.5958913259748044,
+            "p_top3": 0.86395,
+            "p_top5": 0.9754,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "siska",
+            "number": 8,
+            "name": "SISKA",
+            "odds": 6.4,
+            "p_win": 0.12358389253551752,
+            "p_top3": 0.492,
+            "p_top5": 0.8174,
+            "system_rank": 2
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "GRANOLA DE MARCE",
+      "horse_id": "granola-de-marce"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "SISKA",
+      "horse_id": "siska"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "SPRINGSTEEL",
+      "horse_id": "springsteel"
+    },
+    {
+      "rang": 4,
+      "numero": 1,
+      "cheval": "DEAL DAILY",
+      "horse_id": "deal-daily"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "NITRO DES MOTTES",
+      "horse_id": "nitro-des-mottes"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "NOBLE DE CHOEUR",
+      "horse_id": "noble-de-choeur"
+    },
+    {
+      "rang": 7,
+      "numero": 3,
+      "cheval": "NOCES DE KARWIN",
+      "horse_id": "noces-de-karwin"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "GRANOLA DE MARCE",
+      "score": 8.6286
+    },
+    {
+      "numero": 8,
+      "cheval": "SISKA",
+      "score": 7.7633
+    },
+    {
+      "numero": 2,
+      "cheval": "SPRINGSTEEL",
+      "score": 4.5275
+    },
+    {
+      "numero": 1,
+      "cheval": "DEAL DAILY",
+      "score": 4.3009
+    },
+    {
+      "numero": 6,
+      "cheval": "NITRO DES MOTTES",
+      "score": 4.2961
+    },
+    {
+      "numero": 5,
+      "cheval": "NOBLE DE CHOEUR",
+      "score": 4.0554
+    },
+    {
+      "numero": 3,
+      "cheval": "NOCES DE KARWIN",
+      "score": 3.1352
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 2.5626,
+      "entropie_norm": 0.688,
+      "p_favori": 0.5959,
+      "ratio_1_2": 4.8218
+    },
+    "p_gagnant_dans_selection": 0.9446,
+    "nb_attendu_dans_top5": 3.952,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.7861,
+      "5": 0.1656
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-29T09:45:14+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "GRANOLA DE MARCE",
+        "cote": 1.5,
+        "p_gagne": 0.5959,
+        "p_top3": 0.8639,
+        "p_top5": 0.9754,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 8,
+        "cheval": "SISKA",
+        "cote": 6.4,
+        "p_gagne": 0.1236,
+        "p_top3": 0.492,
+        "p_top5": 0.8174,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 5,
+        "cheval": "NOBLE DE CHOEUR",
+        "cote": 7.5,
+        "p_gagne": 0.1041,
+        "p_top3": 0.4513,
+        "p_top5": 0.7864,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 6,
+        "cheval": "NITRO DES MOTTES",
+        "cote": 11.0,
+        "p_gagne": 0.0687,
+        "p_top3": 0.374,
+        "p_top5": 0.7094,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "NOCES DE KARWIN",
+        "cote": 14.0,
+        "p_gagne": 0.0529,
+        "p_top3": 0.3344,
+        "p_top5": 0.6631,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "stored_at": "2026-12-29T10:00:09.698889+00:00"
+}
