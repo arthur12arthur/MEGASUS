@@ -1,0 +1,1302 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261229-deauville-r4c8",
+  "date": "2026-12-29",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "DEAUVILLE",
+    "date": "2026-12-29",
+    "start_time": "2026-12-29T18:59:00+00:00",
+    "race_number": 8,
+    "name": "PRIX DES ROUGES BARRES",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 24000.0,
+    "discipline": "plat",
+    "race_type": "PLAT",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "plat",
+    "label": "Plat",
+    "raison": "champ officiel lu directement : 'PLAT'",
+    "poids": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-29T09:56:23.258290+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "mooney-vision",
+        "name": "MOONEY VISION",
+        "number": 1,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lallybroch",
+        "name": "LALLYBROCH",
+        "number": 2,
+        "odds_pdf": 4.9,
+        "odds_latest": 5.2,
+        "delta": 0.061224489795918324,
+        "implied_shift": 0.01177394034536891,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mickael-d-oo",
+        "name": "MICKAEL D'OO",
+        "number": 3,
+        "odds_pdf": 6.6,
+        "odds_latest": 7.2,
+        "delta": 0.090909090909091,
+        "implied_shift": 0.012626262626262624,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "eden-roc",
+        "name": "EDEN ROC",
+        "number": 4,
+        "odds_pdf": 8.9,
+        "odds_latest": 7.6,
+        "delta": -0.14606741573033716,
+        "implied_shift": -0.019219396806623296,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "waykiki",
+        "name": "WAYKIKI",
+        "number": 5,
+        "odds_pdf": 3.2,
+        "odds_latest": 2.9,
+        "delta": -0.09375000000000008,
+        "implied_shift": -0.032327586206896575,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fantastic-fighter",
+        "name": "FANTASTIC FIGHTER",
+        "number": 6,
+        "odds_pdf": 6.7,
+        "odds_latest": 7.2,
+        "delta": 0.07462686567164178,
+        "implied_shift": 0.010364842454394674,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "australian-romance",
+        "name": "AUSTRALIAN ROMANCE",
+        "number": 7,
+        "odds_pdf": 6.5,
+        "odds_latest": 7.1,
+        "delta": 0.09230769230769226,
+        "implied_shift": 0.013001083423618637,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "mooney-vision",
+      "lallybroch",
+      "mickael-d-oo",
+      "eden-roc",
+      "waykiki",
+      "fantastic-fighter",
+      "australian-romance"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "plat",
+    "weights": {
+      "historique": 0.28,
+      "forme": 0.22,
+      "aptitude": 0.2,
+      "technique": 0.15,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lallybroch",
+        "name": "LALLYBROCH",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.64118184658619,
+          "forme": 7.423728813559321,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 8.1055,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "eden-roc",
+        "name": "EDEN ROC",
+        "number": 4,
+        "dimensions": {
+          "historique": 8.758762565070818,
+          "forme": 4.7164179104477615,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9801,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mickael-d-oo",
+        "name": "MICKAEL D'OO",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.913907942660719,
+          "forme": 5.776119402985074,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.9733,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "australian-romance",
+        "name": "AUSTRALIAN ROMANCE",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.190476190476191,
+          "forme": 7.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.6058,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "waykiki",
+        "name": "WAYKIKI",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.247784182464743,
+          "forme": 6.4179104477611935,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 6.3226,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mooney-vision",
+        "name": "MOONEY VISION",
+        "number": 1,
+        "dimensions": {
+          "historique": 6.278668847257272,
+          "forme": 1.7611940298507462,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 4.291,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fantastic-fighter",
+        "name": "FANTASTIC FIGHTER",
+        "number": 6,
+        "dimensions": {
+          "historique": 3.5510322955426017,
+          "forme": 1.8656716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.56,
+          "forme": 0.44
+        },
+        "competitiveness": 2.8095,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lallybroch",
+      "eden-roc",
+      "mickael-d-oo",
+      "australian-romance",
+      "waykiki",
+      "mooney-vision",
+      "fantastic-fighter"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "mooney-vision": {
+          "horse_id": "mooney-vision",
+          "name": "MOONEY VISION",
+          "p_win": 0.04558,
+          "p_top3": 0.16776,
+          "p_top5": 0.40378,
+          "expected_position": 5.2846,
+          "position_distribution": {
+            "1": 0.04558,
+            "2": 0.05332,
+            "3": 0.06886,
+            "4": 0.09382,
+            "5": 0.1422,
+            "6": 0.33404,
+            "7": 0.26218
+          }
+        },
+        "lallybroch": {
+          "horse_id": "lallybroch",
+          "name": "LALLYBROCH",
+          "p_win": 0.30924,
+          "p_top3": 0.75,
+          "p_top5": 0.96648,
+          "expected_position": 2.5302,
+          "position_distribution": {
+            "1": 0.30924,
+            "2": 0.25058,
+            "3": 0.19018,
+            "4": 0.13866,
+            "5": 0.07782,
+            "6": 0.0291,
+            "7": 0.00442
+          }
+        },
+        "mickael-d-oo": {
+          "horse_id": "mickael-d-oo",
+          "name": "MICKAEL D'OO",
+          "p_win": 0.17634,
+          "p_top3": 0.54806,
+          "p_top5": 0.88688,
+          "expected_position": 3.3234,
+          "position_distribution": {
+            "1": 0.17634,
+            "2": 0.1847,
+            "3": 0.18702,
+            "4": 0.1787,
+            "5": 0.16012,
+            "6": 0.09062,
+            "7": 0.0225
+          }
+        },
+        "eden-roc": {
+          "horse_id": "eden-roc",
+          "name": "EDEN ROC",
+          "p_win": 0.17442,
+          "p_top3": 0.54692,
+          "p_top5": 0.88904,
+          "expected_position": 3.3204,
+          "position_distribution": {
+            "1": 0.17442,
+            "2": 0.18526,
+            "3": 0.18724,
+            "4": 0.18474,
+            "5": 0.15738,
+            "6": 0.08882,
+            "7": 0.02214
+          }
+        },
+        "waykiki": {
+          "horse_id": "waykiki",
+          "name": "WAYKIKI",
+          "p_win": 0.12394,
+          "p_top3": 0.42534,
+          "p_top5": 0.80446,
+          "expected_position": 3.8255,
+          "position_distribution": {
+            "1": 0.12394,
+            "2": 0.14218,
+            "3": 0.15922,
+            "4": 0.176,
+            "5": 0.20312,
+            "6": 0.14884,
+            "7": 0.0467
+          }
+        },
+        "fantastic-fighter": {
+          "horse_id": "fantastic-fighter",
+          "name": "FANTASTIC FIGHTER",
+          "p_win": 0.02366,
+          "p_top3": 0.08514,
+          "p_top5": 0.20888,
+          "expected_position": 6.1066,
+          "position_distribution": {
+            "1": 0.02366,
+            "2": 0.02672,
+            "3": 0.03476,
+            "4": 0.047,
+            "5": 0.07674,
+            "6": 0.18428,
+            "7": 0.60684
+          }
+        },
+        "australian-romance": {
+          "horse_id": "australian-romance",
+          "name": "AUSTRALIAN ROMANCE",
+          "p_win": 0.14682,
+          "p_top3": 0.47678,
+          "p_top5": 0.84048,
+          "expected_position": 3.6092,
+          "position_distribution": {
+            "1": 0.14682,
+            "2": 0.15724,
+            "3": 0.17272,
+            "4": 0.18108,
+            "5": 0.18262,
+            "6": 0.1243,
+            "7": 0.03522
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lallybroch",
+          "eden-roc",
+          "mickael-d-oo"
+        ],
+        "23": [
+          "lallybroch",
+          "mickael-d-oo",
+          "eden-roc"
+        ],
+        "37": [
+          "lallybroch",
+          "eden-roc",
+          "mickael-d-oo"
+        ],
+        "51": [
+          "lallybroch",
+          "mickael-d-oo",
+          "eden-roc"
+        ],
+        "73": [
+          "lallybroch",
+          "eden-roc",
+          "mickael-d-oo"
+        ]
+      },
+      "reference_top": [
+        "eden-roc",
+        "lallybroch",
+        "mickael-d-oo"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lallybroch": 10.0,
+        "eden-roc": 3.0,
+        "mickael-d-oo": 2.0
+      },
+      "order": [
+        "lallybroch",
+        "eden-roc",
+        "mickael-d-oo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lallybroch": 6.0,
+        "eden-roc": 5.0,
+        "mickael-d-oo": 4.0,
+        "australian-romance": 3.0,
+        "waykiki": 2.0,
+        "mooney-vision": 1.0,
+        "fantastic-fighter": 0.0
+      },
+      "order": [
+        "lallybroch",
+        "eden-roc",
+        "mickael-d-oo",
+        "australian-romance",
+        "waykiki",
+        "mooney-vision",
+        "fantastic-fighter"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lallybroch",
+        "eden-roc",
+        "mickael-d-oo",
+        "australian-romance",
+        "waykiki",
+        "mooney-vision",
+        "fantastic-fighter"
+      ],
+      "copeland": {
+        "lallybroch": 6.0,
+        "eden-roc": 4.0,
+        "mickael-d-oo": 2.0,
+        "australian-romance": 0.0,
+        "waykiki": -2.0,
+        "mooney-vision": -4.0,
+        "fantastic-fighter": -6.0
+      },
+      "normalized": {
+        "lallybroch": 1.0,
+        "eden-roc": 0.8333,
+        "mickael-d-oo": 0.6667,
+        "australian-romance": 0.5,
+        "waykiki": 0.3333,
+        "mooney-vision": 0.1667,
+        "fantastic-fighter": 0.0
+      },
+      "mean_rank": {
+        "lallybroch": 0.0,
+        "eden-roc": 1.0,
+        "mickael-d-oo": 2.0,
+        "australian-romance": 3.0,
+        "waykiki": 4.0,
+        "mooney-vision": 5.0,
+        "fantastic-fighter": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "mooney-vision",
+        "name": "MOONEY VISION",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lallybroch",
+        "name": "LALLYBROCH",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mickael-d-oo",
+        "name": "MICKAEL D'OO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "eden-roc",
+        "name": "EDEN ROC",
+        "number": 4,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "waykiki",
+        "name": "WAYKIKI",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fantastic-fighter",
+        "name": "FANTASTIC FIGHTER",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "australian-romance",
+        "name": "AUSTRALIAN ROMANCE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "eden-roc"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "waykiki",
+          "lallybroch",
+          "mickael-d-oo",
+          "australian-romance",
+          "mooney-vision",
+          "eden-roc",
+          "fantastic-fighter"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2026-12-29T09:53:50.607896+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "mooney-vision": 0.077156,
+      "lallybroch": 0.163215,
+      "mickael-d-oo": 0.117878,
+      "eden-roc": 0.111674,
+      "waykiki": 0.292662,
+      "fantastic-fighter": 0.117878,
+      "australian-romance": 0.119538
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lallybroch",
+      "eden-roc",
+      "mickael-d-oo",
+      "australian-romance",
+      "waykiki"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 6.188,
+    "level": "modérée",
+    "components": {
+      "ecart_scores": 5.6269,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · MOONEY VISION : aptitude",
+      "n°2 · LALLYBROCH : aptitude",
+      "n°3 · MICKAEL D'OO : aptitude",
+      "n°4 · EDEN ROC : aptitude",
+      "n°5 · WAYKIKI : aptitude",
+      "n°6 · FANTASTIC FIGHTER : aptitude",
+      "n°7 · AUSTRALIAN ROMANCE : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.13 (saturé à 2.0) → 5.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 50% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-29T18:59:00+00:00",
+    "betting_close": "2026-12-29T18:49:00+00:00",
+    "race_started": false,
+    "now": "2026-12-29T09:56:23.287501+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 532.61,
+    "schedule": {
+      "start_ouagadougou": "2026-12-29T18:59:00+00:00",
+      "start_paris": "2026-12-29T19:59:00+01:00",
+      "close_lonab": "2026-12-29T18:49:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "waykiki",
+          "number": 5,
+          "name": "WAYKIKI",
+          "odds": 2.9,
+          "p_win": 0.30833813646581654,
+          "p_top3": 0.6299,
+          "p_top5": 0.8711,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "lallybroch",
+          "number": 2,
+          "name": "LALLYBROCH",
+          "odds": 5.2,
+          "p_win": 0.16369784678119537,
+          "p_top3": 0.4708,
+          "p_top5": 0.75525,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "waykiki",
+          "number": 5,
+          "name": "WAYKIKI",
+          "odds": 2.9,
+          "p_win": 0.30833813646581654,
+          "p_top3": 0.6299,
+          "p_top5": 0.8711,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "lallybroch",
+          "number": 2,
+          "name": "LALLYBROCH",
+          "odds": 5.2,
+          "p_win": 0.16369784678119537,
+          "p_top3": 0.4708,
+          "p_top5": 0.75525,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "waykiki",
+        "number": 5,
+        "name": "WAYKIKI",
+        "odds": 2.9,
+        "p_win": 0.30833813646581654,
+        "p_top3": 0.6299,
+        "p_top5": 0.8711,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "lallybroch",
+        "number": 2,
+        "name": "LALLYBROCH",
+        "odds": 5.2,
+        "p_win": 0.16369784678119537,
+        "p_top3": 0.4708,
+        "p_top5": 0.75525,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "australian-romance",
+        "number": 7,
+        "name": "AUSTRALIAN ROMANCE",
+        "odds": 7.1,
+        "p_win": 0.11678470415348323,
+        "p_top3": 0.4018,
+        "p_top5": 0.70135,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "mickael-d-oo",
+        "number": 3,
+        "name": "MICKAEL D'OO",
+        "odds": 7.2,
+        "p_win": 0.11502699294198483,
+        "p_top3": 0.4018,
+        "p_top5": 0.6962,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "fantastic-fighter",
+        "number": 6,
+        "name": "FANTASTIC FIGHTER",
+        "odds": 7.2,
+        "p_win": 0.11502699294198483,
+        "p_top3": 0.3922,
+        "p_top5": 0.69035,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "waykiki",
+            "number": 5,
+            "name": "WAYKIKI",
+            "odds": 2.9,
+            "p_win": 0.30833813646581654,
+            "p_top3": 0.6299,
+            "p_top5": 0.8711,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "lallybroch",
+            "number": 2,
+            "name": "LALLYBROCH",
+            "odds": 5.2,
+            "p_win": 0.16369784678119537,
+            "p_top3": 0.4708,
+            "p_top5": 0.75525,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "waykiki",
+            "number": 5,
+            "name": "WAYKIKI",
+            "odds": 2.9,
+            "p_win": 0.30833813646581654,
+            "p_top3": 0.6299,
+            "p_top5": 0.8711,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "lallybroch",
+            "number": 2,
+            "name": "LALLYBROCH",
+            "odds": 5.2,
+            "p_win": 0.16369784678119537,
+            "p_top3": 0.4708,
+            "p_top5": 0.75525,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "LALLYBROCH",
+      "horse_id": "lallybroch"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "EDEN ROC",
+      "horse_id": "eden-roc"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "MICKAEL D'OO",
+      "horse_id": "mickael-d-oo"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "AUSTRALIAN ROMANCE",
+      "horse_id": "australian-romance"
+    },
+    {
+      "rang": 5,
+      "numero": 5,
+      "cheval": "WAYKIKI",
+      "horse_id": "waykiki"
+    },
+    {
+      "rang": 6,
+      "numero": 1,
+      "cheval": "MOONEY VISION",
+      "horse_id": "mooney-vision"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "FANTASTIC FIGHTER",
+      "horse_id": "fantastic-fighter"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "LALLYBROCH",
+      "score": 8.1055
+    },
+    {
+      "numero": 4,
+      "cheval": "EDEN ROC",
+      "score": 6.9801
+    },
+    {
+      "numero": 3,
+      "cheval": "MICKAEL D'OO",
+      "score": 6.9733
+    },
+    {
+      "numero": 7,
+      "cheval": "AUSTRALIAN ROMANCE",
+      "score": 6.6058
+    },
+    {
+      "numero": 5,
+      "cheval": "WAYKIKI",
+      "score": 6.3226
+    },
+    {
+      "numero": 1,
+      "cheval": "MOONEY VISION",
+      "score": 4.291
+    },
+    {
+      "numero": 6,
+      "cheval": "FANTASTIC FIGHTER",
+      "score": 2.8095
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.5861,
+      "entropie_norm": 0.9449,
+      "p_favori": 0.3083,
+      "ratio_1_2": 1.8836
+    },
+    "p_gagnant_dans_selection": 0.8186,
+    "nb_attendu_dans_top5": 3.714,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.6328,
+      "5": 0.0814
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-29T09:45:52+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 5,
+        "cheval": "WAYKIKI",
+        "cote": 2.9,
+        "p_gagne": 0.3083,
+        "p_top3": 0.6299,
+        "p_top5": 0.8711,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 2,
+        "cheval": "LALLYBROCH",
+        "cote": 5.2,
+        "p_gagne": 0.1637,
+        "p_top3": 0.4708,
+        "p_top5": 0.7552,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 7,
+        "cheval": "AUSTRALIAN ROMANCE",
+        "cote": 7.1,
+        "p_gagne": 0.1168,
+        "p_top3": 0.4018,
+        "p_top5": 0.7014,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 3,
+        "cheval": "MICKAEL D'OO",
+        "cote": 7.2,
+        "p_gagne": 0.115,
+        "p_top3": 0.4018,
+        "p_top5": 0.6962,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 6,
+        "cheval": "FANTASTIC FIGHTER",
+        "cote": 7.2,
+        "p_gagne": 0.115,
+        "p_top3": 0.3922,
+        "p_top5": 0.6904,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-29T09:56:23.301452+00:00"
+}
