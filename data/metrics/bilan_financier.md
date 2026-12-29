@@ -487,9 +487,105 @@ Sur les 48 course(s) ayant les deux : tendance 2.73/5, final 2.75/5.
 
 ## Tickets possibles — analyses du 29/12/2026
 
-### PRIX DE CRAON — PARIS-VINCENNES (course ouverte)
-Sélection : 5-1-2-4-9
-- 4+1, 5 chevaux combinés : 1 ligne(s), 300 FCFA → 5-1-2-4-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-1 / 5-2 / 5-4 / 5-9 / 1-2 / 1-4 / 1-9 / 2-4 / 2-9 / 4-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-1 / 5-2 / 5-4 / 5-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-1
+### PRIX DE MARTAINVILLE — DEAUVILLE (course ouverte)
+Sélection : 3-4-11-8-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-4 / 3-11 / 3-8 / 3-7 / 4-11 / 4-8 / 4-7 / 11-8 / 11-7 / 8-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-4 / 3-11 / 3-8 / 3-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-4
+
+### PRIX D'EPREVILLE — DEAUVILLE (course intermédiaire)
+Sélection : 13-4-9-2-5
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 13-4 / 13-9 / 13-2 / 13-5 / 4-9 / 4-2 / 4-5 / 9-2 / 9-5 / 2-5
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 13-4 / 13-9 / 13-2 / 13-5
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 13-4
+
+### PRIX D'OMAHA BEACH — DEAUVILLE (course ouverte)
+Sélection : 12-7-6-1-5
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-7 / 12-6 / 12-1 / 12-5 / 7-6 / 7-1 / 7-5 / 6-1 / 6-5 / 1-5
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-7 / 12-6 / 12-1 / 12-5
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-7
+
+### PRIX DE GOLD BEACH — DEAUVILLE (course ouverte)
+Sélection : 10-8-2-4-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-8 / 10-2 / 10-4 / 10-1 / 8-2 / 8-4 / 8-1 / 2-4 / 2-1 / 4-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-8 / 10-2 / 10-4 / 10-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-8
+
+### PRIX D'UTAH BEACH — DEAUVILLE (course ouverte)
+Sélection : 13-11-9-7-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 13-11 / 13-9 / 13-7 / 13-6 / 11-9 / 11-7 / 11-6 / 9-7 / 9-6 / 7-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 13-11 / 13-9 / 13-7 / 13-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 13-11
+
+### PRIX DE JUNO BEACH — DEAUVILLE (course ouverte)
+Sélection : 9-3-10-2-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-3 / 9-10 / 9-2 / 9-6 / 3-10 / 3-2 / 3-6 / 10-2 / 10-6 / 2-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-3 / 9-10 / 9-2 / 9-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-3
+
+### PRIX DE MOULINES - FINALE DU CHALLENGE BARRIERE LE ROYAL DEAUVILLE — DEAUVILLE (course ouverte)
+Sélection : 6-2-10-4-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-2 / 6-10 / 6-4 / 6-9 / 2-10 / 2-4 / 2-9 / 10-4 / 10-9 / 4-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-2 / 6-10 / 6-4 / 6-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-2
+
+### PRIX DES ROUGES BARRES — DEAUVILLE (course intermédiaire)
+Sélection : 5-2-7-3-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-2 / 5-7 / 5-3 / 5-6 / 2-7 / 2-3 / 2-6 / 7-3 / 7-6 / 3-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-2 / 5-7 / 5-3 / 5-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-2
+
+### PRIX DE CRAON — PARIS-VINCENNES (course lisible)
+Sélection : 5-11-4-2-1
+- 4+1, 5 chevaux combinés : 1 ligne(s), 300 FCFA → 5-11-4-2-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-11 / 5-4 / 5-2 / 5-1 / 11-4 / 11-2 / 11-1 / 4-2 / 4-1 / 2-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-11 / 5-4 / 5-2 / 5-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-11
+
+### PREMI MAGISTRAL                         ESPAGNE — SON PARDO (course ouverte)
+Sélection : 7-11-8-3-4
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-11 / 7-8 / 7-3 / 7-4 / 11-8 / 11-3 / 11-4 / 8-3 / 8-4 / 3-4
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-11 / 7-8 / 7-3 / 7-4
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-11
+
+### PRIX DE LEZIGNAN — VINCENNES (course ouverte)
+Sélection : 12-14-1-16-15
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-14 / 12-1 / 12-16 / 12-15 / 14-1 / 14-16 / 14-15 / 1-16 / 1-15 / 16-15
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-14 / 12-1 / 12-16 / 12-15
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-14
+
+### PRIX DE BRIVE LA GAILLARDE — VINCENNES (course ouverte)
+Sélection : 14-2-3-7-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 14-2 / 14-3 / 14-7 / 14-9 / 2-3 / 2-7 / 2-9 / 3-7 / 3-9 / 7-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 14-2 / 14-3 / 14-7 / 14-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 14-2
+
+### PRIX DE GENCAY — VINCENNES (course ouverte)
+Sélection : 6-7-4-3-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-7 / 6-4 / 6-3 / 6-8 / 7-4 / 7-3 / 7-8 / 4-3 / 4-8 / 3-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-7 / 6-4 / 6-3 / 6-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-7
+
+### PRIX DE PARAY-LE-MONIAL — VINCENNES (course ouverte)
+Sélection : 6-13-3-7-12
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-13 / 6-3 / 6-7 / 6-12 / 13-3 / 13-7 / 13-12 / 3-7 / 3-12 / 7-12
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-13 / 6-3 / 6-7 / 6-12
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-13
+
+### PRIX DE BOUVILLE — VINCENNES (course ouverte)
+Sélection : 8-5-12-9-10
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-5 / 8-12 / 8-9 / 8-10 / 5-12 / 5-9 / 5-10 / 12-9 / 12-10 / 9-10
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-5 / 8-12 / 8-9 / 8-10
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-5
+
+### PRIX DE CHARLEVILLE — VINCENNES (course intermédiaire)
+Sélection : 7-1-4-3-2
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-1 / 7-4 / 7-3 / 7-2 / 1-4 / 1-3 / 1-2 / 4-3 / 4-2 / 3-2
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-1 / 7-4 / 7-3 / 7-2
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-1
+
+### PRIX DE SAINT-JEAN-DE-MONTS — VINCENNES (course ouverte)
+Sélection : 6-9-11-3-5
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-9 / 6-11 / 6-3 / 6-5 / 9-11 / 9-3 / 9-5 / 11-3 / 11-5 / 3-5
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-9 / 6-11 / 6-3 / 6-5
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-9
