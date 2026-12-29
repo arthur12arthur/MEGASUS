@@ -1,0 +1,1437 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261229-cagnes/mer-r3c7",
+  "date": "2026-12-29",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-29",
+    "start_time": "2026-12-29T14:22:00+00:00",
+    "race_number": 7,
+    "name": "PRIX DE LA PICARDIE",
+    "distance_m": 4000,
+    "terrain": null,
+    "prize": 83000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-29T09:43:20.710844+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "lilette",
+        "name": "LILETTE",
+        "number": 1,
+        "odds_pdf": 22.0,
+        "odds_latest": 20.0,
+        "delta": -0.09090909090909091,
+        "implied_shift": -0.004545454545454547,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kadover",
+        "name": "KADOVER",
+        "number": 2,
+        "odds_pdf": 7.0,
+        "odds_latest": 9.4,
+        "delta": 0.3428571428571429,
+        "implied_shift": 0.03647416413373859,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "quantum-memories",
+        "name": "QUANTUM MEMORIES",
+        "number": 3,
+        "odds_pdf": 54.0,
+        "odds_latest": 55.0,
+        "delta": 0.018518518518518517,
+        "implied_shift": 0.00033670033670033656,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "shazam",
+        "name": "SHAZAM",
+        "number": 4,
+        "odds_pdf": 3.5,
+        "odds_latest": 4.5,
+        "delta": 0.2857142857142857,
+        "implied_shift": 0.06349206349206349,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "le-colombar",
+        "name": "LE COLOMBAR",
+        "number": 5,
+        "odds_pdf": 7.2,
+        "odds_latest": 8.8,
+        "delta": 0.2222222222222223,
+        "implied_shift": 0.025252525252525262,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "igloo-igloo",
+        "name": "IGLOO IGLOO",
+        "number": 6,
+        "odds_pdf": 8.1,
+        "odds_latest": 7.6,
+        "delta": -0.0617283950617284,
+        "implied_shift": -0.008122157244964248,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kucharsky",
+        "name": "KUCHARSKY",
+        "number": 7,
+        "odds_pdf": 9.8,
+        "odds_latest": 12.0,
+        "delta": 0.22448979591836726,
+        "implied_shift": 0.018707482993197272,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mohican",
+        "name": "MOHICAN",
+        "number": 8,
+        "odds_pdf": 11.0,
+        "odds_latest": 7.9,
+        "delta": -0.2818181818181818,
+        "implied_shift": -0.03567318757192173,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "lou-fast",
+        "name": "LOU FAST",
+        "number": 9,
+        "odds_pdf": 5.5,
+        "odds_latest": 3.4,
+        "delta": -0.38181818181818183,
+        "implied_shift": -0.11229946524064172,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "the-must",
+        "name": "THE MUST",
+        "number": 10,
+        "odds_pdf": 20.0,
+        "odds_latest": 35.0,
+        "delta": 0.75,
+        "implied_shift": 0.021428571428571432,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "lilette",
+      "kadover",
+      "quantum-memories",
+      "shazam",
+      "le-colombar",
+      "igloo-igloo",
+      "kucharsky",
+      "mohican",
+      "lou-fast"
+    ],
+    "excluded": [
+      {
+        "horse_id": "the-must",
+        "name": "THE MUST",
+        "number": 10,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "quantum-memories",
+        "name": "QUANTUM MEMORIES",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.901530855537336,
+          "forme": 5.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.637,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lilette",
+        "name": "LILETTE",
+        "number": 1,
+        "dimensions": {
+          "historique": 8.232657589668701,
+          "forme": 4.955223880597015,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.8607,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kadover",
+        "name": "KADOVER",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.918539619142166,
+          "forme": 5.313432835820896,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.2466,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "shazam",
+        "name": "SHAZAM",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.017415349662338,
+          "forme": 5.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.754,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "igloo-igloo",
+        "name": "IGLOO IGLOO",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.098815902125615,
+          "forme": 4.850746268656716,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.5764,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "le-colombar",
+        "name": "LE COLOMBAR",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.974388245392409,
+          "forme": 3.462686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.5044,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lou-fast",
+        "name": "LOU FAST",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.092896174863388,
+          "forme": 4.2388059701492535,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3168,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mohican",
+        "name": "MOHICAN",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.860938702715567,
+          "forme": 2.8955223880597014,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.201,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kucharsky",
+        "name": "KUCHARSKY",
+        "number": 7,
+        "dimensions": {
+          "historique": 5.943345525118877,
+          "forme": 1.6119402985074627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.1302,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "quantum-memories",
+      "lilette",
+      "kadover",
+      "shazam",
+      "igloo-igloo",
+      "le-colombar",
+      "lou-fast",
+      "mohican",
+      "kucharsky"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "lilette": {
+          "horse_id": "lilette",
+          "name": "LILETTE",
+          "p_win": 0.16796,
+          "p_top3": 0.48434,
+          "p_top5": 0.7477,
+          "expected_position": 3.8916,
+          "position_distribution": {
+            "1": 0.16796,
+            "2": 0.16264,
+            "3": 0.15374,
+            "4": 0.13958,
+            "5": 0.12378,
+            "6": 0.10134,
+            "7": 0.07808,
+            "8": 0.05056,
+            "9": 0.02232
+          }
+        },
+        "kadover": {
+          "horse_id": "kadover",
+          "name": "KADOVER",
+          "p_win": 0.12492,
+          "p_top3": 0.38066,
+          "p_top5": 0.63848,
+          "expected_position": 4.5179,
+          "position_distribution": {
+            "1": 0.12492,
+            "2": 0.12852,
+            "3": 0.12722,
+            "4": 0.12928,
+            "5": 0.12854,
+            "6": 0.11958,
+            "7": 0.10776,
+            "8": 0.08498,
+            "9": 0.0492
+          }
+        },
+        "quantum-memories": {
+          "horse_id": "quantum-memories",
+          "name": "QUANTUM MEMORIES",
+          "p_win": 0.24468,
+          "p_top3": 0.62402,
+          "p_top5": 0.85976,
+          "expected_position": 3.1632,
+          "position_distribution": {
+            "1": 0.24468,
+            "2": 0.20926,
+            "3": 0.17008,
+            "4": 0.13482,
+            "5": 0.10092,
+            "6": 0.06972,
+            "7": 0.0428,
+            "8": 0.02152,
+            "9": 0.0062
+          }
+        },
+        "shazam": {
+          "horse_id": "shazam",
+          "name": "SHAZAM",
+          "p_win": 0.0937,
+          "p_top3": 0.30618,
+          "p_top5": 0.54766,
+          "expected_position": 5.0512,
+          "position_distribution": {
+            "1": 0.0937,
+            "2": 0.10256,
+            "3": 0.10992,
+            "4": 0.11802,
+            "5": 0.12346,
+            "6": 0.12284,
+            "7": 0.12626,
+            "8": 0.1168,
+            "9": 0.08644
+          }
+        },
+        "le-colombar": {
+          "horse_id": "le-colombar",
+          "name": "LE COLOMBAR",
+          "p_win": 0.0845,
+          "p_top3": 0.27628,
+          "p_top5": 0.50244,
+          "expected_position": 5.3046,
+          "position_distribution": {
+            "1": 0.0845,
+            "2": 0.09094,
+            "3": 0.10084,
+            "4": 0.10772,
+            "5": 0.11844,
+            "6": 0.1246,
+            "7": 0.12924,
+            "8": 0.13312,
+            "9": 0.1106
+          }
+        },
+        "igloo-igloo": {
+          "horse_id": "igloo-igloo",
+          "name": "IGLOO IGLOO",
+          "p_win": 0.08922,
+          "p_top3": 0.28656,
+          "p_top5": 0.51186,
+          "expected_position": 5.2241,
+          "position_distribution": {
+            "1": 0.08922,
+            "2": 0.09666,
+            "3": 0.10068,
+            "4": 0.11018,
+            "5": 0.11512,
+            "6": 0.1279,
+            "7": 0.1295,
+            "8": 0.12736,
+            "9": 0.10338
+          }
+        },
+        "kucharsky": {
+          "horse_id": "kucharsky",
+          "name": "KUCHARSKY",
+          "p_win": 0.04322,
+          "p_top3": 0.14752,
+          "p_top5": 0.28568,
+          "expected_position": 6.6977,
+          "position_distribution": {
+            "1": 0.04322,
+            "2": 0.04884,
+            "3": 0.05546,
+            "4": 0.063,
+            "5": 0.07516,
+            "6": 0.0902,
+            "7": 0.11508,
+            "8": 0.16554,
+            "9": 0.3435
+          }
+        },
+        "mohican": {
+          "horse_id": "mohican",
+          "name": "MOHICAN",
+          "p_win": 0.0731,
+          "p_top3": 0.23986,
+          "p_top5": 0.4424,
+          "expected_position": 5.638,
+          "position_distribution": {
+            "1": 0.0731,
+            "2": 0.07824,
+            "3": 0.08852,
+            "4": 0.09604,
+            "5": 0.1065,
+            "6": 0.12224,
+            "7": 0.13616,
+            "8": 0.1532,
+            "9": 0.146
+          }
+        },
+        "lou-fast": {
+          "horse_id": "lou-fast",
+          "name": "LOU FAST",
+          "p_win": 0.0787,
+          "p_top3": 0.25458,
+          "p_top5": 0.46402,
+          "expected_position": 5.5118,
+          "position_distribution": {
+            "1": 0.0787,
+            "2": 0.08234,
+            "3": 0.09354,
+            "4": 0.10136,
+            "5": 0.10808,
+            "6": 0.12158,
+            "7": 0.13512,
+            "8": 0.14692,
+            "9": 0.13236
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "quantum-memories",
+          "lilette",
+          "kadover"
+        ],
+        "23": [
+          "quantum-memories",
+          "lilette",
+          "kadover"
+        ],
+        "37": [
+          "quantum-memories",
+          "lilette",
+          "kadover"
+        ],
+        "51": [
+          "quantum-memories",
+          "lilette",
+          "kadover"
+        ],
+        "73": [
+          "quantum-memories",
+          "lilette",
+          "kadover"
+        ]
+      },
+      "reference_top": [
+        "kadover",
+        "lilette",
+        "quantum-memories"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "quantum-memories": 10.0,
+        "lilette": 5.0,
+        "kadover": 0.0
+      },
+      "order": [
+        "quantum-memories",
+        "lilette",
+        "kadover"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "quantum-memories": 8.0,
+        "lilette": 7.0,
+        "kadover": 6.0,
+        "shazam": 5.0,
+        "igloo-igloo": 4.0,
+        "le-colombar": 3.0,
+        "lou-fast": 2.0,
+        "mohican": 1.0,
+        "kucharsky": 0.0
+      },
+      "order": [
+        "quantum-memories",
+        "lilette",
+        "kadover",
+        "shazam",
+        "igloo-igloo",
+        "le-colombar",
+        "lou-fast",
+        "mohican",
+        "kucharsky"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "quantum-memories",
+        "lilette",
+        "kadover",
+        "shazam",
+        "igloo-igloo",
+        "le-colombar",
+        "lou-fast",
+        "mohican",
+        "kucharsky"
+      ],
+      "copeland": {
+        "quantum-memories": 8.0,
+        "lilette": 6.0,
+        "kadover": 4.0,
+        "shazam": 2.0,
+        "igloo-igloo": 0.0,
+        "le-colombar": -2.0,
+        "lou-fast": -4.0,
+        "mohican": -6.0,
+        "kucharsky": -8.0
+      },
+      "normalized": {
+        "quantum-memories": 1.0,
+        "lilette": 0.875,
+        "kadover": 0.75,
+        "shazam": 0.625,
+        "igloo-igloo": 0.5,
+        "le-colombar": 0.375,
+        "lou-fast": 0.25,
+        "mohican": 0.125,
+        "kucharsky": 0.0
+      },
+      "mean_rank": {
+        "quantum-memories": 0.0,
+        "lilette": 1.0,
+        "kadover": 2.0,
+        "shazam": 3.0,
+        "igloo-igloo": 4.0,
+        "le-colombar": 5.0,
+        "lou-fast": 6.0,
+        "mohican": 7.0,
+        "kucharsky": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "lilette",
+        "name": "LILETTE",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 6 rangs plus haut que le marché (interne 2 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kadover",
+        "name": "KADOVER",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "quantum-memories",
+        "name": "QUANTUM MEMORIES",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 9 rangs plus haut que le marché (interne 1 vs marché 10)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "shazam",
+        "name": "SHAZAM",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "le-colombar",
+        "name": "LE COLOMBAR",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "igloo-igloo",
+        "name": "IGLOO IGLOO",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kucharsky",
+        "name": "KUCHARSKY",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mohican",
+        "name": "MOHICAN",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lou-fast",
+        "name": "LOU FAST",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "the-must",
+        "name": "THE MUST",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "lilette",
+      "kadover",
+      "quantum-memories"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "2 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "le-colombar",
+          "kadover",
+          "shazam",
+          "mohican",
+          "lou-fast",
+          "lilette",
+          "quantum-memories",
+          "igloo-igloo",
+          "kucharsky",
+          "the-must"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:43:06.776537+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "lilette": 0.042567,
+      "kadover": 0.090569,
+      "quantum-memories": 0.015479,
+      "shazam": 0.189189,
+      "le-colombar": 0.096744,
+      "igloo-igloo": 0.11202,
+      "kucharsky": 0.070946,
+      "mohican": 0.107766,
+      "lou-fast": 0.250397,
+      "the-must": 0.024324
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "quantum-memories",
+      "lilette",
+      "kadover",
+      "shazam",
+      "igloo-igloo"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.8812,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · LILETTE : aptitude",
+      "n°2 · KADOVER : aptitude",
+      "n°3 · QUANTUM MEMORIES : aptitude",
+      "n°4 · SHAZAM : aptitude",
+      "n°5 · LE COLOMBAR : aptitude",
+      "n°6 · IGLOO IGLOO : aptitude",
+      "n°7 · KUCHARSKY : aptitude",
+      "n°8 · MOHICAN : aptitude",
+      "n°9 · LOU FAST : aptitude",
+      "n°10 · THE MUST : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.78 (saturé à 2.0) → 3.9/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (10 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-29T14:22:00+00:00",
+    "betting_close": "2026-12-29T14:12:00+00:00",
+    "race_started": false,
+    "now": "2026-12-29T09:43:20.744295+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 268.65,
+    "schedule": {
+      "start_ouagadougou": "2026-12-29T14:22:00+00:00",
+      "start_paris": "2026-12-29T15:22:00+01:00",
+      "close_lonab": "2026-12-29T14:12:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "lou-fast",
+        "number": 9,
+        "name": "LOU FAST",
+        "odds": 3.4,
+        "p_win": 0.2648827979883941,
+        "p_top3": 0.5463,
+        "p_top5": 0.76085,
+        "system_rank": 7
+      },
+      {
+        "horse_id": "shazam",
+        "number": 4,
+        "name": "SHAZAM",
+        "odds": 4.5,
+        "p_win": 0.19546005486288862,
+        "p_top3": 0.46615,
+        "p_top5": 0.70095,
+        "system_rank": 4
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "igloo-igloo",
+        "number": 6,
+        "name": "IGLOO IGLOO",
+        "odds": 7.6,
+        "p_win": 0.11073124092175914,
+        "p_top3": 0.3387,
+        "p_top5": 0.56735,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "mohican",
+        "number": 8,
+        "name": "MOHICAN",
+        "odds": 7.9,
+        "p_win": 0.10617916114617935,
+        "p_top3": 0.3376,
+        "p_top5": 0.5673,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "le-colombar",
+        "number": 5,
+        "name": "LE COLOMBAR",
+        "odds": 8.8,
+        "p_win": 0.09445692073428678,
+        "p_top3": 0.31765,
+        "p_top5": 0.53865,
+        "system_rank": 6
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "QUANTUM MEMORIES",
+      "horse_id": "quantum-memories"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "LILETTE",
+      "horse_id": "lilette"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "KADOVER",
+      "horse_id": "kadover"
+    },
+    {
+      "rang": 4,
+      "numero": 4,
+      "cheval": "SHAZAM",
+      "horse_id": "shazam"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "IGLOO IGLOO",
+      "horse_id": "igloo-igloo"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "LE COLOMBAR",
+      "horse_id": "le-colombar"
+    },
+    {
+      "rang": 7,
+      "numero": 9,
+      "cheval": "LOU FAST",
+      "horse_id": "lou-fast"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "MOHICAN",
+      "horse_id": "mohican"
+    },
+    {
+      "rang": 9,
+      "numero": 7,
+      "cheval": "KUCHARSKY",
+      "horse_id": "kucharsky"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "QUANTUM MEMORIES",
+      "score": 7.637
+    },
+    {
+      "numero": 1,
+      "cheval": "LILETTE",
+      "score": 6.8607
+    },
+    {
+      "numero": 2,
+      "cheval": "KADOVER",
+      "score": 6.2466
+    },
+    {
+      "numero": 4,
+      "cheval": "SHAZAM",
+      "score": 5.754
+    },
+    {
+      "numero": 6,
+      "cheval": "IGLOO IGLOO",
+      "score": 5.5764
+    },
+    {
+      "numero": 5,
+      "cheval": "LE COLOMBAR",
+      "score": 5.5044
+    },
+    {
+      "numero": 9,
+      "cheval": "LOU FAST",
+      "score": 5.3168
+    },
+    {
+      "numero": 8,
+      "cheval": "MOHICAN",
+      "score": 5.201
+    },
+    {
+      "numero": 7,
+      "cheval": "KUCHARSKY",
+      "score": 4.1302
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.442,
+      "entropie_norm": 0.8839,
+      "p_favori": 0.2649,
+      "ratio_1_2": 1.3552
+    },
+    "p_gagnant_dans_selection": 0.7745,
+    "nb_attendu_dans_top5": 3.135,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9853,
+      "3": 0.8079,
+      "4": 0.3171,
+      "5": 0.0248
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-29T09:30:47+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "81 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 9,
+        "cheval": "LOU FAST",
+        "cote": 3.4,
+        "p_gagne": 0.2649,
+        "p_top3": 0.5463,
+        "p_top5": 0.7609,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 4,
+        "cheval": "SHAZAM",
+        "cote": 4.5,
+        "p_gagne": 0.1955,
+        "p_top3": 0.4662,
+        "p_top5": 0.7009,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "IGLOO IGLOO",
+        "cote": 7.6,
+        "p_gagne": 0.1107,
+        "p_top3": 0.3387,
+        "p_top5": 0.5674,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 8,
+        "cheval": "MOHICAN",
+        "cote": 7.9,
+        "p_gagne": 0.1062,
+        "p_top3": 0.3376,
+        "p_top5": 0.5673,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 5,
+        "cheval": "LE COLOMBAR",
+        "cote": 8.8,
+        "p_gagne": 0.0945,
+        "p_top3": 0.3176,
+        "p_top5": 0.5386,
+        "rang_systeme": 6
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-29T09:43:20.761558+00:00"
+}

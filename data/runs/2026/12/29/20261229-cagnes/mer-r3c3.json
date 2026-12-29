@@ -1,0 +1,1346 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261229-cagnes/mer-r3c3",
+  "date": "2026-12-29",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-29",
+    "start_time": "2026-12-29T11:55:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DU CAP CAMARAT",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 45000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-29T09:42:01.727075+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "natuna",
+        "name": "NATUNA",
+        "number": 1,
+        "odds_pdf": 4.5,
+        "odds_latest": 7.4,
+        "delta": 0.6444444444444445,
+        "implied_shift": 0.0870870870870871,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "supreme-light",
+        "name": "SUPREME LIGHT",
+        "number": 2,
+        "odds_pdf": 28.0,
+        "odds_latest": 18.0,
+        "delta": -0.35714285714285715,
+        "implied_shift": -0.01984126984126984,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "anolante",
+        "name": "ANOLANTE",
+        "number": 3,
+        "odds_pdf": 3.2,
+        "odds_latest": 3.5,
+        "delta": 0.09374999999999994,
+        "implied_shift": 0.0267857142857143,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "konneree",
+        "name": "KONNEREE",
+        "number": 4,
+        "odds_pdf": 9.2,
+        "odds_latest": 6.8,
+        "delta": -0.26086956521739124,
+        "implied_shift": -0.038363171355498715,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "princess-dino",
+        "name": "PRINCESS DINO",
+        "number": 5,
+        "odds_pdf": 6.6,
+        "odds_latest": 7.4,
+        "delta": 0.12121212121212133,
+        "implied_shift": 0.016380016380016404,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "telmorion",
+        "name": "TELMORION",
+        "number": 6,
+        "odds_pdf": 5.9,
+        "odds_latest": 6.1,
+        "delta": 0.03389830508474564,
+        "implied_shift": 0.005557099194220594,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "neatikat",
+        "name": "NEATIKAT",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 8.0,
+        "delta": -0.2,
+        "implied_shift": -0.024999999999999994,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "tajmaly",
+        "name": "TAJMALY",
+        "number": 8,
+        "odds_pdf": null,
+        "odds_latest": null,
+        "delta": null,
+        "implied_shift": null,
+        "direction": "inconnu",
+        "non_runner_alert": true,
+        "note": "non-partant signalé après publication du PDF"
+      },
+      {
+        "horse_id": "torino-des-isles",
+        "name": "TORINO DES ISLES",
+        "number": 9,
+        "odds_pdf": 14.0,
+        "odds_latest": 8.7,
+        "delta": -0.3785714285714286,
+        "implied_shift": -0.04351395730706077,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "say-hay",
+        "name": "SAY HAY",
+        "number": 10,
+        "odds_pdf": 97.0,
+        "odds_latest": 63.0,
+        "delta": -0.35051546391752575,
+        "implied_shift": -0.005563737522500408,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [
+      "tajmaly"
+    ],
+    "warnings": [
+      "TAJMALY (tajmaly) : aucune cote récente disponible"
+    ]
+  },
+  "datafilter": {
+    "selected": [
+      "natuna",
+      "supreme-light",
+      "anolante",
+      "konneree",
+      "princess-dino",
+      "telmorion",
+      "neatikat",
+      "torino-des-isles"
+    ],
+    "excluded": [
+      {
+        "horse_id": "say-hay",
+        "name": "SAY HAY",
+        "number": 10,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "natuna",
+        "name": "NATUNA",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.860671478236778,
+          "forme": 8.220338983050848,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.174,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "neatikat",
+        "name": "NEATIKAT",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.166666666666668,
+          "forme": 7.223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.3534,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "telmorion",
+        "name": "TELMORION",
+        "number": 6,
+        "dimensions": {
+          "historique": 7.907482064007602,
+          "forme": 5.597014925373134,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.9403,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "princess-dino",
+        "name": "PRINCESS DINO",
+        "number": 5,
+        "dimensions": {
+          "historique": 6.516530507999382,
+          "forme": 5.432835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 6.0629,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "anolante",
+        "name": "ANOLANTE",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.839836037576643,
+          "forme": 3.7313432835820897,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.5386,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "konneree",
+        "name": "KONNEREE",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.524066789768242,
+          "forme": 6.220338983050848,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2341,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "supreme-light",
+        "name": "SUPREME LIGHT",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.621404161829116,
+          "forme": 3.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0239,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "torino-des-isles",
+        "name": "TORINO DES ISLES",
+        "number": 9,
+        "dimensions": {
+          "historique": 4.264056431277502,
+          "forme": 2.983050847457627,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.7278,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "natuna",
+      "neatikat",
+      "telmorion",
+      "princess-dino",
+      "anolante",
+      "konneree",
+      "supreme-light",
+      "torino-des-isles"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "natuna": {
+          "horse_id": "natuna",
+          "name": "NATUNA",
+          "p_win": 0.37738,
+          "p_top3": 0.83874,
+          "p_top5": 0.98074,
+          "expected_position": 2.2127,
+          "position_distribution": {
+            "1": 0.37738,
+            "2": 0.28202,
+            "3": 0.17934,
+            "4": 0.09622,
+            "5": 0.04578,
+            "6": 0.01566,
+            "7": 0.00326,
+            "8": 0.00034
+          }
+        },
+        "supreme-light": {
+          "horse_id": "supreme-light",
+          "name": "SUPREME LIGHT",
+          "p_win": 0.02792,
+          "p_top3": 0.11688,
+          "p_top5": 0.29338,
+          "expected_position": 6.1855,
+          "position_distribution": {
+            "1": 0.02792,
+            "2": 0.03742,
+            "3": 0.05154,
+            "4": 0.0739,
+            "5": 0.1026,
+            "6": 0.1499,
+            "7": 0.23364,
+            "8": 0.32308
+          }
+        },
+        "anolante": {
+          "horse_id": "anolante",
+          "name": "ANOLANTE",
+          "p_win": 0.06118,
+          "p_top3": 0.24342,
+          "p_top5": 0.55196,
+          "expected_position": 4.9764,
+          "position_distribution": {
+            "1": 0.06118,
+            "2": 0.07688,
+            "3": 0.10536,
+            "4": 0.13838,
+            "5": 0.17016,
+            "6": 0.18918,
+            "7": 0.16488,
+            "8": 0.09398
+          }
+        },
+        "konneree": {
+          "horse_id": "konneree",
+          "name": "KONNEREE",
+          "p_win": 0.05304,
+          "p_top3": 0.21334,
+          "p_top5": 0.50004,
+          "expected_position": 5.2086,
+          "position_distribution": {
+            "1": 0.05304,
+            "2": 0.06846,
+            "3": 0.09184,
+            "4": 0.12572,
+            "5": 0.16098,
+            "6": 0.18858,
+            "7": 0.18716,
+            "8": 0.12422
+          }
+        },
+        "princess-dino": {
+          "horse_id": "princess-dino",
+          "name": "PRINCESS DINO",
+          "p_win": 0.0789,
+          "p_top3": 0.31034,
+          "p_top5": 0.6579,
+          "expected_position": 4.5273,
+          "position_distribution": {
+            "1": 0.0789,
+            "2": 0.09968,
+            "3": 0.13176,
+            "4": 0.1662,
+            "5": 0.18136,
+            "6": 0.16768,
+            "7": 0.11926,
+            "8": 0.05516
+          }
+        },
+        "telmorion": {
+          "horse_id": "telmorion",
+          "name": "TELMORION",
+          "p_win": 0.12438,
+          "p_top3": 0.45532,
+          "p_top5": 0.80446,
+          "expected_position": 3.7971,
+          "position_distribution": {
+            "1": 0.12438,
+            "2": 0.14912,
+            "3": 0.18182,
+            "4": 0.18718,
+            "5": 0.16196,
+            "6": 0.11664,
+            "7": 0.0605,
+            "8": 0.0184
+          }
+        },
+        "neatikat": {
+          "horse_id": "neatikat",
+          "name": "NEATIKAT",
+          "p_win": 0.25132,
+          "p_top3": 0.71704,
+          "p_top5": 0.94728,
+          "expected_position": 2.7318,
+          "position_distribution": {
+            "1": 0.25132,
+            "2": 0.25358,
+            "3": 0.21214,
+            "4": 0.14658,
+            "5": 0.08366,
+            "6": 0.03892,
+            "7": 0.01166,
+            "8": 0.00214
+          }
+        },
+        "torino-des-isles": {
+          "horse_id": "torino-des-isles",
+          "name": "TORINO DES ISLES",
+          "p_win": 0.02588,
+          "p_top3": 0.10492,
+          "p_top5": 0.26424,
+          "expected_position": 6.3605,
+          "position_distribution": {
+            "1": 0.02588,
+            "2": 0.03284,
+            "3": 0.0462,
+            "4": 0.06582,
+            "5": 0.0935,
+            "6": 0.13344,
+            "7": 0.21964,
+            "8": 0.38268
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "natuna",
+          "neatikat",
+          "telmorion"
+        ],
+        "23": [
+          "natuna",
+          "neatikat",
+          "telmorion"
+        ],
+        "37": [
+          "natuna",
+          "neatikat",
+          "telmorion"
+        ],
+        "51": [
+          "natuna",
+          "neatikat",
+          "telmorion"
+        ],
+        "73": [
+          "natuna",
+          "neatikat",
+          "telmorion"
+        ]
+      },
+      "reference_top": [
+        "natuna",
+        "neatikat",
+        "telmorion"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "natuna": 10.0,
+        "neatikat": 5.0,
+        "telmorion": 0.0
+      },
+      "order": [
+        "natuna",
+        "neatikat",
+        "telmorion"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "natuna": 7.0,
+        "neatikat": 6.0,
+        "telmorion": 5.0,
+        "princess-dino": 4.0,
+        "anolante": 3.0,
+        "konneree": 2.0,
+        "supreme-light": 1.0,
+        "torino-des-isles": 0.0
+      },
+      "order": [
+        "natuna",
+        "neatikat",
+        "telmorion",
+        "princess-dino",
+        "anolante",
+        "konneree",
+        "supreme-light",
+        "torino-des-isles"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "natuna",
+        "neatikat",
+        "telmorion",
+        "princess-dino",
+        "anolante",
+        "konneree",
+        "supreme-light",
+        "torino-des-isles"
+      ],
+      "copeland": {
+        "natuna": 7.0,
+        "neatikat": 5.0,
+        "telmorion": 3.0,
+        "princess-dino": 1.0,
+        "anolante": -1.0,
+        "konneree": -3.0,
+        "supreme-light": -5.0,
+        "torino-des-isles": -7.0
+      },
+      "normalized": {
+        "natuna": 1.0,
+        "neatikat": 0.8571,
+        "telmorion": 0.7143,
+        "princess-dino": 0.5714,
+        "anolante": 0.4286,
+        "konneree": 0.2857,
+        "supreme-light": 0.1429,
+        "torino-des-isles": 0.0
+      },
+      "mean_rank": {
+        "natuna": 0.0,
+        "neatikat": 1.0,
+        "telmorion": 2.0,
+        "princess-dino": 3.0,
+        "anolante": 4.0,
+        "konneree": 5.0,
+        "supreme-light": 6.0,
+        "torino-des-isles": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "natuna",
+        "name": "NATUNA",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "supreme-light",
+        "name": "SUPREME LIGHT",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "anolante",
+        "name": "ANOLANTE",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "konneree",
+        "name": "KONNEREE",
+        "number": 4,
+        "signals": [
+          "cote fondue de -26% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "princess-dino",
+        "name": "PRINCESS DINO",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "telmorion",
+        "name": "TELMORION",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "neatikat",
+        "name": "NEATIKAT",
+        "number": 7,
+        "signals": [
+          "cote fondue de -20% depuis le PDF, sans justification visible dans le journal",
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "forte"
+      },
+      {
+        "horse_id": "torino-des-isles",
+        "name": "TORINO DES ISLES",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "say-hay",
+        "name": "SAY HAY",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "natuna",
+      "konneree",
+      "neatikat"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement.",
+      "1 signal(s) moins solide(s) écarté(s) : HADES reste limité à 3 chevaux par course."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "konneree",
+          "natuna",
+          "anolante",
+          "torino-des-isles",
+          "supreme-light",
+          "princess-dino",
+          "telmorion",
+          "neatikat",
+          "say-hay"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T09:41:47.600592+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "natuna": 0.114682,
+      "supreme-light": 0.047147,
+      "anolante": 0.24247,
+      "konneree": 0.124801,
+      "princess-dino": 0.114682,
+      "telmorion": 0.139122,
+      "neatikat": 0.106081,
+      "torino-des-isles": 0.097545,
+      "say-hay": 0.013471
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "natuna",
+      "neatikat",
+      "telmorion",
+      "princess-dino",
+      "anolante"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.1031,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · NATUNA : aptitude",
+      "n°2 · SUPREME LIGHT : aptitude",
+      "n°3 · ANOLANTE : aptitude",
+      "n°4 · KONNEREE : aptitude",
+      "n°5 · PRINCESS DINO : aptitude",
+      "n°6 · TELMORION : aptitude",
+      "n°7 · NEATIKAT : aptitude",
+      "n°9 · TORINO DES ISLES : aptitude",
+      "n°10 · SAY HAY : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.82 (saturé à 2.0) → 4.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-29T11:55:00+00:00",
+    "betting_close": "2026-12-29T11:45:00+00:00",
+    "race_started": false,
+    "now": "2026-12-29T09:42:01.773271+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 122.97,
+    "schedule": {
+      "start_ouagadougou": "2026-12-29T11:55:00+00:00",
+      "start_paris": "2026-12-29T12:55:00+01:00",
+      "close_lonab": "2026-12-29T11:45:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "anolante",
+        "number": 3,
+        "name": "ANOLANTE",
+        "odds": 3.5,
+        "p_win": 0.255374187472025,
+        "p_top3": 0.53655,
+        "p_top5": 0.771,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "telmorion",
+        "number": 6,
+        "name": "TELMORION",
+        "odds": 6.1,
+        "p_win": 0.13982242764491584,
+        "p_top3": 0.40465,
+        "p_top5": 0.6453,
+        "system_rank": 3
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "konneree",
+        "number": 4,
+        "name": "KONNEREE",
+        "odds": 6.8,
+        "p_win": 0.12428552875023566,
+        "p_top3": 0.3766,
+        "p_top5": 0.62175,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "natuna",
+        "number": 1,
+        "name": "NATUNA",
+        "odds": 7.4,
+        "p_win": 0.11339711997657521,
+        "p_top3": 0.35295,
+        "p_top5": 0.59835,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "princess-dino",
+        "number": 5,
+        "name": "PRINCESS DINO",
+        "odds": 7.4,
+        "p_win": 0.11339711997657521,
+        "p_top3": 0.35335,
+        "p_top5": 0.5959,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "NATUNA",
+      "horse_id": "natuna"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "NEATIKAT",
+      "horse_id": "neatikat"
+    },
+    {
+      "rang": 3,
+      "numero": 6,
+      "cheval": "TELMORION",
+      "horse_id": "telmorion"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "PRINCESS DINO",
+      "horse_id": "princess-dino"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "ANOLANTE",
+      "horse_id": "anolante"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "KONNEREE",
+      "horse_id": "konneree"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "SUPREME LIGHT",
+      "horse_id": "supreme-light"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "TORINO DES ISLES",
+      "horse_id": "torino-des-isles"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "NATUNA",
+      "score": 9.174
+    },
+    {
+      "numero": 7,
+      "cheval": "NEATIKAT",
+      "score": 8.3534
+    },
+    {
+      "numero": 6,
+      "cheval": "TELMORION",
+      "score": 6.9403
+    },
+    {
+      "numero": 5,
+      "cheval": "PRINCESS DINO",
+      "score": 6.0629
+    },
+    {
+      "numero": 3,
+      "cheval": "ANOLANTE",
+      "score": 5.5386
+    },
+    {
+      "numero": 4,
+      "cheval": "KONNEREE",
+      "score": 5.2341
+    },
+    {
+      "numero": 2,
+      "cheval": "SUPREME LIGHT",
+      "score": 4.0239
+    },
+    {
+      "numero": 9,
+      "cheval": "TORINO DES ISLES",
+      "score": 3.7278
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.7642,
+      "entropie_norm": 0.9202,
+      "p_favori": 0.2554,
+      "ratio_1_2": 1.8264
+    },
+    "p_gagnant_dans_selection": 0.7519,
+    "nb_attendu_dans_top5": 3.232,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9942,
+      "3": 0.85,
+      "4": 0.3574,
+      "5": 0.0307
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-29T09:30:50+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "85 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "ANOLANTE",
+        "cote": 3.5,
+        "p_gagne": 0.2554,
+        "p_top3": 0.5365,
+        "p_top5": 0.771,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 6,
+        "cheval": "TELMORION",
+        "cote": 6.1,
+        "p_gagne": 0.1398,
+        "p_top3": 0.4047,
+        "p_top5": 0.6453,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "KONNEREE",
+        "cote": 6.8,
+        "p_gagne": 0.1243,
+        "p_top3": 0.3766,
+        "p_top5": 0.6218,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 1,
+        "cheval": "NATUNA",
+        "cote": 7.4,
+        "p_gagne": 0.1134,
+        "p_top3": 0.3529,
+        "p_top5": 0.5984,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "PRINCESS DINO",
+        "cote": 7.4,
+        "p_gagne": 0.1134,
+        "p_top3": 0.3533,
+        "p_top5": 0.5959,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-29T09:42:01.896437+00:00"
+}
