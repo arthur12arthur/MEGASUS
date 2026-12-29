@@ -1,0 +1,1329 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261229-cagnes/mer-r3c2",
+  "date": "2026-12-29",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R3",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-29",
+    "start_time": "2026-12-29T11:23:00+00:00",
+    "race_number": 2,
+    "name": "PRIX DU CAP FERRAT",
+    "distance_m": 3400,
+    "terrain": null,
+    "prize": 34000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-29T10:00:36.266457+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "good-orpen",
+        "name": "GOOD ORPEN",
+        "number": 1,
+        "odds_pdf": 2.2,
+        "odds_latest": 2.2,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "caetana",
+        "name": "CAETANA",
+        "number": 2,
+        "odds_pdf": 8.1,
+        "odds_latest": 8.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "fuji-hana",
+        "name": "FUJI HANA",
+        "number": 3,
+        "odds_pdf": 13.0,
+        "odds_latest": 13.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "name": "MIRAGE DES PICTONS",
+        "number": 4,
+        "odds_pdf": 5.5,
+        "odds_latest": 5.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "alazena",
+        "name": "ALAZENA",
+        "number": 5,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "eminence-grise",
+        "name": "EMINENCE GRISE",
+        "number": 6,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "soiree-bresilienne",
+        "name": "SOIREE BRESILIENNE",
+        "number": 7,
+        "odds_pdf": 41.0,
+        "odds_latest": 41.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mightywood",
+        "name": "MIGHTYWOOD",
+        "number": 8,
+        "odds_pdf": 7.6,
+        "odds_latest": 7.6,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "good-orpen",
+      "caetana",
+      "fuji-hana",
+      "mirage-des-pictons",
+      "alazena",
+      "eminence-grise",
+      "mightywood"
+    ],
+    "excluded": [
+      {
+        "horse_id": "soiree-bresilienne",
+        "name": "SOIREE BRESILIENNE",
+        "number": 7,
+        "reason": "score de risque 3 ≥ seuil 3",
+        "risk_points": 3
+      }
+    ],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "caetana",
+        "name": "CAETANA",
+        "number": 2,
+        "dimensions": {
+          "historique": 8.333333333333334,
+          "forme": 1.4328358208955223,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.4448,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mightywood",
+        "name": "MIGHTYWOOD",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.665997098738188,
+          "forme": 3.5671641791044775,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3688,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "good-orpen",
+        "name": "GOOD ORPEN",
+        "number": 1,
+        "dimensions": {
+          "historique": 4.696290227330659,
+          "forme": 3.223880597014925,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.0799,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "alazena",
+        "name": "ALAZENA",
+        "number": 5,
+        "dimensions": {
+          "historique": 3.9575744684952308,
+          "forme": 3.701492537313433,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.8504,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "fuji-hana",
+        "name": "FUJI HANA",
+        "number": 3,
+        "dimensions": {
+          "historique": 4.731660491781039,
+          "forme": 1.880597014925373,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.5382,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "name": "MIRAGE DES PICTONS",
+        "number": 4,
+        "dimensions": {
+          "historique": 4.140457949793707,
+          "forme": 2.306122448979592,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 3.3726,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "eminence-grise",
+        "name": "EMINENCE GRISE",
+        "number": 6,
+        "dimensions": {
+          "historique": 0.0,
+          "forme": 1.1940298507462686,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 0.4998,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "caetana",
+      "mightywood",
+      "good-orpen",
+      "alazena",
+      "fuji-hana",
+      "mirage-des-pictons",
+      "eminence-grise"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "good-orpen": {
+          "horse_id": "good-orpen",
+          "name": "GOOD ORPEN",
+          "p_win": 0.13338,
+          "p_top3": 0.4432,
+          "p_top5": 0.7937,
+          "expected_position": 3.7842,
+          "position_distribution": {
+            "1": 0.13338,
+            "2": 0.1464,
+            "3": 0.16342,
+            "4": 0.17534,
+            "5": 0.17516,
+            "6": 0.1535,
+            "7": 0.0528
+          }
+        },
+        "caetana": {
+          "horse_id": "caetana",
+          "name": "CAETANA",
+          "p_win": 0.26724,
+          "p_top3": 0.69608,
+          "p_top5": 0.9432,
+          "expected_position": 2.7496,
+          "position_distribution": {
+            "1": 0.26724,
+            "2": 0.23704,
+            "3": 0.1918,
+            "4": 0.15246,
+            "5": 0.09466,
+            "6": 0.04786,
+            "7": 0.00894
+          }
+        },
+        "fuji-hana": {
+          "horse_id": "fuji-hana",
+          "name": "FUJI HANA",
+          "p_win": 0.10334,
+          "p_top3": 0.35658,
+          "p_top5": 0.69936,
+          "expected_position": 4.1964,
+          "position_distribution": {
+            "1": 0.10334,
+            "2": 0.11756,
+            "3": 0.13568,
+            "4": 0.15796,
+            "5": 0.18482,
+            "6": 0.20948,
+            "7": 0.09116
+          }
+        },
+        "mirage-des-pictons": {
+          "horse_id": "mirage-des-pictons",
+          "name": "MIRAGE DES PICTONS",
+          "p_win": 0.09418,
+          "p_top3": 0.32988,
+          "p_top5": 0.66688,
+          "expected_position": 4.3268,
+          "position_distribution": {
+            "1": 0.09418,
+            "2": 0.1089,
+            "3": 0.1268,
+            "4": 0.15194,
+            "5": 0.18506,
+            "6": 0.23048,
+            "7": 0.10264
+          }
+        },
+        "alazena": {
+          "horse_id": "alazena",
+          "name": "ALAZENA",
+          "p_win": 0.11792,
+          "p_top3": 0.40618,
+          "p_top5": 0.75546,
+          "expected_position": 3.9653,
+          "position_distribution": {
+            "1": 0.11792,
+            "2": 0.13454,
+            "3": 0.15372,
+            "4": 0.16376,
+            "5": 0.18552,
+            "6": 0.1773,
+            "7": 0.06724
+          }
+        },
+        "eminence-grise": {
+          "horse_id": "eminence-grise",
+          "name": "EMINENCE GRISE",
+          "p_win": 0.0245,
+          "p_top3": 0.08556,
+          "p_top5": 0.20562,
+          "expected_position": 6.1645,
+          "position_distribution": {
+            "1": 0.0245,
+            "2": 0.02724,
+            "3": 0.03382,
+            "4": 0.04794,
+            "5": 0.07212,
+            "6": 0.129,
+            "7": 0.66538
+          }
+        },
+        "mightywood": {
+          "horse_id": "mightywood",
+          "name": "MIGHTYWOOD",
+          "p_win": 0.25944,
+          "p_top3": 0.68252,
+          "p_top5": 0.93578,
+          "expected_position": 2.8132,
+          "position_distribution": {
+            "1": 0.25944,
+            "2": 0.22832,
+            "3": 0.19476,
+            "4": 0.1506,
+            "5": 0.10266,
+            "6": 0.05238,
+            "7": 0.01184
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "caetana",
+          "mightywood",
+          "good-orpen"
+        ],
+        "23": [
+          "caetana",
+          "mightywood",
+          "good-orpen"
+        ],
+        "37": [
+          "caetana",
+          "mightywood",
+          "good-orpen"
+        ],
+        "51": [
+          "caetana",
+          "mightywood",
+          "good-orpen"
+        ],
+        "73": [
+          "caetana",
+          "mightywood",
+          "good-orpen"
+        ]
+      },
+      "reference_top": [
+        "caetana",
+        "good-orpen",
+        "mightywood"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "caetana": 10.0,
+        "mightywood": 5.0,
+        "good-orpen": 0.0
+      },
+      "order": [
+        "caetana",
+        "mightywood",
+        "good-orpen"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "caetana": 6.0,
+        "mightywood": 5.0,
+        "good-orpen": 4.0,
+        "alazena": 3.0,
+        "fuji-hana": 2.0,
+        "mirage-des-pictons": 1.0,
+        "eminence-grise": 0.0
+      },
+      "order": [
+        "caetana",
+        "mightywood",
+        "good-orpen",
+        "alazena",
+        "fuji-hana",
+        "mirage-des-pictons",
+        "eminence-grise"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "caetana",
+        "mightywood",
+        "good-orpen",
+        "alazena",
+        "fuji-hana",
+        "mirage-des-pictons",
+        "eminence-grise"
+      ],
+      "copeland": {
+        "caetana": 6.0,
+        "mightywood": 4.0,
+        "good-orpen": 2.0,
+        "alazena": 0.0,
+        "fuji-hana": -2.0,
+        "mirage-des-pictons": -4.0,
+        "eminence-grise": -6.0
+      },
+      "normalized": {
+        "caetana": 1.0,
+        "mightywood": 0.8333,
+        "good-orpen": 0.6667,
+        "alazena": 0.5,
+        "fuji-hana": 0.3333,
+        "mirage-des-pictons": 0.1667,
+        "eminence-grise": 0.0
+      },
+      "mean_rank": {
+        "caetana": 0.0,
+        "mightywood": 1.0,
+        "good-orpen": 2.0,
+        "alazena": 3.0,
+        "fuji-hana": 4.0,
+        "mirage-des-pictons": 5.0,
+        "eminence-grise": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "good-orpen",
+        "name": "GOOD ORPEN",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "caetana",
+        "name": "CAETANA",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 1 vs marché 4)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "fuji-hana",
+        "name": "FUJI HANA",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "name": "MIRAGE DES PICTONS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "alazena",
+        "name": "ALAZENA",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "eminence-grise",
+        "name": "EMINENCE GRISE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "soiree-bresilienne",
+        "name": "SOIREE BRESILIENNE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mightywood",
+        "name": "MIGHTYWOOD",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "caetana"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "mirage-des-pictons",
+          "good-orpen",
+          "fuji-hana",
+          "caetana",
+          "alazena",
+          "eminence-grise",
+          "soiree-bresilienne",
+          "mightywood"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-29T10:00:20.587729+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "good-orpen": 0.384029,
+      "caetana": 0.104304,
+      "fuji-hana": 0.06499,
+      "mirage-des-pictons": 0.153612,
+      "alazena": 0.084486,
+      "eminence-grise": 0.076806,
+      "soiree-bresilienne": 0.020606,
+      "mightywood": 0.111166
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "caetana",
+      "mightywood",
+      "good-orpen",
+      "alazena",
+      "fuji-hana"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.614,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.3797,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · GOOD ORPEN : aptitude",
+      "n°2 · CAETANA : aptitude",
+      "n°3 · FUJI HANA : aptitude",
+      "n°4 · MIRAGE DES PICTONS : aptitude",
+      "n°5 · ALAZENA : aptitude",
+      "n°6 · EMINENCE GRISE : aptitude",
+      "n°7 · SOIREE BRESILIENNE : aptitude",
+      "n°8 · MIGHTYWOOD : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.08 (saturé à 2.0) → 0.4/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (8 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-29T11:23:00+00:00",
+    "betting_close": "2026-12-29T11:13:00+00:00",
+    "race_started": false,
+    "now": "2026-12-29T10:00:36.318106+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 72.39,
+    "schedule": {
+      "start_ouagadougou": "2026-12-29T11:23:00+00:00",
+      "start_paris": "2026-12-29T12:23:00+01:00",
+      "close_lonab": "2026-12-29T11:13:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "good-orpen",
+          "number": 1,
+          "name": "GOOD ORPEN",
+          "odds": 2.2,
+          "p_win": 0.4114810069574246,
+          "p_top3": 0.71415,
+          "p_top5": 0.90145,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "mirage-des-pictons",
+          "number": 4,
+          "name": "MIRAGE DES PICTONS",
+          "odds": 5.5,
+          "p_win": 0.15235736133632471,
+          "p_top3": 0.45855,
+          "p_top5": 0.7374,
+          "system_rank": 6
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "good-orpen",
+          "number": 1,
+          "name": "GOOD ORPEN",
+          "odds": 2.2,
+          "p_win": 0.4114810069574246,
+          "p_top3": 0.71415,
+          "p_top5": 0.90145,
+          "system_rank": 3
+        },
+        {
+          "horse_id": "mirage-des-pictons",
+          "number": 4,
+          "name": "MIRAGE DES PICTONS",
+          "odds": 5.5,
+          "p_win": 0.15235736133632471,
+          "p_top3": 0.45855,
+          "p_top5": 0.7374,
+          "system_rank": 6
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "good-orpen",
+        "number": 1,
+        "name": "GOOD ORPEN",
+        "odds": 2.2,
+        "p_win": 0.4114810069574246,
+        "p_top3": 0.71415,
+        "p_top5": 0.90145,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "mirage-des-pictons",
+        "number": 4,
+        "name": "MIRAGE DES PICTONS",
+        "odds": 5.5,
+        "p_win": 0.15235736133632471,
+        "p_top3": 0.45855,
+        "p_top5": 0.7374,
+        "system_rank": 6
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mightywood",
+        "number": 8,
+        "name": "MIGHTYWOOD",
+        "odds": 7.6,
+        "p_win": 0.10729328163019412,
+        "p_top3": 0.38935,
+        "p_top5": 0.668,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "caetana",
+        "number": 2,
+        "name": "CAETANA",
+        "odds": 8.1,
+        "p_win": 0.10013096480378743,
+        "p_top3": 0.3661,
+        "p_top5": 0.6491,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "alazena",
+        "number": 5,
+        "name": "ALAZENA",
+        "odds": 10.0,
+        "p_win": 0.07967805182017548,
+        "p_top3": 0.3308,
+        "p_top5": 0.60065,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "good-orpen",
+            "number": 1,
+            "name": "GOOD ORPEN",
+            "odds": 2.2,
+            "p_win": 0.4114810069574246,
+            "p_top3": 0.71415,
+            "p_top5": 0.90145,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "mirage-des-pictons",
+            "number": 4,
+            "name": "MIRAGE DES PICTONS",
+            "odds": 5.5,
+            "p_win": 0.15235736133632471,
+            "p_top3": 0.45855,
+            "p_top5": 0.7374,
+            "system_rank": 6
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "good-orpen",
+            "number": 1,
+            "name": "GOOD ORPEN",
+            "odds": 2.2,
+            "p_win": 0.4114810069574246,
+            "p_top3": 0.71415,
+            "p_top5": 0.90145,
+            "system_rank": 3
+          },
+          {
+            "horse_id": "mirage-des-pictons",
+            "number": 4,
+            "name": "MIRAGE DES PICTONS",
+            "odds": 5.5,
+            "p_win": 0.15235736133632471,
+            "p_top3": 0.45855,
+            "p_top5": 0.7374,
+            "system_rank": 6
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 2,
+      "cheval": "CAETANA",
+      "horse_id": "caetana"
+    },
+    {
+      "rang": 2,
+      "numero": 8,
+      "cheval": "MIGHTYWOOD",
+      "horse_id": "mightywood"
+    },
+    {
+      "rang": 3,
+      "numero": 1,
+      "cheval": "GOOD ORPEN",
+      "horse_id": "good-orpen"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "ALAZENA",
+      "horse_id": "alazena"
+    },
+    {
+      "rang": 5,
+      "numero": 3,
+      "cheval": "FUJI HANA",
+      "horse_id": "fuji-hana"
+    },
+    {
+      "rang": 6,
+      "numero": 4,
+      "cheval": "MIRAGE DES PICTONS",
+      "horse_id": "mirage-des-pictons"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "EMINENCE GRISE",
+      "horse_id": "eminence-grise"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 2,
+      "cheval": "CAETANA",
+      "score": 5.4448
+    },
+    {
+      "numero": 8,
+      "cheval": "MIGHTYWOOD",
+      "score": 5.3688
+    },
+    {
+      "numero": 1,
+      "cheval": "GOOD ORPEN",
+      "score": 4.0799
+    },
+    {
+      "numero": 5,
+      "cheval": "ALAZENA",
+      "score": 3.8504
+    },
+    {
+      "numero": 3,
+      "cheval": "FUJI HANA",
+      "score": 3.5382
+    },
+    {
+      "numero": 4,
+      "cheval": "MIRAGE DES PICTONS",
+      "score": 3.3726
+    },
+    {
+      "numero": 6,
+      "cheval": "EMINENCE GRISE",
+      "score": 0.4998
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.3579,
+      "entropie_norm": 0.8423,
+      "p_favori": 0.4115,
+      "ratio_1_2": 2.7008
+    },
+    "p_gagnant_dans_selection": 0.8495,
+    "nb_attendu_dans_top5": 3.557,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9502,
+      "4": 0.5414,
+      "5": 0.065
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-29T09:45:53+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "95 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "GOOD ORPEN",
+        "cote": 2.2,
+        "p_gagne": 0.4115,
+        "p_top3": 0.7141,
+        "p_top5": 0.9014,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 4,
+        "cheval": "MIRAGE DES PICTONS",
+        "cote": 5.5,
+        "p_gagne": 0.1524,
+        "p_top3": 0.4586,
+        "p_top5": 0.7374,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 8,
+        "cheval": "MIGHTYWOOD",
+        "cote": 7.6,
+        "p_gagne": 0.1073,
+        "p_top3": 0.3893,
+        "p_top5": 0.668,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 2,
+        "cheval": "CAETANA",
+        "cote": 8.1,
+        "p_gagne": 0.1001,
+        "p_top3": 0.3661,
+        "p_top5": 0.6491,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 5,
+        "cheval": "ALAZENA",
+        "cote": 10.0,
+        "p_gagne": 0.0797,
+        "p_top3": 0.3308,
+        "p_top5": 0.6007,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "stored_at": "2026-12-29T10:00:36.397162+00:00"
+}
