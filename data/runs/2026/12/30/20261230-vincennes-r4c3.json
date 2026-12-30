@@ -1,0 +1,1437 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261230-vincennes-r4c3",
+  "date": "2026-12-30",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R4",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-30",
+    "start_time": "2026-12-30T14:22:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE THOISSEY",
+    "distance_m": 2175,
+    "terrain": null,
+    "prize": 35000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/30122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-30T10:52:09.961893+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "neealaube-samcof",
+        "name": "NEEALAUBE SAMCOF",
+        "number": 1,
+        "odds_pdf": 11.0,
+        "odds_latest": 12.0,
+        "delta": 0.09090909090909091,
+        "implied_shift": 0.007575757575757583,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nouba-du-saphir",
+        "name": "NOUBA DU SAPHIR",
+        "number": 2,
+        "odds_pdf": 5.2,
+        "odds_latest": 6.0,
+        "delta": 0.1538461538461538,
+        "implied_shift": 0.025641025641025633,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nemesis-du-trio",
+        "name": "NEMESIS DU TRIO",
+        "number": 3,
+        "odds_pdf": 24.0,
+        "odds_latest": 28.0,
+        "delta": 0.16666666666666666,
+        "implied_shift": 0.005952380952380952,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nanca-du-vivier",
+        "name": "NANCA DU VIVIER",
+        "number": 4,
+        "odds_pdf": 2.2,
+        "odds_latest": 1.7,
+        "delta": -0.22727272727272735,
+        "implied_shift": -0.13368983957219255,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "naya-d-agice",
+        "name": "NAYA D'AGICE",
+        "number": 5,
+        "odds_pdf": 23.0,
+        "odds_latest": 25.0,
+        "delta": 0.08695652173913043,
+        "implied_shift": 0.0034782608695652154,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "native-d-auvers",
+        "name": "NATIVE D'AUVERS",
+        "number": 6,
+        "odds_pdf": 5.0,
+        "odds_latest": 6.2,
+        "delta": 0.24000000000000005,
+        "implied_shift": 0.038709677419354854,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "noria-du-guelier",
+        "name": "NORIA DU GUELIER",
+        "number": 7,
+        "odds_pdf": 14.0,
+        "odds_latest": 18.0,
+        "delta": 0.2857142857142857,
+        "implied_shift": 0.015873015873015872,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nouba-castelets",
+        "name": "NOUBA CASTELETS",
+        "number": 8,
+        "odds_pdf": 11.0,
+        "odds_latest": 13.0,
+        "delta": 0.18181818181818182,
+        "implied_shift": 0.013986013986013984,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "neealaube-samcof",
+      "nouba-du-saphir",
+      "nemesis-du-trio",
+      "nanca-du-vivier",
+      "naya-d-agice",
+      "native-d-auvers",
+      "noria-du-guelier",
+      "nouba-castelets"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "nanca-du-vivier",
+        "name": "NANCA DU VIVIER",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.779955680763289,
+          "forme": 10.0,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 9.8778,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "noria-du-guelier",
+        "name": "NORIA DU GUELIER",
+        "number": 7,
+        "dimensions": {
+          "historique": 7.693730578080979,
+          "forme": 2.388059701492537,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3357,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nemesis-du-trio",
+        "name": "NEMESIS DU TRIO",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.014468180525823,
+          "forme": 1.7313432835820894,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.222,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nouba-castelets",
+        "name": "NOUBA CASTELETS",
+        "number": 8,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 3.432835820895522,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.3035,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "native-d-auvers",
+        "name": "NATIVE D'AUVERS",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.914388471666985,
+          "forme": 3.0447761194029854,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.0834,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "naya-d-agice",
+        "name": "NAYA D'AGICE",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.829788133854064,
+          "forme": 2.4776119402985075,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.7844,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nouba-du-saphir",
+        "name": "NOUBA DU SAPHIR",
+        "number": 2,
+        "dimensions": {
+          "historique": 3.9274978050695646,
+          "forme": 1.5970149253731345,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.8917,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "neealaube-samcof",
+        "name": "NEEALAUBE SAMCOF",
+        "number": 1,
+        "dimensions": {
+          "historique": 3.3008838277485735,
+          "forme": 0.8358208955223881,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 2.2053,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "nanca-du-vivier",
+      "noria-du-guelier",
+      "nemesis-du-trio",
+      "nouba-castelets",
+      "native-d-auvers",
+      "naya-d-agice",
+      "nouba-du-saphir",
+      "neealaube-samcof"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "neealaube-samcof": {
+          "horse_id": "neealaube-samcof",
+          "name": "NEEALAUBE SAMCOF",
+          "p_win": 0.01508,
+          "p_top3": 0.11306,
+          "p_top5": 0.27698,
+          "expected_position": 6.3624,
+          "position_distribution": {
+            "1": 0.01508,
+            "2": 0.04172,
+            "3": 0.05626,
+            "4": 0.07148,
+            "5": 0.09244,
+            "6": 0.12128,
+            "7": 0.19466,
+            "8": 0.40708
+          }
+        },
+        "nouba-du-saphir": {
+          "horse_id": "nouba-du-saphir",
+          "name": "NOUBA DU SAPHIR",
+          "p_win": 0.0212,
+          "p_top3": 0.15458,
+          "p_top5": 0.36998,
+          "expected_position": 5.8616,
+          "position_distribution": {
+            "1": 0.0212,
+            "2": 0.05694,
+            "3": 0.07644,
+            "4": 0.09586,
+            "5": 0.11954,
+            "6": 0.1541,
+            "7": 0.21594,
+            "8": 0.25998
+          }
+        },
+        "nemesis-du-trio": {
+          "horse_id": "nemesis-du-trio",
+          "name": "NEMESIS DU TRIO",
+          "p_win": 0.06752,
+          "p_top3": 0.45276,
+          "p_top5": 0.79188,
+          "expected_position": 3.9197,
+          "position_distribution": {
+            "1": 0.06752,
+            "2": 0.18302,
+            "3": 0.20222,
+            "4": 0.18316,
+            "5": 0.15596,
+            "6": 0.11424,
+            "7": 0.06946,
+            "8": 0.02442
+          }
+        },
+        "nanca-du-vivier": {
+          "horse_id": "nanca-du-vivier",
+          "name": "NANCA DU VIVIER",
+          "p_win": 0.70804,
+          "p_top3": 0.9831,
+          "p_top5": 0.99974,
+          "expected_position": 1.3875,
+          "position_distribution": {
+            "1": 0.70804,
+            "2": 0.21634,
+            "3": 0.05872,
+            "4": 0.01416,
+            "5": 0.00248,
+            "6": 0.00026
+          }
+        },
+        "naya-d-agice": {
+          "horse_id": "naya-d-agice",
+          "name": "NAYA D'AGICE",
+          "p_win": 0.03246,
+          "p_top3": 0.23836,
+          "p_top5": 0.53118,
+          "expected_position": 5.1174,
+          "position_distribution": {
+            "1": 0.03246,
+            "2": 0.08874,
+            "3": 0.11716,
+            "4": 0.13946,
+            "5": 0.15336,
+            "6": 0.1721,
+            "7": 0.17502,
+            "8": 0.1217
+          }
+        },
+        "native-d-auvers": {
+          "horse_id": "native-d-auvers",
+          "name": "NATIVE D'AUVERS",
+          "p_win": 0.03898,
+          "p_top3": 0.27768,
+          "p_top5": 0.58984,
+          "expected_position": 4.8557,
+          "position_distribution": {
+            "1": 0.03898,
+            "2": 0.10528,
+            "3": 0.13342,
+            "4": 0.15122,
+            "5": 0.16094,
+            "6": 0.16652,
+            "7": 0.15196,
+            "8": 0.09168
+          }
+        },
+        "noria-du-guelier": {
+          "horse_id": "noria-du-guelier",
+          "name": "NORIA DU GUELIER",
+          "p_win": 0.0714,
+          "p_top3": 0.47178,
+          "p_top5": 0.80858,
+          "expected_position": 3.8312,
+          "position_distribution": {
+            "1": 0.0714,
+            "2": 0.19214,
+            "3": 0.20824,
+            "4": 0.18718,
+            "5": 0.14962,
+            "6": 0.10828,
+            "7": 0.06086,
+            "8": 0.02228
+          }
+        },
+        "nouba-castelets": {
+          "horse_id": "nouba-castelets",
+          "name": "NOUBA CASTELETS",
+          "p_win": 0.04532,
+          "p_top3": 0.30868,
+          "p_top5": 0.63182,
+          "expected_position": 4.6647,
+          "position_distribution": {
+            "1": 0.04532,
+            "2": 0.11582,
+            "3": 0.14754,
+            "4": 0.15748,
+            "5": 0.16566,
+            "6": 0.16322,
+            "7": 0.1321,
+            "8": 0.07286
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "nanca-du-vivier",
+          "noria-du-guelier",
+          "nemesis-du-trio"
+        ],
+        "23": [
+          "nanca-du-vivier",
+          "noria-du-guelier",
+          "nemesis-du-trio"
+        ],
+        "37": [
+          "nanca-du-vivier",
+          "noria-du-guelier",
+          "nemesis-du-trio"
+        ],
+        "51": [
+          "nanca-du-vivier",
+          "noria-du-guelier",
+          "nemesis-du-trio"
+        ],
+        "73": [
+          "nanca-du-vivier",
+          "noria-du-guelier",
+          "nemesis-du-trio"
+        ]
+      },
+      "reference_top": [
+        "nanca-du-vivier",
+        "nemesis-du-trio",
+        "noria-du-guelier"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "nanca-du-vivier": 10.0,
+        "noria-du-guelier": 5.0,
+        "nemesis-du-trio": 0.0
+      },
+      "order": [
+        "nanca-du-vivier",
+        "noria-du-guelier",
+        "nemesis-du-trio"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "nanca-du-vivier": 7.0,
+        "noria-du-guelier": 6.0,
+        "nemesis-du-trio": 5.0,
+        "nouba-castelets": 4.0,
+        "native-d-auvers": 3.0,
+        "naya-d-agice": 2.0,
+        "nouba-du-saphir": 1.0,
+        "neealaube-samcof": 0.0
+      },
+      "order": [
+        "nanca-du-vivier",
+        "noria-du-guelier",
+        "nemesis-du-trio",
+        "nouba-castelets",
+        "native-d-auvers",
+        "naya-d-agice",
+        "nouba-du-saphir",
+        "neealaube-samcof"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "nanca-du-vivier",
+        "noria-du-guelier",
+        "nemesis-du-trio",
+        "nouba-castelets",
+        "native-d-auvers",
+        "naya-d-agice",
+        "nouba-du-saphir",
+        "neealaube-samcof"
+      ],
+      "copeland": {
+        "nanca-du-vivier": 7.0,
+        "noria-du-guelier": 5.0,
+        "nemesis-du-trio": 3.0,
+        "nouba-castelets": 1.0,
+        "native-d-auvers": -1.0,
+        "naya-d-agice": -3.0,
+        "nouba-du-saphir": -5.0,
+        "neealaube-samcof": -7.0
+      },
+      "normalized": {
+        "nanca-du-vivier": 1.0,
+        "noria-du-guelier": 0.8571,
+        "nemesis-du-trio": 0.7143,
+        "nouba-castelets": 0.5714,
+        "native-d-auvers": 0.4286,
+        "naya-d-agice": 0.2857,
+        "nouba-du-saphir": 0.1429,
+        "neealaube-samcof": 0.0
+      },
+      "mean_rank": {
+        "nanca-du-vivier": 0.0,
+        "noria-du-guelier": 1.0,
+        "nemesis-du-trio": 2.0,
+        "nouba-castelets": 3.0,
+        "native-d-auvers": 4.0,
+        "naya-d-agice": 5.0,
+        "nouba-du-saphir": 6.0,
+        "neealaube-samcof": 7.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "neealaube-samcof",
+        "name": "NEEALAUBE SAMCOF",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nouba-du-saphir",
+        "name": "NOUBA DU SAPHIR",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nemesis-du-trio",
+        "name": "NEMESIS DU TRIO",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 3 vs marché 8)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nanca-du-vivier",
+        "name": "NANCA DU VIVIER",
+        "number": 4,
+        "signals": [
+          "cote fondue de -23% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "naya-d-agice",
+        "name": "NAYA D'AGICE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "native-d-auvers",
+        "name": "NATIVE D'AUVERS",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "noria-du-guelier",
+        "name": "NORIA DU GUELIER",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nouba-castelets",
+        "name": "NOUBA CASTELETS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "nemesis-du-trio",
+      "nanca-du-vivier",
+      "noria-du-guelier"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "nanca-du-vivier",
+          "native-d-auvers",
+          "noria-du-guelier",
+          "nemesis-du-trio",
+          "neealaube-samcof",
+          "nouba-du-saphir",
+          "naya-d-agice",
+          "nouba-castelets"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 403)",
+        "fetched_at": "2026-12-30T10:51:55.037677+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "neealaube-samcof": 0.069001,
+      "nouba-du-saphir": 0.138001,
+      "nemesis-du-trio": 0.029572,
+      "nanca-du-vivier": 0.487063,
+      "naya-d-agice": 0.03312,
+      "native-d-auvers": 0.13355,
+      "noria-du-guelier": 0.046,
+      "nouba-castelets": 0.063693
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "nanca-du-vivier",
+      "noria-du-guelier",
+      "nemesis-du-trio",
+      "nouba-castelets",
+      "native-d-auvers"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 10.0,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · NEEALAUBE SAMCOF : aptitude",
+      "n°1 · NEEALAUBE SAMCOF : shoeing",
+      "n°2 · NOUBA DU SAPHIR : aptitude",
+      "n°2 · NOUBA DU SAPHIR : shoeing",
+      "n°3 · NEMESIS DU TRIO : aptitude",
+      "n°3 · NEMESIS DU TRIO : shoeing",
+      "n°4 · NANCA DU VIVIER : aptitude",
+      "n°4 · NANCA DU VIVIER : shoeing",
+      "n°5 · NAYA D'AGICE : aptitude",
+      "n°5 · NAYA D'AGICE : shoeing",
+      "n°6 · NATIVE D'AUVERS : aptitude",
+      "n°6 · NATIVE D'AUVERS : shoeing",
+      "n°7 · NORIA DU GUELIER : aptitude",
+      "n°7 · NORIA DU GUELIER : shoeing",
+      "n°8 · NOUBA CASTELETS : aptitude",
+      "n°8 · NOUBA CASTELETS : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 4.54 (saturé à 2.0) → 10.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (16 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-30T14:22:00+00:00",
+    "betting_close": "2026-12-30T14:12:00+00:00",
+    "race_started": false,
+    "now": "2026-12-30T10:52:09.990574+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 199.83,
+    "schedule": {
+      "start_ouagadougou": "2026-12-30T14:22:00+00:00",
+      "start_paris": "2026-12-30T15:22:00+01:00",
+      "close_lonab": "2026-12-30T14:12:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "nanca-du-vivier",
+          "number": 4,
+          "name": "NANCA DU VIVIER",
+          "odds": 1.7,
+          "p_win": 0.5234267665124813,
+          "p_top3": 0.7986,
+          "p_top5": 0.949,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "nouba-du-saphir",
+          "number": 2,
+          "name": "NOUBA DU SAPHIR",
+          "odds": 6.0,
+          "p_win": 0.13334670602775026,
+          "p_top3": 0.4601,
+          "p_top5": 0.7507,
+          "system_rank": 7
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "nanca-du-vivier",
+          "number": 4,
+          "name": "NANCA DU VIVIER",
+          "odds": 1.7,
+          "p_win": 0.5234267665124813,
+          "p_top3": 0.7986,
+          "p_top5": 0.949,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "nouba-du-saphir",
+          "number": 2,
+          "name": "NOUBA DU SAPHIR",
+          "odds": 6.0,
+          "p_win": 0.13334670602775026,
+          "p_top3": 0.4601,
+          "p_top5": 0.7507,
+          "system_rank": 7
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "nanca-du-vivier",
+        "number": 4,
+        "name": "NANCA DU VIVIER",
+        "odds": 1.7,
+        "p_win": 0.5234267665124813,
+        "p_top3": 0.7986,
+        "p_top5": 0.949,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "nouba-du-saphir",
+        "number": 2,
+        "name": "NOUBA DU SAPHIR",
+        "odds": 6.0,
+        "p_win": 0.13334670602775026,
+        "p_top3": 0.4601,
+        "p_top5": 0.7507,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "native-d-auvers",
+        "number": 6,
+        "name": "NATIVE D'AUVERS",
+        "odds": 6.2,
+        "p_win": 0.12868898750017643,
+        "p_top3": 0.45035,
+        "p_top5": 0.7421,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "neealaube-samcof",
+        "number": 1,
+        "name": "NEEALAUBE SAMCOF",
+        "odds": 12.0,
+        "p_win": 0.0628891127655977,
+        "p_top3": 0.3234,
+        "p_top5": 0.6071,
+        "system_rank": 8
+      },
+      {
+        "horse_id": "nouba-castelets",
+        "number": 8,
+        "name": "NOUBA CASTELETS",
+        "odds": 13.0,
+        "p_win": 0.05766109904449437,
+        "p_top3": 0.30535,
+        "p_top5": 0.58175,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "nanca-du-vivier",
+            "number": 4,
+            "name": "NANCA DU VIVIER",
+            "odds": 1.7,
+            "p_win": 0.5234267665124813,
+            "p_top3": 0.7986,
+            "p_top5": 0.949,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "nouba-du-saphir",
+            "number": 2,
+            "name": "NOUBA DU SAPHIR",
+            "odds": 6.0,
+            "p_win": 0.13334670602775026,
+            "p_top3": 0.4601,
+            "p_top5": 0.7507,
+            "system_rank": 7
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "nanca-du-vivier",
+            "number": 4,
+            "name": "NANCA DU VIVIER",
+            "odds": 1.7,
+            "p_win": 0.5234267665124813,
+            "p_top3": 0.7986,
+            "p_top5": 0.949,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "nouba-du-saphir",
+            "number": 2,
+            "name": "NOUBA DU SAPHIR",
+            "odds": 6.0,
+            "p_win": 0.13334670602775026,
+            "p_top3": 0.4601,
+            "p_top5": 0.7507,
+            "system_rank": 7
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 4,
+      "cheval": "NANCA DU VIVIER",
+      "horse_id": "nanca-du-vivier"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "NORIA DU GUELIER",
+      "horse_id": "noria-du-guelier"
+    },
+    {
+      "rang": 3,
+      "numero": 3,
+      "cheval": "NEMESIS DU TRIO",
+      "horse_id": "nemesis-du-trio"
+    },
+    {
+      "rang": 4,
+      "numero": 8,
+      "cheval": "NOUBA CASTELETS",
+      "horse_id": "nouba-castelets"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "NATIVE D'AUVERS",
+      "horse_id": "native-d-auvers"
+    },
+    {
+      "rang": 6,
+      "numero": 5,
+      "cheval": "NAYA D'AGICE",
+      "horse_id": "naya-d-agice"
+    },
+    {
+      "rang": 7,
+      "numero": 2,
+      "cheval": "NOUBA DU SAPHIR",
+      "horse_id": "nouba-du-saphir"
+    },
+    {
+      "rang": 8,
+      "numero": 1,
+      "cheval": "NEEALAUBE SAMCOF",
+      "horse_id": "neealaube-samcof"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 4,
+      "cheval": "NANCA DU VIVIER",
+      "score": 9.8778
+    },
+    {
+      "numero": 7,
+      "cheval": "NORIA DU GUELIER",
+      "score": 5.3357
+    },
+    {
+      "numero": 3,
+      "cheval": "NEMESIS DU TRIO",
+      "score": 5.222
+    },
+    {
+      "numero": 8,
+      "cheval": "NOUBA CASTELETS",
+      "score": 4.3035
+    },
+    {
+      "numero": 6,
+      "cheval": "NATIVE D'AUVERS",
+      "score": 4.0834
+    },
+    {
+      "numero": 5,
+      "cheval": "NAYA D'AGICE",
+      "score": 3.7844
+    },
+    {
+      "numero": 2,
+      "cheval": "NOUBA DU SAPHIR",
+      "score": 2.8917
+    },
+    {
+      "numero": 1,
+      "cheval": "NEEALAUBE SAMCOF",
+      "score": 2.2053
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 3.138,
+      "entropie_norm": 0.7374,
+      "p_favori": 0.5234,
+      "ratio_1_2": 3.9253
+    },
+    "p_gagnant_dans_selection": 0.9069,
+    "nb_attendu_dans_top5": 3.631,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9569,
+      "4": 0.588,
+      "5": 0.0857
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-30T10:45:26+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "96 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 4,
+        "cheval": "NANCA DU VIVIER",
+        "cote": 1.7,
+        "p_gagne": 0.5234,
+        "p_top3": 0.7986,
+        "p_top5": 0.949,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 2,
+        "cheval": "NOUBA DU SAPHIR",
+        "cote": 6.0,
+        "p_gagne": 0.1333,
+        "p_top3": 0.4601,
+        "p_top5": 0.7507,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 6,
+        "cheval": "NATIVE D'AUVERS",
+        "cote": 6.2,
+        "p_gagne": 0.1287,
+        "p_top3": 0.4503,
+        "p_top5": 0.7421,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 1,
+        "cheval": "NEEALAUBE SAMCOF",
+        "cote": 12.0,
+        "p_gagne": 0.0629,
+        "p_top3": 0.3234,
+        "p_top5": 0.6071,
+        "rang_systeme": 8
+      },
+      {
+        "numero": 8,
+        "cheval": "NOUBA CASTELETS",
+        "cote": 13.0,
+        "p_gagne": 0.0577,
+        "p_top3": 0.3054,
+        "p_top5": 0.5817,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2026-12-30T10:52:10.004029+00:00"
+}
