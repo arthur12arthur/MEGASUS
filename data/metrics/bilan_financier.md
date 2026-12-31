@@ -539,143 +539,37 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 Sur les 73 course(s) ayant les deux : tendance 2.75/5, final 2.74/5.
 
-## Tickets possibles — analyses du 30/12/2026
+## Tickets possibles — analyses du 31/12/2026
 
-### PRIX DE GIVERNY — DEAUVILLE-LA TOUQUES (course ouverte)
-Sélection : 12-16-7-10-8
-- 4+1, 5 chevaux combinés : 1 ligne(s), 300 FCFA → 12-16-7-10-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 12-16 / 12-7 / 12-10 / 12-8 / 16-7 / 16-10 / 16-8 / 7-10 / 7-8 / 10-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 12-16 / 12-7 / 12-10 / 12-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 12-16
+### PRIX DE SALVANHAC — PARIS-VINCENNES (course intermédiaire)
+Sélection : 9-14-10-12-4
+- Quarté, 5 chevaux combinés : 5 ligne(s), 1000 FCFA → 9-14-10-12 / 9-14-10-4 / 9-14-12-4 / 9-10-12-4 / 14-10-12-4
+- Quarté, 1 base + 4 : 4 ligne(s), 800 FCFA → 9-14-10-12 / 9-14-10-4 / 9-14-12-4 / 9-10-12-4
+- Quarté, 2 bases + 3 : 3 ligne(s), 600 FCFA → 9-14-10-12 / 9-14-10-4 / 9-14-12-4
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-14 / 9-10 / 9-12 / 9-4 / 14-10 / 14-12 / 14-4 / 10-12 / 10-4 / 12-4
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-14 / 9-10 / 9-12 / 9-4
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-14
 
-### PRIX DE L'HERMERAIE — DEAUVILLE (course intermédiaire)
-Sélection : 7-9-1-8-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-9 / 7-1 / 7-8 / 7-2 / 9-1 / 9-8 / 9-2 / 1-8 / 1-2 / 8-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-9 / 7-1 / 7-8 / 7-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-9
+### PRIX DE CHATELLERAULT — VINCENNES (course ouverte)
+Sélection : 2-10-1-4-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-10 / 2-1 / 2-4 / 2-8 / 10-1 / 10-4 / 10-8 / 1-4 / 1-8 / 4-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-10 / 2-1 / 2-4 / 2-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-10
 
-### PRIX DE LA POMMERAIE — DEAUVILLE (course lisible)
-Sélection : 1-8-6-3-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 1-8 / 1-6 / 1-3 / 1-2 / 8-6 / 8-3 / 8-2 / 6-3 / 6-2 / 3-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 1-8 / 1-6 / 1-3 / 1-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 1-8
+### PRIX DE THOUARS — VINCENNES (course lisible)
+Sélection : 9-4-11-2-10
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-4 / 9-11 / 9-2 / 9-10 / 4-11 / 4-2 / 4-10 / 11-2 / 11-10 / 2-10
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-4 / 9-11 / 9-2 / 9-10
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-4
 
-### PRIX DE LA CERISERAIE — DEAUVILLE (course intermédiaire)
-Sélection : 9-10-8-1-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-10 / 9-8 / 9-1 / 9-2 / 10-8 / 10-1 / 10-2 / 8-1 / 8-2 / 1-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-10 / 9-8 / 9-1 / 9-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-10
+### PRIX DE BOURG-EN-BRESSE — VINCENNES (course ouverte)
+Sélection : 7-2-4-9-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-2 / 7-4 / 7-9 / 7-6 / 2-4 / 2-9 / 2-6 / 4-9 / 4-6 / 9-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-2 / 7-4 / 7-9 / 7-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-2
 
-### PRIX DE LA PIERRE AUX FEES — DEAUVILLE (course intermédiaire)
-Sélection : 2-1-5-6-11
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-1 / 2-5 / 2-6 / 2-11 / 1-5 / 1-6 / 1-11 / 5-6 / 5-11 / 6-11
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-1 / 2-5 / 2-6 / 2-11
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-1
-
-### PRIX DU PONT JAPONAIS — DEAUVILLE (course ouverte)
-Sélection : 10-5-6-3-4
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-5 / 10-6 / 10-3 / 10-4 / 5-6 / 5-3 / 5-4 / 6-3 / 6-4 / 3-4
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-5 / 10-6 / 10-3 / 10-4
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-5
-
-### PRIX DU JARDIN D'EAU — DEAUVILLE (course ouverte)
-Sélection : 13-2-10-14-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 13-2 / 13-10 / 13-14 / 13-6 / 2-10 / 2-14 / 2-6 / 10-14 / 10-6 / 14-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 13-2 / 13-10 / 13-14 / 13-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 13-2
-
-### PRIX DE L'ATELIER DES NYMPHEAS — DEAUVILLE (course ouverte)
-Sélection : 11-1-7-3-5
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-1 / 11-7 / 11-3 / 11-5 / 1-7 / 1-3 / 1-5 / 7-3 / 7-5 / 3-5
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-1 / 11-7 / 11-3 / 11-5
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-1
-
-### PRIX DU CAFE PMU "LE MYROS" — PONTCHATEAU (course ouverte)
-Sélection : 8-17-7-16-13
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-17 / 8-7 / 8-16 / 8-13 / 17-7 / 17-16 / 17-13 / 7-16 / 7-13 / 16-13
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-17 / 8-7 / 8-16 / 8-13
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-17
-
-### PRIX DE LA VILLE DE PONTCHATEAU — PONTCHATEAU (course intermédiaire)
-Sélection : 13-18-12-5-17
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 13-18 / 13-12 / 13-5 / 13-17 / 18-12 / 18-5 / 18-17 / 12-5 / 12-17 / 5-17
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 13-18 / 13-12 / 13-5 / 13-17
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 13-18
-
-### PRIX DE LA SOCIETE DU TROTTEUR FRANCAIS — PONTCHATEAU (course ouverte)
-Sélection : 10-15-13-11-3
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-15 / 10-13 / 10-11 / 10-3 / 15-13 / 15-11 / 15-3 / 13-11 / 13-3 / 11-3
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-15 / 10-13 / 10-11 / 10-3
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-15
-
-### PRIX LECLERC DISTRIBUTION — PONTCHATEAU (course lisible)
-Sélection : 6-12-11-3-5
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-12 / 6-11 / 6-3 / 6-5 / 12-11 / 12-3 / 12-5 / 11-3 / 11-5 / 3-5
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-12 / 6-11 / 6-3 / 6-5
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-12
-
-### PRIX DU COMITE REGIONAL DE L'OUEST — PONTCHATEAU (course lisible)
-Sélection : 16-13-11-9-12
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 16-13 / 16-11 / 16-9 / 16-12 / 13-11 / 13-9 / 13-12 / 11-9 / 11-12 / 9-12
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 16-13 / 16-11 / 16-9 / 16-12
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 16-13
-
-### PRIX YVES ET JEAN MOYON — PONTCHATEAU (course lisible)
-Sélection : 9-13-11-14-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-13 / 9-11 / 9-14 / 9-8 / 13-11 / 13-14 / 13-8 / 11-14 / 11-8 / 14-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-13 / 9-11 / 9-14 / 9-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-13
-
-### PRIX DES AMATEURS — PONTCHATEAU (course intermédiaire)
-Sélection : 3-13-12-4-7
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 3-13 / 3-12 / 3-4 / 3-7 / 13-12 / 13-4 / 13-7 / 12-4 / 12-7 / 4-7
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 3-13 / 3-12 / 3-4 / 3-7
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 3-13
-
-### PRIX DE SAINT-LEONARD — VINCENNES (course intermédiaire)
-Sélection : 10-7-12-11-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-7 / 10-12 / 10-11 / 10-9 / 7-12 / 7-11 / 7-9 / 12-11 / 12-9 / 11-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-7 / 10-12 / 10-11 / 10-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-7
-
-### PRIX DE GRAY — VINCENNES (course ouverte)
-Sélection : 7-9-1-2-11
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-9 / 7-1 / 7-2 / 7-11 / 9-1 / 9-2 / 9-11 / 1-2 / 1-11 / 2-11
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-9 / 7-1 / 7-2 / 7-11
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-9
-
-### PRIX DE THOISSEY — VINCENNES (course lisible)
-Sélection : 4-2-6-1-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-2 / 4-6 / 4-1 / 4-8 / 2-6 / 2-1 / 2-8 / 6-1 / 6-8 / 1-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-2 / 4-6 / 4-1 / 4-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-2
-
-### PRIX DE BARCELONNETTE — VINCENNES (course ouverte)
-Sélection : 14-13-11-5-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 14-13 / 14-11 / 14-5 / 14-2 / 13-11 / 13-5 / 13-2 / 11-5 / 11-2 / 5-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 14-13 / 14-11 / 14-5 / 14-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 14-13
-
-### PRIX DE LA MEUSE — VINCENNES (course intermédiaire)
-Sélection : 8-7-6-5-2
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-7 / 8-6 / 8-5 / 8-2 / 7-6 / 7-5 / 7-2 / 6-5 / 6-2 / 5-2
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-7 / 8-6 / 8-5 / 8-2
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-7
-
-### PRIX DE BELLE ILE — VINCENNES (course intermédiaire)
-Sélection : 11-4-5-1-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-4 / 11-5 / 11-1 / 11-6 / 4-5 / 4-1 / 4-6 / 5-1 / 5-6 / 1-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-4 / 11-5 / 11-1 / 11-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-4
-
-### PRIX DES EGLANTIERS — VINCENNES (course lisible)
-Sélection : 8-6-7-3-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-6 / 8-7 / 8-3 / 8-9 / 6-7 / 6-3 / 6-9 / 7-3 / 7-9 / 3-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-6 / 8-7 / 8-3 / 8-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-6
-
-### PRIX DE LA NIEVRE — VINCENNES (course ouverte)
-Sélection : 6-7-11-9-1
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-7 / 6-11 / 6-9 / 6-1 / 7-11 / 7-9 / 7-1 / 11-9 / 11-1 / 9-1
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-7 / 6-11 / 6-9 / 6-1
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-7
+### PRIX DE MONTAUBAN — VINCENNES (course ouverte)
+Sélection : 7-1-13-8-9
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-1 / 7-13 / 7-8 / 7-9 / 1-13 / 1-8 / 1-9 / 13-8 / 13-9 / 8-9
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-1 / 7-13 / 7-8 / 7-9
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-1
