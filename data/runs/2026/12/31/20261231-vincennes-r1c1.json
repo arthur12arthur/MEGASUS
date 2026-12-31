@@ -1,0 +1,1540 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261231-vincennes-r1c1",
+  "date": "2026-12-31",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2026-12-31",
+    "start_time": "2026-12-31T11:13:00+00:00",
+    "race_number": 1,
+    "name": "PRIX DE CHATELLERAULT",
+    "distance_m": 2850,
+    "terrain": null,
+    "prize": 51000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/31122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-31T10:24:33.273488+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "oladyladylay",
+        "name": "OLADYLADYLAY",
+        "number": 1,
+        "odds_pdf": 5.7,
+        "odds_latest": 6.2,
+        "delta": 0.08771929824561403,
+        "implied_shift": 0.014148273910582904,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "onirique",
+        "name": "ONIRIQUE",
+        "number": 2,
+        "odds_pdf": 4.1,
+        "odds_latest": 4.0,
+        "delta": -0.02439024390243894,
+        "implied_shift": -0.006097560975609734,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ouragane-jenilou",
+        "name": "OURAGANE JENILOU",
+        "number": 3,
+        "odds_pdf": 10.0,
+        "odds_latest": 11.0,
+        "delta": 0.1,
+        "implied_shift": 0.009090909090909094,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "of-america",
+        "name": "OF AMERICA",
+        "number": 4,
+        "odds_pdf": 7.3,
+        "odds_latest": 8.7,
+        "delta": 0.19178082191780815,
+        "implied_shift": 0.02204377263423081,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "olivia-de-mer",
+        "name": "OLIVIA DE MER",
+        "number": 5,
+        "odds_pdf": 13.0,
+        "odds_latest": 10.0,
+        "delta": -0.23076923076923078,
+        "implied_shift": -0.023076923076923078,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "olympe-de-beline",
+        "name": "OLYMPE DE BELINE",
+        "number": 6,
+        "odds_pdf": 17.0,
+        "odds_latest": 20.0,
+        "delta": 0.17647058823529413,
+        "implied_shift": 0.008823529411764702,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "only-africa",
+        "name": "ONLY AFRICA",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ovation-du-choquel",
+        "name": "OVATION DU CHOQUEL",
+        "number": 8,
+        "odds_pdf": 10.0,
+        "odds_latest": 10.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ola-valliere",
+        "name": "OLA VALLIERE",
+        "number": 9,
+        "odds_pdf": 28.0,
+        "odds_latest": 28.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "on-the-beach",
+        "name": "ON THE BEACH",
+        "number": 10,
+        "odds_pdf": 6.2,
+        "odds_latest": 5.4,
+        "delta": -0.1290322580645161,
+        "implied_shift": -0.023894862604540018,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "oladyladylay",
+      "onirique",
+      "ouragane-jenilou",
+      "of-america",
+      "olivia-de-mer",
+      "olympe-de-beline",
+      "only-africa",
+      "ovation-du-choquel",
+      "ola-valliere",
+      "on-the-beach"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "oladyladylay",
+        "name": "OLADYLADYLAY",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.792832949516455,
+          "forme": 4.444444444444445,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.4158,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "only-africa",
+        "name": "ONLY AFRICA",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.300062080807125,
+          "forme": 6.029850746268656,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.2911,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "onirique",
+        "name": "ONIRIQUE",
+        "number": 2,
+        "dimensions": {
+          "historique": 9.792832949516455,
+          "forme": 4.081632653061225,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.2545,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ouragane-jenilou",
+        "name": "OURAGANE JENILOU",
+        "number": 3,
+        "dimensions": {
+          "historique": 8.132735720121309,
+          "forme": 3.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.2694,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "of-america",
+        "name": "OF AMERICA",
+        "number": 4,
+        "dimensions": {
+          "historique": 7.264630053445259,
+          "forme": 3.2985074626865667,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.5019,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ola-valliere",
+        "name": "OLA VALLIERE",
+        "number": 9,
+        "dimensions": {
+          "historique": 7.070429321163733,
+          "forme": 3.2238805970149254,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3609,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "on-the-beach",
+        "name": "ON THE BEACH",
+        "number": 10,
+        "dimensions": {
+          "historique": 7.083333333333334,
+          "forme": 3.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.3282,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ovation-du-choquel",
+        "name": "OVATION DU CHOQUEL",
+        "number": 8,
+        "dimensions": {
+          "historique": 4.9764243167096796,
+          "forme": 4.17910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.6221,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "olympe-de-beline",
+        "name": "OLYMPE DE BELINE",
+        "number": 6,
+        "dimensions": {
+          "historique": 4.95373849039756,
+          "forme": 2.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.8665,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "olivia-de-mer",
+        "name": "OLIVIA DE MER",
+        "number": 5,
+        "dimensions": {
+          "historique": 4.9079298265228,
+          "forme": 2.5074626865671643,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.8411,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "oladyladylay",
+      "only-africa",
+      "onirique",
+      "ouragane-jenilou",
+      "of-america",
+      "ola-valliere",
+      "on-the-beach",
+      "ovation-du-choquel",
+      "olympe-de-beline",
+      "olivia-de-mer"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "oladyladylay": {
+          "horse_id": "oladyladylay",
+          "name": "OLADYLADYLAY",
+          "p_win": 0.19188,
+          "p_top3": 0.53646,
+          "p_top5": 0.79592,
+          "expected_position": 3.6166,
+          "position_distribution": {
+            "1": 0.19188,
+            "2": 0.18208,
+            "3": 0.1625,
+            "4": 0.14394,
+            "5": 0.11552,
+            "6": 0.087,
+            "7": 0.06224,
+            "8": 0.0356,
+            "9": 0.01518,
+            "10": 0.00406
+          }
+        },
+        "onirique": {
+          "horse_id": "onirique",
+          "name": "ONIRIQUE",
+          "p_win": 0.18326,
+          "p_top3": 0.5092,
+          "p_top5": 0.7703,
+          "expected_position": 3.7677,
+          "position_distribution": {
+            "1": 0.18326,
+            "2": 0.168,
+            "3": 0.15794,
+            "4": 0.14034,
+            "5": 0.12076,
+            "6": 0.09566,
+            "7": 0.06754,
+            "8": 0.04164,
+            "9": 0.019,
+            "10": 0.00586
+          }
+        },
+        "ouragane-jenilou": {
+          "horse_id": "ouragane-jenilou",
+          "name": "OURAGANE JENILOU",
+          "p_win": 0.10976,
+          "p_top3": 0.3444,
+          "p_top5": 0.59222,
+          "expected_position": 4.8321,
+          "position_distribution": {
+            "1": 0.10976,
+            "2": 0.11634,
+            "3": 0.1183,
+            "4": 0.12488,
+            "5": 0.12294,
+            "6": 0.12112,
+            "7": 0.11048,
+            "8": 0.09034,
+            "9": 0.06068,
+            "10": 0.02516
+          }
+        },
+        "of-america": {
+          "horse_id": "of-america",
+          "name": "OF AMERICA",
+          "p_win": 0.0762,
+          "p_top3": 0.24556,
+          "p_top5": 0.45256,
+          "expected_position": 5.6829,
+          "position_distribution": {
+            "1": 0.0762,
+            "2": 0.0806,
+            "3": 0.08876,
+            "4": 0.09758,
+            "5": 0.10942,
+            "6": 0.12228,
+            "7": 0.12784,
+            "8": 0.12696,
+            "9": 0.10602,
+            "10": 0.06434
+          }
+        },
+        "olivia-de-mer": {
+          "horse_id": "olivia-de-mer",
+          "name": "OLIVIA DE MER",
+          "p_win": 0.03294,
+          "p_top3": 0.1123,
+          "p_top5": 0.22156,
+          "expected_position": 7.4791,
+          "position_distribution": {
+            "1": 0.03294,
+            "2": 0.03694,
+            "3": 0.04242,
+            "4": 0.05044,
+            "5": 0.05882,
+            "6": 0.07508,
+            "7": 0.09646,
+            "8": 0.12968,
+            "9": 0.18616,
+            "10": 0.29106
+          }
+        },
+        "olympe-de-beline": {
+          "horse_id": "olympe-de-beline",
+          "name": "OLYMPE DE BELINE",
+          "p_win": 0.0351,
+          "p_top3": 0.1142,
+          "p_top5": 0.22624,
+          "expected_position": 7.4529,
+          "position_distribution": {
+            "1": 0.0351,
+            "2": 0.03706,
+            "3": 0.04204,
+            "4": 0.05178,
+            "5": 0.06026,
+            "6": 0.07432,
+            "7": 0.09554,
+            "8": 0.1296,
+            "9": 0.18534,
+            "10": 0.28896
+          }
+        },
+        "only-africa": {
+          "horse_id": "only-africa",
+          "name": "ONLY AFRICA",
+          "p_win": 0.18462,
+          "p_top3": 0.51806,
+          "p_top5": 0.77636,
+          "expected_position": 3.7318,
+          "position_distribution": {
+            "1": 0.18462,
+            "2": 0.17158,
+            "3": 0.16186,
+            "4": 0.13882,
+            "5": 0.11948,
+            "6": 0.09372,
+            "7": 0.06562,
+            "8": 0.03992,
+            "9": 0.01908,
+            "10": 0.0053
+          }
+        },
+        "ovation-du-choquel": {
+          "horse_id": "ovation-du-choquel",
+          "name": "OVATION DU CHOQUEL",
+          "p_win": 0.04816,
+          "p_top3": 0.16098,
+          "p_top5": 0.31268,
+          "expected_position": 6.6859,
+          "position_distribution": {
+            "1": 0.04816,
+            "2": 0.05264,
+            "3": 0.06018,
+            "4": 0.0692,
+            "5": 0.0825,
+            "6": 0.09816,
+            "7": 0.12072,
+            "8": 0.14412,
+            "9": 0.16756,
+            "10": 0.15676
+          }
+        },
+        "ola-valliere": {
+          "horse_id": "ola-valliere",
+          "name": "OLA VALLIERE",
+          "p_win": 0.06916,
+          "p_top3": 0.23094,
+          "p_top5": 0.42902,
+          "expected_position": 5.8616,
+          "position_distribution": {
+            "1": 0.06916,
+            "2": 0.07778,
+            "3": 0.084,
+            "4": 0.0915,
+            "5": 0.10658,
+            "6": 0.11376,
+            "7": 0.1286,
+            "8": 0.13124,
+            "9": 0.1205,
+            "10": 0.07688
+          }
+        },
+        "on-the-beach": {
+          "horse_id": "on-the-beach",
+          "name": "ON THE BEACH",
+          "p_win": 0.06892,
+          "p_top3": 0.2279,
+          "p_top5": 0.42314,
+          "expected_position": 5.8894,
+          "position_distribution": {
+            "1": 0.06892,
+            "2": 0.07698,
+            "3": 0.082,
+            "4": 0.09152,
+            "5": 0.10372,
+            "6": 0.1189,
+            "7": 0.12496,
+            "8": 0.1309,
+            "9": 0.12048,
+            "10": 0.08162
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "oladyladylay",
+          "only-africa",
+          "onirique"
+        ],
+        "23": [
+          "oladyladylay",
+          "only-africa",
+          "onirique"
+        ],
+        "37": [
+          "oladyladylay",
+          "only-africa",
+          "onirique"
+        ],
+        "51": [
+          "oladyladylay",
+          "only-africa",
+          "onirique"
+        ],
+        "73": [
+          "oladyladylay",
+          "only-africa",
+          "onirique"
+        ]
+      },
+      "reference_top": [
+        "oladyladylay",
+        "onirique",
+        "only-africa"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "oladyladylay": 10.0,
+        "only-africa": 5.0,
+        "onirique": 0.0
+      },
+      "order": [
+        "oladyladylay",
+        "only-africa",
+        "onirique"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "oladyladylay": 9.0,
+        "only-africa": 8.0,
+        "onirique": 7.0,
+        "ouragane-jenilou": 6.0,
+        "of-america": 5.0,
+        "ola-valliere": 4.0,
+        "on-the-beach": 3.0,
+        "ovation-du-choquel": 2.0,
+        "olympe-de-beline": 1.0,
+        "olivia-de-mer": 0.0
+      },
+      "order": [
+        "oladyladylay",
+        "only-africa",
+        "onirique",
+        "ouragane-jenilou",
+        "of-america",
+        "ola-valliere",
+        "on-the-beach",
+        "ovation-du-choquel",
+        "olympe-de-beline",
+        "olivia-de-mer"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "oladyladylay",
+        "only-africa",
+        "onirique",
+        "ouragane-jenilou",
+        "of-america",
+        "ola-valliere",
+        "on-the-beach",
+        "ovation-du-choquel",
+        "olympe-de-beline",
+        "olivia-de-mer"
+      ],
+      "copeland": {
+        "oladyladylay": 9.0,
+        "only-africa": 7.0,
+        "onirique": 5.0,
+        "ouragane-jenilou": 3.0,
+        "of-america": 1.0,
+        "ola-valliere": -1.0,
+        "on-the-beach": -3.0,
+        "ovation-du-choquel": -5.0,
+        "olympe-de-beline": -7.0,
+        "olivia-de-mer": -9.0
+      },
+      "normalized": {
+        "oladyladylay": 1.0,
+        "only-africa": 0.8889,
+        "onirique": 0.7778,
+        "ouragane-jenilou": 0.6667,
+        "of-america": 0.5556,
+        "ola-valliere": 0.4444,
+        "on-the-beach": 0.3333,
+        "ovation-du-choquel": 0.2222,
+        "olympe-de-beline": 0.1111,
+        "olivia-de-mer": 0.0
+      },
+      "mean_rank": {
+        "oladyladylay": 0.0,
+        "only-africa": 1.0,
+        "onirique": 2.0,
+        "ouragane-jenilou": 3.0,
+        "of-america": 4.0,
+        "ola-valliere": 5.0,
+        "on-the-beach": 6.0,
+        "ovation-du-choquel": 7.0,
+        "olympe-de-beline": 8.0,
+        "olivia-de-mer": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "oladyladylay",
+        "name": "OLADYLADYLAY",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "onirique",
+        "name": "ONIRIQUE",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ouragane-jenilou",
+        "name": "OURAGANE JENILOU",
+        "number": 3,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 4 vs marché 8)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "of-america",
+        "name": "OF AMERICA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "olivia-de-mer",
+        "name": "OLIVIA DE MER",
+        "number": 5,
+        "signals": [
+          "cote fondue de -23% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "olympe-de-beline",
+        "name": "OLYMPE DE BELINE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "only-africa",
+        "name": "ONLY AFRICA",
+        "number": 7,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ovation-du-choquel",
+        "name": "OVATION DU CHOQUEL",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ola-valliere",
+        "name": "OLA VALLIERE",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "on-the-beach",
+        "name": "ON THE BEACH",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "ouragane-jenilou",
+      "olivia-de-mer",
+      "only-africa"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "on-the-beach",
+          "onirique",
+          "oladyladylay",
+          "only-africa",
+          "of-america",
+          "ouragane-jenilou",
+          "olivia-de-mer",
+          "olympe-de-beline",
+          "ovation-du-choquel",
+          "ola-valliere"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T10:24:18.705437+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "oladyladylay": 0.135762,
+      "onirique": 0.21043,
+      "ouragane-jenilou": 0.07652,
+      "of-america": 0.09675,
+      "olivia-de-mer": 0.084172,
+      "olympe-de-beline": 0.042086,
+      "only-africa": 0.084172,
+      "ovation-du-choquel": 0.084172,
+      "ola-valliere": 0.030061,
+      "on-the-beach": 0.155874
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "oladyladylay",
+      "only-africa",
+      "onirique",
+      "ouragane-jenilou",
+      "of-america"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.354,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 0.6235,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · OLADYLADYLAY : aptitude",
+      "n°1 · OLADYLADYLAY : shoeing",
+      "n°2 · ONIRIQUE : aptitude",
+      "n°2 · ONIRIQUE : shoeing",
+      "n°3 · OURAGANE JENILOU : aptitude",
+      "n°3 · OURAGANE JENILOU : shoeing",
+      "n°4 · OF AMERICA : aptitude",
+      "n°4 · OF AMERICA : shoeing",
+      "n°5 · OLIVIA DE MER : aptitude",
+      "n°5 · OLIVIA DE MER : shoeing",
+      "n°6 · OLYMPE DE BELINE : aptitude",
+      "n°6 · OLYMPE DE BELINE : shoeing",
+      "n°7 · ONLY AFRICA : aptitude",
+      "n°7 · ONLY AFRICA : shoeing",
+      "n°8 · OVATION DU CHOQUEL : aptitude",
+      "n°8 · OVATION DU CHOQUEL : shoeing",
+      "n°9 · OLA VALLIERE : aptitude",
+      "n°9 · OLA VALLIERE : shoeing",
+      "n°10 · ON THE BEACH : aptitude",
+      "n°10 · ON THE BEACH : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.12 (saturé à 2.0) → 0.6/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (20 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2026-12-31T11:13:00+00:00",
+    "betting_close": "2026-12-31T11:03:00+00:00",
+    "race_started": false,
+    "now": "2026-12-31T10:24:33.343279+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 38.44,
+    "schedule": {
+      "start_ouagadougou": "2026-12-31T11:13:00+00:00",
+      "start_paris": "2026-12-31T12:13:00+01:00",
+      "close_lonab": "2026-12-31T11:03:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "onirique",
+        "number": 2,
+        "name": "ONIRIQUE",
+        "odds": 4.0,
+        "p_win": 0.22147443643880393,
+        "p_top3": 0.4802,
+        "p_top5": 0.69545,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "on-the-beach",
+        "number": 10,
+        "name": "ON THE BEACH",
+        "odds": 5.4,
+        "p_win": 0.1599567973354644,
+        "p_top3": 0.39865,
+        "p_top5": 0.62165,
+        "system_rank": 7
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "oladyladylay",
+        "number": 1,
+        "name": "OLADYLADYLAY",
+        "odds": 6.2,
+        "p_win": 0.1377041234014933,
+        "p_top3": 0.37205,
+        "p_top5": 0.59185,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "of-america",
+        "number": 4,
+        "name": "OF AMERICA",
+        "odds": 8.7,
+        "p_win": 0.09537104212904557,
+        "p_top3": 0.30895,
+        "p_top5": 0.52135,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "ovation-du-choquel",
+        "number": 8,
+        "name": "OVATION DU CHOQUEL",
+        "odds": 10.0,
+        "p_win": 0.08200441859703407,
+        "p_top3": 0.28455,
+        "p_top5": 0.4921,
+        "system_rank": 8
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 1,
+      "cheval": "OLADYLADYLAY",
+      "horse_id": "oladyladylay"
+    },
+    {
+      "rang": 2,
+      "numero": 7,
+      "cheval": "ONLY AFRICA",
+      "horse_id": "only-africa"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "ONIRIQUE",
+      "horse_id": "onirique"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "OURAGANE JENILOU",
+      "horse_id": "ouragane-jenilou"
+    },
+    {
+      "rang": 5,
+      "numero": 4,
+      "cheval": "OF AMERICA",
+      "horse_id": "of-america"
+    },
+    {
+      "rang": 6,
+      "numero": 9,
+      "cheval": "OLA VALLIERE",
+      "horse_id": "ola-valliere"
+    },
+    {
+      "rang": 7,
+      "numero": 10,
+      "cheval": "ON THE BEACH",
+      "horse_id": "on-the-beach"
+    },
+    {
+      "rang": 8,
+      "numero": 8,
+      "cheval": "OVATION DU CHOQUEL",
+      "horse_id": "ovation-du-choquel"
+    },
+    {
+      "rang": 9,
+      "numero": 6,
+      "cheval": "OLYMPE DE BELINE",
+      "horse_id": "olympe-de-beline"
+    },
+    {
+      "rang": 10,
+      "numero": 5,
+      "cheval": "OLIVIA DE MER",
+      "horse_id": "olivia-de-mer"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 1,
+      "cheval": "OLADYLADYLAY",
+      "score": 7.4158
+    },
+    {
+      "numero": 7,
+      "cheval": "ONLY AFRICA",
+      "score": 7.2911
+    },
+    {
+      "numero": 2,
+      "cheval": "ONIRIQUE",
+      "score": 7.2545
+    },
+    {
+      "numero": 3,
+      "cheval": "OURAGANE JENILOU",
+      "score": 6.2694
+    },
+    {
+      "numero": 4,
+      "cheval": "OF AMERICA",
+      "score": 5.5019
+    },
+    {
+      "numero": 9,
+      "cheval": "OLA VALLIERE",
+      "score": 5.3609
+    },
+    {
+      "numero": 10,
+      "cheval": "ON THE BEACH",
+      "score": 5.3282
+    },
+    {
+      "numero": 8,
+      "cheval": "OVATION DU CHOQUEL",
+      "score": 4.6221
+    },
+    {
+      "numero": 6,
+      "cheval": "OLYMPE DE BELINE",
+      "score": 3.8665
+    },
+    {
+      "numero": 5,
+      "cheval": "OLIVIA DE MER",
+      "score": 3.8411
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 7.6596,
+      "entropie_norm": 0.9359,
+      "p_favori": 0.2215,
+      "ratio_1_2": 1.3846
+    },
+    "p_gagnant_dans_selection": 0.6977,
+    "nb_attendu_dans_top5": 2.922,
+    "p_au_moins": {
+      "1": 0.9992,
+      "2": 0.9666,
+      "3": 0.7127,
+      "4": 0.2298,
+      "5": 0.0141
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-31T10:15:55+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "71 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "ONIRIQUE",
+        "cote": 4.0,
+        "p_gagne": 0.2215,
+        "p_top3": 0.4802,
+        "p_top5": 0.6955,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 10,
+        "cheval": "ON THE BEACH",
+        "cote": 5.4,
+        "p_gagne": 0.16,
+        "p_top3": 0.3987,
+        "p_top5": 0.6217,
+        "rang_systeme": 7
+      },
+      {
+        "numero": 1,
+        "cheval": "OLADYLADYLAY",
+        "cote": 6.2,
+        "p_gagne": 0.1377,
+        "p_top3": 0.372,
+        "p_top5": 0.5918,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "OF AMERICA",
+        "cote": 8.7,
+        "p_gagne": 0.0954,
+        "p_top3": 0.309,
+        "p_top5": 0.5213,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 8,
+        "cheval": "OVATION DU CHOQUEL",
+        "cote": 10.0,
+        "p_gagne": 0.082,
+        "p_top3": 0.2846,
+        "p_top5": 0.4921,
+        "rang_systeme": 8
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-31:R1C1",
+  "stored_at": "2026-12-31T10:24:33.434404+00:00"
+}
