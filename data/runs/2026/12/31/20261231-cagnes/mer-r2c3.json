@@ -1,0 +1,1310 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20261231-cagnes/mer-r2c3",
+  "date": "2026-12-31",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "CAGNES/MER",
+    "date": "2026-12-31",
+    "start_time": "2026-12-31T13:15:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE LA VENDEE",
+    "distance_m": 4200,
+    "terrain": null,
+    "prize": 45000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/31122026",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2026-12-31T17:26:38.590433+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 1,
+        "odds_pdf": 2.2,
+        "odds_latest": 2.6,
+        "delta": 0.18181818181818177,
+        "implied_shift": 0.06993006993006995,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "sopran-mistery",
+        "name": "SOPRAN MISTERY",
+        "number": 2,
+        "odds_pdf": 20.0,
+        "odds_latest": 19.0,
+        "delta": -0.05,
+        "implied_shift": -0.0026315789473684154,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lacryma-christi",
+        "name": "LACRYMA CHRISTI",
+        "number": 3,
+        "odds_pdf": 6.1,
+        "odds_latest": 3.5,
+        "delta": -0.4262295081967213,
+        "implied_shift": -0.12177985948477749,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      },
+      {
+        "horse_id": "leandro-nonantais",
+        "name": "LEANDRO NONANTAIS",
+        "number": 4,
+        "odds_pdf": 3.8,
+        "odds_latest": 4.7,
+        "delta": 0.236842105263158,
+        "implied_shift": 0.05039193729003358,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "jango-d-airy",
+        "name": "JANGO D'AIRY",
+        "number": 5,
+        "odds_pdf": 16.0,
+        "odds_latest": 24.0,
+        "delta": 0.5,
+        "implied_shift": 0.020833333333333336,
+        "direction": "derive",
+        "non_runner_alert": false,
+        "note": "cote en dérive à la hausse"
+      },
+      {
+        "horse_id": "lady-di-la-colmine",
+        "name": "LADY DI LA COLMINE",
+        "number": 6,
+        "odds_pdf": 10.0,
+        "odds_latest": 12.0,
+        "delta": 0.2,
+        "implied_shift": 0.016666666666666677,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "walks-like-the-man",
+        "name": "WALKS LIKE THE MAN",
+        "number": 7,
+        "odds_pdf": 10.0,
+        "odds_latest": 8.3,
+        "delta": -0.16999999999999993,
+        "implied_shift": -0.020481927710843353,
+        "direction": "raccourci",
+        "non_runner_alert": false,
+        "note": "cote fondue sans justification visible dans le journal"
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "reve-de-prince",
+      "sopran-mistery",
+      "lacryma-christi",
+      "leandro-nonantais",
+      "jango-d-airy",
+      "lady-di-la-colmine",
+      "walks-like-the-man"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "lacryma-christi",
+        "name": "LACRYMA CHRISTI",
+        "number": 3,
+        "dimensions": {
+          "historique": 6.58174648320605,
+          "forme": 5.134328358208955,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.9759,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "leandro-nonantais",
+        "name": "LEANDRO NONANTAIS",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.243023681014634,
+          "forme": 5.052238805970149,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.7446,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "sopran-mistery",
+        "name": "SOPRAN MISTERY",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.9446182944170545,
+          "forme": 2.4328358208955225,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.6374,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "jango-d-airy",
+        "name": "JANGO D'AIRY",
+        "number": 5,
+        "dimensions": {
+          "historique": 8.003859528777294,
+          "forme": 1.5820895522388059,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.3157,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.961538461538462,
+          "forme": 4.26865671641791,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.2529,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "walks-like-the-man",
+        "name": "WALKS LIKE THE MAN",
+        "number": 7,
+        "dimensions": {
+          "historique": 6.1695982873674815,
+          "forme": 2.761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7428,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lady-di-la-colmine",
+        "name": "LADY DI LA COLMINE",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.096421216140277,
+          "forme": 1.7761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.2879,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "lacryma-christi",
+      "leandro-nonantais",
+      "sopran-mistery",
+      "jango-d-airy",
+      "reve-de-prince",
+      "walks-like-the-man",
+      "lady-di-la-colmine"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "reve-de-prince": {
+          "horse_id": "reve-de-prince",
+          "name": "REVE DE PRINCE",
+          "p_win": 0.1339,
+          "p_top3": 0.4168,
+          "p_top5": 0.71374,
+          "expected_position": 4.0345,
+          "position_distribution": {
+            "1": 0.1339,
+            "2": 0.1395,
+            "3": 0.1434,
+            "4": 0.14648,
+            "5": 0.15046,
+            "6": 0.15062,
+            "7": 0.13564
+          }
+        },
+        "sopran-mistery": {
+          "horse_id": "sopran-mistery",
+          "name": "SOPRAN MISTERY",
+          "p_win": 0.16532,
+          "p_top3": 0.48526,
+          "p_top5": 0.78174,
+          "expected_position": 3.6903,
+          "position_distribution": {
+            "1": 0.16532,
+            "2": 0.16274,
+            "3": 0.1572,
+            "4": 0.15364,
+            "5": 0.14284,
+            "6": 0.12864,
+            "7": 0.08962
+          }
+        },
+        "lacryma-christi": {
+          "horse_id": "lacryma-christi",
+          "name": "LACRYMA CHRISTI",
+          "p_win": 0.19912,
+          "p_top3": 0.55108,
+          "p_top5": 0.83504,
+          "expected_position": 3.3938,
+          "position_distribution": {
+            "1": 0.19912,
+            "2": 0.18324,
+            "3": 0.16872,
+            "4": 0.151,
+            "5": 0.13296,
+            "6": 0.10146,
+            "7": 0.0635
+          }
+        },
+        "leandro-nonantais": {
+          "horse_id": "leandro-nonantais",
+          "name": "LEANDRO NONANTAIS",
+          "p_win": 0.17284,
+          "p_top3": 0.5037,
+          "p_top5": 0.8016,
+          "expected_position": 3.5989,
+          "position_distribution": {
+            "1": 0.17284,
+            "2": 0.1693,
+            "3": 0.16156,
+            "4": 0.15752,
+            "5": 0.14038,
+            "6": 0.11804,
+            "7": 0.08036
+          }
+        },
+        "jango-d-airy": {
+          "horse_id": "jango-d-airy",
+          "name": "JANGO D'AIRY",
+          "p_win": 0.13848,
+          "p_top3": 0.42892,
+          "p_top5": 0.72494,
+          "expected_position": 3.9769,
+          "position_distribution": {
+            "1": 0.13848,
+            "2": 0.14366,
+            "3": 0.14678,
+            "4": 0.14712,
+            "5": 0.1489,
+            "6": 0.14768,
+            "7": 0.12738
+          }
+        },
+        "lady-di-la-colmine": {
+          "horse_id": "lady-di-la-colmine",
+          "name": "LADY DI LA COLMINE",
+          "p_win": 0.08436,
+          "p_top3": 0.27636,
+          "p_top5": 0.52704,
+          "expected_position": 4.8415,
+          "position_distribution": {
+            "1": 0.08436,
+            "2": 0.09104,
+            "3": 0.10096,
+            "4": 0.11416,
+            "5": 0.13652,
+            "6": 0.17774,
+            "7": 0.29522
+          }
+        },
+        "walks-like-the-man": {
+          "horse_id": "walks-like-the-man",
+          "name": "WALKS LIKE THE MAN",
+          "p_win": 0.10598,
+          "p_top3": 0.33788,
+          "p_top5": 0.6159,
+          "expected_position": 4.4641,
+          "position_distribution": {
+            "1": 0.10598,
+            "2": 0.11052,
+            "3": 0.12138,
+            "4": 0.13008,
+            "5": 0.14794,
+            "6": 0.17582,
+            "7": 0.20828
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "lacryma-christi",
+          "leandro-nonantais",
+          "sopran-mistery"
+        ],
+        "23": [
+          "lacryma-christi",
+          "leandro-nonantais",
+          "sopran-mistery"
+        ],
+        "37": [
+          "lacryma-christi",
+          "leandro-nonantais",
+          "sopran-mistery"
+        ],
+        "51": [
+          "lacryma-christi",
+          "leandro-nonantais",
+          "sopran-mistery"
+        ],
+        "73": [
+          "lacryma-christi",
+          "leandro-nonantais",
+          "sopran-mistery"
+        ]
+      },
+      "reference_top": [
+        "lacryma-christi",
+        "leandro-nonantais",
+        "sopran-mistery"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "lacryma-christi": 10.0,
+        "leandro-nonantais": 5.0,
+        "sopran-mistery": 0.0
+      },
+      "order": [
+        "lacryma-christi",
+        "leandro-nonantais",
+        "sopran-mistery"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "lacryma-christi": 6.0,
+        "leandro-nonantais": 5.0,
+        "sopran-mistery": 4.0,
+        "jango-d-airy": 3.0,
+        "reve-de-prince": 2.0,
+        "walks-like-the-man": 1.0,
+        "lady-di-la-colmine": 0.0
+      },
+      "order": [
+        "lacryma-christi",
+        "leandro-nonantais",
+        "sopran-mistery",
+        "jango-d-airy",
+        "reve-de-prince",
+        "walks-like-the-man",
+        "lady-di-la-colmine"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "lacryma-christi",
+        "leandro-nonantais",
+        "sopran-mistery",
+        "jango-d-airy",
+        "reve-de-prince",
+        "walks-like-the-man",
+        "lady-di-la-colmine"
+      ],
+      "copeland": {
+        "lacryma-christi": 6.0,
+        "leandro-nonantais": 4.0,
+        "sopran-mistery": 2.0,
+        "jango-d-airy": 0.0,
+        "reve-de-prince": -2.0,
+        "walks-like-the-man": -4.0,
+        "lady-di-la-colmine": -6.0
+      },
+      "normalized": {
+        "lacryma-christi": 1.0,
+        "leandro-nonantais": 0.8333,
+        "sopran-mistery": 0.6667,
+        "jango-d-airy": 0.5,
+        "reve-de-prince": 0.3333,
+        "walks-like-the-man": 0.1667,
+        "lady-di-la-colmine": 0.0
+      },
+      "mean_rank": {
+        "lacryma-christi": 0.0,
+        "leandro-nonantais": 1.0,
+        "sopran-mistery": 2.0,
+        "jango-d-airy": 3.0,
+        "reve-de-prince": 4.0,
+        "walks-like-the-man": 5.0,
+        "lady-di-la-colmine": 6.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "reve-de-prince",
+        "name": "REVE DE PRINCE",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "sopran-mistery",
+        "name": "SOPRAN MISTERY",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lacryma-christi",
+        "name": "LACRYMA CHRISTI",
+        "number": 3,
+        "signals": [
+          "cote fondue de -43% depuis le PDF, sans justification visible dans le journal"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "leandro-nonantais",
+        "name": "LEANDRO NONANTAIS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "jango-d-airy",
+        "name": "JANGO D'AIRY",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 4 vs marché 7)"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lady-di-la-colmine",
+        "name": "LADY DI LA COLMINE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "walks-like-the-man",
+        "name": "WALKS LIKE THE MAN",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "sopran-mistery",
+      "lacryma-christi",
+      "jango-d-airy"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "reve-de-prince",
+          "leandro-nonantais",
+          "sopran-mistery",
+          "lacryma-christi",
+          "walks-like-the-man",
+          "lady-di-la-colmine",
+          "jango-d-airy"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2026-12-31T17:26:23.211252+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "reve-de-prince": 0.325612,
+      "sopran-mistery": 0.044557,
+      "lacryma-christi": 0.241883,
+      "leandro-nonantais": 0.180126,
+      "jango-d-airy": 0.035275,
+      "lady-di-la-colmine": 0.070549,
+      "walks-like-the-man": 0.101999
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "lacryma-christi",
+      "leandro-nonantais",
+      "sopran-mistery",
+      "jango-d-airy",
+      "reve-de-prince"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.847,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 1.1565,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · REVE DE PRINCE : aptitude",
+      "n°2 · SOPRAN MISTERY : aptitude",
+      "n°3 · LACRYMA CHRISTI : aptitude",
+      "n°4 · LEANDRO NONANTAIS : aptitude",
+      "n°5 · JANGO D'AIRY : aptitude",
+      "n°6 · LADY DI LA COLMINE : aptitude",
+      "n°7 · WALKS LIKE THE MAN : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.23 (saturé à 2.0) → 1.2/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (7 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": []
+  },
+  "delai": {
+    "is_late": true,
+    "race_start": "2026-12-31T13:15:00+00:00",
+    "betting_close": "2026-12-31T13:05:00+00:00",
+    "race_started": true,
+    "now": "2026-12-31T17:26:38.617516+00:00",
+    "minutes_late": 261.64,
+    "minutes_to_close": -261.64,
+    "schedule": {
+      "start_ouagadougou": "2026-12-31T13:15:00+00:00",
+      "start_paris": "2026-12-31T14:15:00+01:00",
+      "close_lonab": "2026-12-31T13:05:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "reve-de-prince",
+          "number": 1,
+          "name": "REVE DE PRINCE",
+          "odds": 2.6,
+          "p_win": 0.34120531506147544,
+          "p_top3": 0.6919,
+          "p_top5": 0.91735,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "lacryma-christi",
+          "number": 3,
+          "name": "LACRYMA CHRISTI",
+          "odds": 3.5,
+          "p_win": 0.2471942750553284,
+          "p_top3": 0.6123,
+          "p_top5": 0.87725,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "reve-de-prince",
+          "number": 1,
+          "name": "REVE DE PRINCE",
+          "odds": 2.6,
+          "p_win": 0.34120531506147544,
+          "p_top3": 0.6919,
+          "p_top5": 0.91735,
+          "system_rank": 5
+        },
+        {
+          "horse_id": "lacryma-christi",
+          "number": 3,
+          "name": "LACRYMA CHRISTI",
+          "odds": 3.5,
+          "p_win": 0.2471942750553284,
+          "p_top3": 0.6123,
+          "p_top5": 0.87725,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "reve-de-prince",
+        "number": 1,
+        "name": "REVE DE PRINCE",
+        "odds": 2.6,
+        "p_win": 0.34120531506147544,
+        "p_top3": 0.6919,
+        "p_top5": 0.91735,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "lacryma-christi",
+        "number": 3,
+        "name": "LACRYMA CHRISTI",
+        "odds": 3.5,
+        "p_win": 0.2471942750553284,
+        "p_top3": 0.6123,
+        "p_top5": 0.87725,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "leandro-nonantais",
+        "number": 4,
+        "name": "LEANDRO NONANTAIS",
+        "odds": 4.7,
+        "p_win": 0.17956251579311727,
+        "p_top3": 0.52435,
+        "p_top5": 0.8297,
+        "system_rank": 2
+      },
+      {
+        "horse_id": "walks-like-the-man",
+        "number": 7,
+        "name": "WALKS LIKE THE MAN",
+        "odds": 8.3,
+        "p_win": 0.0969203588222361,
+        "p_top3": 0.391,
+        "p_top5": 0.7278,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "lady-di-la-colmine",
+        "number": 6,
+        "name": "LADY DI LA COLMINE",
+        "odds": 12.0,
+        "p_win": 0.06498530533240919,
+        "p_top3": 0.3176,
+        "p_top5": 0.6343,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "reve-de-prince",
+            "number": 1,
+            "name": "REVE DE PRINCE",
+            "odds": 2.6,
+            "p_win": 0.34120531506147544,
+            "p_top3": 0.6919,
+            "p_top5": 0.91735,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "lacryma-christi",
+            "number": 3,
+            "name": "LACRYMA CHRISTI",
+            "odds": 3.5,
+            "p_win": 0.2471942750553284,
+            "p_top3": 0.6123,
+            "p_top5": 0.87725,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "reve-de-prince",
+            "number": 1,
+            "name": "REVE DE PRINCE",
+            "odds": 2.6,
+            "p_win": 0.34120531506147544,
+            "p_top3": 0.6919,
+            "p_top5": 0.91735,
+            "system_rank": 5
+          },
+          {
+            "horse_id": "lacryma-christi",
+            "number": 3,
+            "name": "LACRYMA CHRISTI",
+            "odds": 3.5,
+            "p_win": 0.2471942750553284,
+            "p_top3": 0.6123,
+            "p_top5": 0.87725,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 3,
+      "cheval": "LACRYMA CHRISTI",
+      "horse_id": "lacryma-christi"
+    },
+    {
+      "rang": 2,
+      "numero": 4,
+      "cheval": "LEANDRO NONANTAIS",
+      "horse_id": "leandro-nonantais"
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "SOPRAN MISTERY",
+      "horse_id": "sopran-mistery"
+    },
+    {
+      "rang": 4,
+      "numero": 5,
+      "cheval": "JANGO D'AIRY",
+      "horse_id": "jango-d-airy"
+    },
+    {
+      "rang": 5,
+      "numero": 1,
+      "cheval": "REVE DE PRINCE",
+      "horse_id": "reve-de-prince"
+    },
+    {
+      "rang": 6,
+      "numero": 7,
+      "cheval": "WALKS LIKE THE MAN",
+      "horse_id": "walks-like-the-man"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "LADY DI LA COLMINE",
+      "horse_id": "lady-di-la-colmine"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 3,
+      "cheval": "LACRYMA CHRISTI",
+      "score": 5.9759
+    },
+    {
+      "numero": 4,
+      "cheval": "LEANDRO NONANTAIS",
+      "score": 5.7446
+    },
+    {
+      "numero": 2,
+      "cheval": "SOPRAN MISTERY",
+      "score": 5.6374
+    },
+    {
+      "numero": 5,
+      "cheval": "JANGO D'AIRY",
+      "score": 5.3157
+    },
+    {
+      "numero": 1,
+      "cheval": "REVE DE PRINCE",
+      "score": 5.2529
+    },
+    {
+      "numero": 7,
+      "cheval": "WALKS LIKE THE MAN",
+      "score": 4.7428
+    },
+    {
+      "numero": 6,
+      "cheval": "LADY DI LA COLMINE",
+      "score": 4.2879
+    }
+  ],
+  "decision": {
+    "classe": "lisible",
+    "ouverture": {
+      "n_eff": 4.4271,
+      "entropie_norm": 0.8525,
+      "p_favori": 0.3412,
+      "ratio_1_2": 1.3803
+    },
+    "p_gagnant_dans_selection": 0.9313,
+    "nb_attendu_dans_top5": 3.986,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 0.8052,
+      "5": 0.1812
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2026-12-31T13:15:50+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "100 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "lisible",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 1,
+        "cheval": "REVE DE PRINCE",
+        "cote": 2.6,
+        "p_gagne": 0.3412,
+        "p_top3": 0.6919,
+        "p_top5": 0.9173,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 3,
+        "cheval": "LACRYMA CHRISTI",
+        "cote": 3.5,
+        "p_gagne": 0.2472,
+        "p_top3": 0.6123,
+        "p_top5": 0.8772,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 4,
+        "cheval": "LEANDRO NONANTAIS",
+        "cote": 4.7,
+        "p_gagne": 0.1796,
+        "p_top3": 0.5243,
+        "p_top5": 0.8297,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 7,
+        "cheval": "WALKS LIKE THE MAN",
+        "cote": 8.3,
+        "p_gagne": 0.0969,
+        "p_top3": 0.391,
+        "p_top5": 0.7278,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 6,
+        "cheval": "LADY DI LA COLMINE",
+        "cote": 12.0,
+        "p_gagne": 0.065,
+        "p_top3": 0.3176,
+        "p_top5": 0.6343,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2026-12-31:R2C3",
+  "apres_course": true,
+  "avertissement": "⚠ ANALYSE APRÈS LE DÉPART : la course était déjà partie quand l'analyse a tourné (déclenchement en retard). Pronostic affiché à titre indicatif ; il n'est PAS compté dans les statistiques.",
+  "stored_at": "2026-12-31T17:26:38.630823+00:00"
+}
