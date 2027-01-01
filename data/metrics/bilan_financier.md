@@ -549,61 +549,76 @@ Pronostic final et tendance du matin sont comptés séparément, jamais addition
 
 Sur les 73 course(s) ayant les deux : tendance 2.75/5, final 2.74/5.
 
-## Tickets possibles — analyses du 31/12/2026
+## Tickets possibles — analyses du 01/01/2027
 
-### PRIX DE SALVANHAC — PARIS-VINCENNES (course intermédiaire)
-Sélection : 9-14-10-12-4
-- Quarté, 5 chevaux combinés : 5 ligne(s), 1000 FCFA → 9-14-10-12 / 9-14-10-4 / 9-14-12-4 / 9-10-12-4 / 14-10-12-4
-- Quarté, 1 base + 4 : 4 ligne(s), 800 FCFA → 9-14-10-12 / 9-14-10-4 / 9-14-12-4 / 9-10-12-4
-- Quarté, 2 bases + 3 : 3 ligne(s), 600 FCFA → 9-14-10-12 / 9-14-10-4 / 9-14-12-4
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-14 / 9-10 / 9-12 / 9-4 / 14-10 / 14-12 / 14-4 / 10-12 / 10-4 / 12-4
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-14 / 9-10 / 9-12 / 9-4
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-14
+### PRIX PIERRE ET MICHEL RIVIERE D'ARC — PAU (course lisible)
+Sélection : 1-8-3-2-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 1-8 / 1-3 / 1-2 / 1-7 / 8-3 / 8-2 / 8-7 / 3-2 / 3-7 / 2-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 1-8 / 1-3 / 1-2 / 1-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 1-8
 
-### PRIX DE CHATELLERAULT — VINCENNES (course ouverte)
-Sélection : 2-10-1-4-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-10 / 2-1 / 2-4 / 2-8 / 10-1 / 10-4 / 10-8 / 1-4 / 1-8 / 4-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-10 / 2-1 / 2-4 / 2-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-10
+### PRIX CHARLES DAGUILHON-PUJOL — PAU (course lisible)
+Sélection : 6-3-5-7-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 6-3 / 6-5 / 6-7 / 6-1 / 3-5 / 3-7 / 3-1 / 5-7 / 5-1 / 7-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 6-3 / 6-5 / 6-7 / 6-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 6-3
 
-### PRIX DE THOUARS — VINCENNES (course lisible)
-Sélection : 9-4-11-2-10
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-4 / 9-11 / 9-2 / 9-10 / 4-11 / 4-2 / 4-10 / 11-2 / 11-10 / 2-10
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-4 / 9-11 / 9-2 / 9-10
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-4
+### PRIX LOUIS SALLENAVE — PAU (course ouverte)
+Sélection : 2-3-4-1-7
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-3 / 2-4 / 2-1 / 2-7 / 3-4 / 3-1 / 3-7 / 4-1 / 4-7 / 1-7
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-3 / 2-4 / 2-1 / 2-7
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-3
 
-### PRIX DE CASTELSARRASIN — VINCENNES (course lisible)
-Sélection : 5-10-9-12-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 5-10 / 5-9 / 5-12 / 5-8 / 10-9 / 10-12 / 10-8 / 9-12 / 9-8 / 12-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 5-10 / 5-9 / 5-12 / 5-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 5-10
+### PRIX DE MORLAAS — PAU (course intermédiaire)
+Sélection : 7-4-8-2-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 7-4 / 7-8 / 7-2 / 7-6 / 4-8 / 4-2 / 4-6 / 8-2 / 8-6 / 2-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 7-4 / 7-8 / 7-2 / 7-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 7-4
 
-### PRIX DE TARBES — VINCENNES (course intermédiaire)
-Sélection : 4-6-13-7-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-6 / 4-13 / 4-7 / 4-9 / 6-13 / 6-7 / 6-9 / 13-7 / 13-9 / 7-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-6 / 4-13 / 4-7 / 4-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-6
+### PRIX DE SAINT ARMOU — PAU (course ouverte)
+Sélection : 2-7-5-1-13
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-7 / 2-5 / 2-1 / 2-13 / 7-5 / 7-1 / 7-13 / 5-1 / 5-13 / 1-13
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-7 / 2-5 / 2-1 / 2-13
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-7
 
-### PRIX DE FOS SUR MER — VINCENNES (course ouverte)
-Sélection : 9-7-12-4-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 9-7 / 9-12 / 9-4 / 9-6 / 7-12 / 7-4 / 7-6 / 12-4 / 12-6 / 4-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 9-7 / 9-12 / 9-4 / 9-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 9-7
+### PRIX HENRI DE VAUFRELAND — PAU (course ouverte)
+Sélection : 4-3-6-12-11
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 4-3 / 4-6 / 4-12 / 4-11 / 3-6 / 3-12 / 3-11 / 6-12 / 6-11 / 12-11
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 4-3 / 4-6 / 4-12 / 4-11
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 4-3
 
-### PRIX DE CHATEAU CHINON — VINCENNES (course intermédiaire)
-Sélection : 11-7-9-5-8
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-7 / 11-9 / 11-5 / 11-8 / 7-9 / 7-5 / 7-8 / 9-5 / 9-8 / 5-8
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-7 / 11-9 / 11-5 / 11-8
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-7
+### PRIX DE BEAUMONT-LE-ROGER — VINCENNES (course lisible)
+Sélection : 15-11-10-14-12
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 15-11 / 15-10 / 15-14 / 15-12 / 11-10 / 11-14 / 11-12 / 10-14 / 10-12 / 14-12
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 15-11 / 15-10 / 15-14 / 15-12
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 15-11
 
-### PRIX DE BOURG-EN-BRESSE — VINCENNES (course ouverte)
-Sélection : 2-4-7-9-6
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 2-4 / 2-7 / 2-9 / 2-6 / 4-7 / 4-9 / 4-6 / 7-9 / 7-6 / 9-6
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 2-4 / 2-7 / 2-9 / 2-6
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 2-4
+### PRIX DE SAINT-DENIS — VINCENNES (course intermédiaire)
+Sélection : 10-1-3-2-15
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-1 / 10-3 / 10-2 / 10-15 / 1-3 / 1-2 / 1-15 / 3-2 / 3-15 / 2-15
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-1 / 10-3 / 10-2 / 10-15
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-1
 
-### PRIX DE MONTAUBAN — VINCENNES (course ouverte)
-Sélection : 8-7-1-13-9
-- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-7 / 8-1 / 8-13 / 8-9 / 7-1 / 7-13 / 7-9 / 1-13 / 1-9 / 13-9
-- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-7 / 8-1 / 8-13 / 8-9
-- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-7
+### PRIX DE BRIOUZE — VINCENNES (course ouverte)
+Sélection : 10-9-12-1-8
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-9 / 10-12 / 10-1 / 10-8 / 9-12 / 9-1 / 9-8 / 12-1 / 12-8 / 1-8
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-9 / 10-12 / 10-1 / 10-8
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-9
+
+### PRIX DE COMPIEGNE — VINCENNES (course lisible)
+Sélection : 11-5-4-13-14
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 11-5 / 11-4 / 11-13 / 11-14 / 5-4 / 5-13 / 5-14 / 4-13 / 4-14 / 13-14
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 11-5 / 11-4 / 11-13 / 11-14
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 11-5
+
+### PRIX DU MELE SUR SARTHE — VINCENNES (course ouverte)
+Sélection : 8-10-7-4-6
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 8-10 / 8-7 / 8-4 / 8-6 / 10-7 / 10-4 / 10-6 / 7-4 / 7-6 / 4-6
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 8-10 / 8-7 / 8-4 / 8-6
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 8-10
+
+### PRIX DU CROISE-LAROCHE — VINCENNES (course lisible)
+Sélection : 10-11-7-14-1
+- Couplé, 5 chevaux combinés : 10 ligne(s), 5000 FCFA → 10-11 / 10-7 / 10-14 / 10-1 / 11-7 / 11-14 / 11-1 / 7-14 / 7-1 / 14-1
+- Couplé, 1 base + 4 : 4 ligne(s), 2000 FCFA → 10-11 / 10-7 / 10-14 / 10-1
+- Couplé, 2 bases + 3 : 1 ligne(s), 500 FCFA → 10-11
