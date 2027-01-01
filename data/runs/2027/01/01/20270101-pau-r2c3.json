@@ -1,0 +1,1398 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20270101-pau-r2c3",
+  "date": "2027-01-01",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R2",
+    "hippodrome": "PAU",
+    "date": "2027-01-01",
+    "start_time": "2027-01-01T12:05:00+00:00",
+    "race_number": 3,
+    "name": "PRIX LOUIS SALLENAVE",
+    "distance_m": 3900,
+    "terrain": null,
+    "prize": 45000.0,
+    "discipline": "obstacle",
+    "race_type": "OBSTACLE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/01012027",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "obstacle",
+    "label": "Obstacle",
+    "raison": "champ officiel lu directement : 'OBSTACLE'",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2027-01-01T11:38:38.166414+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "kap-of-gold",
+        "name": "KAP OF GOLD",
+        "number": 1,
+        "odds_pdf": 6.0,
+        "odds_latest": 5.9,
+        "delta": -0.016666666666666607,
+        "implied_shift": -0.0028248587570621486,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "never-seen",
+        "name": "NEVER SEEN",
+        "number": 2,
+        "odds_pdf": 3.9,
+        "odds_latest": 3.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "macalo-de-grez",
+        "name": "MACALO DE GREZ",
+        "number": 3,
+        "odds_pdf": 4.9,
+        "odds_latest": 5.0,
+        "delta": 0.020408163265306048,
+        "implied_shift": 0.00408163265306119,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "malessia",
+        "name": "MALESSIA",
+        "number": 4,
+        "odds_pdf": 5.9,
+        "odds_latest": 5.7,
+        "delta": -0.03389830508474579,
+        "implied_shift": -0.005947071067499254,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "gelina",
+        "name": "GELINA",
+        "number": 5,
+        "odds_pdf": 9.3,
+        "odds_latest": 9.5,
+        "delta": 0.021505376344085943,
+        "implied_shift": 0.002263723825693259,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "metronomy",
+        "name": "METRONOMY",
+        "number": 6,
+        "odds_pdf": 51.0,
+        "odds_latest": 53.0,
+        "delta": 0.0392156862745098,
+        "implied_shift": 0.0007399186089530156,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "stecaster",
+        "name": "STECASTER",
+        "number": 7,
+        "odds_pdf": 6.5,
+        "odds_latest": 6.4,
+        "delta": -0.01538461538461533,
+        "implied_shift": -0.0024038461538461453,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nicos-invicta",
+        "name": "NICOS INVICTA",
+        "number": 8,
+        "odds_pdf": 17.0,
+        "odds_latest": 18.0,
+        "delta": 0.058823529411764705,
+        "implied_shift": 0.0032679738562091526,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "nirvanafix",
+        "name": "NIRVANAFIX",
+        "number": 9,
+        "odds_pdf": 26.0,
+        "odds_latest": 26.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "kap-of-gold",
+      "never-seen",
+      "macalo-de-grez",
+      "malessia",
+      "gelina",
+      "metronomy",
+      "stecaster",
+      "nicos-invicta",
+      "nirvanafix"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "obstacle",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.18,
+      "aptitude": 0.22,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "gelina",
+        "name": "GELINA",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.68973602730346,
+          "forme": 8.62686567164179,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 9.2448,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "macalo-de-grez",
+        "name": "MACALO DE GREZ",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.467921923887861,
+          "forme": 6.895522388059701,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.3911,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "malessia",
+        "name": "MALESSIA",
+        "number": 4,
+        "dimensions": {
+          "historique": 9.773127690360253,
+          "forme": 5.716417910447761,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 8.075,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "stecaster",
+        "name": "STECASTER",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.493242867329815,
+          "forme": 5.508474576271186,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.2438,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "metronomy",
+        "name": "METRONOMY",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.700653065499509,
+          "forme": 5.089552238805969,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 7.189,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "never-seen",
+        "name": "NEVER SEEN",
+        "number": 2,
+        "dimensions": {
+          "historique": 6.696641943962806,
+          "forme": 4.835820895522388,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.9177,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nicos-invicta",
+        "name": "NICOS INVICTA",
+        "number": 8,
+        "dimensions": {
+          "historique": 6.8276705685906975,
+          "forme": 4.582089552238806,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.8877,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "nirvanafix",
+        "name": "NIRVANAFIX",
+        "number": 9,
+        "dimensions": {
+          "historique": 6.413464208700211,
+          "forme": 5.0597014925373145,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 5.8468,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kap-of-gold",
+        "name": "KAP OF GOLD",
+        "number": 1,
+        "dimensions": {
+          "historique": 5.0,
+          "forme": 4.425373134328359,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5813953488372093,
+          "forme": 0.41860465116279066
+        },
+        "competitiveness": 4.7595,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "driver": 0.5,
+              "fiabilite": 0.5
+            },
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "gelina",
+      "macalo-de-grez",
+      "malessia",
+      "stecaster",
+      "metronomy",
+      "never-seen",
+      "nicos-invicta",
+      "nirvanafix",
+      "kap-of-gold"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "kap-of-gold": {
+          "horse_id": "kap-of-gold",
+          "name": "KAP OF GOLD",
+          "p_win": 0.02958,
+          "p_top3": 0.1053,
+          "p_top5": 0.22106,
+          "expected_position": 7.0661,
+          "position_distribution": {
+            "1": 0.02958,
+            "2": 0.03392,
+            "3": 0.0418,
+            "4": 0.052,
+            "5": 0.06376,
+            "6": 0.08884,
+            "7": 0.12148,
+            "8": 0.1845,
+            "9": 0.38412
+          }
+        },
+        "never-seen": {
+          "horse_id": "never-seen",
+          "name": "NEVER SEEN",
+          "p_win": 0.05232,
+          "p_top3": 0.18346,
+          "p_top5": 0.37164,
+          "expected_position": 6.0227,
+          "position_distribution": {
+            "1": 0.05232,
+            "2": 0.06172,
+            "3": 0.06942,
+            "4": 0.08694,
+            "5": 0.10124,
+            "6": 0.1254,
+            "7": 0.15528,
+            "8": 0.1838,
+            "9": 0.16388
+          }
+        },
+        "macalo-de-grez": {
+          "horse_id": "macalo-de-grez",
+          "name": "MACALO DE GREZ",
+          "p_win": 0.17806,
+          "p_top3": 0.52534,
+          "p_top5": 0.80564,
+          "expected_position": 3.6043,
+          "position_distribution": {
+            "1": 0.17806,
+            "2": 0.1771,
+            "3": 0.17018,
+            "4": 0.15166,
+            "5": 0.12864,
+            "6": 0.09582,
+            "7": 0.06022,
+            "8": 0.02966,
+            "9": 0.00866
+          }
+        },
+        "malessia": {
+          "horse_id": "malessia",
+          "name": "MALESSIA",
+          "p_win": 0.15382,
+          "p_top3": 0.47152,
+          "p_top5": 0.75726,
+          "expected_position": 3.8804,
+          "position_distribution": {
+            "1": 0.15382,
+            "2": 0.15902,
+            "3": 0.15868,
+            "4": 0.15196,
+            "5": 0.13378,
+            "6": 0.11112,
+            "7": 0.07714,
+            "8": 0.04124,
+            "9": 0.01324
+          }
+        },
+        "gelina": {
+          "horse_id": "gelina",
+          "name": "GELINA",
+          "p_win": 0.27982,
+          "p_top3": 0.68716,
+          "p_top5": 0.91124,
+          "expected_position": 2.8405,
+          "position_distribution": {
+            "1": 0.27982,
+            "2": 0.23016,
+            "3": 0.17718,
+            "4": 0.13328,
+            "5": 0.0908,
+            "6": 0.05266,
+            "7": 0.02496,
+            "8": 0.00926,
+            "9": 0.00188
+          }
+        },
+        "metronomy": {
+          "horse_id": "metronomy",
+          "name": "METRONOMY",
+          "p_win": 0.10076,
+          "p_top3": 0.32894,
+          "p_top5": 0.60178,
+          "expected_position": 4.7395,
+          "position_distribution": {
+            "1": 0.10076,
+            "2": 0.10902,
+            "3": 0.11916,
+            "4": 0.13138,
+            "5": 0.14146,
+            "6": 0.13768,
+            "7": 0.12344,
+            "8": 0.09364,
+            "9": 0.04346
+          }
+        },
+        "stecaster": {
+          "horse_id": "stecaster",
+          "name": "STECASTER",
+          "p_win": 0.10232,
+          "p_top3": 0.33878,
+          "p_top5": 0.60738,
+          "expected_position": 4.6934,
+          "position_distribution": {
+            "1": 0.10232,
+            "2": 0.11328,
+            "3": 0.12318,
+            "4": 0.12876,
+            "5": 0.13984,
+            "6": 0.13848,
+            "7": 0.12414,
+            "8": 0.08914,
+            "9": 0.04086
+          }
+        },
+        "nicos-invicta": {
+          "horse_id": "nicos-invicta",
+          "name": "NICOS INVICTA",
+          "p_win": 0.05206,
+          "p_top3": 0.18006,
+          "p_top5": 0.36486,
+          "expected_position": 6.0605,
+          "position_distribution": {
+            "1": 0.05206,
+            "2": 0.0581,
+            "3": 0.0699,
+            "4": 0.083,
+            "5": 0.1018,
+            "6": 0.1256,
+            "7": 0.15802,
+            "8": 0.18186,
+            "9": 0.16966
+          }
+        },
+        "nirvanafix": {
+          "horse_id": "nirvanafix",
+          "name": "NIRVANAFIX",
+          "p_win": 0.05126,
+          "p_top3": 0.17944,
+          "p_top5": 0.35914,
+          "expected_position": 6.0926,
+          "position_distribution": {
+            "1": 0.05126,
+            "2": 0.05768,
+            "3": 0.0705,
+            "4": 0.08102,
+            "5": 0.09868,
+            "6": 0.1244,
+            "7": 0.15532,
+            "8": 0.1869,
+            "9": 0.17424
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "gelina",
+          "macalo-de-grez",
+          "malessia"
+        ],
+        "23": [
+          "gelina",
+          "macalo-de-grez",
+          "malessia"
+        ],
+        "37": [
+          "gelina",
+          "macalo-de-grez",
+          "malessia"
+        ],
+        "51": [
+          "gelina",
+          "macalo-de-grez",
+          "malessia"
+        ],
+        "73": [
+          "gelina",
+          "macalo-de-grez",
+          "malessia"
+        ]
+      },
+      "reference_top": [
+        "gelina",
+        "macalo-de-grez",
+        "malessia"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "gelina": 10.0,
+        "macalo-de-grez": 5.0,
+        "malessia": 0.0
+      },
+      "order": [
+        "gelina",
+        "macalo-de-grez",
+        "malessia"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "gelina": 8.0,
+        "macalo-de-grez": 7.0,
+        "malessia": 6.0,
+        "stecaster": 5.0,
+        "metronomy": 4.0,
+        "never-seen": 3.0,
+        "nicos-invicta": 2.0,
+        "nirvanafix": 1.0,
+        "kap-of-gold": 0.0
+      },
+      "order": [
+        "gelina",
+        "macalo-de-grez",
+        "malessia",
+        "stecaster",
+        "metronomy",
+        "never-seen",
+        "nicos-invicta",
+        "nirvanafix",
+        "kap-of-gold"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "gelina",
+        "macalo-de-grez",
+        "malessia",
+        "stecaster",
+        "metronomy",
+        "never-seen",
+        "nicos-invicta",
+        "nirvanafix",
+        "kap-of-gold"
+      ],
+      "copeland": {
+        "gelina": 8.0,
+        "macalo-de-grez": 6.0,
+        "malessia": 4.0,
+        "stecaster": 2.0,
+        "metronomy": 0.0,
+        "never-seen": -2.0,
+        "nicos-invicta": -4.0,
+        "nirvanafix": -6.0,
+        "kap-of-gold": -8.0
+      },
+      "normalized": {
+        "gelina": 1.0,
+        "macalo-de-grez": 0.875,
+        "malessia": 0.75,
+        "stecaster": 0.625,
+        "metronomy": 0.5,
+        "never-seen": 0.375,
+        "nicos-invicta": 0.25,
+        "nirvanafix": 0.125,
+        "kap-of-gold": 0.0
+      },
+      "mean_rank": {
+        "gelina": 0.0,
+        "macalo-de-grez": 1.0,
+        "malessia": 2.0,
+        "stecaster": 3.0,
+        "metronomy": 4.0,
+        "never-seen": 5.0,
+        "nicos-invicta": 6.0,
+        "nirvanafix": 7.0,
+        "kap-of-gold": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "kap-of-gold",
+        "name": "KAP OF GOLD",
+        "number": 1,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "never-seen",
+        "name": "NEVER SEEN",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "macalo-de-grez",
+        "name": "MACALO DE GREZ",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "malessia",
+        "name": "MALESSIA",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "gelina",
+        "name": "GELINA",
+        "number": 5,
+        "signals": [
+          "l'analyse interne le place 5 rangs plus haut que le marché (interne 1 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "metronomy",
+        "name": "METRONOMY",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "stecaster",
+        "name": "STECASTER",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nicos-invicta",
+        "name": "NICOS INVICTA",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "nirvanafix",
+        "name": "NIRVANAFIX",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "gelina"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "kap-of-gold",
+          "malessia",
+          "macalo-de-grez",
+          "stecaster",
+          "gelina",
+          "never-seen",
+          "metronomy",
+          "nicos-invicta",
+          "nirvanafix"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche refusée (HTTP 202)",
+        "fetched_at": "2027-01-01T11:38:23.365652+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "kap-of-gold": 0.144157,
+      "never-seen": 0.218084,
+      "macalo-de-grez": 0.170106,
+      "malessia": 0.149216,
+      "gelina": 0.089529,
+      "metronomy": 0.016048,
+      "stecaster": 0.132895,
+      "nicos-invicta": 0.047252,
+      "nirvanafix": 0.032713
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "gelina",
+      "macalo-de-grez",
+      "malessia",
+      "stecaster",
+      "metronomy"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 4.2686,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 8.0
+    },
+    "missing_data": [
+      "n°1 · KAP OF GOLD : aptitude",
+      "n°2 · NEVER SEEN : aptitude",
+      "n°3 · MACALO DE GREZ : aptitude",
+      "n°4 · MALESSIA : aptitude",
+      "n°5 · GELINA : aptitude",
+      "n°6 · METRONOMY : aptitude",
+      "n°7 · STECASTER : aptitude",
+      "n°8 · NICOS INVICTA : aptitude",
+      "n°9 · NIRVANAFIX : aptitude"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.85 (saturé à 2.0) → 4.3/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 80% (9 champ(s) manquant(s)) → 8.0/10",
+      "couverture du score = 43% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 43% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2027-01-01T12:05:00+00:00",
+    "betting_close": "2027-01-01T11:55:00+00:00",
+    "race_started": false,
+    "now": "2027-01-01T11:38:38.199156+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 16.36,
+    "schedule": {
+      "start_ouagadougou": "2027-01-01T12:05:00+00:00",
+      "start_paris": "2027-01-01T13:05:00+01:00",
+      "close_lonab": "2027-01-01T11:55:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "abstention",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": null,
+    "bases": [
+      {
+        "horse_id": "never-seen",
+        "number": 2,
+        "name": "NEVER SEEN",
+        "odds": 3.9,
+        "p_win": 0.22688657770399143,
+        "p_top3": 0.51835,
+        "p_top5": 0.75705,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "macalo-de-grez",
+        "number": 3,
+        "name": "MACALO DE GREZ",
+        "odds": 5.0,
+        "p_win": 0.17330335968014257,
+        "p_top3": 0.4493,
+        "p_top5": 0.6995,
+        "system_rank": 2
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "malessia",
+        "number": 4,
+        "name": "MALESSIA",
+        "odds": 5.7,
+        "p_win": 0.15035056060658994,
+        "p_top3": 0.42265,
+        "p_top5": 0.67205,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "kap-of-gold",
+        "number": 1,
+        "name": "KAP OF GOLD",
+        "odds": 5.9,
+        "p_win": 0.14483226466327903,
+        "p_top3": 0.40815,
+        "p_top5": 0.664,
+        "system_rank": 9
+      },
+      {
+        "horse_id": "stecaster",
+        "number": 7,
+        "name": "STECASTER",
+        "odds": 6.4,
+        "p_win": 0.13260478996700237,
+        "p_top3": 0.39355,
+        "p_top5": 0.6515,
+        "system_rank": 4
+      }
+    ],
+    "outsiders": [],
+    "options": [],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "course hors critères : course lisible ou intermédiaire"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "GELINA",
+      "horse_id": "gelina"
+    },
+    {
+      "rang": 2,
+      "numero": 3,
+      "cheval": "MACALO DE GREZ",
+      "horse_id": "macalo-de-grez"
+    },
+    {
+      "rang": 3,
+      "numero": 4,
+      "cheval": "MALESSIA",
+      "horse_id": "malessia"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "STECASTER",
+      "horse_id": "stecaster"
+    },
+    {
+      "rang": 5,
+      "numero": 6,
+      "cheval": "METRONOMY",
+      "horse_id": "metronomy"
+    },
+    {
+      "rang": 6,
+      "numero": 2,
+      "cheval": "NEVER SEEN",
+      "horse_id": "never-seen"
+    },
+    {
+      "rang": 7,
+      "numero": 8,
+      "cheval": "NICOS INVICTA",
+      "horse_id": "nicos-invicta"
+    },
+    {
+      "rang": 8,
+      "numero": 9,
+      "cheval": "NIRVANAFIX",
+      "horse_id": "nirvanafix"
+    },
+    {
+      "rang": 9,
+      "numero": 1,
+      "cheval": "KAP OF GOLD",
+      "horse_id": "kap-of-gold"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "GELINA",
+      "score": 9.2448
+    },
+    {
+      "numero": 3,
+      "cheval": "MACALO DE GREZ",
+      "score": 8.3911
+    },
+    {
+      "numero": 4,
+      "cheval": "MALESSIA",
+      "score": 8.075
+    },
+    {
+      "numero": 7,
+      "cheval": "STECASTER",
+      "score": 7.2438
+    },
+    {
+      "numero": 6,
+      "cheval": "METRONOMY",
+      "score": 7.189
+    },
+    {
+      "numero": 2,
+      "cheval": "NEVER SEEN",
+      "score": 5.9177
+    },
+    {
+      "numero": 8,
+      "cheval": "NICOS INVICTA",
+      "score": 5.8877
+    },
+    {
+      "numero": 9,
+      "cheval": "NIRVANAFIX",
+      "score": 5.8468
+    },
+    {
+      "numero": 1,
+      "cheval": "KAP OF GOLD",
+      "score": 4.7595
+    }
+  ],
+  "decision": {
+    "classe": "ouverte",
+    "ouverture": {
+      "n_eff": 6.5346,
+      "entropie_norm": 0.9015,
+      "p_favori": 0.2269,
+      "ratio_1_2": 1.3092
+    },
+    "p_gagnant_dans_selection": 0.8281,
+    "nb_attendu_dans_top5": 3.444,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.997,
+      "3": 0.9091,
+      "4": 0.48,
+      "5": 0.058
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2027-01-01T11:38:03+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "91 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "ouverte",
+        "respecte": false
+      }
+    ],
+    "selection": [
+      {
+        "numero": 2,
+        "cheval": "NEVER SEEN",
+        "cote": 3.9,
+        "p_gagne": 0.2269,
+        "p_top3": 0.5183,
+        "p_top5": 0.7571,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 3,
+        "cheval": "MACALO DE GREZ",
+        "cote": 5.0,
+        "p_gagne": 0.1733,
+        "p_top3": 0.4493,
+        "p_top5": 0.6995,
+        "rang_systeme": 2
+      },
+      {
+        "numero": 4,
+        "cheval": "MALESSIA",
+        "cote": 5.7,
+        "p_gagne": 0.1504,
+        "p_top3": 0.4227,
+        "p_top5": 0.6721,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 1,
+        "cheval": "KAP OF GOLD",
+        "cote": 5.9,
+        "p_gagne": 0.1448,
+        "p_top3": 0.4082,
+        "p_top5": 0.664,
+        "rang_systeme": 9
+      },
+      {
+        "numero": 7,
+        "cheval": "STECASTER",
+        "cote": 6.4,
+        "p_gagne": 0.1326,
+        "p_top3": 0.3936,
+        "p_top5": 0.6515,
+        "rang_systeme": 4
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2027-01-01:R2C3",
+  "stored_at": "2027-01-01T11:38:38.215210+00:00"
+}
