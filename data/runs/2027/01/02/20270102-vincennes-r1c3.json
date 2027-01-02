@@ -1,0 +1,1545 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20270102-vincennes-r1c3",
+  "date": "2027-01-02",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2027-01-02",
+    "start_time": "2027-01-02T13:33:00+00:00",
+    "race_number": 3,
+    "name": "PRIX DE LIMERMONT",
+    "distance_m": 2175,
+    "terrain": null,
+    "prize": 52000.0,
+    "discipline": "trot_monte",
+    "race_type": "TROT_MONTE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_monte",
+    "label": "Trot monté",
+    "raison": "champ officiel partiel : 'TROT_MONTE' -> monte",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2027-01-02T12:05:45.325471+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "greenday-i.t.",
+        "name": "GREENDAY I.T.",
+        "number": 1,
+        "odds_pdf": 67.0,
+        "odds_latest": 65.0,
+        "delta": -0.029850746268656716,
+        "implied_shift": -0.00045924225028702755,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maori-nuevo",
+        "name": "MAORI NUEVO",
+        "number": 2,
+        "odds_pdf": 11.0,
+        "odds_latest": 11.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "madame-chenu",
+        "name": "MADAME CHENU",
+        "number": 3,
+        "odds_pdf": 22.0,
+        "odds_latest": 22.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "memphis-ellis",
+        "name": "MEMPHIS ELLIS",
+        "number": 4,
+        "odds_pdf": 9.0,
+        "odds_latest": 8.2,
+        "delta": -0.08888888888888896,
+        "implied_shift": -0.010840108401084028,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "magnoliadarche",
+        "name": "MAGNOLIADARCHE",
+        "number": 5,
+        "odds_pdf": 43.0,
+        "odds_latest": 45.0,
+        "delta": 0.046511627906976744,
+        "implied_shift": 0.0010335917312661487,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "missy-de-jiel",
+        "name": "MISSY DE JIEL",
+        "number": 6,
+        "odds_pdf": 6.9,
+        "odds_latest": 6.9,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "mario-de-la-vallee",
+        "name": "MARIO DE LA VALLEE",
+        "number": 7,
+        "odds_pdf": 6.8,
+        "odds_latest": 6.7,
+        "delta": -0.014705882352941124,
+        "implied_shift": -0.0021949078138717992,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "maintenantoujamais",
+        "name": "MAINTENANTOUJAMAIS",
+        "number": 8,
+        "odds_pdf": 3.2,
+        "odds_latest": 3.3,
+        "delta": 0.03124999999999989,
+        "implied_shift": 0.009469696969696961,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "marinella-vrie",
+        "name": "MARINELLA VRIE",
+        "number": 9,
+        "odds_pdf": 3.5,
+        "odds_latest": 3.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "greenday-i.t.",
+      "maori-nuevo",
+      "madame-chenu",
+      "memphis-ellis",
+      "magnoliadarche",
+      "missy-de-jiel",
+      "mario-de-la-vallee",
+      "maintenantoujamais",
+      "marinella-vrie"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_monte",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "maintenantoujamais",
+        "name": "MAINTENANTOUJAMAIS",
+        "number": 8,
+        "dimensions": {
+          "historique": 9.951050925962374,
+          "forme": 6.925373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.6063,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "greenday-i.t.",
+        "name": "GREENDAY I.T.",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.585411491270914,
+          "forme": 4.253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.2158,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "maori-nuevo",
+        "name": "MAORI NUEVO",
+        "number": 2,
+        "dimensions": {
+          "historique": 7.9050594765988755,
+          "forme": 6.156716417910448,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.128,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "mario-de-la-vallee",
+        "name": "MARIO DE LA VALLEE",
+        "number": 7,
+        "dimensions": {
+          "historique": 9.029391419974448,
+          "forme": 3.917910447761194,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.7576,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "marinella-vrie",
+        "name": "MARINELLA VRIE",
+        "number": 9,
+        "dimensions": {
+          "historique": 10.0,
+          "forme": 1.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.3516,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "missy-de-jiel",
+        "name": "MISSY DE JIEL",
+        "number": 6,
+        "dimensions": {
+          "historique": 8.037092452329462,
+          "forme": 4.074626865671642,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.276,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "memphis-ellis",
+        "name": "MEMPHIS ELLIS",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.277975378646378,
+          "forme": 3.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.239,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "madame-chenu",
+        "name": "MADAME CHENU",
+        "number": 3,
+        "dimensions": {
+          "historique": 7.308791662782042,
+          "forme": 1.791044776119403,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.8565,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "magnoliadarche",
+        "name": "MAGNOLIADARCHE",
+        "number": 5,
+        "dimensions": {
+          "historique": 5.397643187052966,
+          "forme": 0.9253731343283582,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.41,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.25,
+              "driver": 0.55,
+              "fiabilite": 0.2
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "maintenantoujamais",
+      "greenday-i.t.",
+      "maori-nuevo",
+      "mario-de-la-vallee",
+      "marinella-vrie",
+      "missy-de-jiel",
+      "memphis-ellis",
+      "madame-chenu",
+      "magnoliadarche"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "greenday-i.t.": {
+          "horse_id": "greenday-i.t.",
+          "name": "GREENDAY I.T.",
+          "p_win": 0.14486,
+          "p_top3": 0.44812,
+          "p_top5": 0.73392,
+          "expected_position": 4.013,
+          "position_distribution": {
+            "1": 0.14486,
+            "2": 0.1515,
+            "3": 0.15176,
+            "4": 0.14794,
+            "5": 0.13786,
+            "6": 0.11468,
+            "7": 0.08588,
+            "8": 0.05012,
+            "9": 0.0154
+          }
+        },
+        "maori-nuevo": {
+          "horse_id": "maori-nuevo",
+          "name": "MAORI NUEVO",
+          "p_win": 0.13998,
+          "p_top3": 0.434,
+          "p_top5": 0.71602,
+          "expected_position": 4.0961,
+          "position_distribution": {
+            "1": 0.13998,
+            "2": 0.14808,
+            "3": 0.14594,
+            "4": 0.14444,
+            "5": 0.13758,
+            "6": 0.11976,
+            "7": 0.09226,
+            "8": 0.05552,
+            "9": 0.01644
+          }
+        },
+        "madame-chenu": {
+          "horse_id": "madame-chenu",
+          "name": "MADAME CHENU",
+          "p_win": 0.04522,
+          "p_top3": 0.1558,
+          "p_top5": 0.3143,
+          "expected_position": 6.3497,
+          "position_distribution": {
+            "1": 0.04522,
+            "2": 0.05122,
+            "3": 0.05936,
+            "4": 0.07164,
+            "5": 0.08686,
+            "6": 0.1132,
+            "7": 0.15336,
+            "8": 0.22192,
+            "9": 0.19722
+          }
+        },
+        "memphis-ellis": {
+          "horse_id": "memphis-ellis",
+          "name": "MEMPHIS ELLIS",
+          "p_win": 0.05286,
+          "p_top3": 0.18684,
+          "p_top5": 0.37306,
+          "expected_position": 5.9858,
+          "position_distribution": {
+            "1": 0.05286,
+            "2": 0.06104,
+            "3": 0.07294,
+            "4": 0.08606,
+            "5": 0.10016,
+            "6": 0.12622,
+            "7": 0.1597,
+            "8": 0.19736,
+            "9": 0.14366
+          }
+        },
+        "magnoliadarche": {
+          "horse_id": "magnoliadarche",
+          "name": "MAGNOLIADARCHE",
+          "p_win": 0.0231,
+          "p_top3": 0.07736,
+          "p_top5": 0.16544,
+          "expected_position": 7.5157,
+          "position_distribution": {
+            "1": 0.0231,
+            "2": 0.02448,
+            "3": 0.02978,
+            "4": 0.03748,
+            "5": 0.0506,
+            "6": 0.06576,
+            "7": 0.09486,
+            "8": 0.17262,
+            "9": 0.50132
+          }
+        },
+        "missy-de-jiel": {
+          "horse_id": "missy-de-jiel",
+          "name": "MISSY DE JIEL",
+          "p_win": 0.09196,
+          "p_top3": 0.30564,
+          "p_top5": 0.55784,
+          "expected_position": 4.9382,
+          "position_distribution": {
+            "1": 0.09196,
+            "2": 0.10136,
+            "3": 0.11232,
+            "4": 0.12112,
+            "5": 0.13108,
+            "6": 0.14114,
+            "7": 0.13982,
+            "8": 0.10974,
+            "9": 0.05146
+          }
+        },
+        "mario-de-la-vallee": {
+          "horse_id": "mario-de-la-vallee",
+          "name": "MARIO DE LA VALLEE",
+          "p_win": 0.11576,
+          "p_top3": 0.3756,
+          "p_top5": 0.64986,
+          "expected_position": 4.4551,
+          "position_distribution": {
+            "1": 0.11576,
+            "2": 0.12582,
+            "3": 0.13402,
+            "4": 0.1367,
+            "5": 0.13756,
+            "6": 0.13076,
+            "7": 0.11482,
+            "8": 0.0783,
+            "9": 0.02626
+          }
+        },
+        "maintenantoujamais": {
+          "horse_id": "maintenantoujamais",
+          "name": "MAINTENANTOUJAMAIS",
+          "p_win": 0.29254,
+          "p_top3": 0.70302,
+          "p_top5": 0.9161,
+          "expected_position": 2.7787,
+          "position_distribution": {
+            "1": 0.29254,
+            "2": 0.23122,
+            "3": 0.17926,
+            "4": 0.12924,
+            "5": 0.08384,
+            "6": 0.04916,
+            "7": 0.02482,
+            "8": 0.00824,
+            "9": 0.00168
+          }
+        },
+        "marinella-vrie": {
+          "horse_id": "marinella-vrie",
+          "name": "MARINELLA VRIE",
+          "p_win": 0.09372,
+          "p_top3": 0.31362,
+          "p_top5": 0.57346,
+          "expected_position": 4.8677,
+          "position_distribution": {
+            "1": 0.09372,
+            "2": 0.10528,
+            "3": 0.11462,
+            "4": 0.12538,
+            "5": 0.13446,
+            "6": 0.13932,
+            "7": 0.13448,
+            "8": 0.10618,
+            "9": 0.04656
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "maintenantoujamais",
+          "greenday-i.t.",
+          "maori-nuevo"
+        ],
+        "23": [
+          "maintenantoujamais",
+          "greenday-i.t.",
+          "maori-nuevo"
+        ],
+        "37": [
+          "maintenantoujamais",
+          "greenday-i.t.",
+          "maori-nuevo"
+        ],
+        "51": [
+          "maintenantoujamais",
+          "greenday-i.t.",
+          "maori-nuevo"
+        ],
+        "73": [
+          "maintenantoujamais",
+          "greenday-i.t.",
+          "maori-nuevo"
+        ]
+      },
+      "reference_top": [
+        "greenday-i.t.",
+        "maintenantoujamais",
+        "maori-nuevo"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "maintenantoujamais": 10.0,
+        "greenday-i.t.": 5.0,
+        "maori-nuevo": 0.0
+      },
+      "order": [
+        "maintenantoujamais",
+        "greenday-i.t.",
+        "maori-nuevo"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "maintenantoujamais": 8.0,
+        "greenday-i.t.": 7.0,
+        "maori-nuevo": 6.0,
+        "mario-de-la-vallee": 5.0,
+        "marinella-vrie": 4.0,
+        "missy-de-jiel": 3.0,
+        "memphis-ellis": 2.0,
+        "madame-chenu": 1.0,
+        "magnoliadarche": 0.0
+      },
+      "order": [
+        "maintenantoujamais",
+        "greenday-i.t.",
+        "maori-nuevo",
+        "mario-de-la-vallee",
+        "marinella-vrie",
+        "missy-de-jiel",
+        "memphis-ellis",
+        "madame-chenu",
+        "magnoliadarche"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "maintenantoujamais",
+        "greenday-i.t.",
+        "maori-nuevo",
+        "mario-de-la-vallee",
+        "marinella-vrie",
+        "missy-de-jiel",
+        "memphis-ellis",
+        "madame-chenu",
+        "magnoliadarche"
+      ],
+      "copeland": {
+        "maintenantoujamais": 8.0,
+        "greenday-i.t.": 6.0,
+        "maori-nuevo": 4.0,
+        "mario-de-la-vallee": 2.0,
+        "marinella-vrie": 0.0,
+        "missy-de-jiel": -2.0,
+        "memphis-ellis": -4.0,
+        "madame-chenu": -6.0,
+        "magnoliadarche": -8.0
+      },
+      "normalized": {
+        "maintenantoujamais": 1.0,
+        "greenday-i.t.": 0.875,
+        "maori-nuevo": 0.75,
+        "mario-de-la-vallee": 0.625,
+        "marinella-vrie": 0.5,
+        "missy-de-jiel": 0.375,
+        "memphis-ellis": 0.25,
+        "madame-chenu": 0.125,
+        "magnoliadarche": 0.0
+      },
+      "mean_rank": {
+        "maintenantoujamais": 0.0,
+        "greenday-i.t.": 1.0,
+        "maori-nuevo": 2.0,
+        "mario-de-la-vallee": 3.0,
+        "marinella-vrie": 4.0,
+        "missy-de-jiel": 5.0,
+        "memphis-ellis": 6.0,
+        "madame-chenu": 7.0,
+        "magnoliadarche": 8.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "greenday-i.t.",
+        "name": "GREENDAY I.T.",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 7 rangs plus haut que le marché (interne 2 vs marché 9)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maori-nuevo",
+        "name": "MAORI NUEVO",
+        "number": 2,
+        "signals": [
+          "l'analyse interne le place 3 rangs plus haut que le marché (interne 3 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "madame-chenu",
+        "name": "MADAME CHENU",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "memphis-ellis",
+        "name": "MEMPHIS ELLIS",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "magnoliadarche",
+        "name": "MAGNOLIADARCHE",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "missy-de-jiel",
+        "name": "MISSY DE JIEL",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "mario-de-la-vallee",
+        "name": "MARIO DE LA VALLEE",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "maintenantoujamais",
+        "name": "MAINTENANTOUJAMAIS",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "marinella-vrie",
+        "name": "MARINELLA VRIE",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "greenday-i.t.",
+      "maori-nuevo"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "missy-de-jiel",
+          "maintenantoujamais",
+          "mario-de-la-vallee",
+          "marinella-vrie",
+          "maori-nuevo",
+          "greenday-i.t.",
+          "madame-chenu",
+          "memphis-ellis",
+          "magnoliadarche"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:03:11.246175+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "greenday-i.t.": 0.013051,
+      "maori-nuevo": 0.077117,
+      "madame-chenu": 0.038558,
+      "memphis-ellis": 0.10345,
+      "magnoliadarche": 0.018851,
+      "missy-de-jiel": 0.12294,
+      "mario-de-la-vallee": 0.12661,
+      "maintenantoujamais": 0.257056,
+      "marinella-vrie": 0.242367
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "maintenantoujamais",
+      "greenday-i.t.",
+      "maori-nuevo",
+      "mario-de-la-vallee",
+      "marinella-vrie"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 6.9526,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · GREENDAY I.T. : aptitude",
+      "n°1 · GREENDAY I.T. : shoeing",
+      "n°2 · MAORI NUEVO : aptitude",
+      "n°2 · MAORI NUEVO : shoeing",
+      "n°3 · MADAME CHENU : aptitude",
+      "n°3 · MADAME CHENU : shoeing",
+      "n°4 · MEMPHIS ELLIS : aptitude",
+      "n°4 · MEMPHIS ELLIS : shoeing",
+      "n°5 · MAGNOLIADARCHE : aptitude",
+      "n°5 · MAGNOLIADARCHE : shoeing",
+      "n°6 · MISSY DE JIEL : aptitude",
+      "n°6 · MISSY DE JIEL : shoeing",
+      "n°7 · MARIO DE LA VALLEE : aptitude",
+      "n°7 · MARIO DE LA VALLEE : shoeing",
+      "n°8 · MAINTENANTOUJAMAIS : aptitude",
+      "n°8 · MAINTENANTOUJAMAIS : shoeing",
+      "n°9 · MARINELLA VRIE : aptitude",
+      "n°9 · MARINELLA VRIE : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 1.39 (saturé à 2.0) → 7.0/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (18 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2027-01-02T13:33:00+00:00",
+    "betting_close": "2027-01-02T13:23:00+00:00",
+    "race_started": false,
+    "now": "2027-01-02T12:05:45.356671+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 77.24,
+    "schedule": {
+      "start_ouagadougou": "2027-01-02T13:33:00+00:00",
+      "start_paris": "2027-01-02T14:33:00+01:00",
+      "close_lonab": "2027-01-02T13:23:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "maintenantoujamais",
+          "number": 8,
+          "name": "MAINTENANTOUJAMAIS",
+          "odds": 3.3,
+          "p_win": 0.2687066229019103,
+          "p_top3": 0.57385,
+          "p_top5": 0.8115,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "marinella-vrie",
+          "number": 9,
+          "name": "MARINELLA VRIE",
+          "odds": 3.5,
+          "p_win": 0.2520983802351132,
+          "p_top3": 0.56125,
+          "p_top5": 0.8031,
+          "system_rank": 5
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "maintenantoujamais",
+          "number": 8,
+          "name": "MAINTENANTOUJAMAIS",
+          "odds": 3.3,
+          "p_win": 0.2687066229019103,
+          "p_top3": 0.57385,
+          "p_top5": 0.8115,
+          "system_rank": 1
+        },
+        {
+          "horse_id": "marinella-vrie",
+          "number": 9,
+          "name": "MARINELLA VRIE",
+          "odds": 3.5,
+          "p_win": 0.2520983802351132,
+          "p_top3": 0.56125,
+          "p_top5": 0.8031,
+          "system_rank": 5
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "maintenantoujamais",
+        "number": 8,
+        "name": "MAINTENANTOUJAMAIS",
+        "odds": 3.3,
+        "p_win": 0.2687066229019103,
+        "p_top3": 0.57385,
+        "p_top5": 0.8115,
+        "system_rank": 1
+      },
+      {
+        "horse_id": "marinella-vrie",
+        "number": 9,
+        "name": "MARINELLA VRIE",
+        "odds": 3.5,
+        "p_win": 0.2520983802351132,
+        "p_top3": 0.56125,
+        "p_top5": 0.8031,
+        "system_rank": 5
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "mario-de-la-vallee",
+        "number": 7,
+        "name": "MARIO DE LA VALLEE",
+        "odds": 6.7,
+        "p_win": 0.12467808618325196,
+        "p_top3": 0.3977,
+        "p_top5": 0.66625,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "missy-de-jiel",
+        "number": 6,
+        "name": "MISSY DE JIEL",
+        "odds": 6.9,
+        "p_win": 0.12076441076515637,
+        "p_top3": 0.39065,
+        "p_top5": 0.6534,
+        "system_rank": 6
+      },
+      {
+        "horse_id": "memphis-ellis",
+        "number": 4,
+        "name": "MEMPHIS ELLIS",
+        "odds": 8.2,
+        "p_win": 0.10015085831290814,
+        "p_top3": 0.3542,
+        "p_top5": 0.61295,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "maintenantoujamais",
+            "number": 8,
+            "name": "MAINTENANTOUJAMAIS",
+            "odds": 3.3,
+            "p_win": 0.2687066229019103,
+            "p_top3": 0.57385,
+            "p_top5": 0.8115,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "marinella-vrie",
+            "number": 9,
+            "name": "MARINELLA VRIE",
+            "odds": 3.5,
+            "p_win": 0.2520983802351132,
+            "p_top3": 0.56125,
+            "p_top5": 0.8031,
+            "system_rank": 5
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "maintenantoujamais",
+            "number": 8,
+            "name": "MAINTENANTOUJAMAIS",
+            "odds": 3.3,
+            "p_win": 0.2687066229019103,
+            "p_top3": 0.57385,
+            "p_top5": 0.8115,
+            "system_rank": 1
+          },
+          {
+            "horse_id": "marinella-vrie",
+            "number": 9,
+            "name": "MARINELLA VRIE",
+            "odds": 3.5,
+            "p_win": 0.2520983802351132,
+            "p_top3": 0.56125,
+            "p_top5": 0.8031,
+            "system_rank": 5
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 8,
+      "cheval": "MAINTENANTOUJAMAIS",
+      "horse_id": "maintenantoujamais"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "GREENDAY I.T.",
+      "horse_id": "greenday-i.t."
+    },
+    {
+      "rang": 3,
+      "numero": 2,
+      "cheval": "MAORI NUEVO",
+      "horse_id": "maori-nuevo"
+    },
+    {
+      "rang": 4,
+      "numero": 7,
+      "cheval": "MARIO DE LA VALLEE",
+      "horse_id": "mario-de-la-vallee"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "MARINELLA VRIE",
+      "horse_id": "marinella-vrie"
+    },
+    {
+      "rang": 6,
+      "numero": 6,
+      "cheval": "MISSY DE JIEL",
+      "horse_id": "missy-de-jiel"
+    },
+    {
+      "rang": 7,
+      "numero": 4,
+      "cheval": "MEMPHIS ELLIS",
+      "horse_id": "memphis-ellis"
+    },
+    {
+      "rang": 8,
+      "numero": 3,
+      "cheval": "MADAME CHENU",
+      "horse_id": "madame-chenu"
+    },
+    {
+      "rang": 9,
+      "numero": 5,
+      "cheval": "MAGNOLIADARCHE",
+      "horse_id": "magnoliadarche"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 8,
+      "cheval": "MAINTENANTOUJAMAIS",
+      "score": 8.6063
+    },
+    {
+      "numero": 1,
+      "cheval": "GREENDAY I.T.",
+      "score": 7.2158
+    },
+    {
+      "numero": 2,
+      "cheval": "MAORI NUEVO",
+      "score": 7.128
+    },
+    {
+      "numero": 7,
+      "cheval": "MARIO DE LA VALLEE",
+      "score": 6.7576
+    },
+    {
+      "numero": 9,
+      "cheval": "MARINELLA VRIE",
+      "score": 6.3516
+    },
+    {
+      "numero": 6,
+      "cheval": "MISSY DE JIEL",
+      "score": 6.276
+    },
+    {
+      "numero": 4,
+      "cheval": "MEMPHIS ELLIS",
+      "score": 5.239
+    },
+    {
+      "numero": 3,
+      "cheval": "MADAME CHENU",
+      "score": 4.8565
+    },
+    {
+      "numero": 5,
+      "cheval": "MAGNOLIADARCHE",
+      "score": 3.41
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.4716,
+      "entropie_norm": 0.8493,
+      "p_favori": 0.2687,
+      "ratio_1_2": 1.0659
+    },
+    "p_gagnant_dans_selection": 0.8643,
+    "nb_attendu_dans_top5": 3.547,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9979,
+      "3": 0.9332,
+      "4": 0.5423,
+      "5": 0.0738
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2027-01-02T12:00:06+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "93 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 8,
+        "cheval": "MAINTENANTOUJAMAIS",
+        "cote": 3.3,
+        "p_gagne": 0.2687,
+        "p_top3": 0.5738,
+        "p_top5": 0.8115,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 9,
+        "cheval": "MARINELLA VRIE",
+        "cote": 3.5,
+        "p_gagne": 0.2521,
+        "p_top3": 0.5613,
+        "p_top5": 0.8031,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 7,
+        "cheval": "MARIO DE LA VALLEE",
+        "cote": 6.7,
+        "p_gagne": 0.1247,
+        "p_top3": 0.3977,
+        "p_top5": 0.6663,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 6,
+        "cheval": "MISSY DE JIEL",
+        "cote": 6.9,
+        "p_gagne": 0.1208,
+        "p_top3": 0.3906,
+        "p_top5": 0.6534,
+        "rang_systeme": 6
+      },
+      {
+        "numero": 4,
+        "cheval": "MEMPHIS ELLIS",
+        "cote": 8.2,
+        "p_gagne": 0.1002,
+        "p_top3": 0.3542,
+        "p_top5": 0.6129,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "execution_mode": "automatic_intermediate",
+  "automatic_key": "2027-01-02:R1C3",
+  "stored_at": "2027-01-02T12:05:45.369697+00:00"
+}
