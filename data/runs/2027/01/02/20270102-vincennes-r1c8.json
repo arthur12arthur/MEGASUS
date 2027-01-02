@@ -1,0 +1,1652 @@
+{
+  "schema_version": "1.0",
+  "kind": "daily_analysis",
+  "race_id": "20270102-vincennes-r1c8",
+  "date": "2027-01-02",
+  "meta": {
+    "operator": "PMU officiel (course choisie)",
+    "country": "France",
+    "meeting": "R1",
+    "hippodrome": "VINCENNES",
+    "date": "2027-01-02",
+    "start_time": "2027-01-02T16:39:00+00:00",
+    "race_number": 8,
+    "name": "PRIX DE BAR-LE-DUC",
+    "distance_m": 2850,
+    "terrain": null,
+    "prize": 90000.0,
+    "discipline": "trot_attele",
+    "race_type": "TROT_ATTELE",
+    "source_url": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027",
+    "race_country": "France",
+    "betting_close": null,
+    "bet_type": "Couplé PMU'B"
+  },
+  "discipline": {
+    "value": "trot_attele",
+    "label": "Trot attelé",
+    "raison": "champ officiel partiel : 'TROT_ATTELE' -> attele",
+    "poids": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    }
+  },
+  "marketwatch": {
+    "as_of": "2027-01-02T12:06:36.578040+00:00",
+    "source": "panel externe / scraping",
+    "signals": [
+      {
+        "horse_id": "humanity-pellini",
+        "name": "HUMANITY PELLINI",
+        "number": 1,
+        "odds_pdf": 16.0,
+        "odds_latest": 16.0,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "laredo-boko",
+        "name": "LAREDO BOKO",
+        "number": 2,
+        "odds_pdf": 71.0,
+        "odds_latest": 72.0,
+        "delta": 0.014084507042253521,
+        "implied_shift": 0.00019561815336463333,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "lord-delo",
+        "name": "LORD DELO",
+        "number": 3,
+        "odds_pdf": 3.1,
+        "odds_latest": 3.1,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "edibear",
+        "name": "EDIBEAR",
+        "number": 4,
+        "odds_pdf": 47.0,
+        "odds_latest": 45.0,
+        "delta": -0.0425531914893617,
+        "implied_shift": -0.0009456264775413725,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "laroze-du-gers",
+        "name": "LAROZE DU GERS",
+        "number": 5,
+        "odds_pdf": 3.5,
+        "odds_latest": 3.5,
+        "delta": 0.0,
+        "implied_shift": 0.0,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "kelle-beaute",
+        "name": "KELLE BEAUTE",
+        "number": 6,
+        "odds_pdf": 12.0,
+        "odds_latest": 13.0,
+        "delta": 0.08333333333333333,
+        "implied_shift": 0.006410256410256401,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "luciano-menuet",
+        "name": "LUCIANO MENUET",
+        "number": 7,
+        "odds_pdf": 82.0,
+        "odds_latest": 87.0,
+        "delta": 0.06097560975609756,
+        "implied_shift": 0.0007008690776562944,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "l-ecrin-d-or",
+        "name": "L'ECRIN D'OR",
+        "number": 8,
+        "odds_pdf": 26.0,
+        "odds_latest": 24.0,
+        "delta": -0.07692307692307693,
+        "implied_shift": -0.0032051282051282007,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ibiscus-man",
+        "name": "IBISCUS MAN",
+        "number": 9,
+        "odds_pdf": 6.1,
+        "odds_latest": 5.9,
+        "delta": -0.03278688524590152,
+        "implied_shift": -0.005557099194220594,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      },
+      {
+        "horse_id": "ideal-du-rocher",
+        "name": "IDEAL DU ROCHER",
+        "number": 10,
+        "odds_pdf": 5.4,
+        "odds_latest": 5.6,
+        "delta": 0.0370370370370369,
+        "implied_shift": 0.0066137566137565995,
+        "direction": "stable",
+        "non_runner_alert": false,
+        "note": ""
+      }
+    ],
+    "late_non_runners": [],
+    "warnings": []
+  },
+  "datafilter": {
+    "selected": [
+      "humanity-pellini",
+      "laredo-boko",
+      "lord-delo",
+      "edibear",
+      "laroze-du-gers",
+      "kelle-beaute",
+      "luciano-menuet",
+      "l-ecrin-d-or",
+      "ibiscus-man",
+      "ideal-du-rocher"
+    ],
+    "excluded": [],
+    "notes": []
+  },
+  "basescorer": {
+    "discipline": "trot_attele",
+    "weights": {
+      "historique": 0.25,
+      "forme": 0.2,
+      "aptitude": 0.2,
+      "technique": 0.2,
+      "fraicheur": 0.15
+    },
+    "scores": [
+      {
+        "horse_id": "laroze-du-gers",
+        "name": "LAROZE DU GERS",
+        "number": 5,
+        "dimensions": {
+          "historique": 9.745545133960922,
+          "forme": 8.059701492537313,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.9963,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "humanity-pellini",
+        "name": "HUMANITY PELLINI",
+        "number": 1,
+        "dimensions": {
+          "historique": 9.688182333846498,
+          "forme": 6.746268656716417,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 8.3807,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ideal-du-rocher",
+        "name": "IDEAL DU ROCHER",
+        "number": 10,
+        "dimensions": {
+          "historique": 8.731343283582088,
+          "forme": 4.925373134328358,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 7.0398,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "lord-delo",
+        "name": "LORD DELO",
+        "number": 3,
+        "dimensions": {
+          "historique": 9.73541774138135,
+          "forme": 3.044776119402985,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.7618,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "ibiscus-man",
+        "name": "IBISCUS MAN",
+        "number": 9,
+        "dimensions": {
+          "historique": 7.602595120687679,
+          "forme": 5.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6781,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "l-ecrin-d-or",
+        "name": "L'ECRIN D'OR",
+        "number": 8,
+        "dimensions": {
+          "historique": 8.947682879264146,
+          "forme": 3.761194029850746,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 6.6426,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "kelle-beaute",
+        "name": "KELLE BEAUTE",
+        "number": 6,
+        "dimensions": {
+          "historique": 6.637452111131681,
+          "forme": 3.522388059701492,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 5.253,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "edibear",
+        "name": "EDIBEAR",
+        "number": 4,
+        "dimensions": {
+          "historique": 6.409061909076065,
+          "forme": 2.9402985074626864,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.8674,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "luciano-menuet",
+        "name": "LUCIANO MENUET",
+        "number": 7,
+        "dimensions": {
+          "historique": 8.100179351753285,
+          "forme": 0.29850746268656714,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 4.6328,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      },
+      {
+        "horse_id": "laredo-boko",
+        "name": "LAREDO BOKO",
+        "number": 2,
+        "dimensions": {
+          "historique": 4.6933427123994385,
+          "forme": 2.4552238805970155,
+          "aptitude": null,
+          "fraicheur": null,
+          "technique": null
+        },
+        "weights_used": {
+          "historique": 0.5555555555555556,
+          "forme": 0.4444444444444445
+        },
+        "competitiveness": 3.6986,
+        "undetermined": [
+          "aptitude",
+          "fraicheur",
+          "technique"
+        ],
+        "detail": {
+          "technique_detail": {
+            "split": {
+              "ferrure": 0.6,
+              "driver": 0.25,
+              "fiabilite": 0.15
+            },
+            "ferrure": null,
+            "driver": {
+              "observed": null,
+              "runs": null
+            },
+            "fiabilite": {
+              "observed": null,
+              "runs": null
+            }
+          }
+        }
+      }
+    ]
+  },
+  "consensusinterne": {
+    "ranking": [
+      "laroze-du-gers",
+      "humanity-pellini",
+      "ideal-du-rocher",
+      "lord-delo",
+      "ibiscus-man",
+      "l-ecrin-d-or",
+      "kelle-beaute",
+      "edibear",
+      "luciano-menuet",
+      "laredo-boko"
+    ],
+    "stability": 1.0,
+    "is_stable": true,
+    "montecarlo": {
+      "seeds": [
+        11,
+        23,
+        37,
+        51,
+        73
+      ],
+      "simulations": 10000,
+      "concentration": 0.5,
+      "probabilities": {
+        "humanity-pellini": {
+          "horse_id": "humanity-pellini",
+          "name": "HUMANITY PELLINI",
+          "p_win": 0.2052,
+          "p_top3": 0.58192,
+          "p_top5": 0.84198,
+          "expected_position": 3.363,
+          "position_distribution": {
+            "1": 0.2052,
+            "2": 0.19826,
+            "3": 0.17846,
+            "4": 0.14672,
+            "5": 0.11334,
+            "6": 0.07732,
+            "7": 0.04802,
+            "8": 0.02324,
+            "9": 0.00804,
+            "10": 0.0014
+          }
+        },
+        "laredo-boko": {
+          "horse_id": "laredo-boko",
+          "name": "LAREDO BOKO",
+          "p_win": 0.02008,
+          "p_top3": 0.07264,
+          "p_top5": 0.1524,
+          "expected_position": 8.0862,
+          "position_distribution": {
+            "1": 0.02008,
+            "2": 0.02334,
+            "3": 0.02922,
+            "4": 0.03468,
+            "5": 0.04508,
+            "6": 0.0585,
+            "7": 0.08294,
+            "8": 0.1192,
+            "9": 0.18712,
+            "10": 0.39984
+          }
+        },
+        "lord-delo": {
+          "horse_id": "lord-delo",
+          "name": "LORD DELO",
+          "p_win": 0.09312,
+          "p_top3": 0.31214,
+          "p_top5": 0.56574,
+          "expected_position": 4.9818,
+          "position_distribution": {
+            "1": 0.09312,
+            "2": 0.10424,
+            "3": 0.11478,
+            "4": 0.12326,
+            "5": 0.13034,
+            "6": 0.1335,
+            "7": 0.12092,
+            "8": 0.09758,
+            "9": 0.05956,
+            "10": 0.0227
+          }
+        },
+        "edibear": {
+          "horse_id": "edibear",
+          "name": "EDIBEAR",
+          "p_win": 0.0359,
+          "p_top3": 0.12886,
+          "p_top5": 0.26652,
+          "expected_position": 7.0011,
+          "position_distribution": {
+            "1": 0.0359,
+            "2": 0.04212,
+            "3": 0.05084,
+            "4": 0.06098,
+            "5": 0.07668,
+            "6": 0.09172,
+            "7": 0.11938,
+            "8": 0.15768,
+            "9": 0.19334,
+            "10": 0.17136
+          }
+        },
+        "laroze-du-gers": {
+          "horse_id": "laroze-du-gers",
+          "name": "LAROZE DU GERS",
+          "p_win": 0.28574,
+          "p_top3": 0.69458,
+          "p_top5": 0.91228,
+          "expected_position": 2.8231,
+          "position_distribution": {
+            "1": 0.28574,
+            "2": 0.23034,
+            "3": 0.1785,
+            "4": 0.12884,
+            "5": 0.08886,
+            "6": 0.04954,
+            "7": 0.02494,
+            "8": 0.00996,
+            "9": 0.0028,
+            "10": 0.00048
+          }
+        },
+        "kelle-beaute": {
+          "horse_id": "kelle-beaute",
+          "name": "KELLE BEAUTE",
+          "p_win": 0.04516,
+          "p_top3": 0.15554,
+          "p_top5": 0.314,
+          "expected_position": 6.6096,
+          "position_distribution": {
+            "1": 0.04516,
+            "2": 0.05102,
+            "3": 0.05936,
+            "4": 0.07186,
+            "5": 0.0866,
+            "6": 0.105,
+            "7": 0.13166,
+            "8": 0.15726,
+            "9": 0.16658,
+            "10": 0.1255
+          }
+        },
+        "luciano-menuet": {
+          "horse_id": "luciano-menuet",
+          "name": "LUCIANO MENUET",
+          "p_win": 0.0318,
+          "p_top3": 0.11396,
+          "p_top5": 0.23806,
+          "expected_position": 7.2424,
+          "position_distribution": {
+            "1": 0.0318,
+            "2": 0.037,
+            "3": 0.04516,
+            "4": 0.05592,
+            "5": 0.06818,
+            "6": 0.08636,
+            "7": 0.11264,
+            "8": 0.14814,
+            "9": 0.20318,
+            "10": 0.21162
+          }
+        },
+        "l-ecrin-d-or": {
+          "horse_id": "l-ecrin-d-or",
+          "name": "L'ECRIN D'OR",
+          "p_win": 0.08646,
+          "p_top3": 0.291,
+          "p_top5": 0.54338,
+          "expected_position": 5.1231,
+          "position_distribution": {
+            "1": 0.08646,
+            "2": 0.09554,
+            "3": 0.109,
+            "4": 0.1213,
+            "5": 0.13108,
+            "6": 0.1345,
+            "7": 0.12492,
+            "8": 0.10402,
+            "9": 0.06746,
+            "10": 0.02572
+          }
+        },
+        "ibiscus-man": {
+          "horse_id": "ibiscus-man",
+          "name": "IBISCUS MAN",
+          "p_win": 0.08904,
+          "p_top3": 0.29906,
+          "p_top5": 0.5482,
+          "expected_position": 5.0793,
+          "position_distribution": {
+            "1": 0.08904,
+            "2": 0.10074,
+            "3": 0.10928,
+            "4": 0.1219,
+            "5": 0.12724,
+            "6": 0.13434,
+            "7": 0.12512,
+            "8": 0.10116,
+            "9": 0.0658,
+            "10": 0.02538
+          }
+        },
+        "ideal-du-rocher": {
+          "horse_id": "ideal-du-rocher",
+          "name": "IDEAL DU ROCHER",
+          "p_win": 0.1075,
+          "p_top3": 0.3503,
+          "p_top5": 0.61744,
+          "expected_position": 4.6904,
+          "position_distribution": {
+            "1": 0.1075,
+            "2": 0.1174,
+            "3": 0.1254,
+            "4": 0.13454,
+            "5": 0.1326,
+            "6": 0.12922,
+            "7": 0.10946,
+            "8": 0.08176,
+            "9": 0.04612,
+            "10": 0.016
+          }
+        }
+      },
+      "per_seed_top": {
+        "11": [
+          "laroze-du-gers",
+          "humanity-pellini",
+          "ideal-du-rocher"
+        ],
+        "23": [
+          "laroze-du-gers",
+          "humanity-pellini",
+          "ideal-du-rocher"
+        ],
+        "37": [
+          "laroze-du-gers",
+          "humanity-pellini",
+          "ideal-du-rocher"
+        ],
+        "51": [
+          "laroze-du-gers",
+          "humanity-pellini",
+          "ideal-du-rocher"
+        ],
+        "73": [
+          "laroze-du-gers",
+          "humanity-pellini",
+          "ideal-du-rocher"
+        ]
+      },
+      "reference_top": [
+        "humanity-pellini",
+        "ideal-du-rocher",
+        "laroze-du-gers"
+      ],
+      "stable_seeds": 5,
+      "stability": 1.0,
+      "is_stable": true
+    },
+    "borda_seeds": {
+      "points": {
+        "laroze-du-gers": 10.0,
+        "humanity-pellini": 5.0,
+        "ideal-du-rocher": 0.0
+      },
+      "order": [
+        "laroze-du-gers",
+        "humanity-pellini",
+        "ideal-du-rocher"
+      ],
+      "rankings_used": 5
+    },
+    "borda_scores": {
+      "points": {
+        "laroze-du-gers": 9.0,
+        "humanity-pellini": 8.0,
+        "ideal-du-rocher": 7.0,
+        "lord-delo": 6.0,
+        "ibiscus-man": 5.0,
+        "l-ecrin-d-or": 4.0,
+        "kelle-beaute": 3.0,
+        "edibear": 2.0,
+        "luciano-menuet": 1.0,
+        "laredo-boko": 0.0
+      },
+      "order": [
+        "laroze-du-gers",
+        "humanity-pellini",
+        "ideal-du-rocher",
+        "lord-delo",
+        "ibiscus-man",
+        "l-ecrin-d-or",
+        "kelle-beaute",
+        "edibear",
+        "luciano-menuet",
+        "laredo-boko"
+      ],
+      "rankings_used": 1
+    },
+    "fusion": {
+      "order": [
+        "laroze-du-gers",
+        "humanity-pellini",
+        "ideal-du-rocher",
+        "lord-delo",
+        "ibiscus-man",
+        "l-ecrin-d-or",
+        "kelle-beaute",
+        "edibear",
+        "luciano-menuet",
+        "laredo-boko"
+      ],
+      "copeland": {
+        "laroze-du-gers": 9.0,
+        "humanity-pellini": 7.0,
+        "ideal-du-rocher": 5.0,
+        "lord-delo": 3.0,
+        "ibiscus-man": 1.0,
+        "l-ecrin-d-or": -1.0,
+        "kelle-beaute": -3.0,
+        "edibear": -5.0,
+        "luciano-menuet": -7.0,
+        "laredo-boko": -9.0
+      },
+      "normalized": {
+        "laroze-du-gers": 1.0,
+        "humanity-pellini": 0.8889,
+        "ideal-du-rocher": 0.7778,
+        "lord-delo": 0.6667,
+        "ibiscus-man": 0.5556,
+        "l-ecrin-d-or": 0.4444,
+        "kelle-beaute": 0.3333,
+        "edibear": 0.2222,
+        "luciano-menuet": 0.1111,
+        "laredo-boko": 0.0
+      },
+      "mean_rank": {
+        "laroze-du-gers": 0.0,
+        "humanity-pellini": 1.0,
+        "ideal-du-rocher": 2.0,
+        "lord-delo": 3.0,
+        "ibiscus-man": 4.0,
+        "l-ecrin-d-or": 5.0,
+        "kelle-beaute": 6.0,
+        "edibear": 7.0,
+        "luciano-menuet": 8.0,
+        "laredo-boko": 9.0
+      },
+      "rankings_used": 3
+    },
+    "notes": []
+  },
+  "hades": {
+    "signals": [
+      {
+        "horse_id": "humanity-pellini",
+        "name": "HUMANITY PELLINI",
+        "number": 1,
+        "signals": [
+          "l'analyse interne le place 4 rangs plus haut que le marché (interne 2 vs marché 6)",
+          "aucune mise en avant dans le journal malgré des critères internes favorables"
+        ],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "laredo-boko",
+        "name": "LAREDO BOKO",
+        "number": 2,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "lord-delo",
+        "name": "LORD DELO",
+        "number": 3,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "edibear",
+        "name": "EDIBEAR",
+        "number": 4,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "laroze-du-gers",
+        "name": "LAROZE DU GERS",
+        "number": 5,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "kelle-beaute",
+        "name": "KELLE BEAUTE",
+        "number": 6,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "luciano-menuet",
+        "name": "LUCIANO MENUET",
+        "number": 7,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "l-ecrin-d-or",
+        "name": "L'ECRIN D'OR",
+        "number": 8,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ibiscus-man",
+        "name": "IBISCUS MAN",
+        "number": 9,
+        "signals": [],
+        "severity": "faible"
+      },
+      {
+        "horse_id": "ideal-du-rocher",
+        "name": "IDEAL DU ROCHER",
+        "number": 10,
+        "signals": [],
+        "severity": "faible"
+      }
+    ],
+    "flagged": [
+      "humanity-pellini"
+    ],
+    "notes": [
+      "HADES est un signal annexe : il ne modifie aucun score et ne retire aucun cheval du classement."
+    ]
+  },
+  "externalconsensus": {
+    "panel_consulted": [],
+    "additional_found": [],
+    "failed_sources": [
+      "Genybet",
+      "Equidia",
+      "Canal Turf",
+      "PMU",
+      "France Galop",
+      "Paris-Turf",
+      "ZEturf",
+      "Turf BZH",
+      "RueDesJoueurs",
+      "Betclic Turf",
+      "Turfomania",
+      "Quinté du Jour"
+    ],
+    "picks": [
+      {
+        "source": "Genybet",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Equidia",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Canal Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "couverture insuffisante (0%)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "PMU",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "France Galop",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Paris-Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "ZEturf",
+        "ranking": [
+          "laroze-du-gers",
+          "kelle-beaute",
+          "lord-delo",
+          "ibiscus-man",
+          "humanity-pellini",
+          "ideal-du-rocher",
+          "laredo-boko",
+          "edibear",
+          "luciano-menuet",
+          "l-ecrin-d-or"
+        ],
+        "coverage": 1.0,
+        "usable": false,
+        "note": "page lue, mais l'ordre d'apparition des partants n'est pas un pronostic : non utilisé",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turf BZH",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "RueDesJoueurs",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Betclic Turf",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Turfomania",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "récupération impossible (blocage, timeout ou 404)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      },
+      {
+        "source": "Quinté du Jour",
+        "ranking": [],
+        "coverage": 0.0,
+        "usable": false,
+        "note": "recherche impossible (ConnectTimeout)",
+        "fetched_at": "2027-01-02T12:04:01.765565+00:00",
+        "is_panel_member": true
+      }
+    ],
+    "p_implicite": {
+      "humanity-pellini": 0.05274,
+      "laredo-boko": 0.01172,
+      "lord-delo": 0.272208,
+      "edibear": 0.018752,
+      "laroze-du-gers": 0.241098,
+      "kelle-beaute": 0.064911,
+      "luciano-menuet": 0.009699,
+      "l-ecrin-d-or": 0.03516,
+      "ibiscus-man": 0.143024,
+      "ideal-du-rocher": 0.150686
+    },
+    "consensus_ranking": [],
+    "convergence": 0.0,
+    "notes": [
+      "aucune source externe exploitable — la comparaison est vide, l'analyse interne reste inchangée",
+      "convergence Top 5 interne/externe : 0%",
+      "seulement 0 sources du panel consultées (minimum visé : 3)"
+    ]
+  },
+  "divergences": {
+    "interne_seulement": [
+      "laroze-du-gers",
+      "humanity-pellini",
+      "ideal-du-rocher",
+      "lord-delo",
+      "ibiscus-man"
+    ],
+    "externe_seulement": []
+  },
+  "identification": [],
+  "confiance": {
+    "index": 4.9,
+    "level": "faible",
+    "components": {
+      "ecart_scores": 3.0781,
+      "stabilite_seeds": 10.0,
+      "convergence_externe": 0.0,
+      "completude_donnees": 6.6667
+    },
+    "missing_data": [
+      "n°1 · HUMANITY PELLINI : aptitude",
+      "n°1 · HUMANITY PELLINI : shoeing",
+      "n°2 · LAREDO BOKO : aptitude",
+      "n°2 · LAREDO BOKO : shoeing",
+      "n°3 · LORD DELO : aptitude",
+      "n°3 · LORD DELO : shoeing",
+      "n°4 · EDIBEAR : aptitude",
+      "n°4 · EDIBEAR : shoeing",
+      "n°5 · LAROZE DU GERS : aptitude",
+      "n°5 · LAROZE DU GERS : shoeing",
+      "n°6 · KELLE BEAUTE : aptitude",
+      "n°6 · KELLE BEAUTE : shoeing",
+      "n°7 · LUCIANO MENUET : aptitude",
+      "n°7 · LUCIANO MENUET : shoeing",
+      "n°8 · L'ECRIN D'OR : aptitude",
+      "n°8 · L'ECRIN D'OR : shoeing",
+      "n°9 · IBISCUS MAN : aptitude",
+      "n°9 · IBISCUS MAN : shoeing",
+      "n°10 · IDEAL DU ROCHER : aptitude",
+      "n°10 · IDEAL DU ROCHER : shoeing"
+    ],
+    "justification": [
+      "écart de score rang 1 / rang 2 = 0.62 (saturé à 2.0) → 3.1/10",
+      "stabilité inter-seeds = 100% → 10.0/10",
+      "convergence Top 5 interne/externe = 0% → 0.0/10",
+      "complétude des données = 67% (20 champ(s) manquant(s)) → 6.7/10",
+      "couverture du score = 45% du poids du modèle"
+    ],
+    "caps": [
+      "indice plafonné à 4.9 : le score ne repose que sur 45% du modèle (dimensions non déterminées)"
+    ]
+  },
+  "delai": {
+    "is_late": false,
+    "race_start": "2027-01-02T16:39:00+00:00",
+    "betting_close": "2027-01-02T16:29:00+00:00",
+    "race_started": false,
+    "now": "2027-01-02T12:06:36.601858+00:00",
+    "minutes_late": 0.0,
+    "minutes_to_close": 262.39,
+    "schedule": {
+      "start_ouagadougou": "2027-01-02T16:39:00+00:00",
+      "start_paris": "2027-01-02T17:39:00+01:00",
+      "close_lonab": "2027-01-02T16:29:00+00:00",
+      "close_source": "départ − 10 min",
+      "offset_hours": 1.0
+    }
+  },
+  "relais": {
+    "operateur_relais": "PMU officiel (course choisie)",
+    "marche": "France",
+    "pays_course": "France",
+    "fuseau_course": "Europe/Paris",
+    "fuseau_marche": "Africa/Ouagadougou",
+    "pari_du_jour": {
+      "name": "Couplé PMU'B",
+      "places": 2,
+      "reason": "lu dans le programme"
+    },
+    "coherence_hippodrome": []
+  },
+  "conseiller_tickets": {
+    "enabled": true,
+    "status": "jouer",
+    "game_of_day": "Couplé PMU'B",
+    "decision_ticket": {
+      "label": "Décision finale — Couplé PMU'B",
+      "operator": "LONAB PMU'B",
+      "game": "Couplé PMU'B",
+      "bases": [
+        {
+          "horse_id": "lord-delo",
+          "number": 3,
+          "name": "LORD DELO",
+          "odds": 3.1,
+          "p_win": 0.2853337512845012,
+          "p_top3": 0.5856,
+          "p_top5": 0.8112,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "laroze-du-gers",
+          "number": 5,
+          "name": "LAROZE DU GERS",
+          "odds": 3.5,
+          "p_win": 0.25015181035979867,
+          "p_top3": 0.5562,
+          "p_top5": 0.79285,
+          "system_rank": 1
+        }
+      ],
+      "associates": [],
+      "pool": [
+        {
+          "horse_id": "lord-delo",
+          "number": 3,
+          "name": "LORD DELO",
+          "odds": 3.1,
+          "p_win": 0.2853337512845012,
+          "p_top3": 0.5856,
+          "p_top5": 0.8112,
+          "system_rank": 4
+        },
+        {
+          "horse_id": "laroze-du-gers",
+          "number": 5,
+          "name": "LAROZE DU GERS",
+          "odds": 3.5,
+          "p_win": 0.25015181035979867,
+          "p_top3": 0.5562,
+          "p_top5": 0.79285,
+          "system_rank": 1
+        }
+      ],
+      "lines": 1,
+      "unit_stake_fcfa": 500,
+      "total_cost_fcfa": 500,
+      "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+      "coverage": "2 chevaux, 1 ligne(s)",
+      "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+      "budget_fcfa": 500,
+      "formula": "2 bases + champ réduit Couplé PMU'B"
+    },
+    "bases": [
+      {
+        "horse_id": "lord-delo",
+        "number": 3,
+        "name": "LORD DELO",
+        "odds": 3.1,
+        "p_win": 0.2853337512845012,
+        "p_top3": 0.5856,
+        "p_top5": 0.8112,
+        "system_rank": 4
+      },
+      {
+        "horse_id": "laroze-du-gers",
+        "number": 5,
+        "name": "LAROZE DU GERS",
+        "odds": 3.5,
+        "p_win": 0.25015181035979867,
+        "p_top3": 0.5562,
+        "p_top5": 0.79285,
+        "system_rank": 1
+      }
+    ],
+    "complements": [
+      {
+        "horse_id": "ideal-du-rocher",
+        "number": 10,
+        "name": "IDEAL DU ROCHER",
+        "odds": 5.6,
+        "p_win": 0.15027140710123396,
+        "p_top3": 0.4264,
+        "p_top5": 0.68795,
+        "system_rank": 3
+      },
+      {
+        "horse_id": "ibiscus-man",
+        "number": 9,
+        "name": "IBISCUS MAN",
+        "odds": 5.9,
+        "p_win": 0.14200439781515758,
+        "p_top3": 0.42555,
+        "p_top5": 0.67875,
+        "system_rank": 5
+      },
+      {
+        "horse_id": "kelle-beaute",
+        "number": 6,
+        "name": "KELLE BEAUTE",
+        "odds": 13.0,
+        "p_win": 0.06029590997257856,
+        "p_top3": 0.26445,
+        "p_top5": 0.497,
+        "system_rank": 7
+      }
+    ],
+    "outsiders": [],
+    "options": [
+      {
+        "label": "Décision finale — Couplé PMU'B",
+        "operator": "LONAB PMU'B",
+        "game": "Couplé PMU'B",
+        "bases": [
+          {
+            "horse_id": "lord-delo",
+            "number": 3,
+            "name": "LORD DELO",
+            "odds": 3.1,
+            "p_win": 0.2853337512845012,
+            "p_top3": 0.5856,
+            "p_top5": 0.8112,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "laroze-du-gers",
+            "number": 5,
+            "name": "LAROZE DU GERS",
+            "odds": 3.5,
+            "p_win": 0.25015181035979867,
+            "p_top3": 0.5562,
+            "p_top5": 0.79285,
+            "system_rank": 1
+          }
+        ],
+        "associates": [],
+        "pool": [
+          {
+            "horse_id": "lord-delo",
+            "number": 3,
+            "name": "LORD DELO",
+            "odds": 3.1,
+            "p_win": 0.2853337512845012,
+            "p_top3": 0.5856,
+            "p_top5": 0.8112,
+            "system_rank": 4
+          },
+          {
+            "horse_id": "laroze-du-gers",
+            "number": 5,
+            "name": "LAROZE DU GERS",
+            "odds": 3.5,
+            "p_win": 0.25015181035979867,
+            "p_top3": 0.5562,
+            "p_top5": 0.79285,
+            "system_rank": 1
+          }
+        ],
+        "lines": 1,
+        "unit_stake_fcfa": 500,
+        "total_cost_fcfa": 500,
+        "objective": "Retenir Couplé PMU'B selon les critères validés de la course.",
+        "coverage": "2 chevaux, 1 ligne(s)",
+        "risk": "les 2 premiers doivent être couverts selon la règle Couplé PMU'B",
+        "budget_fcfa": 500,
+        "formula": "2 bases + champ réduit Couplé PMU'B"
+      }
+    ],
+    "notes": [
+      "Une seule décision de jeu est publiée ; les variantes ne sont plus présentées comme des recommandations.",
+      "Aucun gain n'est estimé : le paiement dépend du rapport officiel LONAB."
+    ],
+    "reason": "critères de course respectés et ligne dans le budget"
+  },
+  "classement": [
+    {
+      "rang": 1,
+      "numero": 5,
+      "cheval": "LAROZE DU GERS",
+      "horse_id": "laroze-du-gers"
+    },
+    {
+      "rang": 2,
+      "numero": 1,
+      "cheval": "HUMANITY PELLINI",
+      "horse_id": "humanity-pellini"
+    },
+    {
+      "rang": 3,
+      "numero": 10,
+      "cheval": "IDEAL DU ROCHER",
+      "horse_id": "ideal-du-rocher"
+    },
+    {
+      "rang": 4,
+      "numero": 3,
+      "cheval": "LORD DELO",
+      "horse_id": "lord-delo"
+    },
+    {
+      "rang": 5,
+      "numero": 9,
+      "cheval": "IBISCUS MAN",
+      "horse_id": "ibiscus-man"
+    },
+    {
+      "rang": 6,
+      "numero": 8,
+      "cheval": "L'ECRIN D'OR",
+      "horse_id": "l-ecrin-d-or"
+    },
+    {
+      "rang": 7,
+      "numero": 6,
+      "cheval": "KELLE BEAUTE",
+      "horse_id": "kelle-beaute"
+    },
+    {
+      "rang": 8,
+      "numero": 4,
+      "cheval": "EDIBEAR",
+      "horse_id": "edibear"
+    },
+    {
+      "rang": 9,
+      "numero": 7,
+      "cheval": "LUCIANO MENUET",
+      "horse_id": "luciano-menuet"
+    },
+    {
+      "rang": 10,
+      "numero": 2,
+      "cheval": "LAREDO BOKO",
+      "horse_id": "laredo-boko"
+    }
+  ],
+  "competitivite": [
+    {
+      "numero": 5,
+      "cheval": "LAROZE DU GERS",
+      "score": 8.9963
+    },
+    {
+      "numero": 1,
+      "cheval": "HUMANITY PELLINI",
+      "score": 8.3807
+    },
+    {
+      "numero": 10,
+      "cheval": "IDEAL DU ROCHER",
+      "score": 7.0398
+    },
+    {
+      "numero": 3,
+      "cheval": "LORD DELO",
+      "score": 6.7618
+    },
+    {
+      "numero": 9,
+      "cheval": "IBISCUS MAN",
+      "score": 6.6781
+    },
+    {
+      "numero": 8,
+      "cheval": "L'ECRIN D'OR",
+      "score": 6.6426
+    },
+    {
+      "numero": 6,
+      "cheval": "KELLE BEAUTE",
+      "score": 5.253
+    },
+    {
+      "numero": 4,
+      "cheval": "EDIBEAR",
+      "score": 4.8674
+    },
+    {
+      "numero": 7,
+      "cheval": "LUCIANO MENUET",
+      "score": 4.6328
+    },
+    {
+      "numero": 2,
+      "cheval": "LAREDO BOKO",
+      "score": 3.6986
+    }
+  ],
+  "decision": {
+    "classe": "intermédiaire",
+    "ouverture": {
+      "n_eff": 5.1534,
+      "entropie_norm": 0.7974,
+      "p_favori": 0.2853,
+      "ratio_1_2": 1.1406
+    },
+    "p_gagnant_dans_selection": 0.8863,
+    "nb_attendu_dans_top5": 3.468,
+    "p_au_moins": {
+      "1": 1.0,
+      "2": 0.9962,
+      "3": 0.9089,
+      "4": 0.4974,
+      "5": 0.0653
+    },
+    "cote_source": "cote directe PMU",
+    "cote_horodatage": "2027-01-02T12:00:46+00:00",
+    "avertissements": [],
+    "criteres": [
+      {
+        "critere": "au moins 3 bons sur 5 ≥ 70 %",
+        "valeur": "91 %",
+        "respecte": true
+      },
+      {
+        "critere": "course lisible ou intermédiaire",
+        "valeur": "intermédiaire",
+        "respecte": true
+      }
+    ],
+    "selection": [
+      {
+        "numero": 3,
+        "cheval": "LORD DELO",
+        "cote": 3.1,
+        "p_gagne": 0.2853,
+        "p_top3": 0.5856,
+        "p_top5": 0.8112,
+        "rang_systeme": 4
+      },
+      {
+        "numero": 5,
+        "cheval": "LAROZE DU GERS",
+        "cote": 3.5,
+        "p_gagne": 0.2502,
+        "p_top3": 0.5562,
+        "p_top5": 0.7929,
+        "rang_systeme": 1
+      },
+      {
+        "numero": 10,
+        "cheval": "IDEAL DU ROCHER",
+        "cote": 5.6,
+        "p_gagne": 0.1503,
+        "p_top3": 0.4264,
+        "p_top5": 0.6879,
+        "rang_systeme": 3
+      },
+      {
+        "numero": 9,
+        "cheval": "IBISCUS MAN",
+        "cote": 5.9,
+        "p_gagne": 0.142,
+        "p_top3": 0.4255,
+        "p_top5": 0.6787,
+        "rang_systeme": 5
+      },
+      {
+        "numero": 6,
+        "cheval": "KELLE BEAUTE",
+        "cote": 13.0,
+        "p_gagne": 0.0603,
+        "p_top3": 0.2645,
+        "p_top5": 0.497,
+        "rang_systeme": 7
+      }
+    ]
+  },
+  "provisoire": true,
+  "avertissement": "⏳ TENDANCE DU MATIN (provisoire) : les cotes bougent encore beaucoup. Le pronostic FINAL sera publié environ 1 h 30 avant le départ et remplacera celui-ci.",
+  "stored_at": "2027-01-02T12:06:36.611589+00:00"
+}
